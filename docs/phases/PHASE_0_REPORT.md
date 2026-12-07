@@ -1,149 +1,86 @@
 # Phase 0 implementation report
 
-**PHASE 0 PARTIALLY COMPLETE — BLOCKERS REMAIN**
+**PHASE 0 COMPLETE — VERIFIED AND READY FOR PHASE 1**
 
-## A. Executive summary
+Phase 0 established the independent Next.js development frontend, FastAPI health and status endpoints, SQLAlchemy and Alembic foundations, PostgreSQL with pgvector, Docker Compose, environment and secret handling, five-source registry, tests, CI and project documentation. Phase 0 source ingestion remains pending for all five authorities.
 
-Implemented the MMCOE Vector monorepo foundation, development frontend, FastAPI service, extension migration, Compose stack, source configuration, CI and documentation. Local Docker engine access and live HTTP integration remain acceptance gates.
+## Repository and original blockers
 
-## B. Repository
+- Origin: https://github.com/Atharva2007create/MMCOE-Vector
+- Checkout: `C:\Users\Atharva\Documents\Codex\2026-12-06\ge\MMCOE-Vector`
+- Original state: empty repository, unborn `master`. Foundation commit: `5b237de8de876bdafa7212ef69d406c6569a7f84`.
+- Implementation baseline: `a47ac1b2cdd7c2e8b5558e6f69c6a52e9296ee57`. The owner pushed this commit from Windows PowerShell. At closure start, Codex independently confirmed a clean `master` and the same remote head via `git ls-remote origin refs/heads/master`. The closure documentation commit is available via `git log -1 --format=%H -- docs/phases/PHASE_0_REPORT.md`. Check its publication separately by comparing that value against the remote head.
+- The Codex Windows session was denied access to the Linux Docker named pipe and previously to WSL and Git Credential Manager. Command-specific sandbox escalation was unavailable. The owner used normal Windows PowerShell for the live infrastructure checks and implementation push. CI independently verified the same stack. Codex still received a Docker named-pipe access denial during closure.
 
-Origin: https://github.com/Atharva2007create/MMCOE-Vector
+## Live verification by the owner
 
-Local path: `C:\Users\Atharva\Documents\Codex\2026-12-06\ge\MMCOE-Vector`.
+Docker Desktop 4.90.0, Docker Engine 29.7.2, API 1.55, Compose v5.5.1, `desktop-linux` context, Linux amd64 server. Compose config validated, application images built, the database image downloaded, and the project network and persistent volume were created. The observed `mmcoe-vector-frontend-1`, `mmcoe-vector-backend-1` and `mmcoe-vector-db-1` containers were all healthy. The owner reported ScholarRoute was untouched.
 
-The repository cloned empty with unborn `master`, no starting commit and no tracked or modified user files. The final branch is `master`. The exact commit that contains this report can be obtained with `git log -1 --format=%H -- docs/phases/PHASE_0_REPORT.md`.
+Using the application's SQLAlchemy configuration inside the backend container, the owner queried PostgreSQL 17.12 (Debian 17.12-1.pgdg12+1), confirmed pgvector 0.8.7, and verified that `SELECT '[1,2]'::vector <-> '[4,6]'::vector;` returned 5.0. Authentication and the backend-to-database connection succeeded. `alembic upgrade head` succeeded online, and `alembic current` reported `0001_vector (head)`. Volume inspection reported `mmcoe-vector_postgres-data local`. Restart persistence was not tested.
 
-Foundation commit: `5b237de8de876bdafa7212ef69d406c6569a7f84`. Push was blocked by the Windows Git credential helper. Its Git invocation failed to create an MSYS named object with access denied, and direct Git Credential Manager account discovery returned Windows error `0x5`. The remote had no `master` branch during the check. No GitHub Actions execution was verified.
-
-## C. Development environment
-
-| Component | Host observation |
-| --- | --- |
-| Git | 2.55.0.windows.5 |
-| Python | 3.14.3, isolated `.venv` |
-| Node / npm | 25.8.2 / 11.11.1 on host. Compose and CI target Node 24 LTS. |
-| Docker CLI / Compose | 29.7.2 / v5.5.1 |
-| Docker Desktop Linux engine | API pipe access denied. Desktop start timed out. |
-| WSL | `wsl --list --verbose` failed with `Wsl/E_ACCESSDENIED`. |
-| Database | PostgreSQL 17 image containing pgvector 0.8.7 configured. Actual running versions require integration verification. |
-| Ports | Processes reported frontend 3000 and backend 8000 at startup. Direct HTTP probes from this session timed out. |
-
-## D. Implemented components
-
-- Frontend: App Router, strict TypeScript, Tailwind, minimal responsive development page, live health client with timeout, typography fallbacks, test and localisation boundaries.
-- Backend: liveness, readiness and versioned status, typed response schemas, lifecycle and engine disposal, structured lifecycle logs, safe errors, explicit CORS, development OpenAPI.
-- Database: PostgreSQL/pgvector, private Compose network, persistent volume, session management, initial Alembic migration, readiness query and isolated integration test.
-- Infrastructure: Dockerfiles, lockfiles, environment example, dependency ordering and service health checks. Browser connects to the host API URL. Docker backend connects to the internal database hostname.
-- Security: loopback host exposure for web services, backend-only secrets, production DB server certificate validation and basic security headers. See the architecture document for future work.
-- Source registry: five approved authority families, all pending ingestion.
-- CI: backend lint/unit/database jobs, frontend build/test checks, and a Compose job that checks health and drives a real browser.
-- Documentation: README, architecture and decisions, source policy, AGENTS.md and this report.
-
-## E–F. Verification and acceptance
-
-| ID | Status | Evidence |
+| Endpoint | HTTP | Observed response |
 | --- | --- | --- |
-| P0-01 | PASS | Clone origin matches the requested repository. |
-| P0-02 | PASS | Recorded unborn master, empty initial tree and no starting commit. |
-| P0-03 | PASS | No pre-existing tracked or modified user files in the clone. |
-| P0-04 | PASS | Frontend, backend, config, data and docs separated. |
-| P0-05 | PASS | Next.js development process reported Ready on loopback. Browser connectivity is tracked separately. |
-| P0-06 | PASS | Uvicorn reported startup complete on loopback. Live HTTP access is tracked separately. |
-| P0-07 | PASS | `docker compose --env-file .env.example config --quiet` exited 0. |
-| P0-08 | BLOCKED | Compose startup cannot access the Docker Linux engine. |
-| P0-09 | BLOCKED | PostgreSQL service could not be started locally. |
-| P0-10 | BLOCKED | Image tag exists. Live extension and vector distance checks require a DB. |
-| P0-11 | BLOCKED | `alembic upgrade head --sql` rendered extension and version SQL. Online migration remains unverified locally. |
-| P0-12 | BLOCKED | Positive DB connectivity requires the running database. The failure path was tested. |
-| P0-13 | BLOCKED | Browser and direct HTTP attempts could not reach the local processes. |
-| P0-14 | PASS | `/health` returns HTTP 200 and `status: ok` through ASGI tests. |
-| P0-15 | BLOCKED | Missing and failed database connectivity produce HTTP 503 in tests. Positive readiness remains to be verified against PostgreSQL. |
-| P0-16 | PASS | The versioned endpoint returned expected non-sensitive fields in ASGI tests. |
-| P0-17 | PASS | Environment variables and host/Compose boundaries documented. |
-| P0-18 | PASS | Git ignore checks were run against environment files, dependency directories and generated data. |
-| P0-19 | PASS | JSON registry parsed with all five IDs, each marked pending. |
-| P0-20 | PASS | 8 Pytest unit tests passed. One DB integration test skipped locally without a test database (P0-09–12). |
-| P0-21 | PASS | 3 Vitest project tests passed. |
-| P0-22 | PASS | Ruff lint and format checks passed across 14 Python files. |
-| P0-23 | PASS | ESLint and Prettier checks passed. |
-| P0-24 | PASS | `npm run typecheck` exited 0. |
-| P0-25 | PASS | Next.js production build generated all static pages. |
-| P0-26 | PASS | GitHub Actions workflow configured. Execution status is reported separately. |
-| P0-27 | PASS | Architecture, phase boundaries and seven ADRs documented. |
-| P0-28 | PASS | README documents local setup and limitations. |
-| P0-29 | PASS | Root AGENTS.md records continuity rules and both external references. |
-| P0-30 | PASS | This implementation report records coverage and remaining verification. |
-| P0-31 | PASS | Phase 0 changes reviewed and committed locally. |
-| P0-32 | PASS | Scope review found only Phase 0 assets. |
+| `/health` | 200 | `{"status":"ok"}` |
+| `/ready` | 200 | `{"status":"ready","database_ready":true}` |
+| `/api/v1/status` | 200 | `{"status":"ready","database_ready":true,"name":"MMCOE Vector","version":"0.1.0","environment":"development","phase":0}` |
 
-The backend dependency consistency check `python -m pip check` passed. Frontend dependency audit passed after upgrading Vitest. Pytest emitted a Starlette deprecation warning for its httpx TestClient dependency. Repeated direct loopback probes failed despite running processes. The browser smoke test therefore could not establish end-to-end connectivity locally.
+The owner ran `node .\frontend\tests\browser-smoke.mjs` in Windows PowerShell. Chrome loaded the development page and received the live API health response. Verified URLs are http://localhost:3000, http://localhost:8000 and http://localhost:8000/docs.
 
-## G. Important files
+## Automated verification
 
-`compose.yaml`, `.env.example`, `.github/workflows/ci.yml`, `backend/app/`, `backend/migrations/`, `backend/tests/`, `frontend/src/`, `frontend/tests/`, `config/sources/registry.json`, `docs/`, README and AGENTS.md.
+- Codex local regression before this documentation-only closure: 8 backend unit tests passed, 1 database integration test skipped without a reachable disposable database, and 3 frontend tests passed. Ruff lint and format, ESLint, Prettier, TypeScript, Next.js production build, pip dependency consistency, npm audit and Compose configuration passed. Local ASGI tests confirmed that missing or unreachable PostgreSQL produces HTTP 503. The existing Starlette TestClient deprecation warning remains.
+- GitHub Actions [Foundation checks #47758513323](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/47758513323) completed successfully for `a47ac1b2cdd7c2e8b5558e6f69c6a52e9296ee57`. Codex inspected individual job and step conclusions through the GitHub API.
+  - [Backend](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/47758513323/job/146427286633): dependencies, Ruff, unit tests and live PostgreSQL integration step succeeded. The inspected integration test applies the migration twice to a disposable database, checks readiness and validates the extension and vector distance.
+  - [Frontend](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/47758513323/job/146427286731): npm install, lint/format, TypeScript, unit tests and production build succeeded.
+  - [Compose](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/47758513323/job/146427286242): stack startup and real HTTP, database and browser step succeeded. Failure-only log collection was skipped as designed. No job failed or was skipped.
 
-## H. Limitations and decisions
+## Final acceptance matrix
 
-The Docker named pipe, WSL and Git Credential Manager store were inaccessible from this session. Local PostgreSQL, pgvector, positive readiness and the complete Compose browser flow remain unverified. Exact model and embedding choices, verified admissions evidence, final brand assets, optional uploads, session policy and production hosting remain deferred to their authorised phases.
+| ID | Original requirement | Previous | Final | Verification method | Evidence and limitations |
+| --- | --- | --- | --- | --- | --- |
+| P0-01 | Correct MMCOE-Vector repository verified | PASS | PASS | Codex Git inspection | Fetch and push origin match the authorised repository. |
+| P0-02 | Starting branch, commit and working tree recorded | PASS | PASS | Codex Git inspection | Original checkout was empty on unborn master. Closure started clean at a47ac1b. |
+| P0-03 | Existing legitimate user work preserved | PASS | PASS | Codex Git diff | Closure changes only the README and Phase 0 report. |
+| P0-04 | Modular project structure established | PASS | PASS | Static inspection | Frontend, backend, source config, data workspace, docs and CI retained. |
+| P0-05 | Frontend runs locally | PASS | PASS | Owner PowerShell and Chrome | Healthy frontend container. Chrome loaded localhost:3000. |
+| P0-06 | Backend runs locally | PASS | PASS | Owner PowerShell | Healthy backend container and actual HTTP responses on localhost:8000. |
+| P0-07 | Docker Compose configuration is valid | PASS | PASS | Codex and owner command output | Compose validation passed. |
+| P0-08 | Required containers start successfully | BLOCKED | PASS | Owner PowerShell and CI Compose job | Frontend, backend and db were healthy. Both custom images built. |
+| P0-09 | PostgreSQL is operational | BLOCKED | PASS | Owner authenticated SQL and CI | PostgreSQL 17.12 answered a live query. |
+| P0-10 | pgvector is installed and functionally verified | BLOCKED | PASS | Owner authenticated SQL and CI backend job | pgvector 0.8.7 returned vector distance 5.0. |
+| P0-11 | Database migrations execute successfully | BLOCKED | PASS | Owner Alembic commands and CI backend job | Online upgrade succeeded. Current revision was 0001_vector (head). |
+| P0-12 | Backend database connectivity verified | BLOCKED | PASS | Owner SQLAlchemy check and CI backend job | Authenticated query through the running backend configuration succeeded. |
+| P0-13 | Frontend-backend communication verified | BLOCKED | PASS | Owner Chrome and CI Compose job | Existing smoke test loaded the page and received the live /health response. |
+| P0-14 | Liveness endpoint functions correctly | PASS | PASS | Owner HTTP and Codex ASGI tests | HTTP 200 with status ok. |
+| P0-15 | Readiness endpoint reflects actual service status | BLOCKED | PASS | Owner HTTP, Codex ASGI tests and CI | Healthy database gave HTTP 200 and database_ready true. Missing or unreachable DB gave HTTP 503 in tests. |
+| P0-16 | Versioned status endpoint functions correctly | PASS | PASS | Owner HTTP and Codex ASGI tests | HTTP 200 with expected public fields and ready database. |
+| P0-17 | Environment configuration documented | PASS | PASS | Static inspection and owner Compose run | README and .env.example explain local values. Project booted with them. |
+| P0-18 | Secrets excluded from version control | PASS | PASS | Codex Git review and owner Git check | The local .env was ignored and untracked. Example and CI values are placeholders or disposable fixtures. |
+| P0-19 | All five official source definitions configured | PASS | PASS | Static inspection | Verified five registered authority IDs, each pending ingestion. |
+| P0-20 | Backend tests pass | PASS | PASS | Codex Pytest and GitHub Actions | 8 unit tests passed locally. CI unit and PostgreSQL integration steps succeeded. |
+| P0-21 | Frontend tests pass | PASS | PASS | Codex Vitest and GitHub Actions | 3 tests passed locally. CI test step succeeded. |
+| P0-22 | Python linting and formatting checks pass | PASS | PASS | Codex Ruff and GitHub Actions | Lint and format checks passed, including 14 formatted files locally. |
+| P0-23 | Frontend linting and formatting checks pass | PASS | PASS | Codex ESLint/Prettier and GitHub Actions | Both passed locally and in CI. |
+| P0-24 | TypeScript type checking passes | PASS | PASS | Codex and GitHub Actions | Type check succeeded locally and in CI. |
+| P0-25 | Frontend production build succeeds | PASS | PASS | Codex Next.js and GitHub Actions | Production build succeeded locally and in CI. |
+| P0-26 | CI workflow configuration established | PASS | PASS | GitHub Actions job and step API | Backend, frontend and Compose jobs all succeeded on a47ac1b. |
+| P0-27 | Architecture documentation completed | PASS | PASS | Static inspection | Architecture overview and seven decisions retained. |
+| P0-28 | README and development instructions completed | PASS | PASS | Static inspection and owner startup evidence | README records verified startup and service URLs. |
+| P0-29 | AGENTS.md development instructions established | PASS | PASS | Static inspection | Scope, safety and source-document references retained. |
+| P0-30 | Phase 0 implementation report completed | PASS | PASS | Repository review | Final report records evidence by method and all acceptance decisions. |
+| P0-31 | Phase 0 changes reviewed and appropriately committed | PASS | PASS | Codex Git and owner push | Foundation reviewed and synced at a47ac1b. The closure commit has a separate push check. |
+| P0-32 | No subsequent development phase initiated | PASS | PASS | Git diff and source registry inspection | Closure changes are documentation only. The five-source registry remains pending. |
 
-## I. Local operation
+## Verified local startup
 
-See the README for exact host and Docker commands. The configured browser URLs are http://localhost:3000 and http://localhost:8000. The commands verified in this session include `docker compose --env-file .env.example config --quiet`, backend `python -m pytest -m 'not integration'`, Ruff lint/format, frontend npm checks and offline migration SQL generation. `docker compose up --build` requires an accessible running Docker Desktop Linux engine.
+With a local password set in the ignored `.env`, run these commands from the checkout in Windows PowerShell:
 
-## J. Phase 1 readiness
+```powershell
+docker --context desktop-linux compose --env-file .env -p mmcoe-vector config --quiet
+docker --context desktop-linux compose --env-file .env -p mmcoe-vector up --build --wait --wait-timeout 120
+docker --context desktop-linux compose --env-file .env -p mmcoe-vector ps
+docker --context desktop-linux compose --env-file .env -p mmcoe-vector exec -T backend alembic current
+node .\frontend\tests\browser-smoke.mjs
+```
 
-Phase 1 release gate is pending. Verify the three-service Compose startup, actual database and migration, positive readiness and real browser health request in an environment with Docker and loopback access.
-
-## Resume verification — 7 December 2026
-
-Docker Desktop was reported running by the owner. The Codex process still received Windows access denied from both `desktop-linux` and `default` named pipes. `docker version`, `docker info`, `docker ps`, project `docker compose ps` and project `docker compose up --build --wait` could not obtain engine access. Docker Compose v5.5.1 validated the project configuration. Automatic approval review rejected command-specific escalation because the session has sandbox approvals disabled. No changes to Docker or WSL permissions were attempted.
-
-With network access granted, the configured GitHub remote was reachable and showed no branches. A noninteractive push again failed during Git Credential Manager startup with Windows access denied in its MSYS subprocess. GitHub’s Actions API reported zero runs. The local commits remain on `master`. Use `git rev-parse HEAD` for the final checkout revision. A normal Windows PowerShell with Docker engine access is the outstanding local verification path. GitHub sync requires a session with working repository authentication.
-
-### Regression and acceptance
-
-Backend: 8 passed and 1 live database integration test skipped. Pip dependency consistency, Ruff lint and Ruff format all passed. Alembic offline SQL generation passed. Frontend: 3 passed. ESLint, Prettier, TypeScript, the Next.js production build and npm audit passed. The existing Starlette TestClient deprecation warning remains. No Phase 0 implementation defect was reproduced in these independent checks.
-
-| ID | Requirement | Previous | Resume | Evidence and limitation |
-| --- | --- | --- | --- | --- |
-| P0-01 | Correct repository | PASS | PASS | Origin matches the authorised URL. |
-| P0-02 | Starting Git state | PASS | PASS | Prior baseline was unborn master. Resume started at 3bf3cb4 with a clean tree. |
-| P0-03 | Existing work preserved | PASS | PASS | Existing foundation kept. Resume changes are confined to this report. |
-| P0-04 | Modular layout | PASS | PASS | Frontend, backend, config, data and docs retained. |
-| P0-05 | Frontend locally runnable | PASS | PASS | Prior Next.js startup observed. Production build passed again. Live browser tracked under P0-13. |
-| P0-06 | Backend locally runnable | PASS | PASS | Prior Uvicorn startup observed. ASGI API tests passed again. Live stack tracked under P0-08 and P0-13. |
-| P0-07 | Compose configuration | PASS | PASS | Config validation exited 0 and lists db, backend and frontend. |
-| P0-08 | Healthy project containers | BLOCKED | BLOCKED | Both named pipe contexts denied access. Compose ps and startup returned the same error. |
-| P0-09 | Running PostgreSQL | BLOCKED | BLOCKED | Container access and startup blocked at the engine. |
-| P0-10 | Live pgvector operation | BLOCKED | BLOCKED | No accessible database. Extension version and vector distance require live execution. |
-| P0-11 | Online migration | BLOCKED | BLOCKED | Offline SQL emitted the correct foundation revision and extension SQL. Online migration awaits database access. |
-| P0-12 | Backend database connectivity | BLOCKED | BLOCKED | Database failure path passed. Live SQLAlchemy connection awaits database access. |
-| P0-13 | Browser reaches real frontend and API | BLOCKED | BLOCKED | Local stack startup was blocked. Frontend tests exercised the client with fixtures. |
-| P0-14 | Liveness endpoint | PASS | PASS | ASGI test returned HTTP 200. Live HTTP transport awaits stack startup. |
-| P0-15 | Readiness matches dependencies | BLOCKED | BLOCKED | Missing and unreachable DB cases returned HTTP 503 in tests. Live positive result pending. |
-| P0-16 | Versioned status endpoint | PASS | PASS | ASGI status contract and public payload verified. Live dependency status pending under P0-15. |
-| P0-17 | Environment configuration | PASS | PASS | README, example variables and Compose interpolation verified. |
-| P0-18 | Secret exclusions | PASS | PASS | Git ignore rules matched local env and generated paths. No tracked env secrets found. |
-| P0-19 | Five source definitions | PASS | PASS | Registry parsed with five approved IDs, all pending ingestion. |
-| P0-20 | Backend tests | PASS | PASS | 8 passed. One database integration case skipped and tracked under P0-09 through P0-12. |
-| P0-21 | Frontend tests | PASS | PASS | 3 passed in one test file. |
-| P0-22 | Python lint and format | PASS | PASS | Ruff lint passed. All 14 Python files passed format check. |
-| P0-23 | Frontend lint and format | PASS | PASS | ESLint passed with zero warnings. Prettier passed. |
-| P0-24 | TypeScript | PASS | PASS | Type check exited 0. |
-| P0-25 | Production build | PASS | PASS | Next.js built successfully and produced the static root route. |
-| P0-26 | CI configuration | PASS | PASS | Workflow reviewed. GitHub API returned zero runs. Execution remains unverified. |
-| P0-27 | Architecture documentation | PASS | PASS | Overview and seven ADRs preserved. |
-| P0-28 | Development instructions | PASS | PASS | README preserved and local verification steps included below. |
-| P0-29 | AGENTS.md | PASS | PASS | Project continuity and reference paths preserved. |
-| P0-30 | Phase report | PASS | PASS | This section records the resume checks, limitations and outstanding work. |
-| P0-31 | Git review and commit | PASS | PASS | Tracked scope reviewed and local commits preserved. Remote sync tracked separately. |
-| P0-32 | Phase scope | PASS | PASS | Resume limited to Phase 0 diagnostics, regression and reporting. |
-
-### Outstanding live checks
-
-From this checkout in normal PowerShell, run `docker version` and `docker ps` to confirm server access. With the local environment prepared as described in README, run `docker compose up --build --wait --wait-timeout 120` and `docker compose ps`. Verify the database version, authenticated query, installed `vector` extension, distance of 5 and Alembic revision `0001_vector` using the project containers. Run the isolated PostgreSQL integration test against a disposable database. The configured URLs are http://localhost:3000 and http://localhost:8000. Check the three API endpoints and run `node tests/browser-smoke.mjs` from `frontend/` with the stack up. The URLs and the container workflow remain subject to live verification. The owner was asked to run host-side Docker checks.
-
-The owner subsequently confirmed Docker Desktop 4.90.0 and Docker Engine 29.7.2 (API 1.55, linux/amd64) responding in normal Windows PowerShell, using the `desktop-linux` context. The owner's `docker ps` showed no running containers. A fresh Codex retry of `docker version` and project-filtered `docker ps` still received access denied on the Linux engine pipe. This confirms host engine availability independently of project container verification. Compose validation again exited 0 and listed exactly `db`, `backend` and `frontend`.
-
-**PHASE 0 PARTIALLY COMPLETE — EXTERNAL BLOCKERS REMAIN**
+The release gate is satisfied. Further implementation requires the owner's separate Phase 1 authorisation.

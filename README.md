@@ -15,7 +15,7 @@ Use Git and Docker Desktop with the Linux engine and Compose. On Windows with WS
 
 ```sh
 docker compose config --quiet
-docker compose up --build
+docker compose up --build --wait --wait-timeout 120
 docker compose ps
 docker compose logs -f frontend backend db
 docker compose exec backend alembic upgrade head
@@ -34,4 +34,4 @@ Create a Python virtual environment and activate it. From backend, install with 
 
 With both services running, run `node tests/browser-smoke.mjs` in frontend using installed Chrome. Override SMOKE_BROWSER_CHANNEL, SMOKE_FRONTEND_URL and SMOKE_BACKEND_URL for alternate browser channels or ports.
 
-See the [Phase 0 report](docs/phases/PHASE_0_REPORT.md) for which workflows were actually verified. Source ingestion, chatbot functionality and final visual design are future phases. Exact AI models, hosting and privacy-sensitive optional features remain open.
+Phase 0 is complete. The [Phase 0 report](docs/phases/PHASE_0_REPORT.md) records the verified Docker stack, online migration, API endpoints, browser smoke test and GitHub Actions results. Source ingestion, chatbot functionality and final visual design are future phases. Exact AI models, hosting and privacy-sensitive optional features remain open.
