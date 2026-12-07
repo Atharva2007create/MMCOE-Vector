@@ -15,3 +15,6 @@ coverage/
 data/raw/*
 data/processed/*
 data/manifests/*
+data/extracted/
+data/reports/
+data/logs/

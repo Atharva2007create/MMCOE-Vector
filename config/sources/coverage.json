@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "reference": "Master Project Context, pages 16–21",
+  "domains": [
+    {
+      "id": "KD-01",
+      "name": "Institutional information"
+    },
+    {
+      "id": "KD-02",
+      "name": "Courses and branch guidance"
+    },
+    {
+      "id": "KD-03",
+      "name": "Eligibility and entrance examinations"
+    },
+    {
+      "id": "KD-04",
+      "name": "Cutoffs and admission chances"
+    },
+    {
+      "id": "KD-05",
+      "name": "Admission procedures and quotas"
+    },
+    {
+      "id": "KD-06",
+      "name": "Documents and deadlines"
+    },
+    {
+      "id": "KD-07",
+      "name": "Fees and financial assistance"
+    },
+    {
+      "id": "KD-08",
+      "name": "Academics and faculty"
+    },
+    {
+      "id": "KD-09",
+      "name": "Placements and internships"
+    },
+    {
+      "id": "KD-10",
+      "name": "Infrastructure and accommodation"
+    },
+    {
+      "id": "KD-11",
+      "name": "Campus life and student welfare"
+    },
+    {
+      "id": "KD-12",
+      "name": "Research and entrepreneurship"
+    },
+    {
+      "id": "KD-13",
+      "name": "International opportunities"
+    },
+    {
+      "id": "KD-14",
+      "name": "Location and official assistance"
+    },
+    {
+      "id": "KD-15",
+      "name": "Personalised admission guidance"
+    }
+  ],
+  "categories": [
+    {
+      "id": "Q01",
+      "name": "General college information",
+      "domain": "KD-01",
+      "probe": "autonomous",
+      "example": "Is MMCOE autonomous?"
+    },
+    {
+      "id": "Q02",
+      "name": "Accreditation, ranking and recognition",
+      "domain": "KD-01",
+      "probe": "NAAC",
+      "example": "Which branches are NBA accredited?"
+    },
+    {
+      "id": "Q03",
+      "name": "Courses and programmes",
+      "domain": "KD-02",
+      "probe": "computer engineering",
+      "example": "Does MMCOE offer AI & DS?"
+    },
+    {
+      "id": "Q04",
+      "name": "Admission eligibility",
+      "domain": "KD-03",
+      "probe": "qualifying examination",
+      "example": "Can I apply with JEE Main and no MHT-CET?"
+    },
+    {
+      "id": "Q05",
+      "name": "Entrance exams and merit",
+      "domain": "KD-03",
+      "probe": "percentile",
+      "example": "Which score is used for my CAP merit?"
+    },
+    {
+      "id": "Q06",
+      "name": "Cutoffs and admission chances",
+      "domain": "KD-04",
+      "probe": "cut.?off",
+      "example": "What did CE close at last year?"
+    },
+    {
+      "id": "Q07",
+      "name": "CAP admission process",
+      "domain": "KD-05",
+      "probe": "seat acceptance",
+      "example": "How do I list MMCOE in CAP?"
+    },
+    {
+      "id": "Q08",
+      "name": "Institutional quota and ACAP",
+      "domain": "KD-05",
+      "probe": "institutional quota",
+      "example": "Can I apply for ACAP after CAP ends?"
+    },
+    {
+      "id": "Q09",
+      "name": "Reservation and special categories",
+      "domain": "KD-05",
+      "probe": "tuition fee waiver",
+      "example": "What if my caste validity is pending?"
+    },
+    {
+      "id": "Q10",
+      "name": "Direct second-year engineering",
+      "domain": "KD-05",
+      "probe": "direct second year",
+      "example": "Can I join second year after diploma?"
+    },
+    {
+      "id": "Q11",
+      "name": "Postgraduate and doctoral admissions",
+      "domain": "KD-05",
+      "probe": "M\\.Tech",
+      "example": "What M.Tech programmes are offered?"
+    },
+    {
+      "id": "Q12",
+      "name": "Admission documents",
+      "domain": "KD-06",
+      "probe": "domicile certificate",
+      "example": "Which documents do I need as an OBC CAP applicant?"
+    },
+    {
+      "id": "Q13",
+      "name": "Application and reporting",
+      "domain": "KD-06",
+      "probe": "document verification",
+      "example": "What should I bring on reporting day?"
+    },
+    {
+      "id": "Q14",
+      "name": "Admission dates and deadlines",
+      "domain": "KD-06",
+      "probe": "last date",
+      "example": "When is the next CAP round?"
+    },
+    {
+      "id": "Q15",
+      "name": "Fees and education expenses",
+      "domain": "KD-07",
+      "probe": "development fee",
+      "example": "How much will four years cost?"
+    },
+    {
+      "id": "Q16",
+      "name": "Fee payment, cancellation and refunds",
+      "domain": "KD-07",
+      "probe": "refund",
+      "example": "Can I cancel admission and get a refund?"
+    },
+    {
+      "id": "Q17",
+      "name": "Scholarships and financial assistance",
+      "domain": "KD-07",
+      "probe": "reimbursement",
+      "example": "Can I get fee reimbursement with family income ₹4 lakh?"
+    },
+    {
+      "id": "Q18",
+      "name": "Branch selection and career guidance",
+      "domain": "KD-02",
+      "probe": "programme outcomes",
+      "example": "Should I choose CE or AI & DS for AI?"
+    },
+    {
+      "id": "Q19",
+      "name": "Academic structure and curriculum",
+      "domain": "KD-08",
+      "probe": "curriculum",
+      "example": "What subjects are taught in first year?"
+    },
+    {
+      "id": "Q20",
+      "name": "Teaching methodology and faculty",
+      "domain": "KD-08",
+      "probe": "faculty profile",
+      "example": "Who teaches Computer Engineering?"
+    },
+    {
+      "id": "Q21",
+      "name": "Workload and examination system",
+      "domain": "KD-08",
+      "probe": "semester examination",
+      "example": "What is the attendance requirement?"
+    },
+    {
+      "id": "Q22",
+      "name": "Placement statistics and career outcomes",
+      "domain": "KD-09",
+      "probe": "placement report",
+      "example": "What was the CE placement percentage last year?"
+    },
+    {
+      "id": "Q23",
+      "name": "Placement training and professional development",
+      "domain": "KD-09",
+      "probe": "placement training",
+      "example": "Does the college provide aptitude training?"
+    },
+    {
+      "id": "Q24",
+      "name": "Internships and industry exposure",
+      "domain": "KD-09",
+      "probe": "internship",
+      "example": "Are internships compulsory?"
+    },
+    {
+      "id": "Q25",
+      "name": "Campus infrastructure",
+      "domain": "KD-10",
+      "probe": "laborator",
+      "example": "Are AI and robotics labs available?"
+    },
+    {
+      "id": "Q26",
+      "name": "Technology and computing facilities",
+      "domain": "KD-10",
+      "probe": "computing",
+      "example": "Is a laptop compulsory?"
+    },
+    {
+      "id": "Q27",
+      "name": "Library and learning resources",
+      "domain": "KD-10",
+      "probe": "digital library",
+      "example": "Can students access digital journals?"
+    },
+    {
+      "id": "Q28",
+      "name": "Hostel and accommodation",
+      "domain": "KD-10",
+      "probe": "hostel facilit",
+      "example": "What is the annual hostel fee?"
+    },
+    {
+      "id": "Q29",
+      "name": "Mess, canteen and food",
+      "domain": "KD-10",
+      "probe": "canteen",
+      "example": "Is mess included in hostel charges?"
+    },
+    {
+      "id": "Q30",
+      "name": "Location, transportation and connectivity",
+      "domain": "KD-14",
+      "probe": "karvenagar",
+      "example": "How do I reach MMCOE from Pune station?"
+    },
+    {
+      "id": "Q31",
+      "name": "Clubs and student organisations",
+      "domain": "KD-11",
+      "probe": "student club",
+      "example": "Can first-year students join clubs?"
+    },
+    {
+      "id": "Q32",
+      "name": "Sports, culture and campus life",
+      "domain": "KD-11",
+      "probe": "cultural festival",
+      "example": "What cultural festivals are organised?"
+    },
+    {
+      "id": "Q33",
+      "name": "Hackathons and competitions",
+      "domain": "KD-11",
+      "probe": "hackathon",
+      "example": "Does MMCOE participate in SIH?"
+    },
+    {
+      "id": "Q34",
+      "name": "Research and development",
+      "domain": "KD-12",
+      "probe": "research and development",
+      "example": "Can undergraduates publish research?"
+    },
+    {
+      "id": "Q35",
+      "name": "Startup and entrepreneurship",
+      "domain": "KD-12",
+      "probe": "incubation",
+      "example": "Can I develop a startup at MMCOE?"
+    },
+    {
+      "id": "Q36",
+      "name": "International opportunities and higher study",
+      "domain": "KD-13",
+      "probe": "international collaboration",
+      "example": "What is the Binghamton collaboration?"
+    },
+    {
+      "id": "Q37",
+      "name": "Safety, discipline and wellbeing",
+      "domain": "KD-11",
+      "probe": "anti.?ragging",
+      "example": "How can a first-year student report ragging?"
+    },
+    {
+      "id": "Q38",
+      "name": "Accessibility and inclusive education",
+      "domain": "KD-11",
+      "probe": "wheelchair",
+      "example": "Is wheelchair access available?"
+    },
+    {
+      "id": "Q39",
+      "name": "First-year transition and onboarding",
+      "domain": "KD-08",
+      "probe": "induction",
+      "example": "What should I bring on the first day?"
+    },
+    {
+      "id": "Q40",
+      "name": "Alumni network and success stories",
+      "domain": "KD-11",
+      "probe": "alumni",
+      "example": "Does MMCOE have alumni mentorship?"
+    },
+    {
+      "id": "Q41",
+      "name": "Parent-specific enquiries",
+      "domain": "KD-15",
+      "probe": "parent meeting",
+      "example": "Can parents meet admission counsellors?"
+    },
+    {
+      "id": "Q42",
+      "name": "College comparison and decision-making",
+      "domain": "KD-15",
+      "probe": "programme outcomes",
+      "example": "How should I compare MMCOE with another college?"
+    },
+    {
+      "id": "Q43",
+      "name": "Campus visits and counselling",
+      "domain": "KD-14",
+      "probe": "campus visit",
+      "example": "Can we visit the campus before admission?"
+    },
+    {
+      "id": "Q44",
+      "name": "Official contacts and assistance",
+      "domain": "KD-14",
+      "probe": "admission cell",
+      "example": "Who handles document verification?"
+    },
+    {
+      "id": "Q45",
+      "name": "Official documents and useful links",
+      "domain": "KD-14",
+      "probe": "fee structure",
+      "example": "Where can I download the fee structure?"
+    },
+    {
+      "id": "Q46",
+      "name": "Live admission information",
+      "domain": "KD-05",
+      "probe": "vacan",
+      "example": "Are CE seats available right now?"
+    },
+    {
+      "id": "Q47",
+      "name": "Personalised multi-constraint guidance",
+      "domain": "KD-15",
+      "probe": "cut.?off",
+      "example": "I have 94 CET percentile, OBC, want CE and hostel. What are my options and costs?"
+    }
+  ]
+}

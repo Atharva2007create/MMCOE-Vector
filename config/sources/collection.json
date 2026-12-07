@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "MMCOE": {
+      "seeds": [
+        "https://mmcoe.edu.in/",
+        "https://mmcoe.edu.in/wp-sitemap.xml",
+        {
+          "url": "https://mmcoe.edu.in/admission/fee-structure/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "fee-structure"
+        },
+        {
+          "url": "https://mmcoe.edu.in/admission/fra-fee-structure/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "fra-fee-structure"
+        },
+        {
+          "url": "https://mmcoe.edu.in/admission/cut-offs/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "cut-offs"
+        },
+        {
+          "url": "https://mmcoe.edu.in/placement-cell/placements-support/placement-reports/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "placement-reports"
+        },
+        {
+          "url": "https://mmcoe.edu.in/facilities/hostel/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "hostel"
+        },
+        {
+          "url": "https://mmcoe.edu.in/wp-content/uploads/2024/09/FAQs-during-admissions-2024-25.pdf",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "FAQs-during-admissions-2024-25.pdf"
+        },
+        {
+          "url": "https://mmcoe.edu.in/wp-content/uploads/2025/04/Engg.-Admission-Brochure-1.pdf",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Engg.-Admission-Brochure-1.pdf"
+        },
+        {
+          "url": "https://mmcoe.edu.in/admission/admission-enquiry-cell/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Admission Enquiry Cell"
+        },
+        {
+          "url": "https://mmcoe.edu.in/contact-us/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Official institutional contacts"
+        },
+        {
+          "url": "https://mmcoe.edu.in/facilities/counselling/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Counselling support"
+        },
+        {
+          "url": "https://mmcoe.edu.in/admission/faq/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Admission FAQ"
+        },
+        {
+          "url": "https://mmcoe.edu.in/placement-cell/placements-support/placement-cell/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Placement Cell"
+        },
+        {
+          "url": "https://mmcoe.edu.in/research/incubation-facilities/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Incubation facilities"
+        },
+        {
+          "url": "https://mmcoe.edu.in/gcc/contact-details/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Global Connect contacts"
+        },
+        {
+          "url": "https://mmcoe.edu.in/deans/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Public professional academic leadership"
+        }
+      ],
+      "scopes": [
+        {
+          "host": "mmcoe.edu.in",
+          "prefixes": [
+            "/"
+          ]
+        }
+      ]
+    },
+    "MAHA_CET": {
+      "seeds": [
+        "https://cetcell.mahacet.org/",
+        {
+          "url": "https://fe2025.mahacet.org/StaticPages/HomePage",
+          "referrer": "https://cetcell.mahacet.org/",
+          "title": "Engineering CAP 2025-26"
+        },
+        {
+          "url": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary?InstituteCode=06156",
+          "referrer": "https://cetcell.mahacet.org/",
+          "title": "MMCOE institute summary 2025-26"
+        },
+        {
+          "url": "https://fe2026.mahacet.org/StaticPages/HomePage",
+          "referrer": "https://cetcell.mahacet.org/",
+          "title": "Engineering CAP 2026-27"
+        },
+        {
+          "url": "https://fe2026.mahacet.org/StaticPages/frmInstituteSummary?InstituteCode=06156",
+          "referrer": "https://cetcell.mahacet.org/",
+          "title": "MMCOE institute summary 2026-27"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP4_MH_CutOff.pdf",
+          "referrer": "https://fe2026.mahacet.org/StaticPages/HomePage",
+          "title": "2026–27 Engineering CAP IV Maharashtra cutoff"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP4_AI_CutOff.pdf",
+          "referrer": "https://fe2026.mahacet.org/StaticPages/HomePage",
+          "title": "Engineering CAP 2026–27 2026ENGG_CAP4_AI_CutOff.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP3_MH_CutOff.pdf",
+          "referrer": "https://fe2026.mahacet.org/StaticPages/HomePage",
+          "title": "Engineering CAP 2026–27 2026ENGG_CAP3_MH_CutOff.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP3_AI_CutOff.pdf",
+          "referrer": "https://fe2026.mahacet.org/StaticPages/HomePage",
+          "title": "Engineering CAP 2026–27 2026ENGG_CAP3_AI_CutOff.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP2_AI_CutOff.pdf",
+          "referrer": "https://fe2026.mahacet.org/StaticPages/HomePage",
+          "title": "Engineering CAP 2026–27 2026ENGG_CAP2_AI_CutOff.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP2_MH_CutOff.pdf",
+          "referrer": "https://fe2026.mahacet.org/StaticPages/HomePage",
+          "title": "Engineering CAP 2026–27 2026ENGG_CAP2_MH_CutOff.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP1_AI_CutOff.pdf",
+          "referrer": "https://fe2026.mahacet.org/StaticPages/HomePage",
+          "title": "Engineering CAP 2026–27 2026ENGG_CAP1_AI_CutOff.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/FE2026_Vacancy_For_ACAP.pdf",
+          "referrer": "https://fe2026.mahacet.org/StaticPages/HomePage",
+          "title": "Engineering CAP 2026–27 FE2026_Vacancy_For_ACAP.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/FE2026_Vacancy_For_CAP4.pdf",
+          "referrer": "https://fe2026.mahacet.org/StaticPages/HomePage",
+          "title": "Engineering CAP 2026–27 FE2026_Vacancy_For_CAP4.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/2026_fe_seatmatrix_V1.pdf",
+          "referrer": "https://fe2026.mahacet.org/StaticPages/HomePage",
+          "title": "Engineering CAP 2026–27 2026_fe_seatmatrix_V1.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+          "referrer": "https://fe2026.mahacet.org/StaticPages/HomePage",
+          "title": "Engineering CAP 2026–27 PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf"
+        },
+        {
+          "url": "https://fe2024.mahacet.org/StaticPages/frmInstituteSummary?InstituteCode=06156",
+          "referrer": "https://fe2024.mahacet.org/StaticPages/HomePage",
+          "title": "MMCOE institute summary 2024–25"
+        },
+        {
+          "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-10.02.2026.pdf",
+          "referrer": "https://cetcell.mahacet.org/cms-download/information-brochure-for-mht-cet-pcmpcb-group-a-y-2026-27/",
+          "title": "MHT-CET 2026 examination brochure"
+        },
+        {
+          "url": "https://fe2023.maha-ara.org/",
+          "referrer": "https://cetcell.mahacet.org/admissions/",
+          "title": "Official 2023–24 first-year engineering archive"
+        },
+        {
+          "url": "https://dse2026.mahacet.org.in/dse_26/home",
+          "referrer": "https://cetcell.mahacet.org/cap-_2026-27/",
+          "title": "Official 2026–27 direct second-year engineering public homepage"
+        },
+        {
+          "url": "https://dse2024.mahacet.org.in/dse24/",
+          "referrer": "https://cetcell.mahacet.org/2024-2025/",
+          "title": "Official 2024–25 direct second-year engineering public homepage"
+        },
+        {
+          "url": "https://cetcell.mahacet.org/admissions/",
+          "referrer": "https://cetcell.mahacet.org/online-system/",
+          "title": "CET Cell annual CAP index"
+        },
+        {
+          "url": "https://cetcell.mahacet.org/2024-2025/",
+          "referrer": "https://cetcell.mahacet.org/online-system/",
+          "title": "CET Cell annual CAP index"
+        },
+        {
+          "url": "https://cetcell.mahacet.org/cap-_2026-27/",
+          "referrer": "https://cetcell.mahacet.org/online-system/",
+          "title": "CET Cell annual CAP index"
+        }
+      ],
+      "scopes": [
+        {
+          "host": "cetcell.mahacet.org",
+          "prefixes": [
+            "/"
+          ]
+        },
+        {
+          "host": "fe2025.mahacet.org",
+          "paths": [
+            "/",
+            "/StaticPages/HomePage",
+            "/StaticPages/frmInstituteSummary",
+            "/ViewPublicDocument",
+            "/ViewPublicDocument.aspx"
+          ],
+          "prefixes": [],
+          "referrer": "https://cetcell.mahacet.org/",
+          "purpose": "Government CET Cell annual CAP portal; approved public information endpoints only",
+          "official_portal": "https://fe2025.mahacet.org/StaticPages/HomePage"
+        },
+        {
+          "host": "fe2026.mahacet.org",
+          "paths": [
+            "/",
+            "/StaticPages/HomePage",
+            "/StaticPages/frmInstituteSummary",
+            "/ViewPublicDocument",
+            "/ViewPublicDocument.aspx"
+          ],
+          "prefixes": [],
+          "referrer": "https://cetcell.mahacet.org/",
+          "purpose": "Government CET Cell annual CAP portal; approved public information endpoints only",
+          "official_portal": "https://fe2026.mahacet.org/StaticPages/HomePage"
+        },
+        {
+          "host": "cappublicdocs2026.blob.core.windows.net",
+          "paths": [
+            "/documents/2026ENGG_CAP4_MH_CutOff.pdf",
+            "/documents/2026ENGG_CAP4_AI_CutOff.pdf",
+            "/documents/2026ENGG_CAP3_MH_CutOff.pdf",
+            "/documents/2026ENGG_CAP3_AI_CutOff.pdf",
+            "/documents/2026ENGG_CAP2_AI_CutOff.pdf",
+            "/documents/2026ENGG_CAP2_MH_CutOff.pdf",
+            "/documents/2026ENGG_CAP1_AI_CutOff.pdf",
+            "/documents/FE2026_Vacancy_For_ACAP.pdf",
+            "/documents/FE2026_Vacancy_For_CAP4.pdf",
+            "/documents/2026_fe_seatmatrix_V1.pdf",
+            "/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf"
+          ],
+          "prefixes": [],
+          "referrer": "https://fe2026.mahacet.org/StaticPages/HomePage",
+          "purpose": "Exact official aggregate CAP cutoff link"
+        },
+        {
+          "host": "fe2024.mahacet.org",
+          "paths": [
+            "/StaticPages/HomePage",
+            "/StaticPages/frmInstituteSummary",
+            "/ViewPublicDocument",
+            "/ViewPublicDocument.aspx"
+          ],
+          "referrer": "https://cetcell.mahacet.org/",
+          "purpose": "Public 2024–25 CAP portal summary"
+        },
+        {
+          "host": "fe2023.maha-ara.org",
+          "paths": [
+            "/"
+          ],
+          "referrer": "https://cetcell.mahacet.org/admissions/",
+          "purpose": "Official 2023–24 first-year engineering archive"
+        },
+        {
+          "host": "dse2026.mahacet.org.in",
+          "paths": [
+            "/dse_26/home"
+          ],
+          "referrer": "https://cetcell.mahacet.org/cap-_2026-27/",
+          "purpose": "Official 2026–27 direct second-year engineering public homepage"
+        },
+        {
+          "host": "dse2024.mahacet.org.in",
+          "paths": [
+            "/dse24/"
+          ],
+          "referrer": "https://cetcell.mahacet.org/2024-2025/",
+          "purpose": "Official 2024–25 direct second-year engineering public homepage"
+        }
+      ]
+    },
+    "NTA_JEE": {
+      "seeds": [
+        "https://jeemain.nta.nic.in/",
+        "https://jeemain.nta.nic.in/documents/",
+        "https://jeemain.nta.nic.in/public-notices/",
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+          "referrer": "https://jeemain.nta.nic.in/documents/",
+          "title": "JEE Main 2027 Information Bulletin"
+        },
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+          "referrer": "https://jeemain.nta.nic.in/documents/",
+          "title": "JEE Main 2027 Syllabus"
+        },
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201718701424.pdf",
+          "referrer": "https://jeemain.nta.nic.in/documents/",
+          "title": "JEE Main 2027 FAQ"
+        }
+      ],
+      "scopes": [
+        {
+          "host": "jeemain.nta.nic.in",
+          "prefixes": [
+            "/"
+          ]
+        },
+        {
+          "host": "cdnbbsr.s3waas.gov.in",
+          "paths": [
+            "/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+            "/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+            "/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201718701424.pdf"
+          ],
+          "prefixes": [],
+          "referrer": "https://jeemain.nta.nic.in/documents/",
+          "purpose": "Only the three directly linked NTA files"
+        }
+      ]
+    },
+    "MAHADBT": {
+      "seeds": [
+        "https://mahadbt.maharashtra.gov.in/",
+        {
+          "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A7F4D327BDEB7125DE0BA4AE1C51180C272281017EBEF6F7C",
+          "referrer": "https://mahadbt.maharashtra.gov.in/",
+          "title": "DTE Rajarshi tuition reimbursement"
+        },
+        {
+          "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A3D30C2CB15631E4E31F4E2AFF5E4258B33E89887D583052E",
+          "referrer": "https://mahadbt.maharashtra.gov.in/",
+          "title": "DTE Panjabrao hostel maintenance scheme"
+        },
+        {
+          "url": "https://mahadbt2.maharashtra.gov.in/",
+          "referrer": "https://mahadbt.maharashtra.gov.in/registrationlogin/registrationlogin",
+          "title": "Official successor public homepage only; login excluded"
+        }
+      ],
+      "scopes": [
+        {
+          "host": "mahadbt.maharashtra.gov.in",
+          "prefixes": [
+            "/"
+          ]
+        },
+        {
+          "host": "mahadbt2.maharashtra.gov.in",
+          "paths": [
+            "/"
+          ],
+          "referrer": "https://mahadbt.maharashtra.gov.in/registrationlogin/registrationlogin",
+          "purpose": "Official successor public homepage only; login excluded"
+        }
+      ]
+    },
+    "MAHA_FRA": {
+      "seeds": [
+        "https://mahafra.org/",
+        {
+          "url": "https://ay26-27.mahafraportal.org/ssi_prp_25/outer.php?q=fee_search_report",
+          "referrer": "https://ay26-27.mahafraportal.org/ssi_prp_25/outer.php?q=fee_search_report",
+          "title": "Public FY2026–27 fee search"
+        },
+        {
+          "url": "https://ay26-27.mahafraportal.org/ssi_prp_25/admin/reports/ajax/get_report_ajax.php?district=all&institute=&sub_type=ENGG&type=HT",
+          "referrer": "https://ay26-27.mahafraportal.org/ssi_prp_25/outer.php?q=fee_search_report",
+          "title": "Public FRA 2026–27 approved engineering fee report"
+        },
+        {
+          "url": "https://ay25-26.mahafraportal.org/ssi_prp_24/outer.php?q=fee_search_report",
+          "referrer": "https://mahafra.org/?q=home",
+          "title": "Official 2025–26 public fee search page"
+        },
+        {
+          "url": "https://ay25-26.mahafraportal.org/ssi_prp_24/admin/reports/ajax/get_report_ajax.php?district=all&institute=&sub_type=ENGG&type=HT",
+          "referrer": "https://ay25-26.mahafraportal.org/ssi_prp_24/outer.php?q=fee_search_report",
+          "title": "FRA 2025–26 engineering fee report"
+        }
+      ],
+      "scopes": [
+        {
+          "host": "mahafra.org",
+          "prefixes": [
+            "/"
+          ]
+        },
+        {
+          "host": "ay26-27.mahafraportal.org",
+          "paths": [
+            "/ssi_prp_25/outer.php",
+            "/ssi_prp_25/admin/reports/ajax/get_report_ajax.php"
+          ],
+          "prefixes": [],
+          "referrer": "https://ay26-27.mahafraportal.org/ssi_prp_25/outer.php?q=fee_search_report",
+          "purpose": "Public read-only engineering fee report on the authority-branded annual portal"
+        },
+        {
+          "host": "ay25-26.mahafraportal.org",
+          "paths": [
+            "/ssi_prp_24/outer.php"
+          ],
+          "referrer": "https://mahafra.org/?q=home",
+          "purpose": "Official 2025–26 public fee search page"
+        },
+        {
+          "host": "ay25-26.mahafraportal.org",
+          "paths": [
+            "/ssi_prp_24/admin/reports/ajax/get_report_ajax.php"
+          ],
+          "referrer": "https://ay25-26.mahafraportal.org/ssi_prp_24/outer.php?q=fee_search_report",
+          "purpose": "Public read-only report endpoint named on the 2025–26 fee search page"
+        }
+      ]
+    }
+  }
+}

@@ -34,4 +34,6 @@ Create a Python virtual environment and activate it. From backend, install with 
 
 With both services running, run `node tests/browser-smoke.mjs` in frontend using installed Chrome. Override SMOKE_BROWSER_CHANNEL, SMOKE_FRONTEND_URL and SMOKE_BACKEND_URL for alternate browser channels or ports.
 
-Phase 0 is complete. The [Phase 0 report](docs/phases/PHASE_0_REPORT.md) records the verified Docker stack, online migration, API endpoints, browser smoke test and GitHub Actions results. Source ingestion, chatbot functionality and final visual design are future phases. Exact AI models, hosting and privacy-sensitive optional features remain open.
+Phase 0 is complete. The [Phase 0 report](docs/phases/PHASE_0_REPORT.md) records the verified Docker stack, migration, endpoints, browser and CI.
+
+Phase 1 runs separately using the Python environment. See the [collection guide](docs/specifications/collection.md) and [Phase 1 report](docs/phases/PHASE_1_REPORT.md) for the local evidence archive, coverage and gaps. Chatbot functionality and the final interface are future phases.
