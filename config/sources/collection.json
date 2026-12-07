@@ -79,6 +79,41 @@
           "url": "https://mmcoe.edu.in/deans/",
           "referrer": "https://mmcoe.edu.in/",
           "title": "Public professional academic leadership"
+        },
+        {
+          "url": "https://mmcoe.edu.in/departments/computer/faculty/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Computer Engineering faculty"
+        },
+        {
+          "url": "https://mmcoe.edu.in/departments/ai-ds/faculty/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "AI and Data Science faculty"
+        },
+        {
+          "url": "https://mmcoe.edu.in/departments/electrical/faculty/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Electrical Engineering faculty"
+        },
+        {
+          "url": "https://mmcoe.edu.in/departments/information-technology/faculty/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Information Technology faculty"
+        },
+        {
+          "url": "https://mmcoe.edu.in/facilities/sports-gym/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Sports and gym facilities"
+        },
+        {
+          "url": "https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Published campus training announcement"
+        },
+        {
+          "url": "https://mmcoe.edu.in/wp-content/uploads/2026/08/Academic-Examination-planner-26-27.pdf",
+          "referrer": "https://mmcoe.edu.in/",
+          "title": "Academic and examination planner 2026–27"
         }
       ],
       "scopes": [
@@ -179,6 +214,46 @@
           "title": "MHT-CET 2026 examination brochure"
         },
         {
+          "url": "https://fe2024.mahacet.org/2023/2023ENGG_CAP1_AI_CutOff.pdf",
+          "referrer": "https://fe2024.mahacet.org/StaticPages/HomePage",
+          "title": "Official 2023–24 CAP archive 2023ENGG_CAP1_AI_CutOff.pdf"
+        },
+        {
+          "url": "https://fe2024.mahacet.org/2023/2023ENGG_CAP1_CutOff.pdf",
+          "referrer": "https://fe2024.mahacet.org/StaticPages/HomePage",
+          "title": "Official 2023–24 CAP archive 2023ENGG_CAP1_CutOff.pdf"
+        },
+        {
+          "url": "https://fe2024.mahacet.org/2023/2023ENGG_CAP2_AI_CutOff.pdf",
+          "referrer": "https://fe2024.mahacet.org/StaticPages/HomePage",
+          "title": "Official 2023–24 CAP archive 2023ENGG_CAP2_AI_CutOff.pdf"
+        },
+        {
+          "url": "https://fe2024.mahacet.org/2023/2023ENGG_CAP2_CutOff.pdf",
+          "referrer": "https://fe2024.mahacet.org/StaticPages/HomePage",
+          "title": "Official 2023–24 CAP archive 2023ENGG_CAP2_CutOff.pdf"
+        },
+        {
+          "url": "https://fe2024.mahacet.org/2023/2023ENGG_CAP3_AI_CutOff.pdf",
+          "referrer": "https://fe2024.mahacet.org/StaticPages/HomePage",
+          "title": "Official 2023–24 CAP archive 2023ENGG_CAP3_AI_CutOff.pdf"
+        },
+        {
+          "url": "https://fe2024.mahacet.org/2023/2023ENGG_CAP3_CutOff_Diploma.pdf",
+          "referrer": "https://fe2024.mahacet.org/StaticPages/HomePage",
+          "title": "Official 2023–24 CAP archive 2023ENGG_CAP3_CutOff_Diploma.pdf"
+        },
+        {
+          "url": "https://fe2024.mahacet.org/2023/2023ENGG_CAP3_CutOff.pdf",
+          "referrer": "https://fe2024.mahacet.org/StaticPages/HomePage",
+          "title": "Official 2023–24 CAP archive 2023ENGG_CAP3_CutOff.pdf"
+        },
+        {
+          "url": "https://fe2024.mahacet.org/2023/2023SeatMatrix.pdf",
+          "referrer": "https://fe2024.mahacet.org/StaticPages/HomePage",
+          "title": "Official 2023–24 CAP archive 2023SeatMatrix.pdf"
+        },
+        {
           "url": "https://fe2023.maha-ara.org/",
           "referrer": "https://cetcell.mahacet.org/admissions/",
           "title": "Official 2023–24 first-year engineering archive"
@@ -266,6 +341,14 @@
         {
           "host": "fe2024.mahacet.org",
           "paths": [
+            "/2023/2023ENGG_CAP1_AI_CutOff.pdf",
+            "/2023/2023ENGG_CAP1_CutOff.pdf",
+            "/2023/2023ENGG_CAP2_AI_CutOff.pdf",
+            "/2023/2023ENGG_CAP2_CutOff.pdf",
+            "/2023/2023ENGG_CAP3_AI_CutOff.pdf",
+            "/2023/2023ENGG_CAP3_CutOff_Diploma.pdf",
+            "/2023/2023ENGG_CAP3_CutOff.pdf",
+            "/2023/2023SeatMatrix.pdf",
             "/StaticPages/HomePage",
             "/StaticPages/frmInstituteSummary",
             "/ViewPublicDocument",
@@ -399,6 +482,86 @@
           "url": "https://ay25-26.mahafraportal.org/ssi_prp_24/admin/reports/ajax/get_report_ajax.php?district=all&institute=&sub_type=ENGG&type=HT",
           "referrer": "https://ay25-26.mahafraportal.org/ssi_prp_24/outer.php?q=fee_search_report",
           "title": "FRA 2025–26 engineering fee report"
+        },
+        {
+          "url": "https://ay26-27.mahafraportal.org/ssi_prp_25/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=ME&type=HT",
+          "referrer": "https://ay26-27.mahafraportal.org/ssi_prp_25/outer.php?q=fee_search_report",
+          "title": "Official FRA 2026-27 master of engineering fee report"
+        },
+        {
+          "url": "https://ay26-27.mahafraportal.org/ssi_prp_25/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+          "referrer": "https://ay26-27.mahafraportal.org/ssi_prp_25/outer.php?q=fee_search_report",
+          "title": "Official FRA 2026-27 MBA fee report"
+        },
+        {
+          "url": "https://ay26-27.mahafraportal.org/ssi_prp_25/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=ENGGWP&type=HT",
+          "referrer": "https://ay26-27.mahafraportal.org/ssi_prp_25/outer.php?q=fee_search_report",
+          "title": "Official FRA 2026-27 working-professional engineering fee report"
+        },
+        {
+          "url": "https://ay25-26.mahafraportal.org/ssi_prp_24/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=ME&type=HT",
+          "referrer": "https://ay25-26.mahafraportal.org/ssi_prp_24/outer.php?q=fee_search_report",
+          "title": "Official FRA 2025-26 master of engineering fee report"
+        },
+        {
+          "url": "https://ay25-26.mahafraportal.org/ssi_prp_24/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+          "referrer": "https://ay25-26.mahafraportal.org/ssi_prp_24/outer.php?q=fee_search_report",
+          "title": "Official FRA 2025-26 MBA fee report"
+        },
+        {
+          "url": "https://ay25-26.mahafraportal.org/ssi_prp_24/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=ENGGWP&type=HT",
+          "referrer": "https://ay25-26.mahafraportal.org/ssi_prp_24/outer.php?q=fee_search_report",
+          "title": "Official FRA 2025-26 working-professional engineering fee report"
+        },
+        {
+          "url": "https://ay24-25.mahafraportal.org/ssi_prp_23/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=ME&type=HT",
+          "referrer": "https://ay24-25.mahafraportal.org/ssi_prp_23/outer.php?q=fee_search_report",
+          "title": "Official FRA 2024-25 master of engineering fee report"
+        },
+        {
+          "url": "https://ay24-25.mahafraportal.org/ssi_prp_23/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+          "referrer": "https://ay24-25.mahafraportal.org/ssi_prp_23/outer.php?q=fee_search_report",
+          "title": "Official FRA 2024-25 MBA fee report"
+        },
+        {
+          "url": "https://ay24-25.mahafraportal.org/ssi_prp_23/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=ENGGWP&type=HT",
+          "referrer": "https://ay24-25.mahafraportal.org/ssi_prp_23/outer.php?q=fee_search_report",
+          "title": "Official FRA 2024-25 working-professional engineering fee report"
+        },
+        {
+          "url": "https://ay23-24.mahafraportal.org/ssi_prp_22/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=ME&type=HT",
+          "referrer": "https://ay23-24.mahafraportal.org/ssi_prp_22/outer.php?q=fee_search_report",
+          "title": "Official FRA 2023-24 master of engineering fee report"
+        },
+        {
+          "url": "https://ay23-24.mahafraportal.org/ssi_prp_22/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+          "referrer": "https://ay23-24.mahafraportal.org/ssi_prp_22/outer.php?q=fee_search_report",
+          "title": "Official FRA 2023-24 MBA fee report"
+        },
+        {
+          "url": "https://ay23-24.mahafraportal.org/ssi_prp_22/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=ENGGWP&type=HT",
+          "referrer": "https://ay23-24.mahafraportal.org/ssi_prp_22/outer.php?q=fee_search_report",
+          "title": "Official FRA 2023-24 working-professional engineering fee report"
+        },
+        {
+          "url": "https://ay24-25.mahafraportal.org/ssi_prp_23/outer.php?q=fee_search_report",
+          "referrer": "https://mahafra.org/?q=home",
+          "title": "Official 2024-25 fee search"
+        },
+        {
+          "url": "https://ay24-25.mahafraportal.org/ssi_prp_23/admin/reports/ajax/get_report_ajax.php?district=all&institute=&sub_type=ENGG&type=HT",
+          "referrer": "https://ay24-25.mahafraportal.org/ssi_prp_23/outer.php?q=fee_search_report",
+          "title": "Official FRA 2024-25 engineering report"
+        },
+        {
+          "url": "https://ay23-24.mahafraportal.org/ssi_prp_22/outer.php?q=fee_search_report",
+          "referrer": "https://mahafra.org/?q=home",
+          "title": "Official 2023-24 fee search"
+        },
+        {
+          "url": "https://ay23-24.mahafraportal.org/ssi_prp_22/admin/reports/ajax/get_report_ajax.php?district=all&institute=&sub_type=ENGG&type=HT",
+          "referrer": "https://ay23-24.mahafraportal.org/ssi_prp_22/outer.php?q=fee_search_report",
+          "title": "Official FRA 2023-24 engineering report"
         }
       ],
       "scopes": [
@@ -433,6 +596,24 @@
           ],
           "referrer": "https://ay25-26.mahafraportal.org/ssi_prp_24/outer.php?q=fee_search_report",
           "purpose": "Public read-only report endpoint named on the 2025–26 fee search page"
+        },
+        {
+          "host": "ay24-25.mahafraportal.org",
+          "paths": [
+            "/ssi_prp_23/outer.php",
+            "/ssi_prp_23/admin/reports/ajax/get_report_ajax.php"
+          ],
+          "referrer": "https://ay24-25.mahafraportal.org/ssi_prp_23/outer.php?q=fee_search_report",
+          "purpose": "Public fee search and engineering report endpoint named on the 24-25 annual page"
+        },
+        {
+          "host": "ay23-24.mahafraportal.org",
+          "paths": [
+            "/ssi_prp_22/outer.php",
+            "/ssi_prp_22/admin/reports/ajax/get_report_ajax.php"
+          ],
+          "referrer": "https://ay23-24.mahafraportal.org/ssi_prp_22/outer.php?q=fee_search_report",
+          "purpose": "Public fee search and engineering report endpoint named on the 23-24 annual page"
         }
       ]
     }

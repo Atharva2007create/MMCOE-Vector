@@ -201,28 +201,28 @@
       "id": "Q20",
       "name": "Teaching methodology and faculty",
       "domain": "KD-08",
-      "probe": "faculty profile",
+      "probe": "faculty profile|assistant professor|associate professor",
       "example": "Who teaches Computer Engineering?"
     },
     {
       "id": "Q21",
       "name": "Workload and examination system",
       "domain": "KD-08",
-      "probe": "semester examination",
+      "probe": "semester examination|academic.{0,25}examination planner",
       "example": "What is the attendance requirement?"
     },
     {
       "id": "Q22",
       "name": "Placement statistics and career outcomes",
       "domain": "KD-09",
-      "probe": "placement report",
+      "probe": "department-wise placement record|placement percentage",
       "example": "What was the CE placement percentage last year?"
     },
     {
       "id": "Q23",
       "name": "Placement training and professional development",
       "domain": "KD-09",
-      "probe": "placement training",
+      "probe": "placement training|aptitude training|campus recruitment training",
       "example": "Does the college provide aptitude training?"
     },
     {

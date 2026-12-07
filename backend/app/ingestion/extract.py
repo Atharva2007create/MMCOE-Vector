@@ -1,9 +1,11 @@
+import base64
+import binascii
 import csv
 import io
 import re
 import zipfile
 from contextlib import closing
-from urllib.parse import unquote
+from urllib.parse import unquote, urlsplit
 
 import pdfplumber
 import pypdfium2
@@ -14,6 +16,7 @@ from openpyxl import load_workbook
 from .access import CANDIDATES, CollectionError, canonical
 
 YEAR = re.compile(r"\b(20\d{2})\s*[-–—/]\s*(20\d{2}|\d{2})\b")
+PLACEMENT_REPORT = "https://mmcoe.edu.in/placement-cell/placements-support/placement-reports/"
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}")
 
 
@@ -35,6 +38,27 @@ def document_kind(content_type, body):
     } and body.startswith(b"PK\x03\x04"):
         return "xlsx"
     raise CollectionError("unsupported media type or invalid file signature", 200)
+
+
+def public_cet_pdf(url, body, max_bytes):
+    parsed = urlsplit(url)
+    if parsed.hostname not in {"fe2024.mahacet.org", "fe2025.mahacet.org"} or parsed.path not in {
+        "/ViewPublicDocument",
+        "/ViewPublicDocument.aspx",
+    }:
+        return None
+    match = re.search(rb"LoadPublicDocument\(['\"]([A-Za-z0-9+/=]+)['\"]\)", body)
+    if not match:
+        return None
+    if len(match[1]) > ((max_bytes + 2) // 3) * 4:
+        raise CollectionError("embedded PDF exceeds size limit", 200)
+    try:
+        payload = base64.b64decode(match[1], validate=True)
+    except (ValueError, binascii.Error):
+        raise CollectionError("invalid embedded PDF payload", 200) from None
+    if len(payload) > max_bytes or not payload.startswith(b"%PDF-"):
+        raise CollectionError("embedded PDF violates format or size limit", 200)
+    return payload
 
 
 def document_link(a):
@@ -212,13 +236,35 @@ def extract(kind, body, url, label="", want_tables=True):
     links = []
     if kind == "html":
         links = html(body, target)
+        if url.split("?", 1)[0] == PLACEMENT_REPORT:
+            # This page mixes department-level outcomes with named student cards.
+            def aggregate_table(table):
+                header = " ".join(str(cell["value"]) for cell in table["rows"][0]["cells"])
+                return "department" in header.lower() and len(YEAR.findall(header)) >= 2
+
+            target["tables"] = [t for t in target["tables"] if aggregate_table(t)]
+            if not target["tables"]:
+                raise CollectionError(
+                    "placement aggregate table unavailable for safe extraction", 200
+                )
+            target["title"] = "MMCOE department-wise placement statistics"
+            target["text"] = (
+                "Department-wise placement record. Placement activities for the "
+                "current batch are underway, as noted by MMCOE."
+                if "placement activities for the current batch are underway"
+                in target["text"].lower()
+                else "Department-wise placement record."
+            )
+            target["headings"] = ["Department-wise placement record"]
+            target["extraction_only"] = True
+            links = []
     elif kind == "xml":
         root = fromstring(body)
         if root.tag.split("}")[-1] not in {"urlset", "sitemapindex"}:
             raise CollectionError("XML is not a sitemap", 200)
         links = [(e.text, "") for e in root.iter() if e.tag.split("}")[-1] == "loc" and e.text]
     elif kind == "pdf":
-        pdf(body, target, want_tables, url)
+        pdf(body, target, want_tables, url + " " + label)
     elif kind == "xlsx":
         worksheet(body, target)
     elif kind in {"csv", "txt"}:
@@ -278,6 +324,10 @@ def extract(kind, body, url, label="", want_tables=True):
     )
     target["examination_year"] = int(exam[1]) if exam else None
     target["warnings"] = ["raw extraction; critical figures require source-page validation"]
+    if kind == "html" and target.get("extraction_only"):
+        target["warnings"].append(
+            "aggregate placement table only; named records and original omitted"
+        )
     if "source_page_count" in target:
         target["warnings"].append(
             "unreadable or potential applicant-field pages omitted; original not retained"

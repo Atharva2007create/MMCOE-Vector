@@ -1,3 +1,4 @@
+import base64
 import io
 
 import httpx
@@ -6,10 +7,43 @@ from openpyxl import Workbook
 
 from app.ingestion import __main__ as ingestion
 from app.ingestion.access import CollectionError, Fetcher, canonical, in_scope
-from app.ingestion.extract import document_kind, extract, safe_html_snapshot
+from app.ingestion.extract import (
+    PLACEMENT_REPORT,
+    document_kind,
+    extract,
+    public_cet_pdf,
+    safe_html_snapshot,
+)
 
 URL = "https://example.test/programmes?InstituteCode=06156"
 SCOPES = [{"host": "example.test", "paths": ["/programmes"]}]
+
+
+def test_approved_cet_viewer_preserves_pdf_bytes():
+    url = "https://fe2025.mahacet.org/ViewPublicDocument.aspx?MenuId=2449"
+    pdf = b"%PDF-1.7\n%%EOF"
+    viewer = b"LoadPublicDocument('" + base64.b64encode(pdf) + b"')"
+    assert public_cet_pdf(url, viewer, len(pdf)) == pdf
+    assert public_cet_pdf(URL, viewer, len(pdf)) is None
+    with pytest.raises(CollectionError):
+        public_cet_pdf(url, viewer, len(pdf) - 1)
+
+
+def test_placement_report_retains_only_aggregate_table():
+    source = b"""
+        <html><body><main>
+        <table><tr><th>Department</th><th>2024-25</th><th>2025-26</th></tr>
+        <tr><td>Computer Engineering</td><td>51</td><td>55</td></tr></table>
+        <p>Named placement card</p><a href="/placement/student">Student profile</a>
+        </main></body></html>
+    """
+    decoded, links = extract("html", source, PLACEMENT_REPORT)
+    assert decoded["extraction_only"]
+    assert len(decoded["tables"]) == 1
+    cells = decoded["tables"][0]["rows"][1]["cells"]
+    assert [cell["value"] for cell in cells] == ["Computer Engineering", "51", "55"]
+    assert "Named placement card" not in decoded["text"]
+    assert not links
 
 
 @pytest.mark.parametrize(

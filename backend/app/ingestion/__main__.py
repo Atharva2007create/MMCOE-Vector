@@ -13,7 +13,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 import httpx
 
 from .access import AGENT, CANDIDATES, PRIVATE, CollectionError, Fetcher, canonical, in_scope
-from .extract import document_kind, extract, safe_html_snapshot
+from .extract import document_kind, extract, public_cet_pdf, safe_html_snapshot
 
 ROOT = Path(__file__).resolve().parents[3]
 CONFIG = ROOT / "config" / "sources"
@@ -36,12 +36,14 @@ KEYWORDS = {
 NOISE = re.compile(
     r"\.(?:jpg|jpeg|png|gif|svg|webp|css|js|zip|rar|exe|mp4|docm|xlsm)(?:$|\?)|"
     r"/(?:wp-json|wp-admin|xmlrpc|feed|tag|author|search)(?:[/?.]|$)|"
-    r"question.paper|question.bank|scorecard|candidate.?list|individual.?allotment|"
-    r"provisional allotment list|final merit list|provisional merit list|CAPR-[IV]+_",
+    r"question.paper|question.bank|scorecard",
     re.I,
 )
-
-
+CANDIDATE_RESOURCE = re.compile(
+    r"candidate.?list|individual.?allotment|provisional[-_ ]allotment[-_ ]list|"
+    r"merit[-_ ]list|CAPR-[IV]+_",
+    re.I,
+)
 OUT_OF_SCOPE_CET = re.compile(r"aac[-_ ]cet|b[-_ ]design[-_ ]cet|dpn[-_ ]cet", re.I)
 
 
@@ -160,6 +162,7 @@ def retain(record, result, headers, body, decoded, kind, run_id):
         "last_observed_at": observed_at,
         "http_status": 200,
         "content_type": headers["content-type"],
+        "transport_content_type": headers.get("x-local-transport-content-type"),
         "kind": kind,
         "document_title": decoded["title"],
         "language": decoded["language"],
@@ -210,7 +213,9 @@ def discover_links(links, record, result, queue, scopes):
         if (
             not url
             or not in_scope(url, scopes)
-            or NOISE.search(url + " " + label)
+            or NOISE.search(url)
+            or NOISE.search(label)
+            or CANDIDATE_RESOURCE.search(unquote(url + " " + label))
             or not (re.search(KEYWORDS[key], unquote(url + " " + label), re.I) or "sitemap" in url)
         ):
             continue
@@ -251,6 +256,7 @@ def collect(key, cfg, args, run_id):
                 for r in queue.values()
                 if r["source_url"] not in attempted
                 and (not args.resource or r["source_url"] == args.resource)
+                and (not args.label or args.label.search(r["discovery_label"]))
                 and r["depth"] <= args.depth
                 and (
                     args.command != "retry"
@@ -295,12 +301,25 @@ def collect(key, cfg, args, run_id):
             record["relevance_tags"] = cfg["knowledge_domains"]
             record["run_id"] = run_id
             try:
+                if CANDIDATE_RESOURCE.search(unquote(url + " " + record["discovery_label"])):
+                    raise CollectionError("candidate-level resource excluded before fetch")
+                if NOISE.search(url) or NOISE.search(record["discovery_label"]):
+                    raise CollectionError("resource outside approved public scope")
                 if key == "MAHA_CET" and OUT_OF_SCOPE_CET.search(unquote(url)):
                     raise CollectionError("resource outside approved public scope")
                 if shutil.disk_usage(ROOT).free < 512 * 1024**2:
                     raise CollectionError("reserved disk space reached")
                 result, headers, body = fetcher.fetch(url)
                 kind = document_kind(headers.get("content-type", ""), body)
+                if key == "MAHA_CET" and kind == "html" and args.command != "discover":
+                    payload = public_cet_pdf(result, body, fetcher.max_bytes)
+                    if payload is not None:
+                        headers = {
+                            **headers,
+                            "x-local-transport-content-type": headers["content-type"],
+                            "content-type": "application/pdf",
+                        }
+                        kind, body = "pdf", payload
                 if args.command == "discover" and kind not in {"html", "xml"}:
                     record["discovery_media"] = kind
                     manifest(record)
@@ -536,6 +555,7 @@ def main():
     parser.add_argument("--retries", type=int, default=1)
     parser.add_argument("--refresh", action="store_true")
     parser.add_argument("--resource", help="process only an already discovered URL")
+    parser.add_argument("--label", type=re.compile, help="filter the discovered resource labels")
     parser.add_argument("--kind", choices=("html", "pdf", "xml", "csv", "xlsx", "txt"))
     args = parser.parse_args()
     if not (

@@ -8,8 +8,12 @@ TARGETS = [
     ("MAHA_CET", "InstituteCode=06156", r"\b06156\b|0615624510|0615624511T", 1),
     ("MAHA_CET", "MH_CutOff", r"\b06156\b|0615624510", 2),
     ("MAHA_CET", "AI_CutOff", r"\b06156\b|0615624510", 2),
+    ("MAHA_CET", "/2023/2023SeatMatrix.pdf", r"\b06156\b|0615624510|615624510", 1),
+    ("MAHA_CET", "/ViewPublicDocument.aspx?MenuId=2441", r"\b06156\b|0615624510", 2),
     ("MAHA_CET", "Information_Brochure_UG_PG", r"candidature|tuition fee waiver", 1),
-    ("MAHA_FRA", "get_report_ajax.php", r"\bEN6156\b", 2),
+    ("MAHA_FRA", "sub_type=ENGG&type=HT", r"\bEN6156\b", 4),
+    ("MAHA_FRA", "sub_type=ME&type=HT", r"\bEN6156\b", 4),
+    ("MAHA_FRA", "sub_type=MBA&type=HT", r"\bEN6156\b", 4),
     ("NTA_JEE", "202610241890224107.pdf", r"Information Bulletin|20,21,22,23,24 and 28", 1),
     (
         "MAHADBT",
