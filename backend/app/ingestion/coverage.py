@@ -28,7 +28,7 @@ EXPLICIT = {
     "Q10": "MMCOE direct second-year intake, vacancies and round records.",
     "Q14": "Official final 2027–28 CAP schedule and subsequent amendments.",
     "Q15": "Current FRA fee decisions for each programme and quota, plus separate hostel/mess charges.",
-    "Q17": "Current MahaDBT successor rules, amendments and deadlines for applicable schemes.",
+    "Q17": "Verify scheme-specific MahaDBT 2.0 eligibility, deadlines and amendments for the target cycle.",
     "Q22": "Comparable, current aggregate placement denominators and median definitions.",
     "Q28": "Current annual hostel charges, vacancies and allocation policy.",
     "Q29": "Current mess charges, inclusions and schedule.",

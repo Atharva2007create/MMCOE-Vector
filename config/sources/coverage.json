@@ -180,7 +180,7 @@
       "id": "Q17",
       "name": "Scholarships and financial assistance",
       "domain": "KD-07",
-      "probe": "reimbursement",
+      "probe": "reimbursement|शिष्यवृत्ती|शिष्यवृत्ति",
       "example": "Can I get fee reimbursement with family income ₹4 lakh?"
     },
     {

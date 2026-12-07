@@ -9,6 +9,8 @@ TARGETS = [
     ("MAHA_CET", "MH_CutOff", r"\b06156\b|0615624510", 2),
     ("MAHA_CET", "AI_CutOff", r"\b06156\b|0615624510", 2),
     ("MAHA_CET", "/2023/2023SeatMatrix.pdf", r"\b06156\b|0615624510|615624510", 1),
+    ("MAHA_CET", "/DSE_CAP1_CutOff_2025_26.pdf", r"\b615624510\b", 1),
+    ("MAHA_CET", "/ME2026_SeatMatrix.pdf", r"\b0615624510S\b", 1),
     ("MAHA_CET", "/ViewPublicDocument.aspx?MenuId=2441", r"\b06156\b|0615624510", 2),
     ("MAHA_CET", "Information_Brochure_UG_PG", r"candidature|tuition fee waiver", 1),
     ("MAHA_FRA", "sub_type=ENGG&type=HT", r"\bEN6156\b", 4),
@@ -22,6 +24,7 @@ TARGETS = [
         1,
     ),
     ("MAHADBT", "E9DDFA703C38E51A3", r"60,000|maintenance allowance", 1),
+    ("MAHADBT", "/college-student", r"(?:राजर्षी|पंजाबराव).+तांत्रिक शिक्षण", 1),
 ]
 
 

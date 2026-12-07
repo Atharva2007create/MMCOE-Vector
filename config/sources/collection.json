@@ -595,7 +595,17 @@
         {
           "url": "https://mahadbt2.maharashtra.gov.in/",
           "referrer": "https://mahadbt.maharashtra.gov.in/registrationlogin/registrationlogin",
-          "title": "Official successor public homepage only; login excluded"
+          "title": "MahaDBT 2.0 public homepage"
+        },
+        {
+          "url": "https://mahadbt2.maharashtra.gov.in/faq",
+          "referrer": "https://mahadbt2.maharashtra.gov.in/",
+          "title": "MahaDBT 2.0 public FAQ"
+        },
+        {
+          "url": "https://mahadbt2.maharashtra.gov.in/college-student",
+          "referrer": "https://mahadbt2.maharashtra.gov.in/",
+          "title": "MahaDBT 2.0 public college schemes index"
         }
       ],
       "scopes": [
@@ -608,10 +618,12 @@
         {
           "host": "mahadbt2.maharashtra.gov.in",
           "paths": [
-            "/"
+            "/",
+            "/faq",
+            "/college-student"
           ],
           "referrer": "https://mahadbt.maharashtra.gov.in/registrationlogin/registrationlogin",
-          "purpose": "Official successor public homepage only; login excluded"
+          "purpose": "Public successor portal resources reached from homepage links"
         }
       ]
     },
