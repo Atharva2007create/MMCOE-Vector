@@ -42,7 +42,12 @@ def document_kind(content_type, body):
 
 def public_cet_pdf(url, body, max_bytes):
     parsed = urlsplit(url)
-    if parsed.hostname not in {"fe2024.mahacet.org", "fe2025.mahacet.org"} or parsed.path not in {
+    if parsed.hostname not in {
+        "fe2024.mahacet.org",
+        "fe2025.mahacet.org",
+        "me2024.mahacet.org",
+        "me2025.mahacet.org",
+    } or parsed.path not in {
         "/ViewPublicDocument",
         "/ViewPublicDocument.aspx",
     }:

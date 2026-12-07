@@ -261,6 +261,8 @@ def collect(key, cfg, args, run_id):
                 and (
                     args.command != "retry"
                     or r["status"] == "failed"
+                    or r.get("last_attempt", {}).get("reason")
+                    == "redirect or resource outside approved public scope"
                     or (
                         r.get("last_attempt", {}).get("http_status") == 400
                         and urlsplit(r["source_url"]).hostname

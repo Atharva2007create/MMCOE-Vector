@@ -259,6 +259,16 @@
           "title": "Official 2023–24 first-year engineering archive"
         },
         {
+          "url": "https://me2024.mahacet.org/StaticPages/HomePage",
+          "referrer": "https://cetcell.mahacet.org/2024-2025/",
+          "title": "M.Tech CAP 2024–25 homepage"
+        },
+        {
+          "url": "https://me2025.mahacet.org/StaticPages/HomePage",
+          "referrer": "https://cetcell.mahacet.org/",
+          "title": "M.Tech CAP 2025–26 homepage"
+        },
+        {
           "url": "https://me2026.mahacet.org/StaticPages/HomePage",
           "referrer": "https://cetcell.mahacet.org/",
           "title": "M.Tech CAP 2026–27 homepage"
@@ -469,6 +479,18 @@
           ],
           "referrer": "https://cetcell.mahacet.org/admissions/",
           "purpose": "Official 2023–24 first-year engineering archive"
+        },
+        {
+          "host": "me2024.mahacet.org",
+          "paths": ["/StaticPages/HomePage", "/ViewPublicDocument.aspx", "/ViewPublicDocument"],
+          "referrer": "https://me2024.mahacet.org/StaticPages/HomePage",
+          "purpose": "Public postgraduate aggregate CAP archive"
+        },
+        {
+          "host": "me2025.mahacet.org",
+          "paths": ["/StaticPages/HomePage", "/ViewPublicDocument.aspx", "/ViewPublicDocument"],
+          "referrer": "https://me2025.mahacet.org/StaticPages/HomePage",
+          "purpose": "Public postgraduate aggregate CAP archive"
         },
         {
           "host": "me2026.mahacet.org",
