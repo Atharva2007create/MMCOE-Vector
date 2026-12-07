@@ -14,6 +14,8 @@ Local path: `C:\Users\Atharva\Documents\Codex\2026-12-06\ge\MMCOE-Vector`.
 
 The repository cloned empty with unborn `master`, no starting commit and no tracked or modified user files. The final branch is `master`. The exact commit that contains this report can be obtained with `git log -1 --format=%H -- docs/phases/PHASE_0_REPORT.md`.
 
+Foundation commit: `5b237de8de876bdafa7212ef69d406c6569a7f84`. Push was blocked by the Windows Git credential helper. Its Git invocation failed to create an MSYS named object with access denied, and direct Git Credential Manager account discovery returned Windows error `0x5`. The remote had no `master` branch during the check. No GitHub Actions execution was verified.
+
 ## C. Development environment
 
 | Component | Host observation |
@@ -83,7 +85,7 @@ The backend dependency consistency check `python -m pip check` passed. Frontend 
 
 ## H. Limitations and decisions
 
-The Docker named pipe and WSL were inaccessible from this session. Local PostgreSQL, pgvector, positive readiness and the complete Compose browser flow remain unverified. Exact model and embedding choices, verified admissions evidence, final brand assets, optional uploads, session policy and production hosting remain deferred to their authorised phases.
+The Docker named pipe, WSL and Git Credential Manager store were inaccessible from this session. Local PostgreSQL, pgvector, positive readiness and the complete Compose browser flow remain unverified. Exact model and embedding choices, verified admissions evidence, final brand assets, optional uploads, session policy and production hosting remain deferred to their authorised phases.
 
 ## I. Local operation
 
