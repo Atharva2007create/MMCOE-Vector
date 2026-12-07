@@ -42,6 +42,9 @@ NOISE = re.compile(
 )
 
 
+OUT_OF_SCOPE_CET = re.compile(r"aac[-_ ]cet|b[-_ ]design[-_ ]cet|dpn[-_ ]cet", re.I)
+
+
 def digest(value):
     return hashlib.sha256(value).hexdigest()
 
@@ -202,6 +205,8 @@ def discover_links(links, record, result, queue, scopes):
     key = record["source_id"]
     for target, label in links:
         url = canonical(urljoin(result, target))
+        if key == "MAHA_CET" and url and OUT_OF_SCOPE_CET.search(unquote(url + " " + label)):
+            continue
         if (
             not url
             or not in_scope(url, scopes)
@@ -290,6 +295,8 @@ def collect(key, cfg, args, run_id):
             record["relevance_tags"] = cfg["knowledge_domains"]
             record["run_id"] = run_id
             try:
+                if key == "MAHA_CET" and OUT_OF_SCOPE_CET.search(unquote(url)):
+                    raise CollectionError("resource outside approved public scope")
                 if shutil.disk_usage(ROOT).free < 512 * 1024**2:
                     raise CollectionError("reserved disk space reached")
                 result, headers, body = fetcher.fetch(url)

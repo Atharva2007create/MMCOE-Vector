@@ -19,12 +19,12 @@ Ran bounded smoke, discovery, targeted and broader collect/resume passes, retrie
 | Source | Discovered | Collected | HTML | PDF | PDF pages | Tables | Raw rows | Failed | Restricted | Pending |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | MMCOE | 695 | 95 | 80 | 6 | 16 | 67 | 648 | 33 | 2 | 565 |
-| MAHA_CET | 102 | 84 | 56 | 28 | 467 | 501 | 2655 | 4 | 1 | 13 |
+| MAHA_CET | 102 | 79 | 56 | 23 | 377 | 444 | 2328 | 4 | 6 | 13 |
 | NTA_JEE | 18 | 16 | 13 | 3 | 118 | 56 | 1183 | 0 | 0 | 2 |
 | MAHADBT | 61 | 60 | 59 | 1 | 11 | 197 | 4844 | 0 | 1 | 0 |
 | MAHA_FRA | 5 | 5 | 5 | 0 | 0 | 4 | 633 | 0 | 0 | 0 |
 
-Across the five sources, 881 URLs were inventoried, 260 collected, 37 failed, 4 restricted and 580 remain pending after the bounded passes. The above rows describe current resources and include partial extracts. There are 221 referenced distinct raw/sanitized objects (118,351,021 bytes) and 11,895,650 bytes of counted current extracts. Nine additional collected resources are XML sitemaps. The 38 successfully retrieved PDFs include one extract-only admissions brochure whose unretained pages were flagged for privacy review. Counts are derived from local manifests, not coverage estimates or validated admissions facts.
+Across the five sources, 881 URLs were inventoried, 255 collected, 37 failed, 9 restricted or excluded and 580 remain pending after the bounded passes. The above rows describe current resources and include partial extracts. There are 216 referenced distinct raw/sanitized objects (111,943,808 bytes) and 11,578,561 bytes of counted current extracts. Nine additional collected resources are XML sitemaps. The 33 PDFs in the scoped handover include one extract-only admissions brochure whose unretained pages were flagged for privacy review. Counts are derived from local manifests, not coverage estimates or validated admissions facts.
 
 - **MMCOE** — institutional and admission pages, department/programme material, public support contacts, fee pages, and 2024–25 institutional cutoff and DSE material. Explicit year spans in the inventory extend from 2007–08 to 2026–27. Several scanned material types, including hostel documents, still need review. The college navigation/sitemap frontier is larger than the executed collection.
 - **CET Cell** — official archive/index material from 2023–24 through 2026–27, institute summaries with code `06156`, 2026–27 CAP aggregate cutoff, seat matrices, vacancy and regulation evidence. 125 pages of the official recent technical admissions brochure were extracted after privacy filtering. The official externally linked 2023–24 first-year engineering portal returned HTTP 523. The 2027–28 CET PDF could not be text-extracted under the scan review rule. Earlier round, current-cycle and DSE/PG records remain incomplete.
@@ -38,7 +38,9 @@ Across the five sources, 881 URLs were inventoried, 260 collected, 37 failed, 4 
 - The public CET 2026–27 summary confirms `06156` and published 240 regular CE seats and 12 TFWS seats. The Master Context's earlier college-page figure of 180 is a conflicting historical lead and must stay separate from annual CET authority. The 2026–27 seat matrix is not live vacancy evidence.
 - The FRA source confirms approved 2026–27 amounts of ₹117,826 tuition and ₹17,674 development (₹135,500 total), matching the preliminary figures. The separate 2025–26 row shows ₹105,217 tuition and ₹15,783 development (₹121,000 total). These are approvals for specific years and exclude unsupported accommodation costs.
 - Sampled DTE legacy scheme table rows preserved the ₹8 lakh income band, 50% male row and the published hostel-allowance table. These are scheme-specific archived values. Their presence does not establish entitlement or the current deadline.
-- `evidence-samples.json` contains 11 sampled row/page locations. A sample is narrower than comprehensive numerical QA. Dashed and blank cells, unknown dates, uncertain merges and original leading zeros are preserved for review. The manifest validation command verified 263 versioned artifact references with zero errors. Exact fetched-content duplicate groups were empty in the sampled inventory; sanitized HTML can converge to the same retained object.
+- `evidence-samples.json` contains 11 sampled row/page locations. A sample is narrower than comprehensive numerical QA. Dashed and blank cells, unknown dates, uncertain merges and original leading zeros are preserved for review. The manifest validation command verified 258 versioned artifact references with zero errors. Exact fetched-content duplicate groups were empty in the sampled inventory; sanitized HTML can converge to the same retained object.
+
+Five unrelated CET brochures were identified during final scope review and moved to local quarantine outside the handover; the source inventory records those exclusions. The collector now filters those programme URLs before fetching.
 
 Privacy controls ignore raw archives, extracts, manifests, reports and run logs in Git. An offline hardening pass replaced 132 early HTML snapshots with sanitized equivalents, removing their superseded unsanitized copies. Unreadable documents and candidate-like records were held rather than persisted as source evidence. The candidate-code pattern scan of previously collected extracts found no matches, which is a limited screen rather than a full privacy audit.
 
@@ -69,17 +71,17 @@ Keyword screens attach candidate evidence to all 15 domain and 47 category asses
 | Q01 | General college information | KD-01 | PARTIALLY_COVERED | 10 | Verify full scope and current applicability for General college information. |
 | Q02 | Accreditation, ranking and recognition | KD-01 | PARTIALLY_COVERED | 5 | Verify full scope and current applicability for Accreditation, ranking and recognition. |
 | Q03 | Courses and programmes | KD-02 | PARTIALLY_COVERED | 36 | Verify full scope and current applicability for Courses and programmes. |
-| Q04 | Admission eligibility | KD-03 | PARTIALLY_COVERED | 18 | Verify full scope and current applicability for Admission eligibility. |
-| Q05 | Entrance exams and merit | KD-03 | PARTIALLY_COVERED | 19 | Verify full scope and current applicability for Entrance exams and merit. |
+| Q04 | Admission eligibility | KD-03 | PARTIALLY_COVERED | 13 | Verify full scope and current applicability for Admission eligibility. |
+| Q05 | Entrance exams and merit | KD-03 | PARTIALLY_COVERED | 18 | Verify full scope and current applicability for Entrance exams and merit. |
 | Q06 | Cutoffs and admission chances | KD-04 | PARTIALLY_COVERED | 15 | Complete like-for-like round, route and category cutoffs across 2023–24 to 2027–28. |
-| Q07 | CAP admission process | KD-05 | PARTIALLY_COVERED | 7 | Verify full scope and current applicability for CAP admission process. |
-| Q08 | Institutional quota and ACAP | KD-05 | PARTIALLY_COVERED | 13 | Verify full scope and current applicability for Institutional quota and ACAP. |
+| Q07 | CAP admission process | KD-05 | PARTIALLY_COVERED | 6 | Verify full scope and current applicability for CAP admission process. |
+| Q08 | Institutional quota and ACAP | KD-05 | PARTIALLY_COVERED | 8 | Verify full scope and current applicability for Institutional quota and ACAP. |
 | Q09 | Reservation and special categories | KD-05 | PARTIALLY_COVERED | 1 | Verify full scope and current applicability for Reservation and special categories. |
 | Q10 | Direct second-year engineering | KD-05 | PARTIALLY_COVERED | 14 | MMCOE direct second-year intake, vacancies and round records. |
 | Q11 | Postgraduate and doctoral admissions | KD-05 | PARTIALLY_COVERED | 17 | Verify full scope and current applicability for Postgraduate and doctoral admissions. |
-| Q12 | Admission documents | KD-06 | PARTIALLY_COVERED | 13 | Verify full scope and current applicability for Admission documents. |
-| Q13 | Application and reporting | KD-06 | PARTIALLY_COVERED | 6 | Verify full scope and current applicability for Application and reporting. |
-| Q14 | Admission dates and deadlines | KD-06 | PARTIALLY_COVERED | 14 | Official final 2027–28 CAP schedule and subsequent amendments. |
+| Q12 | Admission documents | KD-06 | PARTIALLY_COVERED | 8 | Verify full scope and current applicability for Admission documents. |
+| Q13 | Application and reporting | KD-06 | PARTIALLY_COVERED | 4 | Verify full scope and current applicability for Application and reporting. |
+| Q14 | Admission dates and deadlines | KD-06 | PARTIALLY_COVERED | 9 | Official final 2027–28 CAP schedule and subsequent amendments. |
 | Q15 | Fees and education expenses | KD-07 | PARTIALLY_COVERED | 59 | Current FRA fee decisions for each programme and quota, plus separate hostel/mess charges. |
 | Q16 | Fee payment, cancellation and refunds | KD-07 | PARTIALLY_COVERED | 1 | Verify full scope and current applicability for Fee payment, cancellation and refunds. |
 | Q17 | Scholarships and financial assistance | KD-07 | PARTIALLY_COVERED | 57 | Current MahaDBT successor rules, amendments and deadlines for applicable schemes. |
