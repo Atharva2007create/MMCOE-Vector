@@ -1,0 +1,37 @@
+# MMCOE Vector
+
+Independent admissions guidance for prospective MMCOE students and families. The planned application covers 47 query categories in English, Hindi and Marathi, including Roman and mixed input. Phase 0 provides a minimal development page and service health endpoints.
+
+- `frontend/` — Next.js App Router, React, TypeScript, Tailwind, Lucide and Vitest.
+- `backend/` — FastAPI, Pydantic Settings, SQLAlchemy, Psycopg, Alembic and Pytest.
+- `compose.yaml` — Node 24 LTS, Python 3.14, PostgreSQL 17 and pgvector.
+- `config/sources/`, `data/` and `docs/` — authority registry, future data workspace, architecture and acceptance evidence.
+
+The registered authorities are MMCOE, Maharashtra CET Cell, NTA JEE Main, MahaDBT and Maharashtra FRA. See [source rules](docs/specifications/sources.md).
+
+## Local development
+
+Use Git and Docker Desktop with the Linux engine and Compose. On Windows with WSL 2, check engine availability with `docker info`. From the repository root, copy `.env.example` to `.env` (`Copy-Item .env.example .env` in PowerShell or `cp .env.example .env` in a POSIX shell). Set a local PostgreSQL password in `.env`. Keep `.env` local. Compose builds the database URL using its internal hostname and passes no AI credentials.
+
+```sh
+docker compose config --quiet
+docker compose up --build
+docker compose ps
+docker compose logs -f frontend backend db
+docker compose exec backend alembic upgrade head
+docker compose exec backend python -m pytest -m 'not integration'
+docker compose exec frontend npm test
+docker compose stop
+```
+
+Frontend http://localhost:3000, API http://localhost:8000, OpenAPI UI http://localhost:8000/docs. Check `/health`, `/ready` and `/api/v1/status` on the API. Set FRONTEND_PORT or BACKEND_PORT to avoid conflicts and update CORS_ALLOWED_ORIGINS and NEXT_PUBLIC_API_BASE_URL to match. The browser calls the host API URL and the API calls the database over Compose’s network. The DB has no host port mapping by default. To develop against a host-accessible database, add a Compose override binding db port 5432 to `127.0.0.1` at POSTGRES_HOST_PORT and set DATABASE_URL for the host Python process. POSTGRES_PORT is the server port when constructing a URL from individual host settings.
+
+### Host checks
+
+Use Node.js 24 LTS and npm with `npm ci` in frontend. Run `npm run lint`, `npm run format`, `npm run typecheck`, `npm test`, `npm run build` and `npm run dev`. Export NEXT_PUBLIC_API_BASE_URL in the shell or set it in `frontend/.env.local`.
+
+Create a Python virtual environment and activate it. From backend, install with `python -m pip install -r requirements.lock`. Run `python -m ruff check .`, `python -m ruff format --check .`, `python -m pytest -m 'not integration'` and `python -m uvicorn app.main:app --port 8000 --no-access-log`. Set TEST_DATABASE_URL to a **disposable** pgvector-enabled PostgreSQL database for `python -m pytest -m integration`. The integration test applies the initial extension migration. Host processes read exported variables and do not automatically consume the root Compose environment file. The backend can start without PostgreSQL credentials, in which case readiness returns HTTP 503.
+
+With both services running, run `node tests/browser-smoke.mjs` in frontend using installed Chrome. Override SMOKE_BROWSER_CHANNEL, SMOKE_FRONTEND_URL and SMOKE_BACKEND_URL for alternate browser channels or ports.
+
+See the [Phase 0 report](docs/phases/PHASE_0_REPORT.md) for which workflows were actually verified. Source ingestion, chatbot functionality and final visual design are future phases. Exact AI models, hosting and privacy-sensitive optional features remain open.

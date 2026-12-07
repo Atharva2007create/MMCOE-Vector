@@ -1,0 +1,120 @@
+{
+  "sources": [
+    {
+      "id": "MMCOE",
+      "name": "Marathwada Mitra Mandal’s College of Engineering",
+      "url": "https://mmcoe.edu.in/",
+      "authority": "Institutional operations, faculty, facilities, programmes and placements",
+      "knowledge_domains": [
+        "institution",
+        "programmes",
+        "academics",
+        "placements",
+        "campus",
+        "student welfare",
+        "research",
+        "international",
+        "official assistance"
+      ],
+      "document_types": [
+        "html",
+        "pdf",
+        "spreadsheet"
+      ],
+      "priority": "Primary for institutional claims. CET Cell governs sanctioned intake and admission regulations.",
+      "ingestion_status": "pending",
+      "academic_year_relevance": "Separate current institutional operations from historical statistics.",
+      "access_restrictions": "Permitted public information only. Respect access controls and rate limits.",
+      "approved_linked_hosts": [],
+      "linked_portal_notes": "Verify official ownership, scope and access during Phase 1 before adding an exact hostname."
+    },
+    {
+      "id": "MAHA_CET",
+      "name": "Maharashtra State CET Cell",
+      "url": "https://cetcell.mahacet.org/",
+      "authority": "Maharashtra admission rules, CAP, MHT-CET, sanctioned intake, reservations and cutoffs",
+      "knowledge_domains": [
+        "eligibility",
+        "entrance exams",
+        "cutoffs",
+        "admission procedures",
+        "documents",
+        "deadlines"
+      ],
+      "document_types": [
+        "html",
+        "pdf",
+        "spreadsheet"
+      ],
+      "priority": "Primary for Maharashtra admissions, official intake and allocation records.",
+      "ingestion_status": "pending",
+      "academic_year_relevance": "Keep cycle, programme, route, round and merit metric distinct.",
+      "access_restrictions": "Permitted public information only. Respect access controls and rate limits.",
+      "approved_linked_hosts": [],
+      "linked_portal_notes": "Verify official ownership, scope and access during Phase 1 before adding an exact hostname."
+    },
+    {
+      "id": "NTA_JEE",
+      "name": "National Testing Agency JEE Main",
+      "url": "https://jeemain.nta.nic.in/",
+      "authority": "JEE Main examination rules, applications, schedules and scoring",
+      "knowledge_domains": [
+        "eligibility",
+        "entrance exams",
+        "deadlines"
+      ],
+      "document_types": [
+        "html",
+        "pdf"
+      ],
+      "priority": "Primary for JEE Main examination rules. CET Cell governs the applicable Maharashtra admission route.",
+      "ingestion_status": "pending",
+      "academic_year_relevance": "Use the applicable examination year, session and subsequent notices.",
+      "access_restrictions": "Permitted public information only. Respect access controls and rate limits.",
+      "approved_linked_hosts": [],
+      "linked_portal_notes": "Verify official ownership, scope and access during Phase 1 before adding an exact hostname."
+    },
+    {
+      "id": "MAHADBT",
+      "name": "MahaDBT",
+      "url": "https://mahadbt.maharashtra.gov.in/",
+      "authority": "Government scholarship and reimbursement eligibility, benefits and process",
+      "knowledge_domains": [
+        "financial assistance",
+        "documents",
+        "deadlines"
+      ],
+      "document_types": [
+        "html",
+        "pdf"
+      ],
+      "priority": "Primary for scheme conditions and benefits.",
+      "ingestion_status": "pending",
+      "academic_year_relevance": "Verify scheme cycle and any replacement portal before use.",
+      "access_restrictions": "Permitted public information only. Respect access controls and rate limits.",
+      "approved_linked_hosts": [],
+      "linked_portal_notes": "Verify official ownership, scope and access during Phase 1 before adding an exact hostname."
+    },
+    {
+      "id": "MAHA_FRA",
+      "name": "Maharashtra Fees Regulating Authority",
+      "url": "https://mahafra.org/",
+      "authority": "Approved academic fees and fee regulation",
+      "knowledge_domains": [
+        "fees",
+        "financial assistance"
+      ],
+      "document_types": [
+        "html",
+        "pdf",
+        "spreadsheet"
+      ],
+      "priority": "Primary for applicable approved academic fees. MMCOE provides institutional payment procedures.",
+      "ingestion_status": "pending",
+      "academic_year_relevance": "Distinguish proposals and provisional notices from final effective approvals.",
+      "access_restrictions": "Permitted public information only. Respect access controls and rate limits.",
+      "approved_linked_hosts": [],
+      "linked_portal_notes": "Verify official ownership, scope and access during Phase 1 before adding an exact hostname."
+    }
+  ]
+}
