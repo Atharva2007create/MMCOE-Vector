@@ -19,6 +19,15 @@ URL = "https://example.test/programmes?InstituteCode=06156"
 SCOPES = [{"host": "example.test", "paths": ["/programmes"]}]
 
 
+def test_student_eligibility_rosters_excluded_before_collection():
+    parent = ingestion.MMCOE_ELIGIBILITY_INDEX
+    report = "https://mmcoe.edu.in/wp-content/uploads/B.E.-Computer_rpt.pdf"
+    named_roster = "https://mmcoe.edu.in/wp-content/uploads/BE-Computer_Eligibilty-No.pdf"
+    assert ingestion.candidate_resource(report, "B.E. Computer", parent)
+    assert ingestion.candidate_resource(named_roster, "B.E. Computer", None)
+    assert not ingestion.candidate_resource(URL, "Admission eligibility criteria", None)
+
+
 def test_approved_cet_viewer_preserves_pdf_bytes():
     url = "https://fe2025.mahacet.org/ViewPublicDocument.aspx?MenuId=2449"
     pdf = b"%PDF-1.7\n%%EOF"

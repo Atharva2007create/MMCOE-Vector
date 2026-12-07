@@ -190,3 +190,13 @@ The local suite passed 23 ingestion tests, eight existing backend tests and thre
 The local `data/raw/objects`, `data/extracted`, `data/manifests`, and `data/reports` directories contain the handover evidence. The reports include source coverage, complete observed resource inventory, failed reasons, academic-year metadata, duplicate references, missing information, discrepancy review and sampled records. `data/logs` retains the run summaries. Store backups privately as described in [the execution guide](../specifications/collection.md).
 
 Remaining work includes triaging the unattempted MMCOE frontier, DSE and postgraduate cutoff and intake records, working-professional fee evidence, and checking scholarship and hostel evidence for the target cycle. The official 2024–25 portal's archive supplied aggregate first-year evidence during the 2023–24 portal outage. For remaining scans, use a permitted text version or reviewed offline OCR with privacy screening. Final 2027–28 facts require applicable official publications. Begin no subsequent development from this incomplete collection without owner authorisation.
+
+## Follow-up verification
+
+GitHub run 47808971117 passed ingestion, frontend, and Compose. The backend job failed during pytest collection. The backend-only environment reproduced exit code 2 because broad discovery imported ingestion tests without OpenPyXL. The workflow now selects the PostgreSQL test file directly. Collection passed with that target. A fresh remote run is still required.
+
+All three previously transcribed notices were visually rechecked. The CET Cell PDF independently matched all 58 DSE cutoff values. The 2027 examination press release was archived and the relevant engineering and MBA marking tables were reviewed from the syllabus scan. These are examination records. Final CAP records and fee approvals remain unverified.
+
+The official MMCOE fee page exposed five 2026–27 notices, including working-professional and institute-quota schedules. Their links were added to collection. Their published amounts still require verification. The regular and working-professional DSE portals listed official documents, but the download controls did not expose a retrievable file in the browser session.
+
+The follow-up identified eligibility roster links and added a pre-fetch exclusion. The earlier retained matches still need reconciliation before handing off the corpus. The acceptance status remains incomplete.

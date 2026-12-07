@@ -41,9 +41,11 @@ NOISE = re.compile(
 )
 CANDIDATE_RESOURCE = re.compile(
     r"candidate.?list|individual.?allotment|provisional[-_ ]allotment[-_ ]list|"
-    r"merit[-_ ]list|CAPR-[IV]+_",
+    r"merit[-_ ]list|CAPR-[IV]+_|eligibili?ty[-_. ]*(?:number|no)(?=[-_. /?]|$)|"
+    r"sortby[-_. ]*(?:surname|first[-_. ]*name)",
     re.I,
 )
+MMCOE_ELIGIBILITY_INDEX = "https://mmcoe.edu.in/facilities/students-eligibility-numbers/"
 OUT_OF_SCOPE_CET = re.compile(r"aac[-_ ]cet|b[-_ ]design[-_ ]cet|dpn[-_ ]cet", re.I)
 
 
@@ -204,6 +206,12 @@ def retain(record, result, headers, body, decoded, kind, run_id):
     manifest(record)
 
 
+def candidate_resource(url, label, referrer):
+    if referrer == MMCOE_ELIGIBILITY_INDEX and urlsplit(url).path.lower().endswith(".pdf"):
+        return True
+    return bool(CANDIDATE_RESOURCE.search(unquote(url + " " + label)))
+
+
 def discover_links(links, record, result, queue, scopes):
     key = record["source_id"]
     for target, label in links:
@@ -215,7 +223,7 @@ def discover_links(links, record, result, queue, scopes):
             or not in_scope(url, scopes)
             or NOISE.search(url)
             or NOISE.search(label)
-            or CANDIDATE_RESOURCE.search(unquote(url + " " + label))
+            or candidate_resource(url, label, result)
             or not (re.search(KEYWORDS[key], unquote(url + " " + label), re.I) or "sitemap" in url)
         ):
             continue
@@ -303,7 +311,7 @@ def collect(key, cfg, args, run_id):
             record["relevance_tags"] = cfg["knowledge_domains"]
             record["run_id"] = run_id
             try:
-                if CANDIDATE_RESOURCE.search(unquote(url + " " + record["discovery_label"])):
+                if candidate_resource(url, record["discovery_label"], record["referring_url"]):
                     raise CollectionError("candidate-level resource excluded before fetch")
                 if NOISE.search(url) or NOISE.search(record["discovery_label"]):
                     raise CollectionError("resource outside approved public scope")
