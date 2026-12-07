@@ -222,7 +222,7 @@
       "id": "Q23",
       "name": "Placement training and professional development",
       "domain": "KD-09",
-      "probe": "placement training|aptitude training|campus recruitment training",
+      "probe": "placement training|aptitude training|campus training|campus recruitment training",
       "example": "Does the college provide aptitude training?"
     },
     {
@@ -285,7 +285,7 @@
       "id": "Q32",
       "name": "Sports, culture and campus life",
       "domain": "KD-11",
-      "probe": "cultural festival",
+      "probe": "cultural festival|sports facilities|gymnasium|sports & gym",
       "example": "What cultural festivals are organised?"
     },
     {
@@ -369,7 +369,7 @@
       "id": "Q44",
       "name": "Official contacts and assistance",
       "domain": "KD-14",
-      "probe": "admission cell",
+      "probe": "admissions? (enquiry |inquiry )?cell|admissions@mmcoe\\.edu\\.in",
       "example": "Who handles document verification?"
     },
     {

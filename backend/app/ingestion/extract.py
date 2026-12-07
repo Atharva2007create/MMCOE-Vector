@@ -153,16 +153,17 @@ def pdf(body, target, want_tables, url):
             if len(scan) > 80:
                 selected = []
                 target["source_page_count"] = len(scan)
+                institute = re.compile(
+                    r"\b0?6156\d{5}[A-Z]?\b|^\s*0?6156\s*[-:]|"
+                    r"Marathwada\s+Mitra\s+Mandal['’]?s?\s+College",
+                    re.I | re.M,
+                )
                 for i in range(len(scan)):
                     with closing(scan[i]) as page, closing(page.get_textpage()) as text_page:
                         contents = text_page.get_text_bounded()
                         if CANDIDATES.search(contents):
                             raise CollectionError("potential candidate-level content excluded", 200)
-                        if re.search(
-                            r"\b06156\b|06156\d{4,6}|Marathwada Mitra Mandal.s College",
-                            contents,
-                            re.I,
-                        ):
+                        if institute.search(contents):
                             selected.append(i + 1)
                 if not selected:
                     raise CollectionError("aggregate PDF has no verified MMCOE page match", 200)

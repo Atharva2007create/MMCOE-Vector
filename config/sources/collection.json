@@ -259,6 +259,111 @@
           "title": "Official 2023–24 first-year engineering archive"
         },
         {
+          "url": "https://me2026.mahacet.org/StaticPages/HomePage",
+          "referrer": "https://cetcell.mahacet.org/",
+          "title": "M.Tech CAP 2026–27 homepage"
+        },
+        {
+          "url": "https://me2026.mahacet.org/StaticPages/frmImportantDates",
+          "referrer": "https://me2026.mahacet.org/StaticPages/HomePage",
+          "title": "M.Tech CAP 2026–27 schedule"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/ME2026_SeatMatrix.pdf",
+          "referrer": "https://me2026.mahacet.org/StaticPages/HomePage",
+          "title": "M.Tech CAP 2026–27 ME2026_SeatMatrix.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/2026MTECH_CAP1_MH_CutOff.pdf",
+          "referrer": "https://me2026.mahacet.org/StaticPages/HomePage",
+          "title": "M.Tech CAP 2026–27 2026MTECH_CAP1_MH_CutOff.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/ME2026_Vacancy_For_CAP2.pdf",
+          "referrer": "https://me2026.mahacet.org/StaticPages/HomePage",
+          "title": "M.Tech CAP 2026–27 ME2026_Vacancy_For_CAP2.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/2026MTECH_CAP2_MH_CutOff.pdf",
+          "referrer": "https://me2026.mahacet.org/StaticPages/HomePage",
+          "title": "M.Tech CAP 2026–27 2026MTECH_CAP2_MH_CutOff.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/ME2026_Vacancy_For_CAP3.pdf",
+          "referrer": "https://me2026.mahacet.org/StaticPages/HomePage",
+          "title": "M.Tech CAP 2026–27 ME2026_Vacancy_For_CAP3.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/2026MTECH_CAP3_MH_CutOff.pdf",
+          "referrer": "https://me2026.mahacet.org/StaticPages/HomePage",
+          "title": "M.Tech CAP 2026–27 2026MTECH_CAP3_MH_CutOff.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/ME2026_Vacancy_For_CAP4.pdf",
+          "referrer": "https://me2026.mahacet.org/StaticPages/HomePage",
+          "title": "M.Tech CAP 2026–27 ME2026_Vacancy_For_CAP4.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/2026MTECH_CAP4_MH_CutOff.pdf",
+          "referrer": "https://me2026.mahacet.org/StaticPages/HomePage",
+          "title": "M.Tech CAP 2026–27 2026MTECH_CAP4_MH_CutOff.pdf"
+        },
+        {
+          "url": "https://cappublicdocs2026.blob.core.windows.net/documents/ME2026_Vacancy_For_ACAP_V1.pdf",
+          "referrer": "https://me2026.mahacet.org/StaticPages/HomePage",
+          "title": "M.Tech CAP 2026–27 ME2026_Vacancy_For_ACAP_V1.pdf"
+        },
+        {
+          "url": "https://dse2025.mahacet.org.in/dse25/",
+          "referrer": "https://cetcell.mahacet.org/",
+          "title": "DSE CAP 2025–26 homepage"
+        },
+        {
+          "url": "https://dse2024.mahacet.org.in/dse24/staticFiles/Provisional Cutoff List of CAP Round I DSE.pdf",
+          "referrer": "https://dse2024.mahacet.org.in/dse24/",
+          "title": "DSE CAP 2024–25 CAP I cutoff"
+        },
+        {
+          "url": "https://dse2024.mahacet.org.in/dse24/staticFiles/Provisional Cutoff List of CAP Round II DSE.pdf",
+          "referrer": "https://dse2024.mahacet.org.in/dse24/",
+          "title": "DSE CAP 2024–25 CAP II cutoff"
+        },
+        {
+          "url": "https://dse2024.mahacet.org.in/dse24/staticFiles/Provisional cutoff List of CAP Round III DSE.pdf",
+          "referrer": "https://dse2024.mahacet.org.in/dse24/",
+          "title": "DSE CAP 2024–25 CAP III cutoff"
+        },
+        {
+          "url": "https://dse2025.mahacet.org.in/dse25/staticFiles/DSE_CAP1_CutOff_2025_26.pdf",
+          "referrer": "https://dse2025.mahacet.org.in/dse25/",
+          "title": "DSE CAP 2025–26 CAP I cutoff"
+        },
+        {
+          "url": "https://dse2025.mahacet.org.in/dse25/staticFiles/dse_cap2_cut_off_2025_26.pdf",
+          "referrer": "https://dse2025.mahacet.org.in/dse25/",
+          "title": "DSE CAP 2025–26 CAP II cutoff"
+        },
+        {
+          "url": "https://dse2025.mahacet.org.in/dse25/staticFiles/dse_cap_iv_vacancy_31082025_for_publish.pdf",
+          "referrer": "https://dse2025.mahacet.org.in/dse25/",
+          "title": "DSE CAP 2025–26 CAP IV vacancy"
+        },
+        {
+          "url": "https://dse2025.mahacet.org.in/dse25/staticFiles/DSE_CAP_ROUND_I_CUTOFF_2024_25.pdf",
+          "referrer": "https://dse2025.mahacet.org.in/dse25/",
+          "title": "DSE CAP 2024–25 CAP I cutoff from annual archive"
+        },
+        {
+          "url": "https://dse2025.mahacet.org.in/dse25/staticFiles/DSE_CAP_ROUND_II_CUTOFF_2024_25.pdf",
+          "referrer": "https://dse2025.mahacet.org.in/dse25/",
+          "title": "DSE CAP 2024–25 CAP II cutoff from annual archive"
+        },
+        {
+          "url": "https://dse2025.mahacet.org.in/dse25/staticFiles/dse_seat_matrix_15082024.pdf",
+          "referrer": "https://dse2025.mahacet.org.in/dse25/",
+          "title": "DSE CAP 2024–25 seat matrix"
+        },
+        {
           "url": "https://dse2026.mahacet.org.in/dse_26/home",
           "referrer": "https://cetcell.mahacet.org/cap-_2026-27/",
           "title": "Official 2026–27 direct second-year engineering public homepage"
@@ -366,6 +471,56 @@
           "purpose": "Official 2023–24 first-year engineering archive"
         },
         {
+          "host": "me2026.mahacet.org",
+          "paths": [
+            "/StaticPages/HomePage",
+            "/StaticPages/frmImportantDates",
+            "/StaticPages/frmImportantDates.aspx"
+          ],
+          "referrer": "https://me2026.mahacet.org/StaticPages/HomePage",
+          "purpose": "Public postgraduate admissions and schedule"
+        },
+        {
+          "host": "cappublicdocs2026.blob.core.windows.net",
+          "paths": [
+            "/documents/ME2026_SeatMatrix.pdf",
+            "/documents/2026MTECH_CAP1_MH_CutOff.pdf",
+            "/documents/ME2026_Vacancy_For_CAP2.pdf",
+            "/documents/2026MTECH_CAP2_MH_CutOff.pdf",
+            "/documents/ME2026_Vacancy_For_CAP3.pdf",
+            "/documents/2026MTECH_CAP3_MH_CutOff.pdf",
+            "/documents/ME2026_Vacancy_For_CAP4.pdf",
+            "/documents/2026MTECH_CAP4_MH_CutOff.pdf",
+            "/documents/ME2026_Vacancy_For_ACAP_V1.pdf"
+          ],
+          "referrer": "https://me2026.mahacet.org/StaticPages/HomePage",
+          "purpose": "Exact public aggregate postgraduate CAP documents"
+        },
+        {
+          "host": "dse2024.mahacet.org.in",
+          "paths": [
+            "/dse24/staticFiles/Provisional Cutoff List of CAP Round I DSE.pdf",
+            "/dse24/staticFiles/Provisional Cutoff List of CAP Round II DSE.pdf",
+            "/dse24/staticFiles/Provisional cutoff List of CAP Round III DSE.pdf"
+          ],
+          "referrer": "https://dse2024.mahacet.org.in/dse24/",
+          "purpose": "Exact public aggregate direct second-year CAP records from the 2024 portal"
+        },
+        {
+          "host": "dse2025.mahacet.org.in",
+          "paths": [
+            "/dse25/",
+            "/dse25/staticFiles/DSE_CAP1_CutOff_2025_26.pdf",
+            "/dse25/staticFiles/dse_cap2_cut_off_2025_26.pdf",
+            "/dse25/staticFiles/dse_cap_iv_vacancy_31082025_for_publish.pdf",
+            "/dse25/staticFiles/dse_seat_matrix_15082024.pdf",
+            "/dse25/staticFiles/DSE_CAP_ROUND_I_CUTOFF_2024_25.pdf",
+            "/dse25/staticFiles/DSE_CAP_ROUND_II_CUTOFF_2024_25.pdf"
+          ],
+          "referrer": "https://dse2025.mahacet.org.in/dse25/",
+          "purpose": "Exact public aggregate direct second-year CAP records from the 2025 portal"
+        },
+        {
           "host": "dse2026.mahacet.org.in",
           "paths": [
             "/dse_26/home"
@@ -463,6 +618,11 @@
     "MAHA_FRA": {
       "seeds": [
         "https://mahafra.org/",
+        {
+          "url": "https://ay27-28.mahafraportal.org/ssi_prp_26/",
+          "referrer": "https://mahafra.org/?q=home",
+          "title": "Official FRA 2027–28 proposal portal"
+        },
         {
           "url": "https://ay26-27.mahafraportal.org/ssi_prp_25/outer.php?q=fee_search_report",
           "referrer": "https://ay26-27.mahafraportal.org/ssi_prp_25/outer.php?q=fee_search_report",
@@ -570,6 +730,12 @@
           "prefixes": [
             "/"
           ]
+        },
+        {
+          "host": "ay27-28.mahafraportal.org",
+          "paths": ["/ssi_prp_26/"],
+          "referrer": "https://mahafra.org/?q=home",
+          "purpose": "Public 2027–28 proposal portal landing page"
         },
         {
           "host": "ay26-27.mahafraportal.org",

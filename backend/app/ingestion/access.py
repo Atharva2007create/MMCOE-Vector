@@ -16,7 +16,7 @@ PRIVATE = re.compile(
     re.I,
 )
 CANDIDATES = re.compile(
-    r"\bEN[23]\d\d{6}\b|"
+    r"\b(?:EN|DSE|ME|MB|MBA|MC|MCA)[23]\d{7}\b|"
     r"CAP application (?:number|no\.)\s*[:|]|"
     r"(?:candidate name|student name|name of (?:the )?candidate)\s*(?:[:|]|\s{2,})|"
     r"application id\s*(?:[:|]|\d)|"
