@@ -2,11 +2,11 @@
 
 **PHASE 1 INCOMPLETE — REQUIRED WORK REMAINS**
 
-The working collector has live archived evidence from all five approved authorities. Remaining priority years, routes and subject coverage prevent final acceptance. The retained artifacts can be read and re-extracted locally, with review required before Phase 2 use.
+The working collector has live archived evidence from all five approved authorities. Of 48 acceptance criteria, 44 pass and four remain open. The retained artifacts can be read and re-extracted locally. Final acceptance requires additional official evidence and review of the remaining source inventory.
 
 ## Repository and baseline
 
-The checkout is the existing MMCOE Vector repository at `https://github.com/Atharva2007create/MMCOE-Vector`. Phase 1 began on a clean `master` at `c224ff052ad894300219e9d51985555ce3bc95ce`, independently matched to origin at start. The existing FastAPI and Next.js runtime, Docker Compose, PostgreSQL migration and Phase 0 report were preserved. The closure commit is available via `git log -1 --format=%H -- docs/phases/PHASE_1_REPORT.md`. Check `git status --short --branch` and `git ls-remote origin refs/heads/master` for current sync. Windows Docker engine permission remains unrelated to this collector.
+The checkout is the existing MMCOE Vector repository at `https://github.com/Atharva2007create/MMCOE-Vector`. Phase 1 began on a clean `master` at `c224ff052ad894300219e9d51985555ce3bc95ce`, independently matched to origin at start. The existing FastAPI and Next.js runtime, Docker Compose, PostgreSQL migration and Phase 0 report were preserved. Find the latest report commit with `git log -1 --format=%H -- docs/phases/PHASE_1_REPORT.md`. Use `git status --short --branch` and `git ls-remote origin refs/heads/master` to check current sync.
 
 ## Architecture and execution
 
@@ -18,35 +18,49 @@ Ran bounded smoke, discovery, targeted and broader collect/resume passes, retrie
 
 | Source | Discovered | Collected | HTML | PDF | PDF pages | Tables | Raw rows | Failed | Restricted | Pending |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| MMCOE | 695 | 95 | 80 | 6 | 16 | 67 | 648 | 33 | 2 | 565 |
-| MAHA_CET | 102 | 79 | 56 | 23 | 377 | 444 | 2328 | 4 | 6 | 13 |
-| NTA_JEE | 18 | 16 | 13 | 3 | 118 | 56 | 1183 | 0 | 0 | 2 |
-| MAHADBT | 61 | 60 | 59 | 1 | 11 | 197 | 4844 | 0 | 1 | 0 |
-| MAHA_FRA | 5 | 5 | 5 | 0 | 0 | 4 | 633 | 0 | 0 | 0 |
+| MMCOE | 750 | 344 | 268 | 67 | 724 | 1,441 | 18,626 | 147 | 71 | 188 |
+| MAHA_CET | 153 | 137 | 34 | 103 | 1,701 | 2,436 | 15,700 | 4 | 12 | 0 |
+| NTA_JEE | 18 | 18 | 15 | 3 | 118 | 58 | 1,200 | 0 | 0 | 0 |
+| MAHADBT | 63 | 62 | 61 | 1 | 11 | 283 | 5,143 | 0 | 1 | 0 |
+| MAHA_FRA | 23 | 23 | 23 | 0 | 0 | 21 | 1,836 | 0 | 0 | 0 |
 
-Across the five sources, 881 URLs were inventoried, 255 collected, 37 failed, 9 restricted or excluded and 580 remain pending after the bounded passes. The above rows describe current resources and include partial extracts. There are 216 referenced distinct raw/sanitized objects (111,943,808 bytes) and 11,578,561 bytes of counted current extracts. Nine additional collected resources are XML sitemaps. The 33 PDFs in the scoped handover include one extract-only admissions brochure whose unretained pages were flagged for privacy review. Counts are derived from local manifests, not coverage estimates or validated admissions facts.
+Across the five sources, 1,007 URLs were inventoried, 584 collected, 151 failed, 84 restricted or excluded and 188 remain pending. The table includes archived versions and partial extracts. The latest retained versions reference 571 distinct raw or sanitized objects (462,746,579 bytes) and 38,244,344 bytes of counted extracts. The inventory includes 9 XML sitemaps. The three visually reviewed scans are preserved separately and are outside these automated counts.
 
-- **MMCOE** — institutional and admission pages, department/programme material, public support contacts, fee pages, and 2024–25 institutional cutoff and DSE material. Explicit year spans in the inventory extend from 2007–08 to 2026–27. Several scanned material types, including hostel documents, still need review. The college navigation/sitemap frontier is larger than the executed collection.
-- **CET Cell** — official archive/index material from 2023–24 through 2026–27, institute summaries with code `06156`, 2026–27 CAP aggregate cutoff, seat matrices, vacancy and regulation evidence. 125 pages of the official recent technical admissions brochure were extracted after privacy filtering. The official externally linked 2023–24 first-year engineering portal returned HTTP 523. The 2027–28 CET PDF could not be text-extracted under the scan review rule. Earlier round, current-cycle and DSE/PG records remain incomplete.
-- **NTA JEE Main** — original 2027 bulletin, FAQ and syllabus plus official web indexes. The year 2027 describes the examination cycle, separate from Maharashtra CAP years.
-- **MahaDBT** — legacy public scheme evidence, including DTE tuition reimbursement, welfare schemes and accommodation allowances. The legacy notice points applicants to MahaDBT 2.0 for 2026–27. Legacy pages do not establish successor-cycle applicability. The retained successor homepage requires review before relying on specific scheme conditions.
-- **FRA** — public engineering reports for 2025–26 and 2026–27 with approved `EN6156` engineering rows. The main shell is JavaScript-driven, so collection also used the official annual public reports. Other programmes, earlier and future cycles, and quota-specific amounts remain open.
+- **MMCOE** — institutional and admission pages, department/programme material, public support contacts, fee pages, and institutional cutoff and DSE material. Explicit year spans in the inventory extend from 2006–07 to 2026–27. Several scanned material types, including hostel documents, still need review. The unreviewed college navigation and sitemap inventory accounts for all 188 pending URLs.
+- **CET Cell** — official first-year cutoff, seat-matrix and vacancy records across 2023–24 through 2026–27. The 2024–25 and 2025–26 public viewers supplied embedded PDFs for first-year and M.Tech admissions. The official 2024–25 first-year portal links eight 2023–24 aggregate PDFs, which supplied older material after the original portal returned HTTP 523. Public DSE records include 2024–25 and 2025–26 CAP I and II cutoffs, the 2024–25 seat matrix and 2025–26 Round IV vacancies. The 2026–27 M.Tech group contains the CAP I–IV cutoffs, seat matrix, vacancies and schedule. The archive also retains 125 privacy-screened pages of the 2026–27 technical admissions brochure. Full DSE and postgraduate route history and the 2027–28 syllabus still require review.
+- **NTA JEE Main** — original 2027 bulletin, FAQ and syllabus plus official web indexes. The known NTA inventory was processed. The year 2027 describes the examination cycle, separate from Maharashtra CAP years.
+- **MahaDBT** — legacy DTE reimbursement, welfare schemes and accommodation allowances, plus the MahaDBT 2.0 public homepage, Marathi FAQ and college schemes catalogue. The successor homepage identifies 2026–27 as a MahaDBT 2.0 application cycle. The catalogue includes technical-education Rajarshi tuition reimbursement and Panjabrao hostel allowance entries. Confirm scheme-specific rules and deadlines for the target application cycle.
+- **FRA** — the public annual reports contain 12 decisions for `EN6156`, covering engineering, M.Tech and MBA from 2023–24 to 2026–27. The main search shell links to an official report endpoint. Working-professional searches for Pune returned no matching MMCOE decision in the reports checked. The 2027–28 portal shows the proposal-submission process. An approved 2027–28 MMCOE figure, working-professional fees and quota-specific figures remain unverified.
 
 ## Extraction QA and discrepancies
 
 - Compared the rendered official 2026–27 CAP Round I All India page 96 with extracted table 1, row 4. It preserved MMCOE Computer Engineering choice code `0615624510` and the original merit field `11453 (90.1234675)`. This is a historical cutoff, with the official merit/exam labels preserved separately. Maharashtra-seat cutoff files are distinct.
 - The public CET 2026–27 summary confirms `06156` and published 240 regular CE seats and 12 TFWS seats. The Master Context's earlier college-page figure of 180 is a conflicting historical lead and must stay separate from annual CET authority. The 2026–27 seat matrix is not live vacancy evidence.
-- The FRA source confirms approved 2026–27 amounts of ₹117,826 tuition and ₹17,674 development (₹135,500 total), matching the preliminary figures. The separate 2025–26 row shows ₹105,217 tuition and ₹15,783 development (₹121,000 total). These are approvals for specific years and exclude unsupported accommodation costs.
+- Compared the rendered 2024–25 Maharashtra CAP Round I PDF page 1077 with table 1, row 2. The MMCOE Computer Engineering choice code was `0615624510` and the `GOPENS` Stage I cell preserved `11996 (96.0264086)`. The 2024–25 value is distinct from All India merit and newer cycle figures.
+- Compared the rendered 2023–24 provisional seat matrix page 1569 with the archived extract. The original display uses choice code `615624510`, sanctioned intake 120 and six TFWS seats. The leading zero in later-cycle records is a source formatting difference. Keep the annual CAP, sanctioned intake and TFWS figures distinct.
+- Compared the rendered 2026–27 M.Tech CAP matrix page 379 with the archived extract. The PDF confirms institute code `06156`, Computer Engineering choice codes `0615624510` and `0615624510S`, and the 14 non-sponsored and four sponsored CAP seats. The extracted text overlaps the institute codes at the section boundary, so use the page or table evidence when reviewing those codes.
+- Compared the college's 2025–26 DSE CAP I scan with the official CET PDF page 470. The Computer Engineering choice code `615624510` and Stage I `GOPEN` value `1832 (91.90%)` agree.
+- The FRA source confirms 2026–27 engineering fees of ₹117,826 tuition and ₹17,674 development (₹135,500 total). Programme-specific totals below reproduce the corresponding `EN6156` authority rows. The evidence sample report retains the original fee components and decision labels. Accommodation costs require separate official evidence.
+
+  | FRA year | Engineering | M.Tech | MBA |
+  | --- | ---: | ---: | ---: |
+  | 2023–24 | ₹80,000 | ₹54,500 | ₹62,000 |
+  | 2024–25 | ₹110,000 | ₹67,768 | ₹90,000 |
+  | 2025–26 | ₹121,000 | ₹80,000 | ₹90,000 |
+  | 2026–27 | ₹135,500 | ₹90,000 | ₹41,500 |
 - Sampled DTE legacy scheme table rows preserved the ₹8 lakh income band, 50% male row and the published hostel-allowance table. These are scheme-specific archived values. Their presence does not establish entitlement or the current deadline.
-- `evidence-samples.json` contains 11 sampled row/page locations. A sample is narrower than comprehensive numerical QA. Dashed and blank cells, unknown dates, uncertain merges and original leading zeros are preserved for review. The manifest validation command verified 258 versioned artifact references with zero errors. Exact fetched-content duplicate groups were empty in the sampled inventory; sanitized HTML can converge to the same retained object.
+- Reviewed three one-page MMCOE scans and archived their exact source PDFs, rendered pages and manually transcribed aggregate tables in `data/reports/scan-review/`. The documents cover DSE 2025–26 CAP I cutoffs and the 2026–27 DSE and M.Tech ACAP notices. These are a separately reviewed supplement. The automated manifests preserve the scan extraction failures. Windows rejected execution of the offline OCR script, so the transcription records require an independent recheck.
+- `evidence-samples.json` contains 27 sampled row or page locations. Manifest validation passed for 617 versioned artifact references with zero errors. The duplicate register groups exact response hashes. The archive preserves leading zeros, blank cells and source punctuation for review.
 
 Five unrelated CET brochures were identified during final scope review and moved to local quarantine outside the handover; the source inventory records those exclusions. The collector now filters those programme URLs before fetching.
 
-Privacy controls ignore raw archives, extracts, manifests, reports and run logs in Git. An offline hardening pass replaced 132 early HTML snapshots with sanitized equivalents, removing their superseded unsanitized copies. Unreadable documents and candidate-like records were held rather than persisted as source evidence. The candidate-code pattern scan of previously collected extracts found no matches, which is a limited screen rather than a full privacy audit.
+Privacy controls ignore raw archives, extracts, manifests, reports and run logs in Git. An offline hardening pass replaced 132 early HTML snapshots with sanitized equivalents, removing their superseded unsanitized copies. A further pass removed the placement reports page's HTML snapshot and retained its department-level table only. The collector rejects queued applicant merit list links before fetching and holds unreadable documents for review. The candidate-field pattern scan found zero matches in 617 versioned extracts.
 
 ## Knowledge domain and category coverage
 
 Keyword screens attach candidate evidence to all 15 domain and 47 category assessments. A hit is reported as partial when the full requirement is still unverified. For artifact identifiers and source/page links see local `data/reports/coverage.json` and `coverage.md`.
+
+Phase 2 intake remains pending. The corpus is readable and traceable for source review. Four acceptance checks still require records or inventory review.
 
 | ID | Domain | Category assessments |
 | --- | --- | --- |
@@ -57,68 +71,68 @@ Keyword screens attach candidate evidence to all 15 domain and 47 category asses
 | KD-05 | Admission procedures and quotas | PARTIALLY_COVERED: 6 |
 | KD-06 | Documents and deadlines | PARTIALLY_COVERED: 3 |
 | KD-07 | Fees and financial assistance | PARTIALLY_COVERED: 3 |
-| KD-08 | Academics and faculty | PARTIALLY_COVERED: 2, MISSING: 2 |
-| KD-09 | Placements and internships | MISSING: 2, PARTIALLY_COVERED: 1 |
+| KD-08 | Academics and faculty | PARTIALLY_COVERED: 4 |
+| KD-09 | Placements and internships | PARTIALLY_COVERED: 3 |
 | KD-10 | Infrastructure and accommodation | PARTIALLY_COVERED: 5 |
-| KD-11 | Campus life and student welfare | PARTIALLY_COVERED: 3, MISSING: 2, BLOCKED: 1 |
+| KD-11 | Campus life and student welfare | PARTIALLY_COVERED: 6 |
 | KD-12 | Research and entrepreneurship | PARTIALLY_COVERED: 2 |
 | KD-13 | International opportunities | PARTIALLY_COVERED: 1 |
-| KD-14 | Location and official assistance | PARTIALLY_COVERED: 2, MISSING: 2 |
+| KD-14 | Location and official assistance | PARTIALLY_COVERED: 3, MISSING: 1 |
 | KD-15 | Personalised admission guidance | MISSING: 1, PARTIALLY_COVERED: 2 |
 
 | ID | Original category | Domain | Status | Candidate resources | Follow-up |
 | --- | --- | --- | --- | ---: | --- |
-| Q01 | General college information | KD-01 | PARTIALLY_COVERED | 10 | Verify full scope and current applicability for General college information. |
-| Q02 | Accreditation, ranking and recognition | KD-01 | PARTIALLY_COVERED | 5 | Verify full scope and current applicability for Accreditation, ranking and recognition. |
-| Q03 | Courses and programmes | KD-02 | PARTIALLY_COVERED | 36 | Verify full scope and current applicability for Courses and programmes. |
-| Q04 | Admission eligibility | KD-03 | PARTIALLY_COVERED | 13 | Verify full scope and current applicability for Admission eligibility. |
-| Q05 | Entrance exams and merit | KD-03 | PARTIALLY_COVERED | 18 | Verify full scope and current applicability for Entrance exams and merit. |
-| Q06 | Cutoffs and admission chances | KD-04 | PARTIALLY_COVERED | 15 | Complete like-for-like round, route and category cutoffs across 2023–24 to 2027–28. |
-| Q07 | CAP admission process | KD-05 | PARTIALLY_COVERED | 6 | Verify full scope and current applicability for CAP admission process. |
-| Q08 | Institutional quota and ACAP | KD-05 | PARTIALLY_COVERED | 8 | Verify full scope and current applicability for Institutional quota and ACAP. |
-| Q09 | Reservation and special categories | KD-05 | PARTIALLY_COVERED | 1 | Verify full scope and current applicability for Reservation and special categories. |
-| Q10 | Direct second-year engineering | KD-05 | PARTIALLY_COVERED | 14 | MMCOE direct second-year intake, vacancies and round records. |
-| Q11 | Postgraduate and doctoral admissions | KD-05 | PARTIALLY_COVERED | 17 | Verify full scope and current applicability for Postgraduate and doctoral admissions. |
-| Q12 | Admission documents | KD-06 | PARTIALLY_COVERED | 8 | Verify full scope and current applicability for Admission documents. |
-| Q13 | Application and reporting | KD-06 | PARTIALLY_COVERED | 4 | Verify full scope and current applicability for Application and reporting. |
-| Q14 | Admission dates and deadlines | KD-06 | PARTIALLY_COVERED | 9 | Official final 2027–28 CAP schedule and subsequent amendments. |
-| Q15 | Fees and education expenses | KD-07 | PARTIALLY_COVERED | 59 | Current FRA fee decisions for each programme and quota, plus separate hostel/mess charges. |
-| Q16 | Fee payment, cancellation and refunds | KD-07 | PARTIALLY_COVERED | 1 | Verify full scope and current applicability for Fee payment, cancellation and refunds. |
-| Q17 | Scholarships and financial assistance | KD-07 | PARTIALLY_COVERED | 57 | Current MahaDBT successor rules, amendments and deadlines for applicable schemes. |
-| Q18 | Branch selection and career guidance | KD-02 | PARTIALLY_COVERED | 12 | Verify full scope and current applicability for Branch selection and career guidance. |
-| Q19 | Academic structure and curriculum | KD-08 | PARTIALLY_COVERED | 13 | Verify full scope and current applicability for Academic structure and curriculum. |
-| Q20 | Teaching methodology and faculty | KD-08 | MISSING | 0 | Verify full scope and current applicability for Teaching methodology and faculty. |
-| Q21 | Workload and examination system | KD-08 | MISSING | 0 | Verify full scope and current applicability for Workload and examination system. |
-| Q22 | Placement statistics and career outcomes | KD-09 | MISSING | 0 | Comparable, current aggregate placement denominators and median definitions. |
-| Q23 | Placement training and professional development | KD-09 | MISSING | 0 | Verify full scope and current applicability for Placement training and professional development. |
-| Q24 | Internships and industry exposure | KD-09 | PARTIALLY_COVERED | 16 | Verify full scope and current applicability for Internships and industry exposure. |
-| Q25 | Campus infrastructure | KD-10 | PARTIALLY_COVERED | 8 | Verify full scope and current applicability for Campus infrastructure. |
-| Q26 | Technology and computing facilities | KD-10 | PARTIALLY_COVERED | 8 | Verify full scope and current applicability for Technology and computing facilities. |
-| Q27 | Library and learning resources | KD-10 | PARTIALLY_COVERED | 1 | Verify full scope and current applicability for Library and learning resources. |
-| Q28 | Hostel and accommodation | KD-10 | PARTIALLY_COVERED | 1 | Current annual hostel charges, vacancies and allocation policy. |
-| Q29 | Mess, canteen and food | KD-10 | PARTIALLY_COVERED | 2 | Current mess charges, inclusions and schedule. |
-| Q30 | Location, transportation and connectivity | KD-14 | PARTIALLY_COVERED | 21 | Verify full scope and current applicability for Location, transportation and connectivity. |
-| Q31 | Clubs and student organisations | KD-11 | PARTIALLY_COVERED | 2 | Verify full scope and current applicability for Clubs and student organisations. |
-| Q32 | Sports, culture and campus life | KD-11 | MISSING | 0 | Verify full scope and current applicability for Sports, culture and campus life. |
-| Q33 | Hackathons and competitions | KD-11 | PARTIALLY_COVERED | 8 | Verify full scope and current applicability for Hackathons and competitions. |
-| Q34 | Research and development | KD-12 | PARTIALLY_COVERED | 1 | Verify full scope and current applicability for Research and development. |
-| Q35 | Startup and entrepreneurship | KD-12 | PARTIALLY_COVERED | 6 | Verify full scope and current applicability for Startup and entrepreneurship. |
-| Q36 | International opportunities and higher study | KD-13 | PARTIALLY_COVERED | 2 | Verify full scope and current applicability for International opportunities and higher study. |
-| Q37 | Safety, discipline and wellbeing | KD-11 | BLOCKED | 0 | Verify full scope and current applicability for Safety, discipline and wellbeing. |
-| Q38 | Accessibility and inclusive education | KD-11 | MISSING | 0 | Verify full scope and current applicability for Accessibility and inclusive education. |
-| Q39 | First-year transition and onboarding | KD-08 | PARTIALLY_COVERED | 2 | Verify full scope and current applicability for First-year transition and onboarding. |
-| Q40 | Alumni network and success stories | KD-11 | PARTIALLY_COVERED | 7 | Verify full scope and current applicability for Alumni network and success stories. |
+| Q01 | General college information | KD-01 | PARTIALLY_COVERED | 36 | Verify full scope and current applicability for General college information. |
+| Q02 | Accreditation, ranking and recognition | KD-01 | PARTIALLY_COVERED | 21 | Verify full scope and current applicability for Accreditation, ranking and recognition. |
+| Q03 | Courses and programmes | KD-02 | PARTIALLY_COVERED | 149 | Verify full scope and current applicability for Courses and programmes. |
+| Q04 | Admission eligibility | KD-03 | PARTIALLY_COVERED | 18 | Verify full scope and current applicability for Admission eligibility. |
+| Q05 | Entrance exams and merit | KD-03 | PARTIALLY_COVERED | 41 | Verify full scope and current applicability for Entrance exams and merit. |
+| Q06 | Cutoffs and admission chances | KD-04 | PARTIALLY_COVERED | 63 | Complete like-for-like round, route and category cutoffs across 2023–24 to 2027–28. |
+| Q07 | CAP admission process | KD-05 | PARTIALLY_COVERED | 12 | Verify full scope and current applicability for CAP admission process. |
+| Q08 | Institutional quota and ACAP | KD-05 | PARTIALLY_COVERED | 13 | Verify full scope and current applicability for Institutional quota and ACAP. |
+| Q09 | Reservation and special categories | KD-05 | PARTIALLY_COVERED | 2 | Verify full scope and current applicability for Reservation and special categories. |
+| Q10 | Direct second-year engineering | KD-05 | PARTIALLY_COVERED | 26 | MMCOE direct second-year intake, vacancies and round records. |
+| Q11 | Postgraduate and doctoral admissions | KD-05 | PARTIALLY_COVERED | 47 | Verify full scope and current applicability for Postgraduate and doctoral admissions. |
+| Q12 | Admission documents | KD-06 | PARTIALLY_COVERED | 13 | Verify full scope and current applicability for Admission documents. |
+| Q13 | Application and reporting | KD-06 | PARTIALLY_COVERED | 11 | Verify full scope and current applicability for Application and reporting. |
+| Q14 | Admission dates and deadlines | KD-06 | PARTIALLY_COVERED | 19 | Official final 2027–28 CAP schedule and subsequent amendments. |
+| Q15 | Fees and education expenses | KD-07 | PARTIALLY_COVERED | 76 | Current FRA fee decisions for each programme and quota, plus separate hostel/mess charges. |
+| Q16 | Fee payment, cancellation and refunds | KD-07 | PARTIALLY_COVERED | 5 | Verify full scope and current applicability for Fee payment, cancellation and refunds. |
+| Q17 | Scholarships and financial assistance | KD-07 | PARTIALLY_COVERED | 67 | Verify scheme-specific MahaDBT 2.0 eligibility, deadlines and amendments for the target cycle. |
+| Q18 | Branch selection and career guidance | KD-02 | PARTIALLY_COVERED | 15 | Verify full scope and current applicability for Branch selection and career guidance. |
+| Q19 | Academic structure and curriculum | KD-08 | PARTIALLY_COVERED | 30 | Verify full scope and current applicability for Academic structure and curriculum. |
+| Q20 | Teaching methodology and faculty | KD-08 | PARTIALLY_COVERED | 16 | Verify full scope and current applicability for Teaching methodology and faculty. |
+| Q21 | Workload and examination system | KD-08 | PARTIALLY_COVERED | 3 | Verify full scope and current applicability for Workload and examination system. |
+| Q22 | Placement statistics and career outcomes | KD-09 | PARTIALLY_COVERED | 1 | Comparable, current aggregate placement denominators and median definitions. |
+| Q23 | Placement training and professional development | KD-09 | PARTIALLY_COVERED | 4 | Verify full scope and current applicability for Placement training and professional development. |
+| Q24 | Internships and industry exposure | KD-09 | PARTIALLY_COVERED | 58 | Verify full scope and current applicability for Internships and industry exposure. |
+| Q25 | Campus infrastructure | KD-10 | PARTIALLY_COVERED | 33 | Verify full scope and current applicability for Campus infrastructure. |
+| Q26 | Technology and computing facilities | KD-10 | PARTIALLY_COVERED | 40 | Verify full scope and current applicability for Technology and computing facilities. |
+| Q27 | Library and learning resources | KD-10 | PARTIALLY_COVERED | 3 | Verify full scope and current applicability for Library and learning resources. |
+| Q28 | Hostel and accommodation | KD-10 | PARTIALLY_COVERED | 2 | Current annual hostel charges, vacancies and allocation policy. |
+| Q29 | Mess, canteen and food | KD-10 | PARTIALLY_COVERED | 5 | Current mess charges, inclusions and schedule. |
+| Q30 | Location, transportation and connectivity | KD-14 | PARTIALLY_COVERED | 120 | Verify full scope and current applicability for Location, transportation and connectivity. |
+| Q31 | Clubs and student organisations | KD-11 | PARTIALLY_COVERED | 6 | Verify full scope and current applicability for Clubs and student organisations. |
+| Q32 | Sports, culture and campus life | KD-11 | PARTIALLY_COVERED | 5 | Verify full scope and current applicability for Sports, culture and campus life. |
+| Q33 | Hackathons and competitions | KD-11 | PARTIALLY_COVERED | 26 | Verify full scope and current applicability for Hackathons and competitions. |
+| Q34 | Research and development | KD-12 | PARTIALLY_COVERED | 10 | Verify full scope and current applicability for Research and development. |
+| Q35 | Startup and entrepreneurship | KD-12 | PARTIALLY_COVERED | 13 | Verify full scope and current applicability for Startup and entrepreneurship. |
+| Q36 | International opportunities and higher study | KD-13 | PARTIALLY_COVERED | 3 | Verify full scope and current applicability for International opportunities and higher study. |
+| Q37 | Safety, discipline and wellbeing | KD-11 | PARTIALLY_COVERED | 3 | Verify full scope and current applicability for Safety, discipline and wellbeing. |
+| Q38 | Accessibility and inclusive education | KD-11 | PARTIALLY_COVERED | 6 | Verify full scope and current applicability for Accessibility and inclusive education. |
+| Q39 | First-year transition and onboarding | KD-08 | PARTIALLY_COVERED | 15 | Verify full scope and current applicability for First-year transition and onboarding. |
+| Q40 | Alumni network and success stories | KD-11 | PARTIALLY_COVERED | 20 | Verify full scope and current applicability for Alumni network and success stories. |
 | Q41 | Parent-specific enquiries | KD-15 | MISSING | 0 | Verify full scope and current applicability for Parent-specific enquiries. |
-| Q42 | College comparison and decision-making | KD-15 | PARTIALLY_COVERED | 12 | Verify full scope and current applicability for College comparison and decision-making. |
+| Q42 | College comparison and decision-making | KD-15 | PARTIALLY_COVERED | 15 | Verify full scope and current applicability for College comparison and decision-making. |
 | Q43 | Campus visits and counselling | KD-14 | MISSING | 0 | Current campus visit booking and office hours. |
-| Q44 | Official contacts and assistance | KD-14 | MISSING | 0 | Verify full scope and current applicability for Official contacts and assistance. |
-| Q45 | Official documents and useful links | KD-14 | PARTIALLY_COVERED | 12 | Verify full scope and current applicability for Official documents and useful links. |
-| Q46 | Live admission information | KD-05 | PARTIALLY_COVERED | 6 | Current timestamped official vacancy notice for the applicable round. |
-| Q47 | Personalised multi-constraint guidance | KD-15 | PARTIALLY_COVERED | 20 | Same-cycle eligibility, cutoff, approved fee and verified financial-assistance inputs. |
+| Q44 | Official contacts and assistance | KD-14 | PARTIALLY_COVERED | 1 | Verify full scope and current applicability for Official contacts and assistance. |
+| Q45 | Official documents and useful links | KD-14 | PARTIALLY_COVERED | 15 | Verify full scope and current applicability for Official documents and useful links. |
+| Q46 | Live admission information | KD-05 | PARTIALLY_COVERED | 39 | Current timestamped official vacancy notice for the applicable round. |
+| Q47 | Personalised multi-constraint guidance | KD-15 | PARTIALLY_COVERED | 71 | Same-cycle eligibility, cutoff, approved fee and verified financial-assistance inputs. |
 
 ## Acceptance criteria
 
-Direct tests: 21 ingestion tests and 8 existing backend tests passed. The database-dependent Phase 0 test was deselected. The three frontend regression tests passed. Ruff linting and formatting checks passed, as did pip dependency consistency. Phase 1 CI has a deterministic ingestion job and needs a pushed commit for a remote run.
+The local suite passed 23 ingestion tests, eight existing backend tests and three frontend tests. The database-dependent Phase 0 test was deselected. Ruff lint and format checks passed, as did pip dependency consistency. Remote CI depends on the relevant commit reaching GitHub.
 
 | ID | Requirement | Status | Evidence and limitation |
 | --- | --- | --- | --- |
@@ -138,14 +152,14 @@ Direct tests: 21 ingestion tests and 8 existing backend tests passed. The databa
 | P1-14 | CET Cell live collection executed | PASS | Live CET artifacts in source summary. |
 | P1-15 | NTA JEE Main live collection executed | PASS | Live NTA artifacts in source summary. |
 | P1-16 | MahaDBT live collection executed | PASS | Live scheme artifacts in source summary. |
-| P1-17 | FRA live collection executed | PASS | Two annual public engineering fee reports and portal shells. |
+| P1-17 | FRA live collection executed | PASS | Four years of public decisions for each of engineering, M.Tech and MBA. |
 | P1-18 | Relevant MMCOE institutional information collected | PASS | Admission pages, programmes and institutional support evidence retained. |
 | P1-19 | Relevant engineering admission regulations collected | PASS | 2026–27 technical admissions brochure extracted; two pages were held from extraction. |
-| P1-20 | Available MMCOE historical cutoff records collected | BLOCKED | 2026–27 and some 2024–25 cutoff evidence retained; older/full round history remains incomplete. |
-| P1-21 | Available intake, choice-code and seat-matrix records collected | FAIL | Annual institute summaries and 2026–27 seat-matrix pages retained; full multi-route coverage remains open. |
+| P1-20 | Available MMCOE historical cutoff records collected | FAIL | First-year CAP 2023–24 through 2026–27, DSE CAP I and II for 2024–25 and 2025–26, and M.Tech cutoff evidence from 2024–25 through 2026–27 archived. Remaining DSE, institute-level and postgraduate route history requires verification. |
+| P1-21 | Available intake, choice-code and seat-matrix records collected | FAIL | First-year matrices and summaries, 2024–25 DSE, and M.Tech matrices from 2024–25 through 2026–27 archived. Route-specific and final 2027–28 coverage remains incomplete. |
 | P1-22 | Relevant JEE Main official information collected | PASS | JEE Main 2027 bulletin, syllabus and FAQ extracted. |
-| P1-23 | Relevant scholarship information collected | PASS | Legacy public DTE and welfare schemes retained; successor and cycle applicability require review. |
-| P1-24 | Available official MMCOE fee records collected | FAIL | 2025–26 and 2026–27 EN6156 engineering decisions verified; remaining priority cycles and programmes need evidence. |
+| P1-23 | Relevant scholarship information collected | PASS | Legacy DTE scheme details and the official MahaDBT 2.0 Marathi catalogue and FAQ retained. Scheme-specific cycle applicability requires review. |
+| P1-24 | Available official MMCOE fee records collected | FAIL | Twelve EN6156 engineering, M.Tech and MBA decisions verified across four years. Working-professional fees and 2027–28 remain unverified. |
 | P1-25 | Academic-year metadata preserved where available | PASS | Explicit year spans preserved; unknown years remain null and exam years are separate. |
 | P1-26 | Source provenance maintained for extracted artifacts | PASS | URL, referrer, source, hashes and retained path checked. |
 | P1-27 | Document and table evidence locations preserved where applicable | PASS | Original page numbers, worksheet names and numbered table rows retained. |
@@ -161,8 +175,8 @@ Direct tests: 21 ingestion tests and 8 existing backend tests passed. The databa
 | P1-37 | All 47 query categories assessed | PASS | All 47 categories assessed with candidate evidence and gaps. |
 | P1-38 | Missing-information register completed | PASS | Local gap register records all category-level checks and priority gaps. |
 | P1-39 | Source discrepancy register completed | PASS | Preliminary-versus-source evidence and applicability differences documented. |
-| P1-40 | Automated ingestion and extraction tests executed | PASS | 21 ingestion tests passed; backend and frontend regression passed. |
-| P1-41 | Representative live extraction quality checks completed | PASS | CAP page 96 visually compared; FRA rows cross-checked with official response; sample set logged. |
+| P1-40 | Automated ingestion and extraction tests executed | PASS | 23 ingestion tests, eight backend regression tests and three frontend tests passed. |
+| P1-41 | Representative live extraction quality checks completed | PASS | First-year and M.Tech pages visually compared. DSE scan and FRA fee rows cross-checked with official records. |
 | P1-42 | Collection and extraction commands verified | PASS | Executed smoke, discovery, collect, retry, resume, offline extraction, validation and reporting commands. |
 | P1-43 | Source-specific coverage reports generated | PASS | Five source summaries and detailed links in local reports. |
 | P1-44 | Collection architecture and execution documentation completed | PASS | Collection guide and source scopes documented. |
@@ -175,4 +189,4 @@ Direct tests: 21 ingestion tests and 8 existing backend tests passed. The databa
 
 The local `data/raw/objects`, `data/extracted`, `data/manifests`, and `data/reports` directories contain the handover evidence. The reports include source coverage, complete observed resource inventory, failed reasons, academic-year metadata, duplicate references, missing information, discrepancy review and sampled records. `data/logs` retains the run summaries. Store backups privately as described in [the execution guide](../specifications/collection.md).
 
-Remaining work includes triaging the unattempted relevant MMCOE frontier, older and route-specific CAP cutoff/seat records, an approved review route for scanned material, full FRA cycle/programme coverage, and confirming that legacy scholarship and hostel evidence applies to the target cycle. For the 2023–24 outage, an officially published aggregate copy or restored portal access is needed. For scans, obtain a permitted text version or reviewed offline OCR with privacy screening. Final 2027–28 facts must be verified from applicable official publications. Begin no subsequent development from this incomplete collection without owner authorisation.
+Remaining work includes triaging the unattempted MMCOE frontier, DSE and postgraduate cutoff and intake records, working-professional fee evidence, and checking scholarship and hostel evidence for the target cycle. The official 2024–25 portal's archive supplied aggregate first-year evidence during the 2023–24 portal outage. For remaining scans, use a permitted text version or reviewed offline OCR with privacy screening. Final 2027–28 facts require applicable official publications. Begin no subsequent development from this incomplete collection without owner authorisation.
