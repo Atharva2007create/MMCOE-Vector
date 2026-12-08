@@ -37,3 +37,5 @@ With both services running, run `node tests/browser-smoke.mjs` in frontend using
 Phase 0 is complete. The [Phase 0 report](docs/phases/PHASE_0_REPORT.md) records the verified Docker stack, migration, endpoints, browser and CI.
 
 Phase 1 runs separately using the Python environment. See the [collection guide](docs/specifications/collection.md) and [Phase 1 report](docs/phases/PHASE_1_REPORT.md) for the local evidence archive, coverage and gaps. Chatbot functionality and the final interface are future phases.
+
+The [Phase 2 report and execution guide](docs/phases/PHASE_2_REPORT.md) describe the PostgreSQL knowledge base, local model cache, retrieval interface and verification commands. Use `compose.knowledge.yaml` for optional localhost access to the existing development database from the Python CLI.

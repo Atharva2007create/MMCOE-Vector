@@ -1,0 +1,219 @@
+from decimal import Decimal
+
+import pytest
+from pydantic import ValidationError
+
+from app.knowledge.common import stable_id
+from app.knowledge.corpus import academic_year, normalise, segments
+from app.knowledge.embeddings import DIMENSIONS, vector_literal
+from app.knowledge.evaluate import cases
+from app.knowledge.retrieval import (
+    SearchFilters,
+    SearchRequest,
+    fuse,
+    lexical_query,
+    query_conditions,
+)
+from app.knowledge.store import EmbeddingCache
+from app.knowledge.structured import add_fact, fra, scholarships
+
+
+def blank_facts():
+    return {"fact": {}, "evidence": {}}
+
+
+def test_normalises_real_year_shapes_and_preserves_indic_text():
+    assert academic_year("2026–2027") == "2026-27"
+    assert academic_year("2026/25") is None
+    assert academic_year(None) is None
+    assert normalise("  प्रवेश\t पात्रता\r\n  शिष्यवृत्ती\u0000  ") == "प्रवेश पात्रता\nशिष्यवृत्ती"
+    assert stable_id("2025-26", "0615624511T") != stable_id("2026-27", "0615624511T")
+
+
+def test_chunks_keep_official_page_headings_and_labelled_table_cells():
+    document = {
+        "headings": ["Eligibility"],
+        "text": "",
+        "tables": [],
+        "pages": [
+            {
+                "page": 484,
+                "text": "Skip to content\nEligibility\nCAP admission is required.\nExceptions apply as specified below.",
+                "tables": [
+                    {
+                        "table": 1,
+                        "rows": [
+                            {"row": 1, "cells": ["Choice Code", "Course Name", "Lateral Entry"]},
+                            {"row": 2, "cells": ["615624510", "Computer Engineering", "12"]},
+                        ],
+                    }
+                ],
+            }
+        ],
+    }
+    text, table = list(segments(document, lambda value: len(value.split())))
+    assert text[:4] == (484, "Eligibility", None, None)
+    assert "Exceptions" in text[4] and "Skip" not in text[4]
+    assert table == (
+        484,
+        None,
+        1,
+        2,
+        "Choice Code: 615624510; Course Name: Computer Engineering; Lateral Entry: 12",
+    )
+
+
+def test_fra_same_cycle_totals_and_original_institute_code():
+    row = [
+        "207",
+        "EN6156",
+        "MARATHWADA MITRA MANDAL'S COLLEGE OF ENGINEERING, KARVENAGAR, PUNE",
+        "Pune",
+        "ENGG",
+        "Approved",
+        "25-05-2026",
+        "117826",
+        "17674",
+        "135500",
+    ]
+    document = {
+        "pages": [],
+        "text": "",
+        "tables": [
+            {
+                "table": 1,
+                "rows": [
+                    {
+                        "row": 1,
+                        "cells": [
+                            "Sr. No.",
+                            "Inst ID",
+                            "Inst Name",
+                            "District",
+                            "Stream",
+                            "Status",
+                            "Date of Meeting",
+                            "Tuition Fee",
+                            "Development Fee",
+                            "Total Fee",
+                        ],
+                    },
+                    {"row": 208, "cells": row},
+                ],
+            }
+        ],
+    }
+    raw = {
+        "source_url": "https://ay26-27.mahafraportal.org/?sub_type=ENGG&type=HT",
+        "academic_year": "2026-27",
+    }
+    records = blank_facts()
+    fra(records, "approved-report", raw, document)
+    assert {r["fee_type"]: Decimal(r["amount"]) for r in records["fact"].values()} == {
+        "tuition": Decimal(117826),
+        "development": Decimal(17674),
+        "approved_total": Decimal(135500),
+    }
+    assert set(r["academic_year"] for r in records["fact"].values()) == {"2026-27"}
+    assert set(e["row_no"] for e in records["evidence"].values()) == {208}
+    assert len(records["evidence"]) == 1
+    row[-1] = "135000"
+    with pytest.raises(ValueError, match="do not match"):
+        fra(blank_facts(), "approved-report", raw, document)
+
+
+def test_cutoff_accepts_decimal_precision_and_rejects_invalid_percentile():
+    result = blank_facts()
+    add_fact(
+        result,
+        "cet",
+        "cutoff",
+        amount="90.1234675",
+        unit="PERCENTILE",
+        choice_code="0615624510",
+        academic_year="2026-27",
+    )
+    assert next(iter(result["fact"].values()))["amount"] == "90.1234675"
+    with pytest.raises(ValueError, match="percentage"):
+        add_fact(result, "cet", "cutoff", amount="100.0001", unit="PERCENTILE")
+    with pytest.raises(ValueError, match="choice code"):
+        add_fact(result, "cet", "intake", amount="12", unit="SEATS", choice_code="1234")
+
+
+def test_legacy_scholarship_preserves_eligibility_without_asserting_current_cycle():
+    key = "E9DDFA703C38E51A7F4D327BDEB7125DE0BA4AE1C51180C272281017EBEF6F7C"
+    document = {
+        "text": "\n".join(
+            [
+                "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojna.",
+                "Benefits",
+                "Tuition and exam fees",
+                "Eligibility",
+                "Candidate should be Domicile of Maharashtra State.",
+                "Renewal Policy",
+                "Official renewal rules",
+                "Documents Required",
+                "CAP documents",
+                "Related Documents",
+            ]
+        )
+    }
+    records = blank_facts()
+    scholarships(
+        records,
+        "official",
+        {"source_url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=" + key},
+        document,
+    )
+    conditions = next(
+        row for row in records["fact"].values() if row["details"]["metric"] == "eligibility"
+    )
+    assert conditions["status"] == "PARTIALLY_VERIFIED"
+    assert conditions["academic_year"] is None
+    assert "Domicile of Maharashtra State" in conditions["details"]["official_text"]
+
+
+def test_strict_request_contract_and_deterministic_fusion():
+    with pytest.raises(ValidationError):
+        SearchFilters(academic_year="2026-26")
+    with pytest.raises(ValidationError):
+        SearchFilters(academic_year="2026-27", latest_available=True)
+    with pytest.raises(ValidationError):
+        SearchRequest(mode="structured")
+    filters = SearchFilters(academic_year="2027-28", route="DSE CAP", round="2", fact_kind="cutoff")
+    sql, params = query_conditions(filters, fact=True)
+    assert "f.academic_year = :year" in sql and "f.route=:route" in sql and "f.round=:round" in sql
+    assert params["year"] == "2027-28"
+    keywords, identifiers = lexical_query("०६१५६२४५११T ची शिष्यवृत्ती")
+    assert "scholarship" in keywords and identifiers == ["0615624511t"]
+    fused = fuse({"keyword": ["a", "b"], "semantic": ["b", "a"], "identifier": ["b"]}, {}, {})
+    assert [row[0] for row in fused] == ["b", "a"]
+
+
+def test_embedding_cache_resumes_for_unchanged_content(tmp_path):
+    class FixtureEncoder:
+        def encode(self, values):
+            return [[1.0] + [0.0] * (DIMENSIONS - 1) for _ in values]
+
+    path = tmp_path / "vectors.sqlite3"
+    chunks = [{"body": "Computer Engineering", "content_hash": "abc", "tokens": 5}]
+    cache = EmbeddingCache(path)
+    assert cache.fill(chunks, FixtureEncoder(), 4)["generated"] == 1
+    cache.close()
+    cache = EmbeddingCache(path)
+    try:
+        assert cache.fill(chunks, FixtureEncoder(), 4)["generated"] == 0
+        assert cache.get("abc").startswith("[1.0,")
+        with pytest.raises(ValueError):
+            vector_literal([1.0])
+    finally:
+        cache.close()
+
+
+def test_evaluation_keeps_original_taxonomy_and_multilingual_holdout():
+    queries = list(cases())
+    assert len(queries) == 141
+    assert len({query["category"] for query in queries}) == 47
+    assert sum(query["split"] == "held_out" for query in queries) == 94
+    assert {query["language"] for query in queries} >= {"en", "hi", "mr", "hi-Latn", "mr-Latn"}
+    assert any(query["target"] is None for query in queries)

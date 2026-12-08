@@ -11,6 +11,7 @@ from starlette.exceptions import HTTPException
 from app.api.status import router, v1_router
 from app.core.settings import Settings
 from app.db.session import create_database_engine
+from app.knowledge.retrieval import KnowledgeService
 
 logger = logging.getLogger("mmcoe")
 
@@ -28,6 +29,11 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     async def lifespan(application: FastAPI):
         logger.setLevel(settings.log_level)
         application.state.engine = create_database_engine(settings)
+        application.state.knowledge = (
+            KnowledgeService(application.state.engine)
+            if application.state.engine is not None
+            else None
+        )
         logger.info(json.dumps({"event": "application_started", "environment": settings.app_env}))
         try:
             yield

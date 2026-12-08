@@ -31,6 +31,8 @@ def check_database(engine: Engine | None) -> bool:
             )
             revision = session.scalar(text("SELECT version_num FROM alembic_version"))
             distance = session.scalar(text("SELECT '[1,2]'::vector <-> '[4,6]'::vector"))
-            return bool(installed and revision == "0001_vector" and distance == 5)
+            return bool(
+                installed and revision in {"0001_vector", "0002_knowledge"} and distance == 5
+            )
     except SQLAlchemyError:
         return False

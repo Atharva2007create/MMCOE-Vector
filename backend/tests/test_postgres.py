@@ -6,8 +6,11 @@ from alembic import command
 from alembic.config import Config
 from fastapi.testclient import TestClient
 from sqlalchemy import text
+from sqlalchemy.exc import IntegrityError
 
 from app.core.settings import Settings
+from app.knowledge.embeddings import DIMENSIONS, MODEL_ID, vector_literal
+from app.knowledge.retrieval import KnowledgeService, SearchFilters, SearchRequest
 from app.main import create_app
 
 
@@ -25,10 +28,130 @@ def test_migrate_connect_and_verify_vector(monkeypatch):
         assert client.get("/api/v1/status").json()["database_ready"] is True
         with client.app.state.engine.connect() as connection:
             assert (
-                connection.scalar(text("SELECT version_num FROM alembic_version")) == "0001_vector"
+                connection.scalar(text("SELECT version_num FROM alembic_version"))
+                == "0002_knowledge"
             )
             version = connection.scalar(
                 text("SELECT extversion FROM pg_extension WHERE extname='vector'")
             )
             assert version
             assert connection.scalar(text("SELECT '[1,2]'::vector <-> '[4,6]'::vector")) == 5
+
+
+@pytest.mark.integration
+def test_phase_2_postgres_evidence_retrieval_and_rollback(monkeypatch):
+    url = os.environ.get("TEST_DATABASE_URL")
+    if not url:
+        pytest.skip("TEST_DATABASE_URL must target a disposable PostgreSQL test database")
+    monkeypatch.setenv("DATABASE_URL", url)
+    command.upgrade(Config(str(Path(__file__).resolve().parents[1] / "alembic.ini")), "head")
+
+    class FixtureEncoder:
+        def encode(self, values, prefix="passage"):
+            return [[1.0] + [0.0] * (DIMENSIONS - 1) for _ in values]
+
+    statements = [
+        "INSERT INTO kb_source VALUES ('MAHA_CET', 'CET Cell', 'https://cetcell.mahacet.org/')",
+        "INSERT INTO kb_resource VALUES ('r1', 'MAHA_CET', 'https://cetcell.mahacet.org/test-fixture', 'collected')",
+        "INSERT INTO kb_document VALUES ('d1', 'hash', '2026-27', 'pdf')",
+        """INSERT INTO kb_version (id, resource_id, document_id, artifact_id, extracted_hash, extracted_path,
+            final_url, title, academic_year, retrieved_at, active, review_status)
+            VALUES ('v1', 'r1', 'd1', 'official', 'hash', 'data/extracted/fixture.json',
+            'https://cetcell.mahacet.org/test-fixture', 'Computer Engineering CAP Intake', '2026-27', now(), true, 'VERIFIED')""",
+        """INSERT INTO kb_chunk (id, document_id, content_hash, body, search_text, processing_version, active, tokens)
+            VALUES ('c1', 'd1', 'hash', 'Computer Engineering CAP intake 0615624510',
+            'computer engineering cap intake 0615624510', 'fixture', true, 9)""",
+        "INSERT INTO kb_evidence VALUES ('e1', 'v1', 'c1', 96, 'All India', 1, 22, true)",
+        """INSERT INTO kb_fact (id, logical_id, evidence_id, kind, programme, academic_year, route, round,
+            institute_code, choice_code, amount, unit, status, active, details)
+            VALUES ('f1', 'logical', 'e1', 'cutoff', 'B.Tech', '2026-27', 'CAP', '1', '06156',
+            '0615624510', 90.1234675, 'PERCENTILE', 'VERIFIED', true, '{}')""",
+    ]
+    with TestClient(create_app(Settings(app_env="test"))) as client:
+        engine = client.app.state.engine
+        assert isinstance(client.app.state.knowledge, KnowledgeService)
+        with engine.begin() as connection:
+            for statement in statements:
+                connection.execute(text(statement))
+            connection.execute(
+                text("INSERT INTO kb_embedding VALUES ('c1', :model, CAST(:v AS vector))"),
+                {"model": MODEL_ID, "v": vector_literal(FixtureEncoder().encode(["fixture"])[0])},
+            )
+            assert (
+                connection.scalar(
+                    text("SELECT vector_dims(embedding) FROM kb_embedding WHERE chunk_id='c1'")
+                )
+                == DIMENSIONS
+            )
+            assert (
+                connection.scalar(
+                    text(
+                        "SELECT count(*) FROM pg_indexes WHERE indexname IN ('kb_chunk_fts', 'kb_embedding_cosine')"
+                    )
+                )
+                == 2
+            )
+
+        service = KnowledgeService(engine, FixtureEncoder())
+        try:
+            for mode in ("keyword", "semantic", "hybrid"):
+                response = service.search(
+                    SearchRequest(
+                        query="Computer Engineering 0615624510",
+                        mode=mode,
+                        filters=SearchFilters(academic_year="2026-27"),
+                    )
+                )
+                assert response.results[0].id == "c1"
+                assert response.results[0].citations[0].page == 96
+            filters = SearchFilters(
+                fact_kind="cutoff",
+                choice_code="0615624510",
+                route="CAP",
+                round="1",
+                academic_year="2026-27",
+            )
+            response = service.search(SearchRequest(mode="structured", filters=filters))
+            assert response.results[0].record["amount"] == "90.1234675"
+            for change in ({"academic_year": "2027-28"}, {"route": "DSE CAP"}, {"round": "2"}):
+                assert (
+                    service.search(
+                        SearchRequest(mode="structured", filters=filters.model_copy(update=change))
+                    ).results
+                    == []
+                )
+            with pytest.raises(IntegrityError), engine.begin() as connection:
+                connection.execute(
+                    text(
+                        "INSERT INTO kb_evidence VALUES ('rollback', 'missing', NULL, 1, NULL, NULL, NULL, true)"
+                    )
+                )
+            with pytest.raises(IntegrityError), engine.begin() as connection:
+                connection.execute(text(statements[-1]))
+            with engine.begin() as connection:
+                assert connection.scalar(text("SELECT count(*) FROM kb_fact WHERE id='f1'")) == 1
+                assert (
+                    connection.scalar(text("SELECT count(*) FROM kb_evidence WHERE id='rollback'"))
+                    == 0
+                )
+                connection.execute(text("UPDATE kb_fact SET status='CONFLICTING' WHERE id='f1'"))
+            assert (
+                service.search(SearchRequest(mode="structured", filters=filters)).availability
+                == "conflicting"
+            )
+        finally:
+            with engine.begin() as connection:
+                for table, identifier in (
+                    ("fact", "f1"),
+                    ("evidence", "e1"),
+                    ("embedding", "c1"),
+                    ("chunk", "c1"),
+                    ("version", "v1"),
+                    ("document", "d1"),
+                    ("resource", "r1"),
+                    ("source", "MAHA_CET"),
+                ):
+                    field = "chunk_id" if table == "embedding" else "id"
+                    connection.execute(
+                        text(f"DELETE FROM kb_{table} WHERE {field}=:id"), {"id": identifier}
+                    )

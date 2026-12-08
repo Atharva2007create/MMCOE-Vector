@@ -1,0 +1,12 @@
+-r requirements-ingestion.lock
+filelock==4.3.3
+flatbuffers==25.12.19
+fsspec==2026.9.0
+hf-xet==1.8.0
+huggingface-hub==1.33.0
+numpy==2.5.5
+onnxruntime==1.32.0
+protobuf==7.36.2
+pyyaml==6.0.4
+tokenizers==0.22.2
+tqdm==4.70.1

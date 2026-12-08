@@ -17,6 +17,6 @@ Compose routes backend database traffic over the internal network and binds web 
 7. Validate retrieval, claim-level evidence, multilingual parity, security, accessibility, visual states and load using source-verified evaluation.
 8. Evaluate deployment options, operations, backups, privacy and monitoring. Vercel, Render, Supabase and object storage remain candidates.
 
-The future data model covers sources, documents and versions, chunks and embeddings, programmes, seat matrices and cutoffs, fee and scholarship evidence, rules and deadlines, placements, contacts, temporary sessions, updates and extraction logs. Concrete fields, indexing and vector dimensions follow validation. Source artefacts go in controlled storage and query-critical structured and vector data in PostgreSQL.
+Phase 2 adds local corpus preparation, PostgreSQL source and evidence records, structured facts, full-text search and 384-dimensional pgvector storage. Original artifacts and the embedding cache stay outside Git. The [Phase 2 report](../phases/PHASE_2_REPORT.md) covers schema relationships, retrieval contracts, processing and verification. Temporary sessions belong to a future phase.
 
 Future security work includes rate limiting, prompt-injection defences, checked source allowlists, session isolation, request limits, retention, attachment controls if approved, applicant privacy and AI usage monitoring. Hosting, sessions, uploads and use of institutional brand assets require the applicable decisions before launch.

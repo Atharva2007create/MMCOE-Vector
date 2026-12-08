@@ -9,3 +9,4 @@
 | ADR-005 Environment settings | Accepted | Separate frontend public configuration and backend secrets. Credentials are optional for liveness and required for readiness. |
 | ADR-006 Structured and unstructured evidence | Accepted direction | Keep original source artefacts and provenance. Validate structured records for exact retrieval and use document passages for textual evidence. |
 | ADR-007 AI and embeddings | Deferred | Gemini Flash is a candidate. Multilingual quality, cost, privacy, availability and retrieval needs determine exact models and dimensions. |
+| ADR-008 Phase 2 local retrieval embeddings | Selected for Phase 2 | Pinned multilingual E5 small performs CPU inference locally with 384-dimensional normalized vectors. Evaluate on the archived corpus before future model changes. [Model configuration](../phases/PHASE_2_REPORT.md#embeddings-and-retrieval) |
