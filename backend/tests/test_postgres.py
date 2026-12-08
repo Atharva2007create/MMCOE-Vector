@@ -11,6 +11,7 @@ from sqlalchemy.exc import IntegrityError
 from app.core.settings import Settings
 from app.knowledge.embeddings import DIMENSIONS, MODEL_ID, vector_literal
 from app.knowledge.retrieval import KnowledgeService, SearchFilters, SearchRequest
+from app.knowledge.store import record_conflicts
 from app.main import create_app
 
 
@@ -99,11 +100,28 @@ def test_phase_2_postgres_evidence_retrieval_and_rollback(monkeypatch):
                     SearchRequest(
                         query="Computer Engineering 0615624510",
                         mode=mode,
+                        rerank_metadata=mode == "hybrid",
                         filters=SearchFilters(academic_year="2026-27"),
                     )
                 )
                 assert response.results[0].id == "c1"
                 assert response.results[0].citations[0].page == 96
+            with engine.begin() as connection:
+                connection.execute(
+                    text(
+                        "UPDATE kb_version SET title='2026–27 CET exam commencement press release' WHERE id='v1'"
+                    )
+                )
+            exam_query = SearchRequest(
+                query="Computer Engineering",
+                mode="keyword",
+                filters=SearchFilters(academic_year="2026-27"),
+            )
+            assert service.search(exam_query).results
+            admission_query = exam_query.model_copy(
+                update={"filters": SearchFilters(academic_year="2026-27", topic="admission")}
+            )
+            assert service.search(admission_query).availability == "year_unavailable"
             filters = SearchFilters(
                 fact_kind="cutoff",
                 choice_code="0615624510",
@@ -134,15 +152,30 @@ def test_phase_2_postgres_evidence_retrieval_and_rollback(monkeypatch):
                     connection.scalar(text("SELECT count(*) FROM kb_evidence WHERE id='rollback'"))
                     == 0
                 )
-                connection.execute(text("UPDATE kb_fact SET status='CONFLICTING' WHERE id='f1'"))
-            assert (
-                service.search(SearchRequest(mode="structured", filters=filters)).availability
-                == "conflicting"
-            )
+                connection.execute(
+                    text(statements[-1].replace("'f1'", "'f2'").replace("90.1234675", "90.2234675"))
+                )
+                assert (
+                    connection.scalar(text("SELECT count(*) FROM kb_fact WHERE status='VERIFIED'"))
+                    == 2
+                )
+                record_conflicts(connection)
+                assert (
+                    connection.scalar(text("SELECT kind FROM kb_issue WHERE id='conflict:logical'"))
+                    == "discrepancy"
+                )
+            conflict = service.search(SearchRequest(mode="structured", filters=filters))
+            assert conflict.availability == "conflicting"
+            assert {row.record["amount"] for row in conflict.results} == {
+                "90.1234675",
+                "90.2234675",
+            }
         finally:
             with engine.begin() as connection:
                 for table, identifier in (
+                    ("issue", "conflict:logical"),
                     ("fact", "f1"),
+                    ("fact", "f2"),
                     ("evidence", "e1"),
                     ("embedding", "c1"),
                     ("chunk", "c1"),

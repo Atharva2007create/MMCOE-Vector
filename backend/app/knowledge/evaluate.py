@@ -164,6 +164,11 @@ class QueryVectors:
         self.model = LocalEncoder()
         self.vectors = {}
 
+    def warm(self, queries):
+        for start in range(0, len(queries), 16):
+            values = queries[start : start + 16]
+            self.vectors.update(zip(values, self.model.encode(values, "query"), strict=True))
+
     def encode(self, values, prefix="query"):
         for value in values:
             if value not in self.vectors:
@@ -171,44 +176,75 @@ class QueryVectors:
         return [self.vectors[value] for value in values]
 
 
+def measure_mode(service, entries, mode, limit, rerank=False):
+    groups = defaultdict(list)
+    for entry in entries:
+        requested_year = "2027-28" if entry["category"] in {"Q06", "Q14"} else None
+        request = SearchRequest(
+            query=entry["query"],
+            mode=mode,
+            limit=limit,
+            candidates=max(30, limit),
+            rerank_metadata=rerank,
+            filters=SearchFilters(topic=entry["topic"], academic_year=requested_year),
+        )
+        start = perf_counter()
+        response = service.search(request)
+        elapsed = (perf_counter() - start) * 1000
+        rank = next(
+            (
+                index
+                for index, result in enumerate(response.results, 1)
+                if entry["target"]
+                and any(entry["target"] in citation.url for citation in result.citations)
+            ),
+            None,
+        )
+        outcome = {
+            "rank": rank,
+            "answerable": bool(entry["target"]),
+            "ms": elapsed,
+            "correct_empty": response.availability in {"no_match", "year_unavailable"},
+            "failed": response.availability == "service_unavailable",
+            "duplicates": len(response.results) - len({r.id for r in response.results}),
+        }
+        groups[entry["split"]].append(outcome)
+        groups[entry["language"]].append(outcome)
+    return {key: measure(rows) for key, rows in groups.items()}
+
+
 def evaluate(engine, limit):
-    service = KnowledgeService(engine, QueryVectors())
+    encoder = QueryVectors()
+    service = KnowledgeService(engine, encoder)
     entries = list(cases())
-    results = {}
-    for mode in ("keyword", "semantic", "hybrid"):
-        groups = defaultdict(list)
-        for entry in entries:
-            requested_year = "2027-28" if entry["category"] in {"Q06", "Q14"} else None
-            request = SearchRequest(
-                query=entry["query"],
-                mode=mode,
-                limit=limit,
-                candidates=max(30, limit),
-                filters=SearchFilters(topic=entry["topic"], academic_year=requested_year),
-            )
-            start = perf_counter()
-            response = service.search(request)
-            elapsed = (perf_counter() - start) * 1000
-            rank = next(
-                (
-                    index
-                    for index, result in enumerate(response.results, 1)
-                    if entry["target"]
-                    and any(entry["target"] in citation.url for citation in result.citations)
-                ),
-                None,
-            )
-            outcome = {
-                "rank": rank,
-                "answerable": bool(entry["target"]),
-                "ms": elapsed,
-                "correct_empty": response.availability in {"no_match", "year_unavailable"},
-                "failed": response.availability == "service_unavailable",
-                "duplicates": len(response.results) - len({r.id for r in response.results}),
-            }
-            groups[entry["split"]].append(outcome)
-            groups[entry["language"]].append(outcome)
-        results[mode] = {key: measure(rows) for key, rows in groups.items()}
+    start = perf_counter()
+    encoder.warm([entry["query"] for entry in entries])
+    embedding_ms = (perf_counter() - start) * 1000
+    results = {
+        mode: measure_mode(service, entries, mode, limit)
+        for mode in ("keyword", "semantic", "hybrid")
+    }
+    development = measure_mode(
+        service,
+        [entry for entry in entries if entry["split"] == "development"],
+        "hybrid",
+        limit,
+        rerank=True,
+    )
+    reranked_development = development["development"]
+    baseline_development = results["hybrid"]["development"]
+    if reranked_development["hit_rate"] > baseline_development["hit_rate"]:
+        holdout = measure_mode(
+            service,
+            [entry for entry in entries if entry["split"] == "held_out"],
+            "hybrid",
+            limit,
+            rerank=True,
+        )
+        results["hybrid_metadata"] = {
+            "development": reranked_development,
+            "held_out": holdout["held_out"],
+        }
     exact = []
     for values, amount in EXACT:
         filters = SearchFilters(**values)
@@ -240,6 +276,8 @@ def evaluate(engine, limit):
         "k": limit,
         "queries": len(entries),
         "languages": dict(Counter(e["language"] for e in entries)),
+        "query_embedding_batch_ms": round(embedding_ms, 1),
+        "rerank_development": reranked_development,
         "modes": results,
         "structured": exact,
     }

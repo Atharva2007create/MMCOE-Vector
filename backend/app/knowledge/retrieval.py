@@ -5,6 +5,7 @@ from collections import defaultdict
 from datetime import date
 from decimal import Decimal
 from typing import Any, Literal, Protocol
+from urllib.parse import unquote, urlsplit
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 from sqlalchemy import text
@@ -44,6 +45,21 @@ Availability = Literal[
     "service_unavailable",
 ]
 IDENTIFIER = re.compile(r"(?<!\w)(?:EN6156|0?6156(?:\d{5}[A-Z]?)?)(?!\w)", re.I)
+METADATA_WORD = re.compile(r"[^\W_]{3,}")
+COMMON_METADATA = {
+    "mmcoe",
+    "college",
+    "university",
+    "official",
+    "find",
+    "page",
+    "where",
+    "pune",
+    "what",
+    "the",
+    "for",
+    "does",
+}
 TOPIC_FAMILY = {
     "institution": "MMCOE",
     "admission": "MAHA_CET",
@@ -99,6 +115,16 @@ ALIASES = (
     (r"(?:आरक्षण|reservation|arakshan)", "reservation"),
     (r"(?:कागदपत्र|दस्तावेज|documents?|kagadpatra)", "documents"),
     (r"(?:प्लेसमेंट|placement|नियुक्ति)", "placement"),
+    (r"(?:ग्रंथालय|पुस्तकालय|granthaalay|pustakalay)", "library"),
+    (r"(?:संगणक|कंप्यूटर|computer)", "computer"),
+    (r"(?:पत्ता|पता|patta|address)", "contact"),
+    (r"(?:अभ्यासक्रम|पाठ्यक्रम|abhyaskram|syllabus)", "syllabus"),
+    (r"(?:व्यायामशाळा|व्यायामशाला|vyayamshala|sports|gym)", "sports gym"),
+    (r"(?:उद्योजकता|उद्यमिता|entrepreneurship|startup)", "entrepreneurship"),
+    (r"(?:प्रशिक्षण|prashikshan|training)", "training"),
+    (r"(?:विभाग|vibhag|department)", "department"),
+    (r"(?:सुविधा|suvidha|facilities)", "facilities"),
+    (r"(?:शाखा|shakha|branches)", "branch"),
 )
 
 
@@ -155,6 +181,7 @@ class SearchRequest(BaseModel):
     filters: SearchFilters = Field(default_factory=SearchFilters)
     limit: int = Field(5, ge=1, le=30)
     candidates: int = Field(30, ge=1, le=120)
+    rerank_metadata: bool = True
 
     @model_validator(mode="after")
     def valid_request(self):
@@ -255,6 +282,14 @@ def query_conditions(filters, fact=False):
     if filters.academic_year:
         checks.append(f"{year_column} = :year")
         params["year"] = filters.academic_year
+    if (
+        not fact
+        and filters.topic == "admission"
+        and (filters.academic_year or filters.latest_available)
+    ):
+        checks.append(
+            "NOT (r.source_id='MAHA_CET' AND v.title ILIKE '%CET exam commencement press release%')"
+        )
     if filters.latest_available:
         checks.append(f"{year_column} IS NOT NULL")
     if filters.effective_on:
@@ -301,7 +336,7 @@ def fuse(rankings, authority, statuses):
             ranks[identifier][name] = index
     scores = {
         identifier: sum(
-            (1.25 if method == "identifier" else 1) / (60 + rank)
+            {"identifier": 1.25, "metadata": 0.8}.get(method, 1) / (60 + rank)
             for method, rank in methods.items()
         )
         + (0.002 if authority.get(identifier) else 0)
@@ -312,6 +347,30 @@ def fuse(rankings, authority, statuses):
         (identifier, scores[identifier], ranks[identifier])
         for identifier in sorted(scores, key=lambda key: (-scores[key], key))
     ]
+
+
+def rerank_evidence(fused, keywords, citations, document_ids, limit):
+    """Compare an optional citation-title bonus and document diversity with plain RRF."""
+    query_terms = set(METADATA_WORD.findall(keywords)) - COMMON_METADATA
+    boosted = []
+    for key, score, ranks in fused:
+        labels = " ".join(
+            f"{citation.title} {' '.join(unquote(urlsplit(citation.url).path).rstrip('/').split('/')[-2:])}"
+            for citation in citations[key]
+        )
+        matched = query_terms & set(METADATA_WORD.findall(search_form(labels)))
+        boosted.append((key, score + 0.002 * min(3, len(matched)), ranks))
+    ordered = sorted(boosted, key=lambda row: (-row[1], row[0]))
+    selected, deferred = [], []
+    counts = defaultdict(int)
+    for item in ordered:
+        document = document_ids[item[0]]
+        if counts[document] < 2:
+            selected.append(item)
+            counts[document] += 1
+        else:
+            deferred.append(item)
+    return [*selected, *deferred][:limit]
 
 
 class KnowledgeService:
@@ -432,6 +491,37 @@ class KnowledgeService:
                     params,
                 )
             )
+        if request.mode == "hybrid" and request.rerank_metadata:
+            where_metadata = where
+            if filters.latest_available:
+                where_metadata += f" AND v.academic_year=(SELECT max(v.academic_year) FROM kb_evidence e {EVIDENCE_JOIN} WHERE {where} AND e.chunk_id IS NOT NULL)"
+            params["metadata_terms"] = sorted(
+                set(METADATA_WORD.findall(keywords)) - COMMON_METADATA
+            )
+            if params["metadata_terms"]:
+                ranked["metadata"] = list(
+                    connection.scalars(
+                        text(f"""WITH labels AS (
+                    SELECT v.id, v.document_id, lower(concat_ws(' ', v.title,
+                      regexp_replace(split_part(r.url,'?',1), '^https?://[^/]+', ''))) AS label
+                    FROM kb_version v JOIN kb_resource r ON r.id=v.resource_id
+                ), matched AS (
+                    SELECT l.id, l.document_id, count(*) AS matches FROM labels l
+                    CROSS JOIN unnest(CAST(:metadata_terms AS text[])) term
+                    WHERE l.label ~ ('(^|[^[:alnum:]])' || term || '([^[:alnum:]]|$)')
+                    GROUP BY l.id, l.document_id
+                ), chosen AS (
+                    SELECT DISTINCT ON (v.document_id) c.id, m.matches, v.document_id
+                    FROM matched m JOIN kb_evidence e ON e.version_id=m.id
+                    JOIN kb_chunk c ON c.id=e.chunk_id {EVIDENCE_JOIN}
+                    WHERE {where_metadata} AND {active}
+                    ORDER BY v.document_id, m.matches DESC,
+                      ts_rank_cd(c.search_vector, plainto_tsquery('simple', :lexical)) DESC,
+                      e.page NULLS FIRST, e.row_no NULLS FIRST, c.id
+                ) SELECT id FROM chosen ORDER BY matches DESC, document_id LIMIT :candidate"""),
+                        params,
+                    )
+                )
         if request.mode in {"semantic", "hybrid"}:
             if self.encoder is None:
                 self.encoder = LocalEncoder()
@@ -453,20 +543,24 @@ class KnowledgeService:
             return []
         params["ids"] = ids
         rows = connection.execute(
-            text(f"""SELECT {CITATION_SELECT}, c.id, c.body
+            text(f"""SELECT {CITATION_SELECT}, c.id, c.body, c.document_id
             FROM kb_evidence e JOIN kb_chunk c ON c.id=e.chunk_id {EVIDENCE_JOIN}
             WHERE {where} AND c.id=ANY(CAST(:ids AS text[])) ORDER BY v.id, e.page NULLS LAST, e.id"""),
             params,
         ).mappings()
         citations = defaultdict(list)
-        bodies, statuses, authority = {}, {}, {}
+        bodies, statuses, authority, document_ids = {}, {}, {}, {}
         family = TOPIC_FAMILY.get(filters.topic)
         for row in rows:
             key = row["id"]
             citations[key].append(Citation.model_validate(dict(row)))
             bodies[key] = row["body"]
+            document_ids[key] = row["document_id"]
             statuses[key] = row["review_status"] if statuses.get(key) != "VERIFIED" else "VERIFIED"
             authority[key] = authority.get(key, False) or family == row["source"]
+        fused = [item for item in fuse(ranked, authority, statuses) if item[0] in citations]
+        if request.mode == "hybrid" and request.rerank_metadata:
+            fused = rerank_evidence(fused, keywords, citations, document_ids, request.limit)
         return [
             EvidenceResult(
                 id=key,
@@ -479,6 +573,5 @@ class KnowledgeService:
                 semantic_similarity=similarities.get(key),
                 ranks=ranks,
             )
-            for key, score, ranks in fuse(ranked, authority, statuses)[: request.limit]
-            if key in citations
+            for key, score, ranks in fused[: request.limit]
         ]

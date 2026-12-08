@@ -1,4 +1,5 @@
 from decimal import Decimal
+from types import SimpleNamespace
 
 import pytest
 from pydantic import ValidationError
@@ -13,6 +14,7 @@ from app.knowledge.retrieval import (
     fuse,
     lexical_query,
     query_conditions,
+    rerank_evidence,
 )
 from app.knowledge.store import EmbeddingCache
 from app.knowledge.structured import add_fact, fra, scholarships
@@ -217,3 +219,15 @@ def test_evaluation_keeps_original_taxonomy_and_multilingual_holdout():
     assert sum(query["split"] == "held_out" for query in queries) == 94
     assert {query["language"] for query in queries} >= {"en", "hi", "mr", "hi-Latn", "mr-Latn"}
     assert any(query["target"] is None for query in queries)
+
+
+def test_reranking_promotes_relevant_citations_and_keeps_document_variety():
+    library = SimpleNamespace(title="MMCOE Library", url="https://mmcoe.edu.in/facilities/library/")
+    campus = SimpleNamespace(
+        title="MMCOE Institute Planner", url="https://mmcoe.edu.in/institute-planner/"
+    )
+    fused = [("p1", 0.034, {}), ("p2", 0.033, {}), ("p3", 0.032, {}), ("library", 0.0325, {})]
+    citations = {"p1": [campus], "p2": [campus], "p3": [campus], "library": [library]}
+    docs = {"p1": "p", "p2": "p", "p3": "p", "library": "l"}
+    result = rerank_evidence(fused, "college library", citations, docs, 3)
+    assert [row[0] for row in result] == ["library", "p1", "p2"]

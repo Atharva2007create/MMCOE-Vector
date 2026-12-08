@@ -71,11 +71,27 @@ For a fresh model cache, place `onnx/model_qint8_avx512_vnni.onnx` and `onnx/tok
 
 For private backups, run `docker compose exec -T db sh -ec 'pg_dump -U "$POSTGRES_USER" -d "$POSTGRES_DB" -Fc -f /tmp/mmcoe-phase2.dump'`, then `docker compose cp db:/tmp/mmcoe-phase2.dump ./data/processed/mmcoe-phase2.dump`. Preserve the separately ignored corpus and hash-verified configuration. Verify a restore only in a separately created disposable database with the same extension version using `pg_restore --exit-on-error --no-owner --dbname=<disposable-db>`. Keep backups private and preserve the existing Compose volume during ordinary starts and stops.
 
-## Verification checkpoint
+## Persisted knowledge base and verification
 
-The target database accepted `0002_knowledge` and reported pgvector `0.8.7` and both expected indexes. Host HTTP readiness returned `database_ready: true`. The test checkpoint passed 40 backend and ingestion tests and both live integration tests on a disposable PostgreSQL database. Three frontend tests, frontend lint, formatting, type checking, build and Compose configuration passed. The snapshot audit found zero quarantine matches and linked all 19,345 chunks to official evidence. Local model smoke checks returned a 384-dimensional unit-normalized vector and ranked the correct contact page first among three official documents for six multilingual query variants. That small check has different scope from the full retrieval benchmark.
+The existing Compose volume accepted `0002_knowledge`. Live PostgreSQL reported pgvector `0.8.7`, both expected indexes, and 137,003,008 bytes of knowledge tables and indexes. The persisted snapshot contains 683 active versions, 19,345 active chunks, 19,345 compatible 384-dimensional vectors, 20,635 evidence references and 352 classified documents. The local inference cache generated 13,051 unique eligible passage vectors. Repeated passages reused a vector and kept their separate citations. One privacy-screened cache entry was removed before publication. All eligible chunks have a vector. The source audit and SQL checks found zero quarantined paths and zero invalid active evidence links.
 
-The benchmark defines 141 query prompts for all 47 categories, with 47 development and 94 held-out examples, plus separate structured checks for exact numerics and deliberate missing years and routes. It compares all three document retrieval modes and reports results by language and split. Ground truth points to official source URLs where evidence is available. Benchmark quality targets remain subject to the live retrieval run.
+The database holds 246 structured records. These include 80 cutoffs, 36 intake records, 12 seat-matrix records, 19 vacancy records, 36 approved fee components or totals, three hostel fee records, 18 programme offerings, four schedules, one deadline and two official contacts. It also holds 22 placement observations, five partial eligibility records and eight review-only scholarship records. The actual structured suite passed all 13 cases, with valid citations for returned results and no cross-year substitutions. The live conflict test retained both contradictory values and wrote a discrepancy record. An unchanged repeat load was verified on a representative disposable database.
+
+The benchmark uses 141 prompts across 47 categories. The held-out split has 76 answerable and 18 no-evidence queries. Ground truth identifies the expected official source. Median ranking latency excludes the precomputed query embedding batch, which took 2.86 seconds for 141 queries in the baseline run.
+
+| Retrieval | Held-out Hit@5 | MRR | Median latency | No-evidence empty |
+| --- | ---: | ---: | ---: | ---: |
+| Keyword baseline | 14/76 (18.4%) | 0.096 | 201.0 ms | 0/18 |
+| Semantic baseline | 24/76 (31.6%) | 0.220 | 132.1 ms | 0/18 |
+| Hybrid baseline | 22/76 (28.9%) | 0.225 | 312.4 ms | 0/18 |
+| Hybrid with title reranking and document diversity | 34/76 (44.7%) | 0.340 | 315.3 ms | 0/18 |
+| Hybrid with metadata candidates, vocabulary aliases and exam-note scoping | 44/76 (57.9%) | 0.430 | 329.0 ms | 4/18 |
+
+The final hybrid configuration improved development Hit@5 from the first metadata variant's 15/38 to 22/38 before its holdout run. Metadata retrieval is enabled by default for hybrid mode. Tests also confirmed that the 2027–28 exam-only notice is excluded from explicitly scoped admission requests in all 18 mode/query combinations. Open-ended unsupported questions can still retrieve tangential evidence. The 90% Hit@5 target and broad no-evidence handling remain unmet. Evaluation recorded zero service failures and duplicate result IDs.
+
+The final held-out hits were 18/25 in English, 4/5 in Hindi, 12/17 in Roman Hindi, 2/4 in mixed Hindi, 3/14 in Marathi, 1/3 in Roman Marathi and 4/8 in mixed Marathi. Several groups are small. Marathi remains the clearest retrieval weakness in this set.
+
+The implementation commit `516556c` passed all four GitHub Actions jobs. Local frontend lint, formatting, type checking, three unit tests, production build and browser-to-backend smoke also passed. The retrieval follow-up passed nine knowledge and two live PostgreSQL tests. [GitHub Actions implementation run](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48055592474)
 
 ## Source limitations
 
@@ -86,7 +102,7 @@ The benchmark defines 141 query prompts for all 47 categories, with 47 developme
 
 ## Acceptance ledger
 
-This ledger records the conservative status at the checkpoint before the final database load and GitHub Actions verification.
+The quality gaps keep Phase 2 partially complete. The final follow-up awaits GitHub synchronization and CI verification.
 
 | ID | Status | Evidence |
 | --- | --- | --- |
@@ -107,11 +123,11 @@ This ledger records the conservative status at the checkpoint before the final d
 | P2-15 | PASS | URL, resource, hash and version carried through evidence links. |
 | P2-16 | PASS | Alembic schema and SQLAlchemy knowledge table model implemented. |
 | P2-17 | PASS | Target database migrated to `0002_knowledge`. |
-| P2-18 | BLOCKED | Prepared course and scheduling rows await verified persistence. |
-| P2-19 | BLOCKED | Prepared cutoff rows await verified persistence. |
-| P2-20 | BLOCKED | Prepared intake and seat rows await verified persistence. |
-| P2-21 | BLOCKED | Prepared approved fee and hostel rows await verified persistence. |
-| P2-22 | BLOCKED | Prepared scheme records await database verification. |
+| P2-18 | PASS | Live database held 18 programme offerings, four schedules and one deadline. |
+| P2-19 | PASS | Live database held 80 cutoff records. Exact tests verified historical values and missing rounds. |
+| P2-20 | PASS | Live database held 36 intake, 12 seat-matrix and 19 vacancy records. |
+| P2-21 | PASS | Live database held 36 approved fee and three hostel fee records. |
+| P2-22 | PASS | Live database held eight scheme and condition records with review-only applicability. |
 | P2-23 | PASS | Archived rule headings, deadlines and official email evidence prepared. |
 | P2-24 | PASS | Aggregate placements, institution and accommodation evidence processed. |
 | P2-25 | PASS | Numeric range, identifier and fee checks tested. |
@@ -120,21 +136,21 @@ This ledger records the conservative status at the checkpoint before the final d
 | P2-28 | PASS | Full snapshot audit linked all 19,345 chunks and 246 facts. |
 | P2-29 | PASS | Local E5 selection, alternatives and pins documented. |
 | P2-30 | PASS | Local encoder and reusable embedding interface implemented. |
-| P2-31 | BLOCKED | Full eligible-corpus embedding job pending completion. |
+| P2-31 | PASS | 13,051 unique eligible vectors cover all 19,345 active chunks. |
 | P2-32 | PASS | A genuine model result verified as 384-dimensional and normalized. |
-| P2-33 | BLOCKED | Extension and indexes verified. Actual stored vector checks pending. |
+| P2-33 | PASS | Live 384-dimensional vectors, cosine retrieval and both indexes verified. |
 | P2-34 | PASS | Parameterized PostgreSQL FTS retrieval implemented. |
 | P2-35 | PASS | Local semantic scoring and pgvector query implemented. |
 | P2-36 | PASS | Validated typed structured lookups implemented. |
 | P2-37 | PASS | Rank fusion and hybrid evidence contract implemented. |
 | P2-38 | PASS | Subject-specific authority rules included in ranking. |
-| P2-39 | BLOCKED | Strict filter tests authored. Live verification pending. |
+| P2-39 | PASS | All 13 exact cases isolated requested years and all 18 future-admission mode/query checks returned the expected unavailable state. |
 | P2-40 | PASS | Typed result contract and deterministic candidate ranking implemented. |
-| P2-41 | BLOCKED | Live conflict and missing-evidence verification pending. |
+| P2-41 | FAIL | Structured missing cases and live conflict handling passed. Open-ended missing evidence returned an empty result in only 4/18 held-out cases. |
 | P2-42 | PASS | Local cache resume test and transactional update path implemented. |
-| P2-43 | BLOCKED | Live persisted corpus and post-load privacy check pending. |
-| P2-44 | BLOCKED | Live retrieval benchmark pending. |
-| P2-45 | BLOCKED | Six-language-variant model smoke passed. Full evaluation pending. |
-| P2-46 | BLOCKED | Local regression checkpoint passed. Live integration and new CI pending. |
-| P2-47 | BLOCKED | Report and handover exist. Database and evaluation evidence pending. |
-| P2-48 | BLOCKED | Final commit and associated remote CI pending. Phase 3 work has not begun. |
+| P2-43 | PASS | Saved corpus and live database verified. Zero quarantined paths or invalid active evidence links were found. |
+| P2-44 | FAIL | Best held-out Hit@5 was 57.9% against the 90% target. |
+| P2-45 | PASS | Held-out multilingual results recorded by script and language, including Marathi limitations. |
+| P2-46 | PASS | Implementation CI passed all four jobs. The follow-up passed 11 targeted local tests. |
+| P2-47 | PASS | Actual database counts, benchmarks, limitations and handover recorded above. |
+| P2-48 | BLOCKED | Follow-up commit and associated remote CI pending. Phase 3 work has not begun. |

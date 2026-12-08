@@ -113,6 +113,23 @@ def upsert(connection, table, values, update):
         connection.execute(stmt)
 
 
+def record_conflicts(connection):
+    """Flag conflicting verified values for identical structured coordinates."""
+    connection.execute(
+        text("""WITH changed AS (
+        UPDATE kb_fact f SET status='CONFLICTING' FROM (
+            SELECT logical_id FROM kb_fact WHERE active AND status IN ('VERIFIED', 'CONFLICTING')
+            GROUP BY logical_id HAVING count(DISTINCT (amount, event_date)) > 1
+        ) AS disagreement WHERE f.logical_id=disagreement.logical_id AND f.active
+        AND f.status IN ('VERIFIED', 'CONFLICTING') RETURNING f.logical_id, f.id
+    ) INSERT INTO kb_issue (id, kind, details)
+    SELECT 'conflict:' || logical_id, 'discrepancy', jsonb_build_object(
+        'logical_id', logical_id, 'fact_ids', jsonb_agg(id ORDER BY id), 'status', 'CONFLICTING')
+    FROM changed GROUP BY logical_id
+    ON CONFLICT (id) DO UPDATE SET details=excluded.details""")
+    )
+
+
 def persist(engine, data, report, cache):
     corpus_hash = stable_id(
         *(
@@ -153,13 +170,7 @@ def persist(engine, data, report, cache):
                     "fact": ("active", "status"),
                 }.get(name, ("active",))
             upsert(connection, models[name], values, update)
-        connection.execute(
-            text("""UPDATE kb_fact AS f SET status='CONFLICTING' FROM (
-                SELECT logical_id FROM kb_fact WHERE active AND status IN ('VERIFIED', 'CONFLICTING')
-                GROUP BY logical_id HAVING count(DISTINCT (amount, event_date)) > 1
-                ) AS disagreement WHERE f.logical_id=disagreement.logical_id AND f.active
-                AND f.status IN ('VERIFIED', 'CONFLICTING')""")
-        )
+        record_conflicts(connection)
         all_chunks = list(data["chunk"].values())
         for offset in range(0, len(all_chunks), 200):
             chunks = all_chunks[offset : offset + 200]
@@ -203,6 +214,15 @@ def database_stats(engine):
             JOIN kb_chunk c ON c.id=e.chunk_id WHERE c.active AND e.model_id=:model"""),
             {"model": MODEL_ID},
         )
+        counts["knowledge_storage_bytes"] = connection.scalar(
+            text("""SELECT CAST(COALESCE(sum(pg_total_relation_size(c.oid)), 0) AS bigint)
+            FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace
+            WHERE n.nspname=current_schema() AND c.relkind='r' AND left(c.relname, 3)='kb_'""")
+        )
+        counts["classified_documents"] = connection.scalar(
+            text("""SELECT count(DISTINCT c.document_id)
+            FROM kb_chunk c JOIN kb_chunk_category cc ON cc.chunk_id=c.id WHERE c.active""")
+        )
         counts["dimensions"] = list(
             connection.scalars(
                 text("SELECT DISTINCT vector_dims(embedding) FROM kb_embedding ORDER BY 1")
@@ -212,6 +232,11 @@ def database_stats(engine):
             text("""SELECT count(*) FROM kb_version WHERE active
             AND (extracted_path NOT LIKE 'data/extracted/%' AND extracted_path NOT LIKE 'data/reports/scan-review/%'
                  OR raw_path NOT LIKE 'data/raw/%' AND raw_path NOT LIKE 'data/reports/scan-review/%')""")
+        )
+        counts["invalid_active_evidence"] = connection.scalar(
+            text("""SELECT count(*) FROM kb_evidence e
+            JOIN kb_version v ON v.id=e.version_id LEFT JOIN kb_chunk c ON c.id=e.chunk_id
+            WHERE e.active AND (NOT v.active OR (c.id IS NOT NULL AND (NOT c.active OR c.document_id<>v.document_id)))""")
         )
         counts["indexes"] = list(
             connection.scalars(
