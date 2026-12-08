@@ -1,8 +1,8 @@
 # Phase 1 implementation report
 
-**PHASE 1 INCOMPLETE — MATERIAL BLOCKERS REMAIN**
+**PHASE 1 CLOSED UNDER THE REVISED SCOPE**
 
-Targeted closure started with 44 of 48 criteria passed at `a9d2ec7`. **45 of 48 now pass (93.75%).** The inventory is accounted for and the targeted privacy remediation is complete. Three admission-evidence criteria remain blocked.
+Targeted closure started with 44 of 48 original criteria passed at `a9d2ec7`. The original assessment below remains **45 of 48 passed (93.75%)**. All requirements in the revised scope are satisfied. The inventory is accounted for and the targeted privacy remediation is complete.
 
 ## Repository and baseline
 
@@ -220,4 +220,12 @@ The local `data/reports/closure-inventory.json` records a disposition per observ
 
 Local verification passed 25 ingestion tests, eight API tests, three frontend tests, and Ruff lint and format. [GitHub Actions run 47812998865](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/47812998865) on `a9d2ec7` passed all four jobs, including the PostgreSQL migration and pgvector integration, frontend TypeScript and production build, and Compose. The final remediation commit requires its own remote check if it has not been pushed.
 
-**Handover decision.** The validated archive supports technical source review. Phase 2 readiness remains blocked by the admission-critical fee and route-specific evidence gaps. Keep future CAP and fee publications separate from current implementation work.
+## Revised-scope closure
+
+The owner removed round-by-round historical cutoffs, route-specific seat and intake gaps, and the unverified 2026–27 working-professional fee from the closure requirements. Final 2027–28 CAP and fee publications remain deferred until the authorities publish them. The original P1-20, P1-21 and P1-24 results remain blocked in the matrix above.
+
+In [run 48037131276](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48037131276/job/147376658239), the Compose stack, three HTTP endpoints, PostgreSQL and pgvector checks all passed. The smoke test failed when Chromium could no longer provide the body of a captured health response. Commit `7cc19a2` waits for a completed browser GET to the real health endpoint and reads its JSON before waiting for UI assertions. It retains the HTTP status, JSON payload, heading and backend reachability assertions. The corrected test passed twice locally in Chrome with a cross-origin HTTP fixture.
+
+[GitHub Actions run 48043380341](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48043380341) on `7cc19a213312731a64dc76c48ce23457d6f8e519` passed backend (including PostgreSQL integration), ingestion, frontend and Compose. The [Compose job](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48043380341/job/147398167464) passed the previously failing verification step.
+
+**Handover decision.** The 734 validated artifact references are ready for source review under the revised scope. The identified roster files remain isolated outside the active corpus. Preserve the documented gaps when using the evidence. Phase 2 awaits explicit owner authorisation.
