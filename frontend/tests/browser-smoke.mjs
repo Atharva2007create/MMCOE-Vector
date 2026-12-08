@@ -9,15 +9,22 @@ const browser = await chromium.launch({
 
 try {
   const page = await browser.newPage();
-  const [health] = await Promise.all([
-    page.waitForResponse(
-      (result) => result.url() === new URL("/health", backend).href,
-    ),
-    page.goto(frontend),
-  ]);
+  const healthUrl = new URL("/health", backend).href;
+  // The development frontend can abort an initial fetch during hydration.
+  const healthResponse = page
+    .waitForEvent(
+      "requestfinished",
+      (request) => request.url() === healthUrl && request.method() === "GET",
+    )
+    .then(async (request) => {
+      const response = await request.response();
+      assert.ok(response, "Completed health request must have a response");
+      return { status: response.status(), body: await response.json() };
+    });
+  const [health] = await Promise.all([healthResponse, page.goto(frontend)]);
   await page.getByRole("heading", { name: "MMCOE Vector" }).waitFor();
-  assert.equal(health.status(), 200);
-  assert.deepEqual(await health.json(), { status: "ok" });
+  assert.equal(health.status, 200);
+  assert.deepEqual(health.body, { status: "ok" });
   await page.getByText("Backend is reachable.").waitFor();
   console.log(
     "Browser loaded the development page and received the live API health response.",
