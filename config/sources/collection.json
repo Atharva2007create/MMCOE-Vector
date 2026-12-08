@@ -354,6 +354,11 @@
           "title": "M.Tech CAP 2026–27 ME2026_Vacancy_For_ACAP_V1.pdf"
         },
         {
+          "url": "https://dsewp2024.mahacet.org.in/dsewp24/staticFiles/DSE_Provisional_SD_CAP_I_2023.pdf",
+          "referrer": "https://dsewp2024.mahacet.org.in/dsewp24/index.php?show=home",
+          "title": "DSE 2023–24 provisional seat matrix from the official archive"
+        },
+        {
           "url": "https://dse2025.mahacet.org.in/dse25/",
           "referrer": "https://cetcell.mahacet.org/",
           "title": "DSE CAP 2025–26 homepage"
@@ -571,6 +576,12 @@
           ],
           "referrer": "https://dse2025.mahacet.org.in/dse25/",
           "purpose": "Exact public aggregate direct second-year CAP records from the 2025 portal"
+        },
+        {
+          "host": "dsewp2024.mahacet.org.in",
+          "paths": ["/dsewp24/staticFiles/DSE_Provisional_SD_CAP_I_2023.pdf"],
+          "referrer": "https://dsewp2024.mahacet.org.in/dsewp24/index.php?show=home",
+          "purpose": "Public aggregate seat matrix linked from the official archive"
         },
         {
           "host": "dse2026.mahacet.org.in",

@@ -6,6 +6,7 @@ import pytest
 from openpyxl import Workbook
 
 from app.ingestion import __main__ as ingestion
+from app.ingestion import quarantine
 from app.ingestion.access import CollectionError, Fetcher, canonical, in_scope
 from app.ingestion.extract import (
     PLACEMENT_REPORT,
@@ -26,6 +27,48 @@ def test_student_eligibility_rosters_excluded_before_collection():
     assert ingestion.candidate_resource(report, "B.E. Computer", parent)
     assert ingestion.candidate_resource(named_roster, "B.E. Computer", None)
     assert not ingestion.candidate_resource(URL, "Admission eligibility criteria", None)
+
+
+def test_quarantine_removes_roster_versions_and_preserves_shared_objects(tmp_path, monkeypatch):
+    raw = tmp_path / "raw.pdf"
+    extracted = tmp_path / "roster.json"
+    for path in (raw, extracted):
+        path.write_bytes(b"fixture")
+    version = {
+        "artifact_id": "fixture",
+        "raw_path": raw.name,
+        "extracted_path": extracted.name,
+    }
+    roster = {
+        "source_id": "MMCOE",
+        "source_url": "https://mmcoe.edu.in/roster.pdf",
+        "discovery_label": "",
+        "referring_url": ingestion.MMCOE_ELIGIBILITY_INDEX,
+        "status": "collected",
+        "versions": [version],
+    }
+    allowed = {
+        **roster,
+        "source_url": "https://mmcoe.edu.in/public-aggregate.pdf",
+        "referring_url": None,
+        "versions": [{**version, "extracted_path": "aggregate.json"}],
+    }
+    monkeypatch.setattr(quarantine, "DATA", tmp_path)
+    monkeypatch.setattr(quarantine, "configs", lambda: {"MMCOE": {}})
+    monkeypatch.setattr(quarantine, "inventory", lambda _: {"roster": roster, "allowed": allowed})
+    monkeypatch.setattr(quarantine, "asset_path", lambda path, _kind: tmp_path / path)
+    written = []
+    monkeypatch.setattr(quarantine, "manifest", written.append)
+
+    quarantine.main()
+    quarantine.main()
+
+    assert written == [roster]
+    assert roster["status"] == "restricted"
+    assert roster["versions"] == []
+    assert raw.is_file()
+    assert not extracted.exists()
+    assert (tmp_path / "reports" / "quarantine" / "extracted" / extracted.name).is_file()
 
 
 def test_approved_cet_viewer_preserves_pdf_bytes():
