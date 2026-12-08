@@ -1,8 +1,12 @@
 """Run development comparisons or the frozen Phase 2 remediation assessment."""
 
 import argparse
+import csv
 import json
+from hashlib import sha256
 from time import perf_counter
+
+from sqlalchemy import text
 
 from app.ingestion.__main__ import CONFIG, DATA, read_json, save
 
@@ -11,6 +15,24 @@ from .evaluate import QueryVectors, cases, evaluate_structured, measure_mode
 from .retrieval import KnowledgeService, SearchFilters, SearchRequest
 
 EMPTY = {"no_match", "year_unavailable", "confirmation_required"}
+FINAL_SET = CONFIG / "retrieval-validation-final.tsv"
+
+
+def frozen_cases():
+    with FINAL_SET.open(encoding="utf-8") as stream:
+        rows = csv.reader(
+            (line for line in stream if line.strip() and not line.startswith("#")), delimiter="\t"
+        )
+        return [
+            {
+                "id": identifier,
+                "language": language,
+                "filters": {"topic": topic},
+                "query": query,
+                "urls": targets.split("|"),
+            }
+            for identifier, language, topic, query, targets in rows
+        ]
 
 
 def evaluate_validation(service, entries):
@@ -30,9 +52,18 @@ def evaluate_validation(service, entries):
                 for item in result.results
             )
         else:
-            passed = any(
-                row["url"] in citation.url for item in result.results for citation in item.citations
+            targets = row["urls"] if "urls" in row else [row["url"]]
+            rank = next(
+                (
+                    index
+                    for index, item in enumerate(result.results, 1)
+                    if any(
+                        target in citation.url for citation in item.citations for target in targets
+                    )
+                ),
+                None,
             )
+            passed = rank is not None
         results.append(
             {
                 "id": row["id"],
@@ -41,6 +72,19 @@ def evaluate_validation(service, entries):
                 "language": row["language"],
             }
         )
+        if "urls" in row or "url" in row:
+            results[-1].update(
+                rank=rank,
+                top_urls=[citation.url for item in result.results for citation in item.citations],
+                valid_citations=all(
+                    citation.active
+                    and citation.url.startswith("https://")
+                    and citation.version
+                    and citation.artifact
+                    for item in result.results
+                    for citation in item.citations
+                ),
+            )
     return results
 
 
@@ -48,14 +92,38 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--final", action="store_true")
     parser.add_argument(
+        "--closure",
+        action="store_true",
+        help="Assess the new frozen validation set and all original regressions",
+    )
+    parser.add_argument(
         "--checkpoint", default="current", choices=("one", "two", "three", "current")
     )
     args = parser.parse_args()
+    args.final = args.final or args.closure
     entries = list(cases())
     if not args.final:
         entries = [row for row in entries if row["split"] == "development"]
     engine = connect()
     try:
+        frozen = frozen_cases() if args.closure else []
+        if frozen:
+            with engine.connect() as connection:
+                indexed = list(
+                    connection.scalars(
+                        text("""SELECT DISTINCT r.url FROM kb_evidence e
+                    JOIN kb_version v ON v.id=e.version_id JOIN kb_resource r ON r.id=v.resource_id
+                    WHERE e.active AND v.active AND e.chunk_id IS NOT NULL""")
+                    )
+                )
+            if len(frozen) != 30 or any(
+                not any(target in url for url in indexed)
+                for row in frozen
+                for target in row["urls"]
+            ):
+                raise ValueError(
+                    "frozen evaluation requires 30 cases with archived active evidence"
+                )
         encoder = QueryVectors()
         service = KnowledgeService(engine, encoder)
         started = perf_counter()
@@ -87,7 +155,10 @@ def main():
                         }
                     )
             report["future_cap"] = future
-        stage = "final" if args.final else args.checkpoint
+        if args.closure:
+            report["frozen_label_sha256"] = sha256(FINAL_SET.read_bytes()).hexdigest()
+            report["frozen_validation"] = evaluate_validation(service, frozen)
+        stage = "closure" if args.closure else "final" if args.final else args.checkpoint
         save(DATA / "reports" / f"phase2-remediation-{stage}.json", report)
         print(json.dumps(report, ensure_ascii=False))
     finally:

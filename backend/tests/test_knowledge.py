@@ -8,9 +8,11 @@ from app.knowledge.common import stable_id
 from app.knowledge.corpus import academic_year, normalise, segments
 from app.knowledge.embeddings import DIMENSIONS, vector_literal
 from app.knowledge.evaluate import cases
+from app.knowledge.remediation import frozen_cases
 from app.knowledge.retrieval import (
     SearchFilters,
     SearchRequest,
+    document_keywords,
     fuse,
     lexical_query,
     query_conditions,
@@ -259,3 +261,23 @@ def test_domain_aliases_preserve_unicode_years_and_identifiers():
         keywords.split()
     )
     assert codes == ["0615624511t"]
+
+
+def test_institutional_scholarship_catalogue_matches_plural_title():
+    query = "College chhatravritti portal ka link"
+    institutional, _ = document_keywords(query, "institution")
+    provider, _ = document_keywords(query, "scholarship")
+    assert {"scholarship", "scholarships"} <= set(institutional.split())
+    assert "scholarships" not in provider.split()
+
+
+def test_frozen_phase_2_closure_cases_are_distinct_and_multilingual():
+    frozen = frozen_cases()
+    assert (
+        len(frozen)
+        == len({row["query"] for row in frozen})
+        == len({row["id"] for row in frozen})
+        == 30
+    )
+    assert not {row["query"] for row in frozen} & {row["query"] for row in cases()}
+    assert {row["language"] for row in frozen} == {"en", "hi", "hi-Latn", "mr", "mr-Latn", "mixed"}

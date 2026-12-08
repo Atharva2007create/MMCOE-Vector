@@ -211,6 +211,7 @@ def measure_mode(service, entries, mode, limit, rerank=False):
         }
         groups[entry["split"]].append(outcome)
         groups[entry["language"]].append(outcome)
+        groups[f"{entry['split']}:{entry['language']}"].append(outcome)
     return {key: measure(rows) for key, rows in groups.items()}
 
 

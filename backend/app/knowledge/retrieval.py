@@ -261,6 +261,17 @@ def lexical_query(query):
     ]
 
 
+def document_keywords(query, topic):
+    keywords, identifiers = lexical_query(query)
+    terms = set(keywords.split())
+    if topic == "institution" and "scholarship" in terms and "scholarships" not in terms:
+        # The simple PostgreSQL dictionary and the title matcher preserve whole words.
+        keywords += " scholarships"
+    if topic == "admission" and {"eligibility", "reservation", "rules"} & terms:
+        keywords += " brochure rules"
+    return keywords, identifiers
+
+
 def query_conditions(filters, fact=False):
     params = {}
     checks = ["v.review_status <> 'WITHHELD'"]
@@ -484,11 +495,7 @@ class KnowledgeService:
         filters = request.filters
         where, params = query_conditions(filters)
         params["candidate"] = request.candidates
-        keywords, identifiers = lexical_query(request.query)
-        if filters.topic == "admission" and {"eligibility", "reservation", "rules"} & set(
-            keywords.split()
-        ):
-            keywords += " brochure rules"
+        keywords, identifiers = document_keywords(request.query, filters.topic)
         params.update(lexical=keywords, identifiers=identifiers)
         eligible = f"SELECT DISTINCT e.chunk_id FROM kb_evidence e {EVIDENCE_JOIN} WHERE {where}"
         if filters.latest_available:

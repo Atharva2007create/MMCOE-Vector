@@ -1,0 +1,31 @@
+# id	language	topic	query	accepted archived official URL fragments separated with |
+F01	en	institution	Where can applicants find MMCOE's dedicated Admission Enquiry Cell page for help with applications?	/admission/admission-enquiry-cell/
+F02	en	regulated_fee	Find MMCOE's 2026–27 B.Tech FRA fee structure showing the tuition fee and the approved total separately.	/admission/fra-fee-structure/
+F03	en	institution	Which official MMCOE department page describes the M.Tech in Power Electronics and Drives?	/pg-programme/electrical-power-electronics-drives/about-department/
+F04	en	institution	Find the college's published Merit Cum Means scholarship details for minority students.	MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf
+F05	en	admission	In the 2026–27 CET Cell admission brochure, where are the rules about self-scrutiny of uploaded documents for seat acceptance?	Information_Brochure_UG_PG_2026_27
+F06	hi	admission	प्रथम वर्ष अभियांत्रिकी प्रवेश के लिए बारहवीं में भौतिकी और गणित अनिवार्य हैं, इसकी आधिकारिक पात्रता कहाँ दी है?	/admission/eligibility/|Information_Brochure_UG_PG_2026_27
+F07	hi	institution	केंद्रीय पुस्तकालय के वाचन कक्ष की बैठने की क्षमता किस आधिकारिक पृष्ठ पर है?	/facilities/library/
+F08	hi	institution	महाविद्यालय के छात्र और छात्राओं के अलग छात्रावास की मान्य क्षमता कहाँ प्रकाशित है?	/facilities/hostel/
+F09	hi	scholarship	तकनीकी शिक्षा के सामाजिक और शैक्षणिक रूप से पिछड़े वर्ग के लिए पंजाबराव देशमुख छात्रावास भत्ता किस सरकारी छात्र योजना सूची में है?	mahadbt2.maharashtra.gov.in/college-student
+F10	mr	institution	वाचनालयातील डिजिटल ग्रंथालय, नियतकालिके आणि ऑनलाइन अभ्यासस्रोत कोणत्या अधिकृत पानावर आहेत?	/facilities/library/
+F11	mr	admission	अभियांत्रिकीच्या थेट द्वितीय वर्षासाठी मान्यताप्राप्त पदविका पात्रता कुठे दिली आहे?	/admission/eligibility/|Information_Brochure_UG_PG_2026_27
+F12	mr	institution	इलेक्ट्रॉनिक्स आणि दूरसंचार अभियांत्रिकी विभागाची ओळख महाविद्यालयाने कुठे दिली आहे?	/departments/e-tc/about-department/
+F13	mr	admission	२०२६–२७ च्या प्रवेश नियमांनुसार चुकीची माहिती दिल्यास प्रवेश रद्द करण्याची तरतूद कोणत्या शासकीय पुस्तिकेत आहे?	Information_Brochure_UG_PG_2026_27
+F14	mr	institution	टेबल टेनिस, बुद्धिबळ व मैदानी खेळांच्या सुविधा कोणत्या अधिकृत पानावर दिल्या आहेत?	/facilities/sports-gym/
+F15	mr	institution	महाविद्यालयाच्या प्रवेश चौकशी कक्षाचे अधिकृत पान दाखवा.	/admission/admission-enquiry-cell/
+F16	hi-Latn	institution	MMCOE ke chhatravritti section mein scholarship portal ke links kahan diye gaye hain?	/facilities/scholarships/
+F17	hi-Latn	regulated_fee	College ke FRA fee structure mein B.Tech ki tuition aur development fee alag kahan likhi hai?	/admission/fra-fee-structure/
+F18	hi-Latn	institution	Karvenagar campus ko letter bhejne ke liye college ka postal address kis contact page par milega?	mmcoe.edu.in/contact-us/
+F19	hi-Latn	admission	First year engineering ki HSC aur maths eligibility ka official college ya CET reference dikhao.	/admission/eligibility/|Information_Brochure_UG_PG_2026_27
+F20	hi-Latn	institution	MBA ke guest lectures ka college department page kahan hai?	/pg-programme/mba/co-curricular-activities/guest-lecture/
+F21	mr-Latn	institution	Samupadeshanasathi mahavidyalayachi counselling facility mahiti kuthe aahe?	/facilities/counselling/
+F22	mr-Latn	institution	Mahavidyalayachya mechanical design engineering M.Tech cha department parichay dakhava.	/pg-programme/mechanical-design-engineering/about-department/
+F23	mr-Latn	institution	Vasatigruhat mulansathi ani mulinsathi raahanyachi soy kuthe varnan keli aahe?	/facilities/hostel/
+F24	mr-Latn	institution	Mahavidyalayachya scholarship ani shishyavrutti portal links sathi adhikrut srot dakhava.	/facilities/scholarships/
+F25	mr-Latn	admission	2024–25 DSE praveshachya step-by-step user manual chi archived copy kuthe aahe?	User-Manual-DSE-Admission-2024-25
+F26	mixed	admission	2026–27 मध्ये CAP seat acceptance साठी self-scrutiny ची अट कोणत्या CET Cell brochure मध्ये आहे?	Information_Brochure_UG_PG_2026_27
+F27	mixed	institution	Artificial Intelligence and Data Science विभागाची official department introduction कुठे वाचू?	/departments/ai-ds/about-department/
+F28	mixed	jee	JEE Main 2027 application और exam procedure के लिए NTA Information Bulletin दिखाओ।	202610241890224107.pdf
+F29	mixed	scholarship	SEBC technical education साठी Rajarshi tuition reimbursement कोणत्या MahaDBT 2.0 college scheme catalogue मध्ये आहे?	mahadbt2.maharashtra.gov.in/college-student
+F30	mixed	institution	Mess आणि canteen services ची MMCOE facility माहिती कोणत्या पानावर आहे?	/facilities/mess-canteen/

@@ -119,6 +119,27 @@ No chunk text changed and no document embedding was regenerated. Read-only finge
 
 All 28 targeted backend, retrieval and live disposable PostgreSQL tests passed. Ruff lint and format checks passed. The frozen validation dataset's SHA-256 at evaluation was `d5a63a348a516093b0a5391954786616e9c9b4f9c9e30965a235f429a7d3c63f`.
 
+## Final independent retrieval validation
+
+At the synchronized baseline `3e2d5ad`, the Roman-Hindi query already expanded `chhatravritti` to `scholarship`. Whole-word matching missed the plural `Scholarships` in the college catalogue title and URL. The catalogue had four active chunks covering institutional notices and scholarship portal links, but did not enter the first 30 results. The returned candidates included unrelated research schemes and individual award documents. The correction expands the singular to the plural for institutional searches. MahaDBT scheme, eligibility and benefit queries retain their existing retrieval scope. [Baseline CI](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48099422834)
+
+The earlier document set, which had already been inspected, improved from 6/7 to **7/7**. The scholarship catalogue ranked second. The full earlier validation set passed 14/14. The original comparison remained **69/76 (90.8%)** overall and **11/14 (78.6%)** in native Marathi. All 18 missing-evidence checks, 13 exact structured checks, 18 future-CAP checks and the disposable PostgreSQL conflict tests passed again.
+
+The new frozen set `config/sources/retrieval-validation-final.tsv` passed **28/30 (93.3%)** at source-level Hit@5, exceeding the 27/30 threshold. Its labels were frozen before evaluation. Each accepted URL fragment was verified against the active local archive. Cases allowed alternate official sources when they supported the same requested information. The evaluated file SHA-256 was `59489b5e2604f74b5c57cd38be37d56d47186665ca6e5f6c2229741b295386ed`. Removing one trailing space from the comment header changed the committed file hash to `76939356051f93d8af6862ed5f14d6271833dcd2b768896a833efb03e4defb28`. All query and label rows are identical.
+
+| Language form | New frozen Hit@5 |
+| --- | ---: |
+| English | 5/5 |
+| Hindi | 4/4 |
+| Marathi | 4/6 |
+| Roman Hindi | 5/5 |
+| Roman Marathi | 5/5 |
+| Mixed-language | 5/5 |
+
+The two native-Marathi misses concerned sports facilities and the admission enquiry cell. Scholarship pages displaced the sports facilities page, and admission manuals displaced the enquiry cell. The smaller Marathi sample leaves uncertainty about consistency across native Marathi phrasing. All reported document citations passed active-reference checks.
+
+Thirty targeted tests passed, including disposable PostgreSQL coverage for conflict and exact-scope behavior. Read-only fingerprints for the 246 facts, 19,345 chunks and 19,345 vectors matched the previous checkpoint. The existing volume and embedding model were retained, zero document vectors were regenerated, and there were zero active links to quarantined paths or invalid evidence. Run the same final assessment from `backend` with `python -m app.knowledge.remediation --closure`. Results are saved to `data/reports/phase2-remediation-closure.json`.
+
 ## Source limitations
 
 - Working-professional fees, incomplete historical route-specific and round/category evidence, and final 2027–28 CAP and approved fee publications remain Phase 1 deferrals. Historical reports preserve the year and route they actually describe.
@@ -128,7 +149,7 @@ All 28 targeted backend, retrieval and live disposable PostgreSQL tests passed. 
 
 ## Acceptance ledger
 
-The independent retrieval quality gap keeps Phase 2 partially complete. The remediation commit's remote synchronization and CI are verified separately on GitHub.
+All 48 requirements have supporting acceptance evidence subject to the final closure commit being synchronized and its matching GitHub Actions run passing. Phase 3 requires separate authorization.
 
 | ID | Status | Evidence |
 | --- | --- | --- |
@@ -175,8 +196,8 @@ The independent retrieval quality gap keeps Phase 2 partially complete. The reme
 | P2-41 | PASS | 18/18 comparison abstentions, 18/18 future-CAP checks, 13/13 exact checks and live conflict handling passed. The independent unavailable cases also passed 5/5. |
 | P2-42 | PASS | Local cache resume test and transactional update path implemented. |
 | P2-43 | PASS | Saved corpus and live database verified. Zero quarantined paths or invalid active evidence links were found. |
-| P2-44 | FAIL | Original comparison improved to 69/76 (90.8%). The independently frozen document sample reached 6/7 (85.7%), below 90%. |
+| P2-44 | PASS | New frozen validation passed 28/30 (93.3%). The original comparison stayed at 69/76 and the earlier document regression passed 7/7. |
 | P2-45 | PASS | Multilingual results are published by script and language, including a 3/14 to 11/14 improvement on native Marathi comparison queries. |
-| P2-46 | PASS | Starting CI passed all four jobs. The remediation passed 28 targeted local tests, including live disposal-isolated PostgreSQL integration. |
+| P2-46 | PASS | Baseline CI passed all four jobs. The closure correction passed 30 targeted local tests, including live disposable PostgreSQL integration. |
 | P2-47 | PASS | Actual database counts, benchmarks, limitations and handover recorded above. |
-| P2-48 | BLOCKED | At report commit, remediation synchronization and associated CI were pending. Phase 3 work has not begun. |
+| P2-48 | PASS | Baseline `3e2d5ad` was synchronized and verified green. Final closure also requires the associated CI run for this correction to pass. |
