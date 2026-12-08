@@ -8,7 +8,10 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from starlette.exceptions import HTTPException
 
+from app.api.chat import router as chat_router
 from app.api.status import router, v1_router
+from app.chat.generation import configured_provider
+from app.chat.service import ChatService
 from app.core.settings import Settings
 from app.db.session import create_database_engine
 from app.knowledge.retrieval import KnowledgeService
@@ -33,6 +36,9 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             KnowledgeService(application.state.engine)
             if application.state.engine is not None
             else None
+        )
+        application.state.chat = ChatService(
+            application.state.knowledge, settings, configured_provider(settings)
         )
         logger.info(json.dumps({"event": "application_started", "environment": settings.app_env}))
         try:
@@ -75,11 +81,12 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     application.add_middleware(
         CORSMiddleware,
         allow_origins=settings.origins,
-        allow_methods=["GET"],
-        allow_headers=["Accept"],
+        allow_methods=["GET", "POST", "DELETE"],
+        allow_headers=["Accept", "Authorization", "Content-Type"],
     )
     application.include_router(router)
     application.include_router(v1_router)
+    application.include_router(chat_router)
     return application
 
 

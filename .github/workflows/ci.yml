@@ -21,6 +21,7 @@ jobs:
       - run: python -m pip check
       - run: python -m pytest tests/test_ingestion.py
       - run: python -m pytest tests/test_knowledge.py -m 'not integration'
+      - run: python -m pytest tests/test_chat.py -m 'not integration'
   backend:
     runs-on: ubuntu-latest
     defaults:
@@ -49,7 +50,7 @@ jobs:
       - run: python -m pip check
       - run: python -m ruff check . && python -m ruff format --check .
       - run: python -m pytest tests/test_api.py
-      - run: python -m pytest tests/test_postgres.py -m integration
+      - run: python -m pytest tests/test_postgres.py tests/test_chat.py -m integration
         env:
           TEST_DATABASE_URL: postgresql://mmcoe_test:ci-only-password@127.0.0.1:5432/mmcoe_test
   frontend:

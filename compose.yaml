@@ -26,10 +26,14 @@ services:
       POSTGRES_USER: ${POSTGRES_USER:-mmcoe_vector}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
       CORS_ALLOWED_ORIGINS: ${CORS_ALLOWED_ORIGINS:-http://localhost:3000}
+      CHAT_RETENTION_HOURS: ${CHAT_RETENTION_HOURS:-24}
+      CHAT_REQUESTS_PER_MINUTE: ${CHAT_REQUESTS_PER_MINUTE:-12}
     ports: ["127.0.0.1:${BACKEND_PORT:-8000}:8000"]
     volumes:
       - ./backend/app:/app/app
       - ./backend/migrations:/app/migrations
+      - ./config/sources:/config/sources:ro
+      - ./data/processed/model-cache:/data/processed/model-cache:ro
     depends_on:
       db:
         condition: service_healthy

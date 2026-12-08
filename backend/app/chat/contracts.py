@@ -1,0 +1,107 @@
+from datetime import datetime
+from decimal import Decimal
+from typing import Literal
+from uuid import UUID
+
+from pydantic import BaseModel, ConfigDict, Field
+
+Status = Literal[
+    "answered",
+    "partially_answered",
+    "clarification_required",
+    "information_unavailable",
+    "conflicting_evidence",
+    "out_of_scope",
+    "service_unavailable",
+]
+
+
+class Contract(BaseModel):
+    model_config = ConfigDict(extra="forbid", hide_input_in_errors=True)
+
+
+class Message(Contract):
+    message: str = Field(min_length=1, max_length=1500, repr=False)
+    language: Literal["en", "hi", "mr"] | None = None
+
+
+class Parameters(Contract):
+    year: str | None = None
+    exam_year: int | None = None
+    programme: str | None = None
+    branches: tuple[str, ...] = ()
+    route: str | None = None
+    round: str | None = None
+    exam: str | None = None
+    category: str | None = None
+    seat: str | None = None
+    quota: str | None = None
+    choice: str | None = None
+    institute: str | None = None
+    merit: Decimal | None = None
+    measure: Literal["rank", "percentile", "percentage", "marks"] | None = None
+    income: Decimal | None = None
+    budget: Decimal | None = None
+    domicile: str | None = None
+    qualification: str | None = None
+    scheme: str | None = None
+    hostel: bool = False
+
+
+class Context(Contract):
+    intents: tuple[str, ...] = ()
+    parameters: Parameters = Field(default_factory=Parameters)
+
+
+class Citation(Contract):
+    id: str
+    evidence_id: str
+    source_family: str
+    title: str
+    url: str
+    academic_year: str | None = None
+    section: str | None = None
+    page: int | None = None
+    record_id: str | None = None
+
+
+class Block(Contract):
+    kind: str
+    text: str
+    citations: list[str] = Field(default_factory=list)
+    values: dict[str, str] = Field(default_factory=dict)
+
+
+class Answer(Contract):
+    conversation_id: UUID
+    message_id: UUID
+    timestamp: datetime
+    status: Status
+    answer: str
+    intents: list[str]
+    domains: list[str]
+    answer_language: Literal["en"] = "en"
+    input_language: str
+    academic_year: str | None = None
+    citations: list[Citation] = Field(default_factory=list)
+    blocks: list[Block] = Field(default_factory=list)
+    clarification: list[str] = Field(default_factory=list)
+    assumptions: list[str] = Field(default_factory=list)
+    limitations: list[str] = Field(default_factory=list)
+    follow_up: list[str] = Field(default_factory=list)
+    provider_status: str = "deterministic"
+
+
+class Session(Contract):
+    conversation_id: UUID
+    token: str = Field(repr=False)
+    expires_at: datetime
+
+
+class StatusResponse(Contract):
+    available: bool
+    generation: str
+
+
+class ProviderPlan(Contract):
+    evidence_ids: list[str] = Field(min_length=1, max_length=8)

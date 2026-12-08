@@ -1,6 +1,6 @@
 from typing import Literal
 
-from pydantic import SecretStr, field_validator
+from pydantic import Field, SecretStr, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 from sqlalchemy.engine import URL, make_url
 from sqlalchemy.exc import ArgumentError
@@ -27,6 +27,16 @@ class Settings(BaseSettings):
     gemini_model: str = ""
     embedding_provider: str = ""
     embedding_model: str = ""
+    llm_provider: Literal["deterministic", "gemini", "ollama"] = "deterministic"
+    llm_model: str = ""
+    llm_enabled: bool = False
+    llm_timeout_seconds: float = Field(8, ge=1, le=25)
+    llm_max_output_tokens: int = Field(256, ge=64, le=512)
+    llm_max_context_tokens: int = Field(3500, ge=512, le=5000)
+    llm_max_calls_per_request: int = Field(2, ge=1, le=2)
+    chat_retention_hours: int = Field(24, ge=1, le=168)
+    chat_history_limit: int = Field(12, ge=2, le=24)
+    chat_requests_per_minute: int = Field(12, ge=1, le=60)
 
     @field_validator("database_url")
     @classmethod

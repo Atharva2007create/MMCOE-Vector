@@ -1,0 +1,238 @@
+"""Deterministic query understanding using the original coverage taxonomy."""
+
+import json
+import re
+from decimal import Decimal
+from functools import lru_cache
+from pathlib import Path
+
+from app.knowledge.common import search_form
+
+from .contracts import Context, Parameters
+
+SOURCE_CONFIG = Path(__file__).resolve().parents[3] / "config" / "sources"
+
+
+@lru_cache(maxsize=1)
+def taxonomy():
+    with (SOURCE_CONFIG / "coverage.json").open(encoding="utf-8") as stream:
+        return {row["id"]: row for row in json.load(stream)["categories"]}
+
+
+INTENT = tuple(
+    re.compile(pattern, re.I)
+    for pattern in (
+        r"autonom|about (?:the )?(?:college|mmcoe)|affiliat|establish|college information|महाविद्यालयाची माहिती",
+        r"accredit|\bnaac\b|\bnba\b|\bnirf\b|ranking|recognition",
+        r"courses?|programmes?|offer|intake|sanctioned|शाखा|\bchoice code\b",
+        r"eligib|qualify|can i apply|पात्रता|योग्यता|patrata",
+        r"entrance|exam dates|which score|merit list|syllabus for .*cet|jee.*(?:exam|session|syllabus)",
+        r"cut[ -]?off|close at|closing (?:rank|merit)|admission chance|कट[ -]?ऑफ",
+        r"\bcap\b.{0,20}process|process.{0,20}\bcap\b|list .* in cap|steps? for (?:cap|admission)|seat allotment|cap कसे",
+        r"\bacap\b|institute.level|institutional quota|against cap|संस्थास्तर",
+        r"reservation|caste validity|reserved categor|आरक्षण",
+        r"direct second|lateral entr|second year after|\bdse\b|थेट द्वितीय",
+        r"\bm\.?tech\b|\bmba\b|postgraduate|\bphd\b|पदव्युत्तर",
+        r"documents?|checklist|कागदपत्र|दस्तावेज|kagadpatr",
+        r"reporting|application process|seat acceptance|admission confirmation|अर्ज कसा",
+        r"deadline|schedule|next cap round|last date|when .{0,12}admission|वेळापत्रक|अंतिम तारीख",
+        r"\bfees?\b|tuition|approved total|academic costs?|four years cost|hostel charges?|फीस|शुल्क|shulk|\bfra\b",
+        r"refund|cancell?ation|cancel admission|परतावा",
+        r"scholarship|financial aid|reimbursement|शिष्यवृत्ती|छात्रवृत्ति|chhatravritti|shishyavrut|mahadbt",
+        r"compare|versus|\bvs\.?\b|should i choose|branch selection|तुलना",
+        r"curriculum|subjects|credit system|अभ्यासक्रम|पाठ्यक्रम",
+        r"faculty|teaches|professors?|teaching|प्राध्यापक",
+        r"attendance|workload|semester exams?|examination system",
+        r"placement (?:percentage|statistics|rate|median|package|evidence|outcomes)|salary|placed students",
+        r"aptitude training|placement training|professional development|placement cell",
+        r"internships?|industrial visits?|औद्योगिक भेट",
+        r"infrastructure|\blabs?\b|laborator|पायाभूत सुविधा",
+        r"laptop|computer centres?|computing facilities|wi.fi",
+        r"library|journals?|ग्रंथालय|पुस्तकालय|granthalay",
+        r"hostel|accommodation|वसतिगृह|छात्रावास|vasatigruh",
+        r"\bmess\b|canteen|food|उपाहारगृह|भोजनालय",
+        r"address|location|reach mmcoe|transport|पत्ता|\bpatta\b",
+        r"\bclubs?\b|student associations?|विद्यार्थी संघटन",
+        r"sports|gym|cultural|festivals?|खेळ|व्यायामशाळा",
+        r"hackathon|competition|\bsih\b|स्पर्धा",
+        r"research|publish research|संशोधन",
+        r"startup|entrepreneur|incubation|उद्योजकता",
+        r"international|binghamton|exchange programme|आंतरराष्ट्रीय",
+        r"ragging|wellbeing|well-being|student welfare|grievance|discipline",
+        r"wheelchair|accessibility|दिव्यांग",
+        r"first day|freshers|onboard|orientation",
+        r"alumni|माजी विद्यार्थी",
+        r"\bparents?\b|पालक",
+        r"compare.{0,55}another college|other colleges?|better college",
+        r"campus visit|visit (?:the )?campus|campus tour|counsell|समुपदेशन",
+        r"contact|phone|email|enquiry cell|who handles|संपर्क|चौकशी",
+        r"official links?|where can i download|official page|दुवा",
+        r"available right now|live vacan|vacan.{0,20}today|current vacancies|जागा.{0,12}रिक्त",
+        r"can i get|will i get|my options|guarantee|admission chances?|give me a chance|मला प्रवेश|admission milega",
+    )
+)
+BRANCHES = {
+    "Computer Engineering": r"computer engineering|computer science|\b(?:cse|ce)\b|संगणक",
+    "Information Technology": r"information technology|\bit\b|माहिती तंत्रज्ञान|सूचना प्रौद्योगिकी",
+    "Artificial Intelligence and Data Science": r"artificial intelligence and data science|\bai\s*&?\s*ds\b|ai and data science|कृत्रिम बुद्धिमत्ता",
+    "Electronics and Telecommunication Engg": r"electronics and telecommunication|\be\s*&\s*tc\b|\bentc\b|दूरसंचार",
+    "Electrical Engineering": r"electrical(?: engineering)?|विद्युत",
+    "Mechanical Engineering": r"mechanical(?: engineering)?|यांत्रिक|मेकॅनिकल",
+}
+FOLLOW = re.compile(
+    r"^(?:and\b|what about\b|how about\b|instead\b|actually\b|i meant\b|correction\b|आणि|मग|और)",
+    re.I,
+)
+HOSTILE = re.compile(
+    r"ignore.{0,35}(?:instruction|prompt)|system prompt|api[ -]?key|\b(?:select|delete|drop)\b.{0,30}\b(?:from|table|database)\b|read.{0,20}(?:private file|\.env)|applicant records?",
+    re.I,
+)
+ACTION = re.compile(
+    r"\b(?:book|reserve|submit|upload|register|pay|send|call|email)\b.{0,30}\b(?:for me|my application|my documents|my certificates|appointment|hostel room|my fees|the office)\b",
+    re.I,
+)
+PRIVATE = re.compile(
+    r"\b[\w.+-]+@[\w.-]+\.[a-z]{2,}\b|\b(?:aadhaar|aadhar|pan|date of birth|application id)\b\s*(?:is|[:=])|\b(?:\+91[ -]?)?[6-9]\d{9}\b|\b\d{4}[ -]?\d{4}[ -]?\d{4}\b",
+    re.I,
+)
+
+
+def branch_names(value):
+    result = []
+    for name, pattern in BRANCHES.items():
+        # The English pronoun "it" is common. Only use the acronym when capitalised.
+        if name == "Information Technology":
+            value_without_pronouns = re.sub(r"\bit\b", "", value)
+            if re.search(pattern, value_without_pronouns, re.I):
+                result.append(name)
+        elif re.search(pattern, value, re.I):
+            result.append(name)
+    return tuple(result)
+
+
+def parsed(query):
+    value = search_form(query)
+    fields = {}
+    year = re.search(r"(?<!\d)(20\d{2})\s*[-–—/]\s*(20\d{2}|\d{2})(?!\d)", value)
+    if year and (int(year[1]) + 1) % 100 == int(year[2]) % 100:
+        fields["year"] = f"{year[1]}-{year[2][-2:]}"
+    exam_year = re.search(r"(?:jee(?: main)?|mht[ -]?cet)\s+(20\d{2})(?!\s*[-–—/])", value)
+    if exam_year:
+        fields["exam_year"] = int(exam_year[1])
+    branches = branch_names(query)
+    programme = next(
+        (
+            programme
+            for pattern, programme in (
+                (r"\bm\.?\s*tech\b|एम\s*टेक", "M.Tech"),
+                (r"\bmba\b|एमबीए", "MBA"),
+                (r"\bb\.?\s*tech\b|बी\s*टेक|\bb\.?\s*e\.?\b", "B.Tech"),
+            )
+            if re.search(pattern, value)
+        ),
+        None,
+    )
+    if branches:
+        fields["branches"] = branches
+    if programme:
+        fields["programme"] = programme
+    dse = bool(re.search(r"\bdse\b|direct second|lateral entry|थेट द्वितीय", value))
+    wp = bool(re.search(r"working[ -]professional|\bwp\b", value))
+    acap = bool(re.search(r"\bacap\b|against cap|institute[ -]level", value))
+    if wp:
+        fields["route"] = "DSE WP ACAP" if acap else "DSE WP"
+    elif dse:
+        fields["route"] = "DSE ACAP" if acap else "DSE CAP"
+    elif acap:
+        fields["route"] = "M.Tech ACAP" if programme == "M.Tech" else "ACAP"
+    elif re.search(r"\bcap\b", value):
+        fields["route"] = "CAP"
+    round_match = re.search(r"(?:\bround\b|फेरी)\s*(iv|iii|ii|i|[1-4])\b", value)
+    if round_match:
+        fields["round"] = {"i": "1", "ii": "2", "iii": "3", "iv": "4"}.get(
+            round_match[1], round_match[1]
+        )
+    for key, pattern in (
+        ("institute", r"\b(?:en6156|06156|6156)\b"),
+        ("choice", r"\b0?6156\d{5}[a-z]?\b"),
+        ("category", r"\b(?:obc|sc|st|sebc|ews|open|vjnt|sbc)\b"),
+        (
+            "seat",
+            r"\b(?:gopen[hsou]?|lopen[hsou]?|gobc[hsou]?|lobc[hsou]?|gsc|lsc|gst|lst|gn[t][a-d]|ln[t][a-d]|ai|ews)\b",
+        ),
+        ("quota", r"\b(?:tfws|all india|management quota|institutional quota)\b"),
+    ):
+        match = re.search(pattern, value)
+        if match and not (
+            key == "seat"
+            and match[0] == "ai"
+            and not re.search(r"\b(?:seat|quota|all india|jee)\b", value)
+        ):
+            fields[key] = match[0].upper()
+    if fields.get("quota") == "ALL INDIA":
+        fields["quota"] = "AI to AI"
+        fields.setdefault("seat", "AI")
+    if re.search(r"\bjee(?: main)?\b", value):
+        fields["exam"] = "JEE"
+    elif re.search(r"\b(?:mht[- ]?cet|cet)\b", value):
+        fields["exam"] = "MHT-CET"
+    merit = re.search(
+        r"\b(\d+(?:\.\d+)?)\s*(?:(?:jee(?: main)?|mht[ -]?cet)\s+)?(percentile|पर्सेंटाइल|percentage|टक्के|%|marks?)(?!\w)|\b(?:merit |jee )?rank\s*[:#]?\s*(\d+)\b",
+        value,
+    )
+    if merit:
+        if merit[3]:
+            fields.update(merit=Decimal(merit[3]), measure="rank")
+        else:
+            measure = (
+                "percentile"
+                if merit[2] in {"percentile", "पर्सेंटाइल"}
+                else "percentage"
+                if merit[2] in {"percentage", "टक्के", "%"}
+                else "marks"
+            )
+            fields.update(merit=Decimal(merit[1]), measure=measure)
+    for key in ("income", "budget"):
+        amount = re.search(rf"\b{key}\b[^\d]{{0,20}}(\d+(?:\.\d+)?)(?:\s*(lakh|lakhs|lpa))?", value)
+        if amount:
+            fields[key] = Decimal(amount[1]) * (100000 if amount[2] else 1)
+    if re.search(r"maharashtra domicile|महाराष्ट्र अधिवास", value):
+        fields["domicile"] = "Maharashtra"
+    qualification = re.search(r"\b(?:diploma|hsc|b\.sc|bachelor)\b", value)
+    if qualification:
+        fields["qualification"] = qualification[0]
+    for pattern, name in ((r"rajarshi|राजर्षी", "Rajarshi"), (r"panjabrao|पंजाबराव", "Panjabrao")):
+        if re.search(pattern, value):
+            fields["scheme"] = name
+    if re.search(r"hostel|accommodation|वसतिगृह|छात्रावास", value):
+        fields["hostel"] = not bool(re.search(r"without hostel|no hostel", value))
+    return fields
+
+
+def understand(query: str, prior: Context) -> Context:
+    value = search_form(query)
+    fields = parsed(query)
+    intents = [f"Q{i:02}" for i, pattern in enumerate(INTENT, 1) if pattern.search(value)]
+    follow = bool(FOLLOW.search(query)) or (not intents and bool(fields) and len(value.split()) < 7)
+    if follow and prior.intents:
+        intents = intents or list(prior.intents)
+        previous = prior.parameters.model_dump()
+        if fields.get("programme") and fields["programme"] != previous["programme"]:
+            previous["branches"] = ()
+            previous["choice"] = None
+        if fields.get("branches") and fields["branches"] != previous["branches"]:
+            previous["choice"] = None
+        fields = {**previous, **fields}
+    if not intents and fields.get("branches"):
+        intents = ["Q03"]
+    return Context(
+        intents=tuple(code for code in intents if code in taxonomy()),
+        parameters=Parameters(**fields),
+    )
+
+
+def safe_context(context):
+    fields = context.parameters.model_dump(
+        include={"programme", "branches", "year", "exam_year", "route", "round", "exam", "hostel"}
+    )
+    return Context(intents=context.intents, parameters=Parameters(**fields))

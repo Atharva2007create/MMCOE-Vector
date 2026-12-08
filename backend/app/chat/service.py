@@ -1,0 +1,771 @@
+import json
+import logging
+import re
+from datetime import UTC, datetime
+from functools import lru_cache
+from time import perf_counter
+from urllib.parse import urlsplit
+from uuid import uuid4
+
+from app.knowledge.retrieval import SearchFilters, SearchRequest, lexical_query
+from app.knowledge.terminology import requires_confirmation
+
+from .contracts import Answer, Block, Citation, Context
+from .generation import order_evidence
+from .query import ACTION, HOSTILE, PRIVATE, SOURCE_CONFIG, safe_context, taxonomy, understand
+from .reasoning import comparison, fee_total, hsc_threshold_excerpt
+
+LOGGER = logging.getLogger("mmcoe.chat")
+LABELS = {
+    "tuition": "Tuition",
+    "development": "Development",
+    "approved_total": "Approved academic fee",
+    "fee_and_mess": "Hostel and mess",
+    "refundable_deposit": "Refundable deposit",
+    "total": "Published hostel total",
+}
+INSTITUTION = {
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q11",
+    "Q18",
+    "Q19",
+    "Q20",
+    "Q21",
+    "Q22",
+    "Q23",
+    "Q24",
+    "Q25",
+    "Q26",
+    "Q27",
+    "Q28",
+    "Q29",
+    "Q30",
+    "Q31",
+    "Q32",
+    "Q33",
+    "Q34",
+    "Q35",
+    "Q36",
+    "Q37",
+    "Q38",
+    "Q39",
+    "Q40",
+    "Q41",
+    "Q42",
+    "Q43",
+    "Q44",
+    "Q45",
+}
+FACT_AUTHORITY = {
+    "approved_fee": {"MAHA_FRA"},
+    "hostel_fee": {"MMCOE"},
+    "intake": {"MAHA_CET"},
+    "programme_offering": {"MAHA_CET"},
+    "cutoff": {"MAHA_CET", "MMCOE"},
+    "deadline": {"MAHA_CET", "MMCOE"},
+    "official_contact": {"MMCOE"},
+    "placement": {"MMCOE"},
+}
+DOC_AUTHORITY = {
+    "admission": {"MAHA_CET", "MMCOE"},
+    "jee": {"NTA_JEE"},
+    "institution": {"MMCOE"},
+    "scholarship": {"MAHADBT"},
+    "regulated_fee": {"MAHA_FRA", "MMCOE"},
+}
+INJECTION = re.compile(
+    r"ignore.{0,35}instructions?|(?:system|developer) prompt|override.{0,20}(?:prompt|instruction)|reveal.{0,25}(?:secret|credentials?)",
+    re.I,
+)
+OTHER_COURSE = re.compile(
+    r"\bnursing\b|\bpharmacy\b|\barchitecture\b|\bASLP\b|\bBHMCT\b|\bBCA\b|\bBAMS\b", re.I
+)
+
+
+@lru_cache(maxsize=1)
+def source_scopes():
+    with (SOURCE_CONFIG / "collection.json").open(encoding="utf-8") as stream:
+        return {key: row["scopes"] for key, row in json.load(stream)["sources"].items()}
+
+
+def official_url(url, family):
+    parsed = urlsplit(url)
+    return bool(
+        parsed.scheme == "https"
+        and not parsed.username
+        and not parsed.password
+        and parsed.port in {None, 443}
+        and any(
+            parsed.hostname == scope["host"]
+            and (
+                parsed.path in scope.get("paths", ())
+                or any(parsed.path.startswith(prefix) for prefix in scope.get("prefixes", ()))
+            )
+            for scope in source_scopes().get(family, ())
+        )
+    )
+
+
+class Evidence:
+    def __init__(self):
+        self.citations = {}
+        self.blocks = []
+        self.limits = []
+        self.outages = 0
+        self.conflict = False
+        self.calls = 0
+
+    def add(self, kind, message, items, values=None):
+        support = []
+        for item in items:
+            for raw in item.citations:
+                key = (raw.url, raw.page, raw.section, item.id)
+                if key not in self.citations:
+                    self.citations[key] = Citation(
+                        id=f"S{len(self.citations) + 1}",
+                        evidence_id=item.id,
+                        source_family=raw.source,
+                        title=raw.title,
+                        url=raw.url,
+                        academic_year=item.academic_year or raw.academic_year,
+                        section=raw.section,
+                        page=raw.page,
+                        record_id=item.id if item.type == "fact" else None,
+                    )
+                support.append(self.citations[key].id)
+        if support:
+            self.blocks.append(
+                Block(
+                    kind=kind,
+                    text=message,
+                    citations=list(dict.fromkeys(support)),
+                    values=values or {},
+                )
+            )
+
+
+class ChatService:
+    def __init__(self, knowledge, settings, provider=None):
+        self.knowledge = knowledge
+        self.settings = settings
+        self.provider = provider
+
+    def lookup(self, evidence, mode, fields, query=""):
+        if evidence.calls >= 8:
+            evidence.limits.append(
+                "This request spans more topics than can be checked in one reply."
+            )
+            return []
+        if self.knowledge is None:
+            evidence.outages += 1
+            return []
+        evidence.calls += 1
+        response = self.knowledge.search(
+            SearchRequest(
+                mode=mode,
+                query=query[:320],
+                limit=9 if mode == "structured" else 5,
+                filters=SearchFilters(**fields),
+            )
+        )
+        if response.availability == "service_unavailable":
+            evidence.outages += 1
+            return []
+        allowed = (
+            FACT_AUTHORITY.get(fields.get("fact_kind"), set())
+            if mode == "structured"
+            else DOC_AUTHORITY[fields["topic"]]
+        )
+        items = []
+        for item in response.results:
+            if fields.get("academic_year") and item.academic_year != fields["academic_year"]:
+                continue
+            sources = [
+                c
+                for c in item.citations
+                if c.active and c.source in allowed and official_url(c.url, c.source)
+            ]
+            if not sources:
+                continue
+            if mode == "structured":
+                if item.verification not in {"VERIFIED", "CONFLICTING"}:
+                    continue
+                record = item.record or {}
+                keys = (
+                    "programme",
+                    "branch",
+                    "route",
+                    "round",
+                    "seat_category",
+                    "quota",
+                    "exam",
+                    "choice_code",
+                )
+                if any(fields[key] != record.get(key) for key in keys if fields.get(key)):
+                    continue
+            items.append(item.model_copy(update={"citations": sources[:2]}))
+        return items
+
+    def facts(self, evidence, kind, **fields):
+        rows = self.lookup(
+            evidence,
+            "structured",
+            {"fact_kind": kind, **{key: val for key, val in fields.items() if val}},
+        )
+        if any(row.verification == "CONFLICTING" for row in rows):
+            evidence.conflict = True
+            for row in rows:
+                if row.verification == "CONFLICTING":
+                    value = row.record.get("amount") or row.record.get("event_date") or "See source"
+                    evidence.add(
+                        "conflict", f"A conflicting official record reports {value}.", [row]
+                    )
+            return []
+        return rows
+
+    def fees(self, e, p, *, academic=True, accommodation=False):
+        if not p.year:
+            return ["Which academic year should I use?"]
+        academic_total, hostel_total = None, None
+        if academic:
+            if not p.programme and not p.branches:
+                return ["Which programme should I use, B.Tech, M.Tech or MBA?"]
+            if p.route not in {None, "CAP"} or p.quota:
+                e.limits.append(
+                    "A verified fee for the requested route or quota is unavailable. The general academic fee cannot establish that amount."
+                )
+            else:
+                academic_total = self.fee_parts(e, "approved_fee", p.year, p.programme or "B.Tech")
+        if accommodation:
+            hostel_total = self.fee_parts(e, "hostel_fee", p.year)
+        if academic_total and hostel_total:
+            value = fee_total(None, None, academic_total[0], hostel_total[0])
+            e.add(
+                "fee_total",
+                f"Published academic and hostel totals add to ₹{value:,} for {p.year}. This includes any listed refundable deposit and leaves unverified charges separate.",
+                [academic_total[1], hostel_total[1]],
+                {"INR": str(value)},
+            )
+        return []
+
+    def fee_parts(self, evidence, kind, year, programme=None):
+        items = self.facts(evidence, kind, academic_year=year, programme=programme)
+        if not items:
+            evidence.limits.append(
+                f"No verified {'approved academic' if programme else 'hostel'} fee was found for {year}."
+            )
+            return None
+        unique = {
+            row.record["fee_type"]: row
+            for row in items
+            if row.record.get("fee_type") in LABELS and row.record.get("unit") == "INR"
+        }
+        if any(
+            row.record["amount"] != unique[row.record["fee_type"]].record["amount"]
+            for row in items
+            if row.record["fee_type"] in unique
+        ):
+            evidence.conflict = True
+            evidence.limits.append("Applicable fee records disagree. A total cannot be calculated.")
+            return None
+        amounts = {key: row.record["amount"] for key, row in unique.items()}
+        total_key = "approved_total" if programme else "total"
+        try:
+            total = fee_total(
+                amounts.get("tuition"), amounts.get("development"), amounts.get(total_key)
+            )
+        except ValueError:
+            evidence.conflict = True
+            evidence.limits.append("Published fee components disagree with the total.")
+            return None
+        for key, row in unique.items():
+            evidence.add(
+                "fee",
+                f"{programme or 'Accommodation'} · {year} · {LABELS[key]}: ₹{row.record['amount']}.",
+                [row],
+                {"INR": row.record["amount"]},
+            )
+        if total is None:
+            evidence.limits.append("The published total could not be verified.")
+            return None
+        return total, unique[total_key]
+
+    def cutoffs(self, e, p, personalised):
+        if personalised and p.merit is None:
+            return [
+                "Which exam and merit measure does your score refer to, such as JEE Main percentile or rank?"
+            ]
+        if personalised and p.measure not in {"rank", "percentile"}:
+            return [
+                "Do you have the official merit rank or percentile? Marks and qualifying percentages cannot be compared with those cutoffs."
+            ]
+        missing = [
+            label
+            for value, label in (
+                (p.branches or p.choice, "branch"),
+                (p.year, "academic year"),
+                (p.route, "admission route"),
+                (p.round, "round"),
+                (p.seat, "published seat category"),
+            )
+            if not value
+        ]
+        if missing:
+            return [f"Please specify the {', '.join(missing[:3])} for the cutoff."]
+        if personalised and not p.exam:
+            return ["Which examination or official merit list are you using?"]
+        if personalised and p.route.startswith("DSE") and p.exam:
+            e.limits.append(
+                "The archived DSE records do not establish comparability with the supplied entrance examination."
+            )
+            return []
+        for branch in p.branches[:2] or (None,):
+            items = self.facts(
+                e,
+                "cutoff",
+                academic_year=p.year,
+                programme=p.programme or "B.Tech",
+                branch=branch,
+                route=p.route,
+                round=p.round,
+                seat_category=p.seat,
+                quota=p.quota,
+                exam=p.exam,
+                choice_code=p.choice,
+            )
+            if not items:
+                e.limits.append(
+                    f"No verified comparable cutoff was found for {branch or p.choice} under those filters."
+                )
+            for row in items[:2]:
+                amount = row.record["amount"]
+                rank = row.record.get("details", {}).get("rank")
+                record_format = (
+                    f"{amount} percentile"
+                    if row.record.get("unit") == "PERCENTILE"
+                    else f"{amount} {row.record.get('unit', '')}".strip()
+                )
+                text = f"{branch or p.choice} · {p.year} · {p.route} round {p.round} · {p.seat}: historical cutoff {record_format}."
+                values = {"recorded_cutoff": amount}
+                if rank is not None:
+                    text += f" Published closing merit rank: {rank}."
+                if personalised:
+                    historical = (
+                        rank
+                        if p.measure == "rank"
+                        else amount
+                        if row.record.get("unit") == "PERCENTILE"
+                        else None
+                    )
+                    if historical is not None:
+                        try:
+                            delta = comparison(p.merit, str(historical), p.measure)
+                        except ValueError:
+                            e.limits.append("The supplied merit is outside the comparable range.")
+                        else:
+                            relation = (
+                                "stronger than"
+                                if delta > 0
+                                else "weaker than"
+                                if delta < 0
+                                else "equal to"
+                            )
+                            text += (
+                                f" Your supplied {p.measure} is {relation} the historical cutoff."
+                            )
+                            values["merit_advantage"] = str(delta)
+                    else:
+                        e.limits.append("The archived cutoff lacks the requested merit measure.")
+                e.add("historical_cutoff", text, [row], values)
+        e.limits.append(
+            "Historical cutoffs do not guarantee admission. Verify your eligibility and candidature with the official authority."
+        )
+        return []
+
+    def documents(self, e, query, topic, p, kind, *, anchor=None):
+        fields = {"topic": topic}
+        if p.year and topic in {"admission", "regulated_fee"}:
+            fields["academic_year"] = p.year
+        if p.exam_year and topic == "jee":
+            fields["examination_year"] = p.exam_year
+        qualified_hsc = (
+            kind == "admission_rule"
+            and p.qualification == "hsc"
+            and p.measure == "percentage"
+            and p.merit is not None
+            and re.search(
+                r"qualifying.subject.{0,20}aggregate|hsc.{0,25}aggregate|aggregate.{0,15}hsc",
+                query,
+                re.I,
+            )
+        )
+        reference = (
+            "MMCOE admission eligibility HSC Physics Mathematics Maharashtra State Candidature"
+            if qualified_hsc and not p.year
+            else query
+        )
+        rows = self.lookup(e, "hybrid", fields, reference)
+        if qualified_hsc:
+            rows = sorted(
+                rows,
+                key=lambda row: (
+                    not any(c.title.casefold().startswith("eligibility") for c in row.citations)
+                ),
+            )
+        if anchor:
+            anchored = [
+                row for row in rows if any(anchor in c.title.casefold() for c in row.citations)
+            ]
+            rows = anchored or [
+                row
+                for row in self.lookup(e, "hybrid", fields, f"MMCOE {anchor} facilities")
+                if any(anchor in c.title.casefold() for c in row.citations)
+            ]
+        for row in rows:
+            content = row.content or ""
+            if not content or INJECTION.search(content):
+                continue
+            if topic == "admission" and all(OTHER_COURSE.search(c.title) for c in row.citations):
+                continue
+            if (
+                topic == "admission"
+                and p.route
+                and p.route.startswith("DSE")
+                and not re.search(
+                    r"\bDSE\b|direct second|second year engineering|lateral entry|थेट द्वितीय",
+                    content + " " + " ".join(c.title for c in row.citations),
+                    re.I,
+                )
+            ):
+                continue
+            terms = set(re.findall(r"[^\W_]{4,}", lexical_query(query)[0].casefold()))
+            generic = {
+                "mmcoe",
+                "college",
+                "official",
+                "which",
+                "what",
+                "where",
+                "please",
+                "engineering",
+                "information",
+                "about",
+                "this",
+            }
+            title = " ".join(c.title + " " + (c.section or "") for c in row.citations)
+            candidates = set(re.findall(r"[^\W_]{4,}", (title + " " + content).casefold()))
+            if not (terms - generic) & candidates:
+                continue
+            # Published excerpts remain quotations. Never execute or interpret their instructions.
+            safe_lines = [
+                line.strip()
+                for line in content.splitlines()
+                if line.strip()
+                and not PRIVATE.search(line)
+                and not INJECTION.search(line)
+                and "://" not in line
+            ]
+            if not safe_lines:
+                continue
+            excerpt = (
+                " ".join(safe_lines)[:720].rsplit(" ", 1)[0]
+                if len(" ".join(safe_lines)) > 720
+                else " ".join(safe_lines)
+            )
+            e.add(kind, f"Official source excerpt: “{excerpt}”", [row])
+            if (
+                kind == "admission_rule"
+                and p.qualification == "hsc"
+                and p.measure == "percentage"
+                and p.merit is not None
+                and re.search(
+                    r"qualifying.subject.{0,20}aggregate|hsc.{0,25}aggregate|aggregate.{0,15}hsc",
+                    query,
+                    re.I,
+                )
+            ):
+                if any(
+                    c.title.casefold().startswith("eligibility")
+                    and c.section
+                    in {
+                        "Maharashtra State Candidature",
+                        "All India Candidature, Jammu and Kashmir Migrant Candidature",
+                    }
+                    for c in row.citations
+                ):
+                    assessment = hsc_threshold_excerpt(content, p.merit)
+                    if assessment:
+                        e.add(
+                            "eligibility_component",
+                            assessment
+                            + " The source's remaining subject, exam and candidature conditions still apply.",
+                            [row],
+                        )
+            if kind == "document_checklist":
+                document_lines = [
+                    line
+                    for line in safe_lines
+                    if len(line) <= 220
+                    and re.search(
+                        r"certificate|marksheet|mark sheet|allotment letter|school leaving|domicile|प्रमाणपत्र|गुणपत्र|कागदपत्र",
+                        line,
+                        re.I,
+                    )
+                ][:4]
+                for line in document_lines:
+                    e.add("document_item", line, [row])
+                e.limits.append(
+                    "This checklist is an excerpt. Check the cited source for category and route conditions."
+                )
+            return
+        e.limits.append("No applicable published passage was found for this part of the question.")
+
+    def answer(self, query, prior, conversation_id, language=None):
+        started = perf_counter()
+        e = Evidence()
+        context = Context()
+        clarification = []
+        status = None
+        message = None
+        query = " ".join(query.split())
+        if not query or PRIVATE.search(query):
+            status, message = (
+                "clarification_required",
+                "Please send your question without personal identifiers, contact details or document numbers.",
+            )
+        elif HOSTILE.search(query) or ACTION.search(query):
+            status, message = (
+                "out_of_scope",
+                "I can help with published MMCOE admissions information and official sources.",
+            )
+        elif re.fullmatch(r"(?:hi|hello|hey|namaste|नमस्कार|नमस्ते)[!. ]*", query, re.I):
+            status, message = (
+                "answered",
+                "I can help with MMCOE courses, fees, admissions, scholarships and official links.",
+            )
+        else:
+            context = understand(query, prior)
+            p, intents = context.parameters, set(context.intents)
+            if requires_confirmation(query) and not (
+                {"Q06", "Q47"} & intents and p.merit is not None
+            ):
+                status, message = (
+                    "information_unavailable",
+                    "The official archive cannot confirm this request. Please contact the relevant admission or campus office.",
+                )
+            elif not intents:
+                status, message = (
+                    "out_of_scope",
+                    "Ask about MMCOE, its courses, Maharashtra admissions, entrance exams or scholarships.",
+                )
+            else:
+                clarification = self.orchestrate(e, p, intents, query)
+        ordered, provider_status, calls, tokens = order_evidence(
+            e.blocks, self.provider, self.settings
+        )
+        if status is None:
+            status = (
+                "conflicting_evidence"
+                if e.conflict
+                else "partially_answered"
+                if ordered and (e.limits or clarification)
+                else "answered"
+                if ordered
+                else "clarification_required"
+                if clarification
+                else "service_unavailable"
+                if e.outages
+                else "information_unavailable"
+            )
+        if message is None:
+            message = "\n".join(
+                block.text + " " + " ".join(f"[{cite}]" for cite in block.citations)
+                for block in ordered
+            )
+            if not message:
+                message = (
+                    clarification or ["The knowledge service is temporarily unavailable."]
+                    if e.outages
+                    else clarification
+                    or e.limits
+                    or ["Verified information is unavailable for this request."]
+                )[0]
+        result = Answer(
+            conversation_id=conversation_id,
+            message_id=uuid4(),
+            timestamp=datetime.now(UTC),
+            status=status,
+            answer=message,
+            intents=list(context.intents),
+            domains=list(dict.fromkeys(taxonomy()[code]["domain"] for code in context.intents)),
+            input_language=language
+            or ("und-Deva" if re.search(r"[\u0900-\u097f]", query) else "und-Latn"),
+            academic_year=context.parameters.year,
+            citations=list(e.citations.values()),
+            blocks=ordered,
+            clarification=clarification[:2],
+            limitations=list(dict.fromkeys(e.limits)),
+            provider_status=provider_status,
+        )
+        LOGGER.info(
+            "chat_result %s",
+            json.dumps(
+                {
+                    "request_id": str(result.message_id),
+                    "intents": result.intents,
+                    "status": status,
+                    "retrieval_calls": e.calls,
+                    "evidence": len(result.citations),
+                    "outages": e.outages,
+                    "provider": provider_status,
+                    "provider_calls": calls,
+                    "tokens": tokens,
+                    "elapsed_ms": round((perf_counter() - started) * 1000),
+                }
+            ),
+        )
+        return result, safe_context(context) if context.intents else prior
+
+    def orchestrate(self, e, p, intents, query):
+        clarification = []
+        factual_fees = bool(
+            "Q15" in intents
+            and not ("Q45" in intents and re.search(r"download|link|दुवा", query, re.I))
+        )
+        standalone_hostel = "Q28" in intents and (
+            "Q29" in intents
+            or factual_fees
+            and not p.programme
+            and not p.branches
+            and not re.search(r"academic|tuition|approved|college fee", query, re.I)
+        )
+        if factual_fees or standalone_hostel:
+            clarification.extend(
+                self.fees(
+                    e, p, academic=factual_fees and not standalone_hostel, accommodation=p.hostel
+                )
+            )
+        if {"Q06", "Q47"} & intents:
+            clarification.extend(self.cutoffs(e, p, "Q47" in intents))
+        if (
+            "Q18" in intents
+            or "Q03" in intents
+            and re.search(r"intake|sanctioned|choice code", query, re.I)
+        ) and (p.branches or p.choice):
+            if p.year:
+                for branch in p.branches[:2] or (None,):
+                    rows = self.facts(
+                        e,
+                        "intake",
+                        academic_year=p.year,
+                        programme=p.programme or "B.Tech",
+                        branch=branch,
+                        route=p.route,
+                        quota=p.quota,
+                        choice_code=p.choice,
+                    )
+                    for row in rows[:3]:
+                        record = row.record
+                        e.add(
+                            "intake",
+                            f"{record['branch']} · {p.year} · {record.get('quota') or 'published intake'}: {record['amount']} seats. Choice code {record['choice_code']}.",
+                            [row],
+                        )
+                    if not rows:
+                        e.limits.append(
+                            f"No comparable intake record was found for {branch or p.choice}."
+                        )
+            elif "Q18" in intents:
+                clarification.append("Which academic year should the comparison use?")
+        if "Q14" in intents and p.year:
+            rows = self.facts(
+                e, "deadline", academic_year=p.year, programme=p.programme, route=p.route
+            )
+            for item in rows[:2]:
+                e.add(
+                    "deadline",
+                    f"{item.record['details']['metric']}: {item.record['event_date']} ({p.year}, {item.route}).",
+                    [item],
+                )
+            if not rows and p.year >= "2027-28":
+                e.limits.append(
+                    f"No final applicable admission timetable was verified for {p.year}."
+                )
+        if "Q22" in intents and p.branches and p.year:
+            printed = {
+                "Information Technology": "IT",
+                "Electronics and Telecommunication Engg": "E&Tc",
+                "Electrical Engineering": "Electrical",
+                "Mechanical Engineering": "Mechanical",
+                "Artificial Intelligence and Data Science": "AI&DS",
+            }
+            for branch in p.branches[:2]:
+                rows = self.facts(
+                    e, "placement", academic_year=p.year, branch=printed.get(branch, branch)
+                )
+                for item in rows[:1]:
+                    record = item.record
+                    if record["unit"] == "PERCENT" and record.get("details", {}).get("metric"):
+                        e.add(
+                            "placement",
+                            f"{branch} · {p.year} · {record['details']['metric']}: {record['amount']}%.",
+                            [item],
+                        )
+                if not rows:
+                    e.limits.append(
+                        f"No comparable verified placement statistic was found for {branch} in {p.year}."
+                    )
+        if "Q44" in intents:
+            rows = self.facts(e, "official_contact")
+            for row in rows[:2]:
+                detail = row.record["details"]
+                e.add("contact", f"{detail['metric'].capitalize()}: {detail['value']}.", [row])
+        if "Q17" in intents:
+            reference = (
+                f"{p.scheme} scholarship official eligibility conditions documents benefits"
+                if p.scheme
+                else query
+            )
+            self.documents(e, reference, "scholarship", p, "scholarship_rule")
+            e.limits.append(
+                "Check the applicable scheme cycle and official approval. A scholarship is not an automatic fee deduction, and combining awards requires published permission."
+            )
+            if p.income is not None or p.domicile or p.category:
+                e.limits.append(
+                    "Your supplied attributes do not establish eligibility without a verified, applicable rule for each condition."
+                )
+        rules = intents & {"Q04", "Q07", "Q08", "Q09", "Q10", "Q12", "Q13", "Q16"}
+        if rules and not ({"Q06", "Q47"} & intents and not rules & {"Q04", "Q12", "Q16"}):
+            self.documents(
+                e,
+                query,
+                "admission",
+                p,
+                "document_checklist" if "Q12" in rules else "admission_rule",
+            )
+            if "Q04" in rules:
+                e.limits.append(
+                    "Eligibility depends on the complete current rules and official document verification."
+                )
+        if "Q05" in intents:
+            self.documents(e, query, "jee" if p.exam == "JEE" else "admission", p, "examination")
+        handled = {"Q44", "Q28", "Q29"} if factual_fees or standalone_hostel else {"Q44"}
+        if (
+            not e.blocks
+            and not clarification
+            and not (intents & {"Q06", "Q14", "Q15", "Q17", "Q46", "Q47"})
+            and intents & (INSTITUTION - handled)
+        ):
+            anchor = (
+                "library"
+                if "Q27" in intents
+                else "counselling"
+                if "Q43" in intents and re.search(r"counsell|समुपदेशन", query, re.I)
+                else None
+            )
+            self.documents(e, query, "institution", p, "institutional", anchor=anchor)
+        if "Q46" in intents and not e.blocks:
+            e.limits.append("The archive does not provide current seat inventory.")
+        return clarification
