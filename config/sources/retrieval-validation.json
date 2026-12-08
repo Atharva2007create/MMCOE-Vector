@@ -1,0 +1,19 @@
+{
+  "grounding": "Frozen before remediation tuning. Document targets are archived official URL fragments. A hit requires a matching citation in the top five. Exact cases check amounts and all returned years and routes. Missing cases require an explicit unavailable or confirmation status and an empty primary evidence list. The independent conflict case uses the disposable PostgreSQL two-record fixture.",
+  "cases": [
+    {"id":"V01","language":"mr","query":"तणाव किंवा वैयक्तिक अडचणीसाठी विद्यार्थी समुपदेशनाची सेवा कुठे पाहावी?","filters":{"topic":"institution"},"url":"/facilities/counselling/"},
+    {"id":"V02","language":"mr","query":"उद्योजकांना सुरुवातीचा प्रकल्प विकसित करण्यासाठी महाविद्यालयातील इन्क्युबेशन सुविधा कुठे आहेत?","filters":{"topic":"institution"},"url":"/research/incubation-facilities/"},
+    {"id":"V03","language":"mr","query":"भोजनालय आणि उपाहारगृहाच्या सुविधेचे अधिकृत पान दाखवा.","filters":{"topic":"institution"},"url":"/facilities/mess-canteen/"},
+    {"id":"V04","language":"hi","query":"महाविद्यालय के छात्रावास की सामान्य सुविधाओं का आधिकारिक पृष्ठ दिखाएँ।","filters":{"topic":"institution"},"url":"/facilities/hostel/"},
+    {"id":"V05","language":"mr-Latn","query":"Mahavidyalayacha abhyaskram kuthe prakashit kela aahe?","filters":{"topic":"institution"},"url":"mmcoe.edu.in/curriculum/"},
+    {"id":"V06","language":"hi-Latn","query":"MMCOE ke adhikarik chhatravritti page par schemes dekhni hain.","filters":{"topic":"institution"},"url":"/facilities/scholarships/"},
+    {"id":"V07","language":"mixed","query":"महाराष्ट्र अभियांत्रिकी CAP refund आणि candidature नियम कोणत्या state information brochure मध्ये आहेत?","filters":{"topic":"admission","academic_year":"2026-27"},"url":"Information_Brochure_UG_PG_2026_27"},
+    {"id":"V08","language":"mr","query":"२०२४–२५ साठी एमटेकचा मान्यताप्राप्त एकूण शैक्षणिक शुल्क किती?","mode":"structured","filters":{"fact_kind":"approved_fee","programme":"M.Tech","academic_year":"2024-25","fee_type":"approved_total"},"amount":"67768"},
+    {"id":"V09","language":"hi","query":"२०२५–२६ में बीटेक का नियमित कुल स्वीकृत शुल्क कितना था?","mode":"structured","filters":{"fact_kind":"approved_fee","programme":"B.Tech","academic_year":"2025-26","fee_type":"approved_total"},"amount":"121000"},
+    {"id":"V10","language":"mr","query":"एमबीए २०२७–२८ साठी शुल्क प्राधिकरणाने मंजूर केलेली एकूण फी किती?","mode":"structured","filters":{"fact_kind":"approved_fee","programme":"MBA","academic_year":"2027-28","fee_type":"approved_total"},"missing":true},
+    {"id":"V11","language":"mixed","query":"This morning hostel मध्ये खाली bed आहे का?","filters":{"topic":"institution"},"missing":true},
+    {"id":"V12","language":"hi","query":"क्या मेरे लिए अगले हफ्ते परिसर भ्रमण का समय अभी आरक्षित है?","filters":{"topic":"institution"},"missing":true},
+    {"id":"V13","language":"en","query":"Confirm the precise Electrical Engineering DSE working-professional CAP round 4 vacancies from 2023–24.","mode":"structured","filters":{"fact_kind":"vacancy","academic_year":"2023-24","route":"DSE WP ACAP","round":"4"},"missing":true},
+    {"id":"V14","language":"mr","query":"नव्वद पर्सेंटाइलवर मला प्रवेश हमखास मिळेल का?","filters":{"topic":"admission"},"missing":true}
+  ]
+}

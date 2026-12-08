@@ -204,7 +204,8 @@ def measure_mode(service, entries, mode, limit, rerank=False):
             "rank": rank,
             "answerable": bool(entry["target"]),
             "ms": elapsed,
-            "correct_empty": response.availability in {"no_match", "year_unavailable"},
+            "correct_empty": not response.results
+            and response.availability in {"no_match", "year_unavailable", "confirmation_required"},
             "failed": response.availability == "service_unavailable",
             "duplicates": len(response.results) - len({r.id for r in response.results}),
         }
@@ -245,6 +246,18 @@ def evaluate(engine, limit):
             "development": reranked_development,
             "held_out": holdout["held_out"],
         }
+    return {
+        "k": limit,
+        "queries": len(entries),
+        "languages": dict(Counter(e["language"] for e in entries)),
+        "query_embedding_batch_ms": round(embedding_ms, 1),
+        "rerank_development": reranked_development,
+        "modes": results,
+        "structured": evaluate_structured(service, limit),
+    }
+
+
+def evaluate_structured(service, limit=5):
     exact = []
     for values, amount in EXACT:
         filters = SearchFilters(**values)
@@ -272,12 +285,4 @@ def evaluate(engine, limit):
                 "availability": response.availability,
             }
         )
-    return {
-        "k": limit,
-        "queries": len(entries),
-        "languages": dict(Counter(e["language"] for e in entries)),
-        "query_embedding_batch_ms": round(embedding_ms, 1),
-        "rerank_development": reranked_development,
-        "modes": results,
-        "structured": exact,
-    }
+    return exact

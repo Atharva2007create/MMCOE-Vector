@@ -170,6 +170,22 @@ def test_phase_2_postgres_evidence_retrieval_and_rollback(monkeypatch):
                 "90.1234675",
                 "90.2234675",
             }
+            # Exact hybrid requests keep authoritative contradictory facts separate from prose.
+            exact_hybrid = service.search(
+                SearchRequest(
+                    query="What was the round 1 cutoff for choice code 0615624510?", filters=filters
+                )
+            )
+            assert exact_hybrid.availability == "conflicting"
+            assert {row.id for row in exact_hybrid.results} == {"f1", "f2"}
+            missing_hybrid = service.search(
+                SearchRequest(
+                    query="What was the round 2 cutoff for choice code 0615624510?",
+                    filters=filters.model_copy(update={"round": "2"}),
+                )
+            )
+            assert missing_hybrid.availability == "year_unavailable"
+            assert missing_hybrid.results == []
         finally:
             with engine.begin() as connection:
                 for table, identifier in (

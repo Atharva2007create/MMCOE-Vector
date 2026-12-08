@@ -12,6 +12,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 
 from .common import search_form
+from .terminology import aliases_for, requires_confirmation
 
 Mode = Literal["keyword", "semantic", "hybrid", "structured"]
 Source = Literal["MMCOE", "MAHA_CET", "NTA_JEE", "MAHADBT", "MAHA_FRA"]
@@ -43,6 +44,7 @@ Availability = Literal[
     "unverified",
     "superseded",
     "service_unavailable",
+    "confirmation_required",
 ]
 IDENTIFIER = re.compile(r"(?<!\w)(?:EN6156|0?6156(?:\d{5}[A-Z]?)?)(?!\w)", re.I)
 METADATA_WORD = re.compile(r"[^\W_]{3,}")
@@ -59,6 +61,17 @@ COMMON_METADATA = {
     "the",
     "for",
     "does",
+    "year",
+    "what",
+    "its",
+    "which",
+    "please",
+    "how",
+    "show",
+    "use",
+    "about",
+    "from",
+    "can",
 }
 TOPIC_FAMILY = {
     "institution": "MMCOE",
@@ -104,30 +117,9 @@ FACT_FILTERS = (
     "choice_code",
     "event_date",
 )
+
+
 # Exact aliases cover common admissions vocabulary and transliteration. Keep native terms too.
-ALIASES = (
-    (r"(?:शिष्यवृत्ती|छात्रवृत्ति|scholarship|shishyavrutti)", "scholarship"),
-    (r"(?:प्रवेश|दाखिला|admission|pravesh|dakhla)", "admission"),
-    (r"(?:वसतिगृह|छात्रावास|hostel|vasatigruh)", "hostel"),
-    (r"(?:पात्रता|eligibility|patrata)", "eligibility"),
-    (r"(?:शुल्क|फीस|fees?|shulka)", "fee"),
-    (r"(?:कटऑफ|cut.?off|cutoff)", "cutoff"),
-    (r"(?:आरक्षण|reservation|arakshan)", "reservation"),
-    (r"(?:कागदपत्र|दस्तावेज|documents?|kagadpatra)", "documents"),
-    (r"(?:प्लेसमेंट|placement|नियुक्ति)", "placement"),
-    (r"(?:ग्रंथालय|पुस्तकालय|granthaalay|pustakalay)", "library"),
-    (r"(?:संगणक|कंप्यूटर|computer)", "computer"),
-    (r"(?:पत्ता|पता|patta|address)", "contact"),
-    (r"(?:अभ्यासक्रम|पाठ्यक्रम|abhyaskram|syllabus)", "syllabus"),
-    (r"(?:व्यायामशाळा|व्यायामशाला|vyayamshala|sports|gym)", "sports gym"),
-    (r"(?:उद्योजकता|उद्यमिता|entrepreneurship|startup)", "entrepreneurship"),
-    (r"(?:प्रशिक्षण|prashikshan|training)", "training"),
-    (r"(?:विभाग|vibhag|department)", "department"),
-    (r"(?:सुविधा|suvidha|facilities)", "facilities"),
-    (r"(?:शाखा|shakha|branches)", "branch"),
-)
-
-
 class EmbeddingProvider(Protocol):
     def encode(self, values: list[str], prefix: str = "passage") -> list[list[float]]: ...
 
@@ -231,6 +223,7 @@ class SearchResponse(BaseModel):
     results: list[EvidenceResult] = Field(default_factory=list)
     requested_year: str | None = None
     actual_years: list[str] = Field(default_factory=list)
+    reason: str | None = None
 
 
 CITATION_SELECT = """v.title, r.source_id AS source, r.url, v.final_url AS resolved_url,
@@ -242,7 +235,7 @@ EVIDENCE_JOIN = """JOIN kb_version v ON v.id=e.version_id
 
 def lexical_query(query):
     cleaned = search_form(query)
-    vocabulary = [term for pattern, term in ALIASES if re.search(pattern, cleaned)]
+    vocabulary = aliases_for(cleaned)
     stop_words = {
         "how",
         "what",
@@ -336,7 +329,7 @@ def fuse(rankings, authority, statuses):
             ranks[identifier][name] = index
     scores = {
         identifier: sum(
-            {"identifier": 1.25, "metadata": 0.8}.get(method, 1) / (60 + rank)
+            {"identifier": 1.4, "metadata": 1.25}.get(method, 1) / (60 + rank)
             for method, rank in methods.items()
         )
         + (0.002 if authority.get(identifier) else 0)
@@ -349,23 +342,46 @@ def fuse(rankings, authority, statuses):
     ]
 
 
-def rerank_evidence(fused, keywords, citations, document_ids, limit):
+def rerank_evidence(fused, keywords, citations, document_ids, limit, *, query="", topic=None):
     """Compare an optional citation-title bonus and document diversity with plain RRF."""
     query_terms = set(METADATA_WORD.findall(keywords)) - COMMON_METADATA
+    years = set(re.findall(r"(?<!\d)20\d{2}(?!\d)", search_form(query)))
+    successor = bool(re.search(r"mahadbt\s*2(?:\.0)?", query, re.I))
     boosted = []
     for key, score, ranks in fused:
         labels = " ".join(
             f"{citation.title} {' '.join(unquote(urlsplit(citation.url).path).rstrip('/').split('/')[-2:])}"
             for citation in citations[key]
         )
-        matched = query_terms & set(METADATA_WORD.findall(search_form(labels)))
-        boosted.append((key, score + 0.002 * min(3, len(matched)), ranks))
+        normalised_labels = search_form(labels).replace("e-tc", "electronics telecommunication")
+        matched = query_terms & set(METADATA_WORD.findall(normalised_labels))
+        heading_hits = query_terms & set(
+            METADATA_WORD.findall(
+                search_form(" ".join(getattr(c, "section", None) or "" for c in citations[key]))
+            )
+        )
+        generic = all(not unquote(urlsplit(c.url).path).strip("/") for c in citations[key])
+        adjusted = score + 0.004 * min(4, len(matched)) + 0.002 * min(3, len(heading_hits))
+        if years & set(re.findall(r"(?<!\d)20\d{2}(?!\d)", normalised_labels)):
+            adjusted += 0.008
+        if successor and any(
+            urlsplit(c.url).hostname == "mahadbt2.maharashtra.gov.in" for c in citations[key]
+        ):
+            adjusted += 0.035
+        if (
+            topic == "admission"
+            and "brochure" in query_terms
+            and "brochure" in normalised_labels
+            and "admission" in normalised_labels
+        ):
+            adjusted += 0.018
+        boosted.append((key, adjusted - (0.006 if generic and query_terms else 0), ranks))
     ordered = sorted(boosted, key=lambda row: (-row[1], row[0]))
     selected, deferred = [], []
     counts = defaultdict(int)
     for item in ordered:
         document = document_ids[item[0]]
-        if counts[document] < 2:
+        if counts[document] < 1:
             selected.append(item)
             counts[document] += 1
         else:
@@ -380,16 +396,23 @@ class KnowledgeService:
 
     def search(self, request: SearchRequest) -> SearchResponse:
         filters = request.filters
+        exact = (
+            request.mode == "structured"
+            or filters.fact_kind is not None
+            and request.mode == "hybrid"
+        )
+        if not exact and requires_confirmation(request.query):
+            return SearchResponse(
+                availability="confirmation_required",
+                reason="The archive has no live inventory or booking service and cannot establish a personal commitment or an unverified standalone charge.",
+            )
         try:
             with self.engine.connect() as connection:
                 results = (
                     self.structured(connection, request)
-                    if request.mode == "structured"
+                    if exact
                     else self.documents(connection, request)
                 )
-                if request.mode == "hybrid" and filters.fact_kind:
-                    exact = self.structured(connection, request)
-                    results = [*exact, *results][: request.limit]
         except (SQLAlchemyError, OSError, ValueError, ImportError, RuntimeError):
             return SearchResponse(
                 availability="service_unavailable", requested_year=filters.academic_year
@@ -462,6 +485,10 @@ class KnowledgeService:
         where, params = query_conditions(filters)
         params["candidate"] = request.candidates
         keywords, identifiers = lexical_query(request.query)
+        if filters.topic == "admission" and {"eligibility", "reservation", "rules"} & set(
+            keywords.split()
+        ):
+            keywords += " brochure rules"
         params.update(lexical=keywords, identifiers=identifiers)
         eligible = f"SELECT DISTINCT e.chunk_id FROM kb_evidence e {EVIDENCE_JOIN} WHERE {where}"
         if filters.latest_available:
@@ -498,27 +525,36 @@ class KnowledgeService:
             params["metadata_terms"] = sorted(
                 set(METADATA_WORD.findall(keywords)) - COMMON_METADATA
             )
+            params["authority"] = TOPIC_FAMILY.get(filters.topic)
             if params["metadata_terms"]:
                 ranked["metadata"] = list(
                     connection.scalars(
                         text(f"""WITH labels AS (
-                    SELECT v.id, v.document_id, lower(concat_ws(' ', v.title,
-                      regexp_replace(split_part(r.url,'?',1), '^https?://[^/]+', ''))) AS label
+                    SELECT v.id, lower(v.title) AS title,
+                      replace(lower(regexp_replace(split_part(r.url,'?',1), '^https?://[^/]+', '')), 'e-tc', 'electronics telecommunication') AS path
                     FROM kb_version v JOIN kb_resource r ON r.id=v.resource_id
-                ), matched AS (
-                    SELECT l.id, l.document_id, count(*) AS matches FROM labels l
+                ), token_matches AS (
+                    SELECT l.id, term, (l.title ~ pattern)::int AS title_match, (l.path ~ pattern)::int AS path_match
+                    FROM labels l
                     CROSS JOIN unnest(CAST(:metadata_terms AS text[])) term
-                    WHERE l.label ~ ('(^|[^[:alnum:]])' || term || '([^[:alnum:]]|$)')
-                    GROUP BY l.id, l.document_id
+                    CROSS JOIN LATERAL (SELECT '(^|[^[:alnum:]])' || term || '([^[:alnum:]]|$)' AS pattern) p
+                    WHERE l.title ~ pattern OR l.path ~ pattern
+                ), weighted AS (
+                    SELECT id, (2 * title_match + 2 * path_match) * ln(1.0 + 100.0 / count(*) OVER (PARTITION BY term)) AS weight
+                    FROM token_matches
+                ), matched AS (
+                    SELECT id, sum(weight) AS score FROM weighted GROUP BY id
                 ), chosen AS (
-                    SELECT DISTINCT ON (v.document_id) c.id, m.matches, v.document_id
+                    SELECT DISTINCT ON (v.document_id) c.id, v.document_id,
+                        m.score * CASE WHEN r.source_id=CAST(:authority AS text) THEN 1.24 ELSE 1 END AS title_score
                     FROM matched m JOIN kb_evidence e ON e.version_id=m.id
                     JOIN kb_chunk c ON c.id=e.chunk_id {EVIDENCE_JOIN}
                     WHERE {where_metadata} AND {active}
-                    ORDER BY v.document_id, m.matches DESC,
-                      ts_rank_cd(c.search_vector, plainto_tsquery('simple', :lexical)) DESC,
+                    ORDER BY v.document_id, title_score DESC,
+                      ts_rank_cd(c.search_vector || setweight(to_tsvector('simple', coalesce(e.section,'')), 'A'),
+                        websearch_to_tsquery('simple', array_to_string(CAST(:metadata_terms AS text[]), ' OR '))) DESC,
                       e.page NULLS FIRST, e.row_no NULLS FIRST, c.id
-                ) SELECT id FROM chosen ORDER BY matches DESC, document_id LIMIT :candidate"""),
+                ) SELECT id FROM chosen ORDER BY title_score DESC, document_id LIMIT :candidate"""),
                         params,
                     )
                 )
@@ -560,7 +596,15 @@ class KnowledgeService:
             authority[key] = authority.get(key, False) or family == row["source"]
         fused = [item for item in fuse(ranked, authority, statuses) if item[0] in citations]
         if request.mode == "hybrid" and request.rerank_metadata:
-            fused = rerank_evidence(fused, keywords, citations, document_ids, request.limit)
+            fused = rerank_evidence(
+                fused,
+                keywords,
+                citations,
+                document_ids,
+                request.limit,
+                query=request.query,
+                topic=filters.topic,
+            )
         return [
             EvidenceResult(
                 id=key,

@@ -93,6 +93,32 @@ The final held-out hits were 18/25 in English, 4/5 in Hindi, 12/17 in Roman Hind
 
 The implementation commit `516556c` passed all four GitHub Actions jobs. Local frontend lint, formatting, type checking, three unit tests, production build and browser-to-backend smoke also passed. The retrieval follow-up passed nine knowledge and two live PostgreSQL tests. [GitHub Actions implementation run](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48055592474)
 
+## Targeted retrieval remediation
+
+The starting commit `3894c67` was synchronized on `master` and all four CI jobs passed. The live database retained 246 structured records, 19,345 compatible vectors and zero quarantined paths or invalid active evidence links. The original benchmark and its saved baseline remain intact. [Starting CI run](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48094502176)
+
+The baseline diagnostic queried up to 30 results and confirmed that all 76 answerable comparison cases had an indexed expected source. The expected source appeared at ranks 6–10 for six, 11–20 for nine and 21–30 for three. Thirteen expected sources fell outside the returned 30. That diagnostic used its own ranking run and the original published Hit@5 remains 44/76. Generic CET and college pages competed with narrower official titles. Language and programme terms sometimes failed to bring the right document into the top group. Static notices also ranked for live requests that the archive could never confirm.
+
+Three bounded passes used the existing corpus and model. The first introduced rare-term weighting for official titles and paths, weighted section headings, multilingual institutional aliases and explicit confirmation-required behavior. It scored 32/38 on development Hit@5 and 8/9 on development abstention. The second strengthened document diversity, year and programme signals, and the distinction between entrance-examination and admission brochures. It scored 37/38 and 9/9 on development. The third extended live-inventory detection to vacant-seat and vacant-room wording. It passed all 18 comparison no-evidence cases while leaving ranking unchanged. Explicitly structured hybrid requests only return records that satisfy the typed scope. An unanswered request can return `confirmation_required` with an empty evidence list. Contradictory exact values remain visible as conflicting evidence.
+
+| Metric | Starting comparison | Final comparison |
+| --- | ---: | ---: |
+| Answerable Hit@5 | 44/76 (57.9%) | 69/76 (90.8%) |
+| Native Marathi Hit@5 | 3/14 (21.4%) | 11/14 (78.6%) |
+| Correct no-evidence handling | 4/18 (22.2%) | 18/18 (100%) |
+| Mean reciprocal rank | 0.340 | 0.670 |
+| Median retrieval latency | 329.0 ms | 333.9 ms |
+| Exact structured checks | 13/13 | 13/13 |
+| Future-CAP checks | 18/18 | 18/18 |
+
+Across all 141 original prompts, including development, final answerable Hit@5 was English 38/38, Hindi 8/8, Roman Hindi 21/22, mixed Hindi 7/8, Marathi 18/21, Roman Marathi 5/6, and mixed Marathi 9/11. The final query embedding batch took 2.34 seconds, separate from retrieval latency. The evaluation recorded zero service failures and duplicate result IDs. The Marathi comparison result fell 1.4 percentage points short of the additional 80% aim.
+
+The original comparison set had already been inspected before remediation. The frozen independent set in `config/sources/retrieval-validation.json` scored 13/14 on live cases. Document Hit@5 was 6/7 (85.7%), exact facts were 2/2, and unavailable cases were 5/5. A separate disposable PostgreSQL conflict check passed for both exact structured and hybrid modes. The one document miss asked in Roman Hindi for the college's official scholarship page. That page has four active chunks. The first 12 results contained other scholarship material and omitted the requested institutional page. Its label remains unchanged. The repeat comparison clears 90% while the independently frozen document sample falls below it, so P2-44 remains open.
+
+No chunk text changed and no document embedding was regenerated. Read-only fingerprints matched before and after for all 19,345 chunk hashes, 19,345 stored vectors and 246 facts. Zero invalid active citations and zero quarantined paths remained. Rerun the bounded final assessment from `backend` with `python -m app.knowledge.remediation --final`. The original reports, new diagnostic results and fingerprints remain in the ignored `data/reports` directory.
+
+All 28 targeted backend, retrieval and live disposable PostgreSQL tests passed. Ruff lint and format checks passed. The frozen validation dataset's SHA-256 at evaluation was `d5a63a348a516093b0a5391954786616e9c9b4f9c9e30965a235f429a7d3c63f`.
+
 ## Source limitations
 
 - Working-professional fees, incomplete historical route-specific and round/category evidence, and final 2027–28 CAP and approved fee publications remain Phase 1 deferrals. Historical reports preserve the year and route they actually describe.
@@ -102,7 +128,7 @@ The implementation commit `516556c` passed all four GitHub Actions jobs. Local f
 
 ## Acceptance ledger
 
-The quality gaps keep Phase 2 partially complete. The final follow-up awaits GitHub synchronization and CI verification.
+The independent retrieval quality gap keeps Phase 2 partially complete. The remediation commit's remote synchronization and CI are verified separately on GitHub.
 
 | ID | Status | Evidence |
 | --- | --- | --- |
@@ -146,11 +172,11 @@ The quality gaps keep Phase 2 partially complete. The final follow-up awaits Git
 | P2-38 | PASS | Subject-specific authority rules included in ranking. |
 | P2-39 | PASS | All 13 exact cases isolated requested years and all 18 future-admission mode/query checks returned the expected unavailable state. |
 | P2-40 | PASS | Typed result contract and deterministic candidate ranking implemented. |
-| P2-41 | FAIL | Structured missing cases and live conflict handling passed. Open-ended missing evidence returned an empty result in only 4/18 held-out cases. |
+| P2-41 | PASS | 18/18 comparison abstentions, 18/18 future-CAP checks, 13/13 exact checks and live conflict handling passed. The independent unavailable cases also passed 5/5. |
 | P2-42 | PASS | Local cache resume test and transactional update path implemented. |
 | P2-43 | PASS | Saved corpus and live database verified. Zero quarantined paths or invalid active evidence links were found. |
-| P2-44 | FAIL | Best held-out Hit@5 was 57.9% against the 90% target. |
-| P2-45 | PASS | Held-out multilingual results recorded by script and language, including Marathi limitations. |
-| P2-46 | PASS | Implementation CI passed all four jobs. The follow-up passed 11 targeted local tests. |
+| P2-44 | FAIL | Original comparison improved to 69/76 (90.8%). The independently frozen document sample reached 6/7 (85.7%), below 90%. |
+| P2-45 | PASS | Multilingual results are published by script and language, including a 3/14 to 11/14 improvement on native Marathi comparison queries. |
+| P2-46 | PASS | Starting CI passed all four jobs. The remediation passed 28 targeted local tests, including live disposal-isolated PostgreSQL integration. |
 | P2-47 | PASS | Actual database counts, benchmarks, limitations and handover recorded above. |
-| P2-48 | BLOCKED | Follow-up commit and associated remote CI pending. Phase 3 work has not begun. |
+| P2-48 | BLOCKED | At report commit, remediation synchronization and associated CI were pending. Phase 3 work has not begun. |

@@ -18,6 +18,7 @@ from app.knowledge.retrieval import (
 )
 from app.knowledge.store import EmbeddingCache
 from app.knowledge.structured import add_fact, fra, scholarships
+from app.knowledge.terminology import requires_confirmation
 
 
 def blank_facts():
@@ -231,3 +232,30 @@ def test_reranking_promotes_relevant_citations_and_keeps_document_variety():
     docs = {"p1": "p", "p2": "p", "p3": "p", "library": "l"}
     result = rerank_evidence(fused, "college library", citations, docs, 3)
     assert [row[0] for row in result] == ["library", "p1", "p2"]
+
+
+@pytest.mark.parametrize(
+    ("query", "expected"),
+    [
+        ("Are any hostel beds free for booking today?", True),
+        ("Aaj hostel mein room khaali hai?", True),
+        ("आज वसतिगृहात रिकामी खोली आहे का?", True),
+        ("DSE working professional mein abhi vacancies kitni hain?", True),
+        ("या आठवड्यात समुपदेशनाची मोकळी वेळ आहे का?", True),
+        ("Does this percentile guarantee an engineering seat?", True),
+        ("Show the hostel room facilities and mess rules", False),
+        ("What was the round 2 vacancy notice in 2025–26?", False),
+    ],
+)
+def test_archive_cannot_confirm_live_or_personal_claims(query, expected):
+    assert requires_confirmation(query) is expected
+
+
+def test_domain_aliases_preserve_unicode_years_and_identifiers():
+    keywords, codes = lexical_query(
+        "२०२६–२७ अभियांत्रिकी प्रवेश क्षमता आणि इलेक्ट्रॉनिक्स पात्रता ०६१५६२४५११T"
+    )
+    assert {"intake", "electronics", "eligibility", "2026–27", "अभियांत्रिकी"} <= set(
+        keywords.split()
+    )
+    assert codes == ["0615624511t"]
