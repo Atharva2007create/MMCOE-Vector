@@ -612,10 +612,12 @@ class ChatService:
         }
         provider = (
             None
-            if sensitive or any(block.kind in personal_blocks for block in e.blocks)
+            if sensitive or e.conflict or any(block.kind in personal_blocks for block in e.blocks)
             else self.provider
         )
-        ordered, provider_status, calls, tokens = order_evidence(e.blocks, provider, self.settings)
+        ordered, provider_status, calls, tokens = order_evidence(
+            e.blocks, provider, self.settings, intents=context.intents, limitations=e.limits
+        )
         if status is None:
             status = (
                 "conflicting_evidence"
@@ -631,9 +633,16 @@ class ChatService:
                 else "information_unavailable"
             )
         if message is None:
+            summaries = {
+                (block.text, tuple(block.citations))
+                for block in ordered
+                if block.kind == "model_summary"
+            }
             message = "\n".join(
                 block.text + " " + " ".join(f"[{cite}]" for cite in block.citations)
                 for block in ordered
+                if block.kind == "model_summary"
+                or (block.text, tuple(block.citations)) not in summaries
             )
             if not message:
                 message = (

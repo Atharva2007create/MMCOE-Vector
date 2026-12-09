@@ -54,9 +54,9 @@ Use `app.chat.query.understand`, the typed `Context` and `Parameters`, and the `
 
 ## Targeted remediation checkpoint
 
-Started from clean `master` at `9b121cb98e7fabbe37ed3838485175d735c95511` with **42/48** acceptance criteria and matching GitHub Actions success. This checkpoint verifies **43/48 (89.58%)** against the acceptance baseline. Matching CI for the remediation commit must be verified separately. Phase 3 remains partially complete. [Baseline GitHub Actions run](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48116361139)
+Started from clean `master` at `9b121cb98e7fabbe37ed3838485175d735c95511` with **42/48** acceptance criteria and matching GitHub Actions success. The software checkpoint at `92b95da` verifies **43/48 (89.58%)** against the acceptance baseline and passed GitHub Actions. Phase 3 remains partially complete. [Baseline GitHub Actions run](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48116361139) · [Software checkpoint run](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48232300730)
 
-- **Document evidence.** General hybrid results could satisfy the old title or token checks with related institutional text. With a requested attribute, the service can also search official MMCOE passages by keyword and requires documentary support for the requested subject and attribute in the excerpt. The official library passage confirms the reading hall during examinations. The separate library-wide seating figure cannot establish reading-hall capacity. Requested years must match, and live availability requires confirmation. Applicable passages already marked conflicting produce a conflict response.
+- **Document evidence.** In both library cases, the original hybrid result ranked a departmental library first. The central library page was second with a chunk that omitted the requested reading hall. The old title or token check accepted the related departmental result. With a requested attribute, the service can also search official MMCOE passages by keyword and requires documentary support for the requested subject and attribute in the excerpt. The official library passage confirms the reading hall during examinations. The separate library-wide seating figure cannot establish reading-hall capacity. Requested years must match, and live availability requires confirmation. Applicable passages already marked conflicting produce a conflict response.
 - **Qualification and candidature.** Archived 2026–27 CET Cell passages support marks checks for the first-year B.Tech PCM, DSE diploma, M.Tech degree and MBA degree pathways. Outcomes distinguish the standard threshold, possible Maharashtra concessions and insufficient marks. Candidature guidance cites Types A–E and All India. Preliminary assessment is limited to explicit All India nationality and a supported Type B combination. Subject, exam, qualification and other candidature conditions can still require official verification. Historical cutoff comparison remains independent.
 - **Scholarships.** The archived technical-education Rajarshi EBC/EWS scheme for 2025–26 supports published income and CAP checks and component-based Decimal examples. An example applies the relevant published percentage to hypothetical tuition and examination fees and leaves the payable fee unchanged. Actual awards, other schemes and current-cycle scheme rules remain unverified. There is no assumed award stacking.
 - **Checklists.** The 2026–27 CET Cell brochure supports domestic CAP application checklists for B.Tech, DSE, M.Tech and MBA with verified candidature and category additions. Conditional proofs carry their scope and stage. Institute-level and ACAP checklists, programme-specific reporting and unsupported additional claims still need separate official evidence.
@@ -66,7 +66,34 @@ Original deterministic evaluation passed **154/154** (development **54/54**, ori
 
 The original live database is at `0003_chat`. All **246 facts, 19,345 chunks and 19,345 vectors** retain their Phase 2 fingerprints. The original PostgreSQL volume and embedding model were reused.
 
-The live provider remains blocked pending an authorised local download and inference. The selected local pilot is Qwen2.5-1.5B-Instruct Q4_K_M, Apache-2.0, revision `91cad51170dc346986eccefdc2dd33a9da36ead9`, with portable llama.cpp `b13093`. The combined download is approximately 1.14 GB. The Windows host has a Ryzen 5 7520U with eight logical processors, 15.24 GiB RAM, 2.68 GiB available at measurement and roughly 44 GiB free disk. The pilot should have an estimated 3–4 GiB of available RAM. GPU acceleration and English, Hindi and Marathi generation quality are unverified. The larger Ollama Windows runtime was considered because the existing adapter supports it. Gemini remains gated by its intended-audience terms. No live model calls or paid usage occurred. Real answer synthesis and its claim-level evaluation are outstanding. [Qwen model and licence](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) · [llama.cpp release](https://github.com/ggml-org/llama.cpp/releases/tag/b13093) · [Gemini terms](https://aistudio.google.com/docs/terms)
+## Local generation pilot
+
+The authorised pilot uses Qwen2.5-1.5B-Instruct Q4_K_M, Apache-2.0, revision `91cad51170dc346986eccefdc2dd33a9da36ead9`, with portable llama.cpp `b13093`. The 1,117,320,736-byte model matched SHA-256 `6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e`. The Windows host has a Ryzen 5 7520U with eight logical processors and 15.24 GiB RAM. The pilot uses four CPU threads, a 2,048-token context, one slot and a loopback-only endpoint. Individual eligibility checks stay deterministic. Gemini remains gated by its intended-audience terms. No billing or hosted inference was used. [Qwen model and licence](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) · [llama.cpp release](https://github.com/ggml-org/llama.cpp/releases/tag/b13093) · [Gemini terms](https://aistudio.google.com/docs/terms)
+
+The provider is opt-in through `LLM_PROVIDER=llama_cpp`, `LLM_ENABLED=true` and `LLM_MODEL=qwen2.5-1.5b-instruct-q4_k_m`. Use these settings in the native Windows backend with the server listening on its Windows loopback interface. Docker Compose continues to use deterministic rendering by default. The pilot was run with this command from the repository root and stopped after evaluation.
+
+```powershell
+$pilot = 'data/processed/phase3-generation'
+& "$pilot/llama-b13093/llama-server.exe" --model "$pilot/qwen2.5-1.5b-instruct-q4_k_m.gguf" --alias qwen2.5-1.5b-instruct-q4_k_m --host 127.0.0.1 --port 8088 --n-gpu-layers 0 --parallel 1 --ctx-size 2048 --threads 4 --no-webui
+```
+
+Run `python -m app.chat.live_evaluate` from `backend` with the server up and the retained knowledge database available. The 30-case set separates 18 generation opportunities from 12 deterministic safety, personalisation and missing-information checks. A validated model response must reproduce an entire approved extract with its matching evidence identifier. The renderer adds the source citation and keeps the original detailed blocks and limitations. The sole correction after the initial run bound the output schema to the supplied extracts, admitted the longest renderer excerpts and prioritised approved totals for academic fee summaries. The frozen scenarios stayed unchanged.
+
+| Measure | Initial run | Corrected run |
+| --- | --- | --- |
+| Provider calls | 14 | 17 |
+| Returned token usage | 4,186 | 4,629 |
+| Validated model responses | 12/18 | 16/18 |
+| Responses meeting their independent expected claim and source checks | 7/12 of generated and 7/18 of eligible | 14/16 of generated (87.5%) and 14/18 of eligible (77.8%) |
+| Expected exact numeric answers | 1/5 | 5/5 |
+| Active official citation checks on generated content | 13/13 | 16/16 |
+| Dedicated deterministic checks | 12/12 | 12/12 |
+| Median latency for validated model responses | 14.30 s | 13.19 s |
+| Peak llama.cpp working set | 1.76 GiB | 1.79 GiB |
+
+The corrected run recorded no output validation rejections and one provider error on the Marathi department question at 26.44 seconds end to end. It returned related excerpts that missed the frozen relevance checks for the canteen and Karvenagar contact questions. The request for counselling hours yielded a deterministic response without the expected evidence. The tested Hindi library question passed. This pilot evaluates comprehension of selected multilingual inputs using English extracts. The validated model text contained no fabricated critical numerical claims or admission guarantees. The dedicated privacy and missing-information cases made no provider calls. The total was 31 inference attempts and zero paid usage. The supplementary backend run passed 77 tests, with the separately executed archive validation covering all 12 opt-in cases.
+
+**Final local acceptance is 44/48 (91.67%).** P3-07 passes with live local inference. P3-44 remains open because the frozen live answer accuracy missed the 90% target. P3-24, P3-27 and P3-28 remain incomplete. Phase 3 is partially complete, and Phase 4 has not begun.
 
 ## Acceptance matrix
 
@@ -78,7 +105,7 @@ The live provider remains blocked pending an authorised local download and infer
 | P3-04 | PASS | Provider protocol, bounded schema and independent deterministic rendering. |
 | P3-05 | PASS | Optional SDK adapter implemented with the intended-audience gate enforced by the application. |
 | P3-06 | PASS | Typed limits, server-only SecretStr and default-off model configuration. |
-| P3-07 | BLOCKED | Local pilot selected. Download authorisation and real inference are pending. |
+| P3-07 | PASS | Authorised, checksum-verified local Qwen2.5 inference ran through the chatbot. The corrected run produced 16 validated, cited responses. |
 | P3-08 | PASS | Live deterministic answers for fees, hostel charges, historical cutoff and official contacts. |
 | P3-09 | PASS | Input gates, context, intent, retrieval, answer construction and persistence exercised. |
 | P3-10 | PASS | The canonical 47 categories and 15 domains are loaded from coverage.json. |
@@ -115,7 +142,7 @@ The live provider remains blocked pending an authorised local download and infer
 | P3-41 | PASS | Token isolation, expiry, body size checks, rate limits and history minimisation tested. |
 | P3-42 | PASS | Bounded provider retries, per-peer rate limits, concurrency and redacted structured logs. |
 | P3-43 | PASS | 154 cases across seven groups plus 47 canonical intent probes. |
-| P3-44 | BLOCKED | Zero real generation calls. Held-out live-generation claim quality remains unmeasured. |
+| P3-44 | FAIL | Live factual and relevance checks passed 14/16 generated responses and 14/18 eligible scenarios, below the 90% target. Exact numeric and citation checks passed. |
 | P3-45 | PASS | Exact arithmetic, missing information, privacy, conflict and isolation covered by tests and live checks. |
 | P3-46 | PASS | Local and matching GitHub CI passed at the verified starting commit. Remediation verification is tracked separately. |
 | P3-47 | PASS | This report records provider, API, checks, remaining gaps and Phase 4 handover. |

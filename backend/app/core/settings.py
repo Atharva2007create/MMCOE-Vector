@@ -27,7 +27,7 @@ class Settings(BaseSettings):
     gemini_model: str = ""
     embedding_provider: str = ""
     embedding_model: str = ""
-    llm_provider: Literal["deterministic", "gemini", "ollama"] = "deterministic"
+    llm_provider: Literal["deterministic", "gemini", "ollama", "llama_cpp"] = "deterministic"
     llm_model: str = ""
     llm_enabled: bool = False
     llm_timeout_seconds: float = Field(8, ge=1, le=25)

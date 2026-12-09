@@ -106,3 +106,12 @@ class StatusResponse(Contract):
 
 class ProviderPlan(Contract):
     evidence_ids: list[str] = Field(min_length=1, max_length=8)
+
+
+class GeneratedClaim(Contract):
+    evidence_id: str = Field(pattern=r"^E[0-9]+$")
+    text: str = Field(min_length=1, max_length=800)
+
+
+class GeneratedSummary(Contract):
+    claims: list[GeneratedClaim] = Field(min_length=1, max_length=2)

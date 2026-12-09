@@ -1,3 +1,4 @@
+import json
 import os
 from decimal import Decimal
 from pathlib import Path
@@ -11,7 +12,14 @@ from fastapi.testclient import TestClient
 from sqlalchemy import text
 
 from app.chat.contracts import Block, Context
-from app.chat.generation import GeminiAdapter, PlanResult, ProviderUnavailable, order_evidence
+from app.chat.generation import (
+    GeminiAdapter,
+    LlamaCppProvider,
+    PlanResult,
+    ProviderUnavailable,
+    configured_provider,
+    order_evidence,
+)
 from app.chat.query import parsed, safe_context, taxonomy, understand
 from app.chat.reasoning import comparison, fee_total, hsc_threshold_excerpt
 from app.chat.service import ChatService, official_url
@@ -107,6 +115,39 @@ def test_untrusted_model_plan_and_ineligible_gemini():
         GeminiAdapter(
             Settings(llm_enabled=True, llm_model="placeholder", gemini_api_key="synthetic")
         ).generate("{}")
+
+
+@pytest.mark.parametrize(
+    ("claim", "status"),
+    [
+        ("Approved tuition is ₹100.", "validated_generation"),
+        ("Approved tuition is ₹999.", "invalid_output"),
+        ("You are guaranteed admission.", "invalid_output"),
+    ],
+)
+def test_local_generation_validates_claim_text_before_rendering(monkeypatch, claim, status):
+    settings = Settings(llm_provider="llama_cpp", llm_enabled=True)
+    provider = configured_provider(settings)
+    assert isinstance(provider, LlamaCppProvider)
+    calls = []
+
+    def generate(payload):
+        calls.append(json.loads(payload))
+        return PlanResult(json.dumps({"claims": [{"evidence_id": "E0", "text": claim}]}), 20)
+
+    monkeypatch.setattr(provider, "generate", generate)
+    approved = Block(kind="fee", text="Approved tuition is ₹100.", citations=["S1"])
+    blocks, outcome, attempts, _ = order_evidence([approved], provider, settings, intents=("Q15",))
+    assert outcome == status
+    assert calls[0]["intents"] == ["Q15"]
+    assert blocks[-1] == approved
+    if status == "validated_generation":
+        assert attempts == 1
+        assert blocks[0].kind == "model_summary"
+        assert blocks[0].citations == ["S1"]
+    else:
+        assert attempts == 2
+        assert blocks == [approved]
 
 
 def test_source_and_request_safety():
