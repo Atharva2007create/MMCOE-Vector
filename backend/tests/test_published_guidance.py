@@ -116,6 +116,16 @@ def archived_knowledge():
     ("query", "kind", "expected"),
     [
         (
+            "Is a three-year engineering diploma with 45% eligible for Maharashtra first-year B.Tech CAP 2026-27?",
+            "admission_rule",
+            "first-year B.Tech diploma path",
+        ),
+        (
+            "What is the PCB eligibility for first-year B.Tech CAP in 2026-27?",
+            "admission_rule",
+            "restricted to specified disciplines",
+        ),
+        (
             "What is the total seating capacity of the reading hall in the library?",
             None,
             "information_unavailable",

@@ -355,6 +355,67 @@ def academic_guidance(service, evidence, params, query):
         return False
     elif key == "B.Tech":
         key = "FY_AI" if params.candidature == "All India" else "FY"
+    if key == "FY" and not institute_route and params.qualification in {"diploma", "d.voc", "dvoc"}:
+        marker = (
+            "minimum three years Diploma"
+            if params.qualification == "diploma"
+            else "same or allied sector"
+        )
+        cite = source_passage(service, evidence, "admission", CET_VERSION, marker, marker, page=22)
+        if not cite:
+            return False
+        annual = {"indian citizenship": declared_condition(query, "indian citizenship")}
+        if params.qualification == "diploma":
+            text = "The Maharashtra first-year B.Tech diploma path requires a passed engineering or technology diploma of at least three years. The published marks threshold is 45%, or 40% with a verified applicable Maharashtra concession."
+            annual["three-year engineering or technology diploma passed"] = declared_condition(
+                query, "three-year engineering or technology diploma passed"
+            )
+            if (
+                params.measure == "percentage"
+                and params.merit is not None
+                and 0 <= params.merit <= 100
+            ):
+                concession = declared_condition(query, "maharashtra concession verified")
+                annual["published marks threshold"] = (
+                    True if params.merit >= 45 else False if params.merit < 40 else concession
+                )
+            else:
+                annual["published marks threshold"] = None
+        else:
+            text = "The Maharashtra first-year B.Tech D.Voc. path requires a passed three-year Diploma of Vocation in the same or an allied sector."
+            annual["three-year d.voc in same or allied sector passed"] = declared_condition(
+                query, "three-year d.voc in same or allied sector passed"
+            )
+        evidence.add("admission_rule", f"{CET_YEAR}. {text}", [cite])
+        add_assessment(evidence, "eligibility_component", annual, cite)
+        evidence.limits.append(
+            "Confirm candidature, documents and route-specific selection requirements with the authority."
+        )
+        return True
+    if (
+        key == "FY"
+        and not institute_route
+        and re.search(r"\bPCB\b|physics.{0,12}chemistry.{0,12}biology", query, re.I)
+    ):
+        cite = source_passage(
+            service,
+            evidence,
+            "admission",
+            CET_VERSION,
+            "Physics Chemistry Biology PCB MHT CET eligible following Courses",
+            "Physics, Chemistry and Biology (PCB)",
+            page=22,
+        )
+        if cite:
+            evidence.add(
+                "admission_rule",
+                "The 2026–27 Maharashtra PCB entrance path is restricted to specified disciplines. Check the programme against the brochure’s listed disciplines before treating a PCB result as eligible.",
+                [cite],
+            )
+            evidence.limits.append(
+                "Confirm the exact discipline and subject combination with the admission authority."
+            )
+            return True
     rule = ACADEMIC.get(key)
     if not rule:
         return False
@@ -370,6 +431,38 @@ def academic_guidance(service, evidence, params, query):
     )
     if not citation:
         return False
+    if key == "M.Tech" and re.search(r"\bsponsor|\bwork experience\b", query, re.I):
+        alternate = source_passage(
+            service,
+            evidence,
+            "admission",
+            CET_VERSION,
+            "sponsored candidates two years work experience",
+            "For sponsored candidates",
+            page=60,
+        )
+        if alternate:
+            evidence.add(
+                "admission_rule",
+                "The archived sponsored M.Tech pathway lists at least two years of full-time relevant work experience with a qualifying employer. The separately listed experience-only pathway is restricted to institute-level admission.",
+                [alternate],
+            )
+    if key == "MBA" and params.candidature == "All India":
+        alternate = source_passage(
+            service,
+            evidence,
+            "admission",
+            CET_VERSION,
+            "non zero positive score CAT CMAT XAT ATMA MAT GMAT",
+            "non zero positive score",
+            page=54,
+        )
+        if alternate:
+            evidence.add(
+                "admission_rule",
+                "The All India first-year MBA route lists a nonzero positive score on an applicable CET, CAT, CMAT, XAT, ATMA, MAT or GMAT exam.",
+                [alternate],
+            )
     if institute_route:
         institutional_cite = source_passage(
             service,

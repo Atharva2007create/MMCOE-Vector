@@ -12,6 +12,7 @@ from fastapi.testclient import TestClient
 from sqlalchemy import text
 
 from app.chat.contracts import Block, Context
+from app.chat.document_support import public_topic
 from app.chat.generation import (
     GeminiAdapter,
     LlamaCppProvider,
@@ -40,6 +41,24 @@ def test_taxonomy_and_context_correction():
     corrected = understand("Actually 2025-26", safe_context(next_turn))
     assert corrected.parameters.year == "2025-26"
     assert corrected.parameters.branches == next_turn.parameters.branches
+
+
+def test_descriptive_scope_excludes_fee_and_live_questions():
+    assert public_topic("Describe the campus canteen")[1] == "canteen"
+    assert public_topic("What are the canteen opening hours?") is None
+    assert public_topic("What are the campus canteen fees?") is None
+    assert public_topic("Describe the library and canteen") is None
+    assert public_topic("Check available library seats today") is None
+
+
+def test_fee_year_correction_and_closing_percentile_route():
+    current = understand("Approved B.Tech academic total for 2025-26", Context())
+    assert "Q15" in current.intents
+    update = understand("Could you check the 2026-27 amount instead?", current)
+    assert "Q15" in update.intents
+    assert update.parameters.year == "2026-27"
+    assert update.parameters.programme == "B.Tech"
+    assert "Q06" in understand("DSE CAP round 1 closing percentile", Context()).intents
 
 
 @pytest.mark.parametrize(

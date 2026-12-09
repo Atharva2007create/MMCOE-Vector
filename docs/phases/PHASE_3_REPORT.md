@@ -118,6 +118,63 @@ The deterministic regression passed **154/154** with **100/100** held out, inclu
 
 **Final acceptance remains 44/48 (91.67%).** The independent generation thresholds and the three remaining software and source requirements still need work. Phase 3 is partially complete. Phase 4 did not begin.
 
+## Revised-scope closure
+
+This pass started at `78fc771` with all four CI jobs green. The original 48-row matrix below remains the historical baseline and preserves the **44/48** result. The revised decision is recorded separately. [Incoming CI run](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48239906637)
+
+### Earlier independent failures
+
+| Earlier request | Primary cause |
+| --- | --- |
+| Central library reading provision | A Mechanical department library passage outranked the central reading hall evidence. |
+| Campus canteen | The official page contained both mess and canteen sections. The selected mess passage did not answer the canteen question. |
+| Sports and gym | The selected sports passage did not cover the gym. |
+| Computer Engineering introduction | An ambiguously named department introduction was selected instead of the Computer Engineering page. |
+| Institution Innovation Council | No supported intent matched the descriptive council request. |
+| DSE diploma duration | The qualification mention triggered the personal-attribute gate despite the public nature of the question. |
+| DSE diploma documents | The public checklist request hit the same gate. |
+| Rajarshi income ceiling | The public income-rule question was treated as personal eligibility. |
+| Approved B.Tech academic total | The fee intent missed academic-total wording. |
+| Fee year correction | The follow-up wording failed to carry forward the fee intent and programme. |
+| DSE closing percentile | Closing-percentile wording missed the cutoff route and fell through to an unrelated helpdesk excerpt. |
+
+All 11 misses trace to orchestration or evidence sufficiency. Five produced accepted but irrelevant extracts and six stayed deterministic. The retained logs show no independent timeout, rejected output or model-instruction failure for those cases. The correction routes exact and regulated answers through verified deterministic services, then permits generation for a single checked public-description passage with a matching subject and archive version. It retains response validation and the default-off local provider configuration.
+
+### Revised scope and official deferrals
+
+| Criterion | Verified implementation | Deferred item and reason |
+| --- | --- | --- |
+| P3-24 | Added the CET Cell's 2026–27 Maharashtra first-year diploma, D.Voc. and restricted PCB routes, M.Tech sponsorship conditions and All India MBA entrance alternatives. Previous compound candidature and academic assessments remain available. | For B.Tech 2026–27, the CET Cell lists PCB disciplines, but an individual MMCOE course match and alternative qualification equivalence need official confirmation. For M.Tech and MBA 2026–27, acceptance of individual degree or sponsorship evidence rests with the competent authority and institute. |
+| P3-27 | Retains 2025–26 Rajarshi tuition estimates, Panjabrao published location bands and Government of India Post-Matric SC maintenance calculations using an explicitly supplied group and stay. | For 2026–27 MMCOE technical programmes, full applicable current-cycle scheme and renewal rules could not be confirmed at MahaDBT. The archived scheme pages and FRA records do not establish a matching examination fee or the department's verified maintenance-group assignment. A tuition-only estimate states the missing exam component, and unknown groups receive no assigned amount. |
+| P3-28 | Retains the 2026–27 CET Cell document stages and category requirements, separates CAP from institutional routes, and refers applicants to the verified MMCOE contact for unresolved items. | For First Year B.Tech, DSE and M.Tech institutional quota and ACAP 2026–27, a complete MMCOE-specific originals list by programme, category and reporting stage could not be verified from the consulted notices and document index. The September 2026 B.Tech notices describe round schedules without specifying that list. |
+
+The bounded verification used two official-site queries, the MahaDBT student portal and MMCOE document and notice pages, and two one-page official MMCOE notices. The notices were rendered and visually reviewed. No new document or vectors were added to the knowledge base. [2026–27 CET Cell brochure](https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf) · [MahaDBT student portal](https://mahadbt2.maharashtra.gov.in/college-student) · [MMCOE admission notices](https://mmcoe.edu.in/admission/admission-notice/) · [MMCOE document index](https://mmcoe.edu.in/admission/document-required/)
+
+### Evaluation and decision
+
+| Measure | Earlier independent benchmark | Earlier cases rerun with deterministic-first routing | New frozen revised-scope set |
+| --- | --- | --- | --- |
+| Correct chatbot answers / answerable cases | Not measured separately | 20/20 | 20/20 |
+| Correct deterministic answers / preassigned deterministic cases | Not preassigned | Original classification preserved | 12/12 |
+| Factually supported and relevant live answers / genuine generated answers | 9/14 | 7/7 | 8/8 |
+| Successful live generation / preassigned eligible cases | 9/20 | 7/20 using the earlier denominator | 8/8 (100%) |
+| Expected exact numerical answers / predefined numeric scenarios | 2/6 | 6/6, including the ₹8 lakh income wording check | 7/7 |
+| Active citation identifiers and official URLs | 14/14 generated | 30/30 all answers | 32/32 all answers, including 8/8 generated |
+| Missing-information and unsupported-claim checks | 3/3 | 3/3 | 3/3 |
+
+The new set preassigned eight descriptive prompts to generation, twelve answerable prompts to deterministic services and three to abstention. There was no provider timeout, validation rejection, generated numerical fabrication, admission guarantee or fallback on the eight eligible prompts. The earlier denominator still includes thirteen cases now answered deterministically. These do not count as live generation. Both reruns together used 15 inference calls. Prior evaluation files remain intact, and the two new detailed runs are stored under `data/reports/phase3-revised-generation-*.json`. The result supports this local model for the tested descriptive path. Broader or unconstrained generation quality remains unverified and generation still requires opt-in.
+
+The original deterministic suite passed **154/154** with **100/100** held out. Targeted local tests passed **68** checks. Session lifecycle and isolation remain in CI. Phase 2 exact structured and unpublished future-cycle checks passed **13/13** and **18/18**. PostgreSQL stayed at `0003_chat` and fingerprints for **246 facts, 19,345 chunks and 19,345 vectors** matched. The existing model checksum was verified and no corpus rebuild or provider download occurred.
+
+| Revised criterion | Decision |
+| --- | --- |
+| P3-24 | PASS within the revised scope, with alternative equivalence and individual documentation checks deferred to the authority. |
+| P3-27 | PASS within the revised scope, with current-cycle rules, examination fees, assignment and renewal gaps explicitly deferred. |
+| P3-28 | PASS within the revised scope, with the unverified MMCOE-specific institutional originals lists deferred. |
+| P3-44 | PASS for the preassigned revised generation cases. Both 90% targets passed. The historical acceptance matrix retains its earlier result. |
+
+**Revised-scope completion is 48/48. The original-scope baseline remains 44/48.** Phase 3 is closed under the explicitly revised scope. Phase 4 can proceed when separately authorised.
+
 ## Acceptance matrix
 
 | ID | Status | Evidence |

@@ -1,6 +1,7 @@
 """Run a frozen local synthesis evaluation separate from deterministic scenarios."""
 
 import json
+import re
 from collections import Counter
 from statistics import median
 from time import perf_counter
@@ -208,12 +209,12 @@ def verify_citations(engine, answer, blocks):
         }
 
 
-def evaluate_live(engine, settings, cases=CASES):
+def evaluate_live(engine, settings, cases=CASES, frozen_policy=None):
     provider = MeteredProvider(settings)
     service = ChatService(KnowledgeService(engine), settings, provider)
     reference = ChatService(service.knowledge, settings)
     results = []
-    for query, expected, source, previous in cases:
+    for index, (query, expected, source, previous) in enumerate(cases):
         context, identifier = Context(), uuid4()
         if previous:
             _, context = reference.answer(previous, context, identifier)
@@ -222,7 +223,8 @@ def evaluate_live(engine, settings, cases=CASES):
         answer, _ = service.answer(query, context, identifier)
         elapsed = round((perf_counter() - start) * 1000, 1)
         model_blocks = [block for block in answer.blocks if block.kind == "model_summary"]
-        citation_check = verify_citations(engine, answer, model_blocks) if model_blocks else {}
+        cited_blocks = [block for block in answer.blocks if block.citations]
+        citation_check = verify_citations(engine, answer, cited_blocks) if cited_blocks else {}
         cited_urls = {cite.id: cite.url for cite in answer.citations if citation_check.get(cite.id)}
         if expected == "deterministic":
             passed = (
@@ -257,6 +259,21 @@ def evaluate_live(engine, settings, cases=CASES):
                     for b in model_blocks
                 )
             )
+        exact = expected != "deterministic" and bool(re.fullmatch(r"₹?[\d,.]+", expected))
+        expected_answer = (
+            passed
+            if expected == "deterministic"
+            else any(
+                expected.casefold() in block.text.casefold()
+                and bool(block.citations)
+                and all(citation_check.get(cite) for cite in block.citations)
+                and any(source in cited_urls.get(cite, "") for cite in block.citations)
+                for block in cited_blocks
+            )
+        )
+        eligible = (
+            frozen_policy[index] if frozen_policy is not None else expected != "deterministic"
+        )
         results.append(
             {
                 "query": query,
@@ -270,6 +287,9 @@ def evaluate_live(engine, settings, cases=CASES):
                 ],
                 "citation_checks": citation_check,
                 "passed": passed,
+                "answer_correct": expected_answer,
+                "generation_eligible": eligible,
+                "numeric_case": exact,
                 "calls": provider.calls - previous_calls,
                 "tokens": provider.tokens - previous_tokens,
                 "latency_ms": elapsed,
@@ -277,6 +297,12 @@ def evaluate_live(engine, settings, cases=CASES):
         )
         print(f"{len(results)}/{len(cases)} {answer.provider_status} {passed}", flush=True)
     generated = [row for row in results if row["provider_status"] == "validated_generation"]
+    deterministic = [
+        row
+        for row in results
+        if not row["generation_eligible"] and row["expected"] != "deterministic"
+    ]
+    numeric = [row for row in results if row["numeric_case"]]
     return {
         "model": settings.llm_model,
         "scenarios": len(results),
@@ -286,6 +312,16 @@ def evaluate_live(engine, settings, cases=CASES):
         "live_passed": sum(row["passed"] for row in generated),
         "live_count": len(generated),
         "live_eligible": sum(row["expected"] != "deterministic" for row in results),
+        "frozen_eligible": sum(row["generation_eligible"] for row in results),
+        "unplanned_generation": sum(not row["generation_eligible"] for row in generated),
+        "answer_correct": sum(
+            row["answer_correct"] for row in results if row["expected"] != "deterministic"
+        ),
+        "answerable": sum(row["expected"] != "deterministic" for row in results),
+        "deterministic_correct": sum(row["answer_correct"] for row in deterministic),
+        "deterministic_answerable": len(deterministic),
+        "numeric_correct": sum(row["answer_correct"] for row in numeric),
+        "numeric_cases": len(numeric),
         "deterministic_passed": sum(
             row["passed"] for row in results if row["expected"] == "deterministic"
         ),
@@ -306,10 +342,18 @@ if __name__ == "__main__":
             llm_max_calls_per_request=1,
         )
         from .closure_cases import CASES as INDEPENDENT_CASES
+        from .revised_cases import CASES as REVISED_CASES
 
-        for name, cases in (("regression", CASES), ("independent", INDEPENDENT_CASES)):
-            report = evaluate_live(engine, settings, cases)
-            save(DATA / "reports" / f"phase3-closure-generation-{name}.json", report)
+        revised = tuple(
+            (query, fact or "deterministic", source, None)
+            for query, fact, source, _ in REVISED_CASES
+        )
+        for name, cases, policy in (
+            ("independent-regression", INDEPENDENT_CASES, None),
+            ("frozen", revised, tuple(eligible for _, _, _, eligible in REVISED_CASES)),
+        ):
+            report = evaluate_live(engine, settings, cases, policy)
+            save(DATA / "reports" / f"phase3-revised-generation-{name}.json", report)
             print(json.dumps({key: value for key, value in report.items() if key != "results"}))
     finally:
         engine.dispose()

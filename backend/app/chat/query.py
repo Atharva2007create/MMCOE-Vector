@@ -27,16 +27,16 @@ INTENT = tuple(
         r"courses?|programmes?|offer|intake|sanctioned|शाखा|\bchoice code\b",
         r"eligib|qualify|can i apply|candidature|पात्रता|योग्यता|patrata",
         r"entrance|exam dates|which score|merit list|syllabus for .*cet|jee.*(?:exam|session|syllabus)",
-        r"cut[ -]?off|close at|closing (?:rank|merit)|admission chance|कट[ -]?ऑफ",
+        r"cut[ -]?off|close at|closing (?:rank|merit|percentile)|admission chance|कट[ -]?ऑफ",
         r"\bcap\b.{0,20}process|process.{0,20}\bcap\b|list .* in cap|steps? for (?:cap|admission)|seat allotment|cap कसे",
         r"\bacap\b|institute.level|institutional quota|against cap|संस्थास्तर",
         r"reservation|caste validity|reserved categor|आरक्षण",
         r"direct second|lateral entr|second year after|\bdse\b|थेट द्वितीय",
         r"\bm\.?tech\b|\bmba\b|postgraduate|\bphd\b|पदव्युत्तर",
-        r"documents?|checklist|कागदपत्र|दस्तावेज|kagadpatr",
+        r"documents?|checklist|\boriginals\b|\bpapers\b.{0,35}\b(?:nationality|domicile|admission)\b|कागदपत्र|दस्तावेज|kagadpatr",
         r"reporting|application process|seat acceptance|admission confirmation|अर्ज कसा",
         r"deadline|schedule|next cap round|last date|when .{0,12}admission|वेळापत्रक|अंतिम तारीख",
-        r"\bfees?\b|tuition|approved total|academic costs?|four years cost|hostel charges?|फीस|शुल्क|shulk|\bfra\b",
+        r"\bfees?\b|tuition|approved total|academic total|academic costs?|four years cost|hostel charges?|फीस|शुल्क|shulk|\bfra\b",
         r"refund|cancell?ation|cancel admission|परतावा",
         r"scholarship|financial aid|reimbursement|शिष्यवृत्ती|छात्रवृत्ति|chhatravritti|shishyavrut|mahadbt",
         r"compare|versus|\bvs\.?\b|should i choose|branch selection|तुलना",
@@ -56,7 +56,7 @@ INTENT = tuple(
         r"sports|gym|cultural|festivals?|खेळ|व्यायामशाळा",
         r"hackathon|competition|\bsih\b|स्पर्धा",
         r"research|publish research|संशोधन",
-        r"startup|entrepreneur|incubation|उद्योजकता",
+        r"startup|entrepreneur|incubation|innovation council|\biic\b|उद्योजकता",
         r"international|binghamton|exchange programme|आंतरराष्ट्रीय",
         r"ragging|wellbeing|well-being|student welfare|grievance|discipline",
         r"wheelchair|accessibility|दिव्यांग",
@@ -224,7 +224,16 @@ def understand(query: str, prior: Context) -> Context:
     value = search_form(query)
     fields = parsed(query)
     intents = [f"Q{i:02}" for i, pattern in enumerate(INTENT, 1) if pattern.search(value)]
-    follow = bool(FOLLOW.search(query)) or (not intents and bool(fields) and len(value.split()) < 7)
+    follow = (
+        bool(FOLLOW.search(query))
+        or (not intents and bool(fields) and len(value.split()) < 7)
+        or (
+            not intents
+            and bool(fields.get("year"))
+            and "Q15" in prior.intents
+            and bool(re.search(r"\b(?:amount|total)\b.*\b(?:instead|rather)\b", value))
+        )
+    )
     if follow and prior.intents:
         intents = intents or list(prior.intents)
         previous = prior.parameters.model_dump()

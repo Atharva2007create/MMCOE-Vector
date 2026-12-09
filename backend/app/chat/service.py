@@ -11,7 +11,7 @@ from app.knowledge.retrieval import SearchFilters, SearchRequest, lexical_query
 from app.knowledge.terminology import requires_confirmation
 
 from .contracts import Answer, Block, Citation, Context
-from .document_support import direct_passage, requested_attributes
+from .document_support import direct_passage, public_topic, requested_attributes
 from .generation import order_evidence
 from .published_guidance import (
     CONTACT_VERSION,
@@ -128,6 +128,7 @@ class Evidence:
         self.outages = 0
         self.conflict = False
         self.calls = 0
+        self.generation_verified = False
 
     def add(self, kind, message, items, values=None):
         support = []
@@ -159,6 +160,42 @@ class Evidence:
 
 
 class ChatService:
+    def public_description(self, evidence, query, params):
+        scope = public_topic(query)
+        if not scope or params.year:
+            return False
+        version, subject = scope
+        rows = self.lookup(
+            evidence, "keyword", {"topic": "institution", "version": version}, subject, limit=18
+        )
+        for row in rows:
+            if row.verification == "CONFLICTING":
+                continue
+            for line in (row.content or "").splitlines():
+                if PRIVATE.search(line) or INJECTION.search(line) or "://" in line:
+                    continue
+                for sentence in re.split(r"(?<=[.!?])\s+(?=[A-Z])", line):
+                    sentence = " ".join(sentence.split())
+                    if not 12 <= len(sentence) <= 320 or subject not in sentence.casefold():
+                        continue
+                    if subject != "reading hall" and not re.search(
+                        r"\b(?:is|are|was|has|have|offers?|provides?|serves?|conducts?|"
+                        r"includes?|supports?|aims?|promotes?|focuses?)\b",
+                        sentence,
+                        re.I,
+                    ):
+                        continue
+                    if re.search(r"\b(?:to|and|or|of|the|for)\s*[:;,]?$", sentence, re.I):
+                        continue
+                    if subject == "innovation" and re.search(
+                        r"\b(?:coordinator|member:|sr\. no)\b", sentence, re.I
+                    ):
+                        continue
+                    evidence.add("institutional", f"Official source excerpt: “{sentence}”", [row])
+                    evidence.generation_verified = True
+                    return True
+        return False
+
     def admission_contact(self, evidence):
         row = source_passage(
             self,
@@ -638,7 +675,8 @@ class ChatService:
         }
         provider = (
             None
-            if sensitive
+            if not e.generation_verified
+            or sensitive
             or PROFILE_FIELD.search(query)
             or e.conflict
             or any(block.kind in personal_blocks for block in e.blocks)
@@ -870,6 +908,20 @@ class ChatService:
                 if "Q43" in intents and re.search(r"counsell|समुपदेशन", query, re.I)
                 else None
             )
+            if not intents & {
+                "Q04",
+                "Q06",
+                "Q09",
+                "Q10",
+                "Q12",
+                "Q13",
+                "Q14",
+                "Q15",
+                "Q16",
+                "Q17",
+                "Q44",
+            } and self.public_description(e, query, p):
+                return clarification
             self.documents(e, query, "institution", p, "institutional", anchor=anchor)
         if "Q46" in intents and not e.blocks:
             e.limits.append("The archive does not provide current seat inventory.")
