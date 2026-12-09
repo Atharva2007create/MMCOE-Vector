@@ -52,6 +52,22 @@ The chatbot computes exact fee and merit differences and returns comparable offi
 
 Use `app.chat.query.understand`, the typed `Context` and `Parameters`, and the `Answer` and `Citation` contracts. Keep the fact renderer, scope checks and source authority ahead of any future answer-language layer. Existing multilingual retrieval and Unicode inputs are available. Deterministic answers remain English and requested or detected input-language metadata is separate. The Phase 2 sports and admission enquiry misses in native Marathi remain documented. Future multilingual work requires explicit authorization.
 
+## Targeted remediation checkpoint
+
+Started from clean `master` at `9b121cb98e7fabbe37ed3838485175d735c95511` with **42/48** acceptance criteria and matching GitHub Actions success. This checkpoint verifies **43/48 (89.58%)** against the acceptance baseline. Matching CI for the remediation commit must be verified separately. Phase 3 remains partially complete. [Baseline GitHub Actions run](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48116361139)
+
+- **Document evidence.** General hybrid results could satisfy the old title or token checks with related institutional text. With a requested attribute, the service can also search official MMCOE passages by keyword and requires documentary support for the requested subject and attribute in the excerpt. The official library passage confirms the reading hall during examinations. The separate library-wide seating figure cannot establish reading-hall capacity. Requested years must match, and live availability requires confirmation. Applicable passages already marked conflicting produce a conflict response.
+- **Qualification and candidature.** Archived 2026–27 CET Cell passages support marks checks for the first-year B.Tech PCM, DSE diploma, M.Tech degree and MBA degree pathways. Outcomes distinguish the standard threshold, possible Maharashtra concessions and insufficient marks. Candidature guidance cites Types A–E and All India. Preliminary assessment is limited to explicit All India nationality and a supported Type B combination. Subject, exam, qualification and other candidature conditions can still require official verification. Historical cutoff comparison remains independent.
+- **Scholarships.** The archived technical-education Rajarshi EBC/EWS scheme for 2025–26 supports published income and CAP checks and component-based Decimal examples. An example applies the relevant published percentage to hypothetical tuition and examination fees and leaves the payable fee unchanged. Actual awards, other schemes and current-cycle scheme rules remain unverified. There is no assumed award stacking.
+- **Checklists.** The 2026–27 CET Cell brochure supports domestic CAP application checklists for B.Tech, DSE, M.Tech and MBA with verified candidature and category additions. Conditional proofs carry their scope and stage. Institute-level and ACAP checklists, programme-specific reporting and unsupported additional claims still need separate official evidence.
+- **Privacy.** Candidature and other sensitive parameters remain outside stored context and applicable answer history. The optional provider is skipped for personalised assessment blocks and requests containing sensitive extracted attributes.
+
+Original deterministic evaluation passed **154/154** (development **54/54**, original held-out **100/100**). Exact monetary assertions passed **34/34**, intent scenarios **42/42**, missing-information **20/20** and security **20/20**. The frozen supplemental archive suite passed **12/12** with active evidence and citation identifier, URL, page and section checks. Run it from `backend` with `MMCOE_ARCHIVE_VALIDATION=1` and `python -m pytest -q tests/test_published_guidance.py`. The full local backend suite passed **74 tests** against a disposable PostgreSQL database. Ruff, frontend unit tests (**3/3**), Compose configuration and the live browser health smoke passed. Phase 2 exact structured checks passed **13/13** and future-CAP checks **18/18**.
+
+The original live database is at `0003_chat`. All **246 facts, 19,345 chunks and 19,345 vectors** retain their Phase 2 fingerprints. The original PostgreSQL volume and embedding model were reused.
+
+The live provider remains blocked pending an authorised local download and inference. The selected local pilot is Qwen2.5-1.5B-Instruct Q4_K_M, Apache-2.0, revision `91cad51170dc346986eccefdc2dd33a9da36ead9`, with portable llama.cpp `b13093`. The combined download is approximately 1.14 GB. The Windows host has a Ryzen 5 7520U with eight logical processors, 15.24 GiB RAM, 2.68 GiB available at measurement and roughly 44 GiB free disk. The pilot should have an estimated 3–4 GiB of available RAM. GPU acceleration and English, Hindi and Marathi generation quality are unverified. The larger Ollama Windows runtime was considered because the existing adapter supports it. Gemini remains gated by its intended-audience terms. No live model calls or paid usage occurred. Real answer synthesis and its claim-level evaluation are outstanding. [Qwen model and licence](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) · [llama.cpp release](https://github.com/ggml-org/llama.cpp/releases/tag/b13093) · [Gemini terms](https://aistudio.google.com/docs/terms)
+
 ## Acceptance matrix
 
 | ID | Status | Evidence |
@@ -62,7 +78,7 @@ Use `app.chat.query.understand`, the typed `Context` and `Parameters`, and the `
 | P3-04 | PASS | Provider protocol, bounded schema and independent deterministic rendering. |
 | P3-05 | PASS | Optional SDK adapter implemented with the intended-audience gate enforced by the application. |
 | P3-06 | PASS | Typed limits, server-only SecretStr and default-off model configuration. |
-| P3-07 | BLOCKED | Gemini terms conflict with the intended audience. No local generation server was available. |
+| P3-07 | BLOCKED | Local pilot selected. Download authorisation and real inference are pending. |
 | P3-08 | PASS | Live deterministic answers for fees, hostel charges, historical cutoff and official contacts. |
 | P3-09 | PASS | Input gates, context, intent, retrieval, answer construction and persistence exercised. |
 | P3-10 | PASS | The canonical 47 categories and 15 domains are loaded from coverage.json. |
@@ -76,14 +92,14 @@ Use `app.chat.query.understand`, the typed `Context` and `Parameters`, and the `
 | P3-18 | PASS | Verified exact records demonstrated on live PostgreSQL. |
 | P3-19 | PASS | Live library and admission-source retrieval exercised. |
 | P3-20 | PASS | Comparable programme records and distinct fee components use separate citations. |
-| P3-21 | FAIL | Exact records enforce scope and authority. General document sufficiency still needs broader validation. |
+| P3-21 | PASS | Both library regressions resolved. Supplemental tests verify direct versus related evidence and unknown capacity, hours and live availability. |
 | P3-22 | PASS | Unauthorised live requests, explicit missing years and contradictory verified facts handled separately from outages. |
 | P3-23 | PASS | Live DSE and JEE percentile examples and deterministic rank direction tested. |
-| P3-24 | FAIL | Historical advisory comparison works. Complete qualification and candidature assessment remains incomplete. |
+| P3-24 | FAIL | Verified marks pathways and official candidature guidance work. Full evaluation of compound qualification and candidature requirements is incomplete. |
 | P3-25 | PASS | Live two-branch intake and placement retrieval at a shared academic year, with missing metrics left explicit. |
 | P3-26 | PASS | Fixed-precision fee totals preserve components and deposits, and exclude unknown charges. |
-| P3-27 | FAIL | Official scholarship evidence and caveats available. Current scheme-specific eligibility and benefit arithmetic remain incomplete. |
-| P3-28 | FAIL | Cited procedure excerpts and checklist blocks exist. A complete route-conditional checklist has not been verified. |
+| P3-27 | FAIL | One archived scheme supports preliminary checks and calculated examples. Broader eligibility and actual year-specific awards remain incomplete. |
+| P3-28 | FAIL | Programme and category CAP application checklists are available for 2026–27. Institute-level, ACAP and reporting-stage completeness remain open. |
 | P3-29 | PASS | Versioned backend instructions restrict evidence selection and arbitrary operations. |
 | P3-30 | PASS | Bounded evidence payload and retrieval calls. No full conversations are sent. |
 | P3-31 | PASS | Validated schema accepts only retrieved evidence identifiers, with bounded fallback. |
@@ -101,6 +117,6 @@ Use `app.chat.query.understand`, the typed `Context` and `Parameters`, and the `
 | P3-43 | PASS | 154 cases across seven groups plus 47 canonical intent probes. |
 | P3-44 | BLOCKED | Zero real generation calls. Held-out live-generation claim quality remains unmeasured. |
 | P3-45 | PASS | Exact arithmetic, missing information, privacy, conflict and isolation covered by tests and live checks. |
-| P3-46 | BLOCKED | Local regression passed. Final matching GitHub CI must be verified separately. |
+| P3-46 | PASS | Local and matching GitHub CI passed at the verified starting commit. Remediation verification is tracked separately. |
 | P3-47 | PASS | This report records provider, API, checks, remaining gaps and Phase 4 handover. |
-| P3-48 | BLOCKED | The final push and matching CI must be verified separately. Phase 4 has not begun. |
+| P3-48 | PASS | Starting implementation is synchronised and CI passed. Remediation commit synchronisation and CI must be verified separately. Phase 4 has not begun. |

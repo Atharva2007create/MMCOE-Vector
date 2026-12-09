@@ -11,7 +11,14 @@ from app.knowledge.retrieval import SearchFilters, SearchRequest, lexical_query
 from app.knowledge.terminology import requires_confirmation
 
 from .contracts import Answer, Block, Citation, Context
+from .document_support import direct_passage, requested_attributes
 from .generation import order_evidence
+from .published_guidance import (
+    academic_guidance,
+    candidature_guidance,
+    cap_checklist,
+    rajarshi_guidance,
+)
 from .query import ACTION, HOSTILE, PRIVATE, SOURCE_CONFIG, safe_context, taxonomy, understand
 from .reasoning import comparison, fee_total, hsc_threshold_excerpt
 
@@ -152,7 +159,7 @@ class ChatService:
         self.settings = settings
         self.provider = provider
 
-    def lookup(self, evidence, mode, fields, query=""):
+    def lookup(self, evidence, mode, fields, query="", *, limit=None):
         if evidence.calls >= 8:
             evidence.limits.append(
                 "This request spans more topics than can be checked in one reply."
@@ -166,7 +173,7 @@ class ChatService:
             SearchRequest(
                 mode=mode,
                 query=query[:320],
-                limit=9 if mode == "structured" else 5,
+                limit=limit or (9 if mode == "structured" else 5),
                 filters=SearchFilters(**fields),
             )
         )
@@ -386,7 +393,7 @@ class ChatService:
 
     def documents(self, e, query, topic, p, kind, *, anchor=None):
         fields = {"topic": topic}
-        if p.year and topic in {"admission", "regulated_fee"}:
+        if p.year and topic in {"admission", "regulated_fee", "scholarship"}:
             fields["academic_year"] = p.year
         if p.exam_year and topic == "jee":
             fields["examination_year"] = p.exam_year
@@ -406,6 +413,9 @@ class ChatService:
             if qualified_hsc and not p.year
             else query
         )
+        attributes = requested_attributes(query) if topic == "institution" else set()
+        if attributes and p.year:
+            fields["academic_year"] = p.year
         rows = self.lookup(e, "hybrid", fields, reference)
         if qualified_hsc:
             rows = sorted(
@@ -413,6 +423,14 @@ class ChatService:
                 key=lambda row: (
                     not any(c.title.casefold().startswith("eligibility") for c in row.citations)
                 ),
+            )
+        if attributes:
+            rows += self.lookup(
+                e,
+                "keyword",
+                {**fields, "source": "MMCOE"},
+                " ".join(filter(None, (anchor, *sorted(attributes)))),
+                limit=20,
             )
         if anchor:
             anchored = [
@@ -469,6 +487,17 @@ class ChatService:
             ]
             if not safe_lines:
                 continue
+            if attributes:
+                supporting_line = direct_passage(safe_lines, attributes, query)
+                if not supporting_line:
+                    continue
+                if row.verification == "CONFLICTING":
+                    e.conflict = True
+                    e.limits.append(
+                        "Applicable passages are marked conflicting. Confirm the current information with the institution."
+                    )
+                    return
+                safe_lines = [supporting_line]
             excerpt = (
                 " ".join(safe_lines)[:720].rsplit(" ", 1)[0]
                 if len(" ".join(safe_lines)) > 720
@@ -562,9 +591,31 @@ class ChatService:
                 )
             else:
                 clarification = self.orchestrate(e, p, intents, query)
-        ordered, provider_status, calls, tokens = order_evidence(
-            e.blocks, self.provider, self.settings
+        parameters = context.parameters
+        sensitive = any(
+            getattr(parameters, field) is not None
+            for field in (
+                "merit",
+                "income",
+                "budget",
+                "category",
+                "candidature",
+                "domicile",
+                "qualification",
+            )
         )
+        personal_blocks = {
+            "merit_comparison",
+            "eligibility_component",
+            "candidature_rule",
+            "scholarship_example",
+        }
+        provider = (
+            None
+            if sensitive or any(block.kind in personal_blocks for block in e.blocks)
+            else self.provider
+        )
+        ordered, provider_status, calls, tokens = order_evidence(e.blocks, provider, self.settings)
         if status is None:
             status = (
                 "conflicting_evidence"
@@ -728,7 +779,8 @@ class ChatService:
                 if p.scheme
                 else query
             )
-            self.documents(e, reference, "scholarship", p, "scholarship_rule")
+            if not rajarshi_guidance(self, e, p, query):
+                self.documents(e, reference, "scholarship", p, "scholarship_rule")
             e.limits.append(
                 "Check the applicable scheme cycle and official approval. A scholarship is not an automatic fee deduction, and combining awards requires published permission."
             )
@@ -738,13 +790,20 @@ class ChatService:
                 )
         rules = intents & {"Q04", "Q07", "Q08", "Q09", "Q10", "Q12", "Q13", "Q16"}
         if rules and not ({"Q06", "Q47"} & intents and not rules & {"Q04", "Q12", "Q16"}):
-            self.documents(
-                e,
-                query,
-                "admission",
-                p,
-                "document_checklist" if "Q12" in rules else "admission_rule",
-            )
+            if "Q12" in rules:
+                handled_rules = cap_checklist(self, e, p)
+            else:
+                handled_rules = candidature_guidance(self, e, p, query) if "Q04" in rules else False
+                if "Q04" in rules or "Q10" in rules:
+                    handled_rules = academic_guidance(self, e, p, query) or handled_rules
+            if not handled_rules:
+                self.documents(
+                    e,
+                    query,
+                    "admission",
+                    p,
+                    "document_checklist" if "Q12" in rules else "admission_rule",
+                )
             if "Q04" in rules:
                 e.limits.append(
                     "Eligibility depends on the complete current rules and official document verification."

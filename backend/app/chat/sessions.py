@@ -77,6 +77,7 @@ class SessionStore:
                 "seat",
                 "domicile",
                 "qualification",
+                "candidature",
             }
             if (
                 not sensitive & fields.keys()

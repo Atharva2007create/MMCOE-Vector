@@ -44,6 +44,7 @@ class Parameters(Contract):
     budget: Decimal | None = None
     domicile: str | None = None
     qualification: str | None = None
+    candidature: str | None = None
     scheme: str | None = None
     hostel: bool = False
 

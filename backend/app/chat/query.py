@@ -25,7 +25,7 @@ INTENT = tuple(
         r"autonom|about (?:the )?(?:college|mmcoe)|affiliat|establish|college information|महाविद्यालयाची माहिती",
         r"accredit|\bnaac\b|\bnba\b|\bnirf\b|ranking|recognition",
         r"courses?|programmes?|offer|intake|sanctioned|शाखा|\bchoice code\b",
-        r"eligib|qualify|can i apply|पात्रता|योग्यता|patrata",
+        r"eligib|qualify|can i apply|candidature|पात्रता|योग्यता|patrata",
         r"entrance|exam dates|which score|merit list|syllabus for .*cet|jee.*(?:exam|session|syllabus)",
         r"cut[ -]?off|close at|closing (?:rank|merit)|admission chance|कट[ -]?ऑफ",
         r"\bcap\b.{0,20}process|process.{0,20}\bcap\b|list .* in cap|steps? for (?:cap|admission)|seat allotment|cap कसे",
@@ -155,7 +155,7 @@ def parsed(query):
     for key, pattern in (
         ("institute", r"\b(?:en6156|06156|6156)\b"),
         ("choice", r"\b0?6156\d{5}[a-z]?\b"),
-        ("category", r"\b(?:obc|sc|st|sebc|ews|open|vjnt|sbc)\b"),
+        ("category", r"\b(?:obc|sc|st|sebc|ews|ebc|open|vjnt|sbc|pwd)\b"),
         (
             "seat",
             r"\b(?:gopen[hsou]?|lopen[hsou]?|gobc[hsou]?|lobc[hsou]?|gsc|lsc|gst|lst|gn[t][a-d]|ln[t][a-d]|ai|ews)\b",
@@ -198,7 +198,12 @@ def parsed(query):
             fields[key] = Decimal(amount[1]) * (100000 if amount[2] else 1)
     if re.search(r"maharashtra domicile|महाराष्ट्र अधिवास", value):
         fields["domicile"] = "Maharashtra"
-    qualification = re.search(r"\b(?:diploma|hsc|b\.sc|bachelor)\b", value)
+    candidature = re.search(r"\btype\s*[-–]?\s*([a-e])\b", value)
+    if candidature:
+        fields["candidature"] = candidature[1].upper()
+    elif fields.get("quota") == "AI to AI":
+        fields["candidature"] = "All India"
+    qualification = re.search(r"\b(?:diploma|hsc|b\.sc|bachelor|d\.?\s*voc)\b", value)
     if qualification:
         fields["qualification"] = qualification[0]
     for pattern, name in ((r"rajarshi|राजर्षी", "Rajarshi"), (r"panjabrao|पंजाबराव", "Panjabrao")):
