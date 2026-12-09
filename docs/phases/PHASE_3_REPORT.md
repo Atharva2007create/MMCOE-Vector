@@ -93,7 +93,30 @@ Run `python -m app.chat.live_evaluate` from `backend` with the server up and the
 
 The corrected run recorded no output validation rejections and one provider error on the Marathi department question at 26.44 seconds end to end. It returned related excerpts that missed the frozen relevance checks for the canteen and Karvenagar contact questions. The request for counselling hours yielded a deterministic response without the expected evidence. The tested Hindi library question passed. This pilot evaluates comprehension of selected multilingual inputs using English extracts. The validated model text contained no fabricated critical numerical claims or admission guarantees. The dedicated privacy and missing-information cases made no provider calls. The total was 31 inference attempts and zero paid usage. The supplementary backend run passed 77 tests, with the separately executed archive validation covering all 12 opt-in cases.
 
-**Final local acceptance is 44/48 (91.67%).** P3-07 passes with live local inference. P3-44 remains open because the frozen live answer accuracy missed the 90% target. P3-24, P3-27 and P3-28 remain incomplete. Phase 3 is partially complete, and Phase 4 has not begun.
+**Incoming acceptance checkpoint was 44/48 (91.67%).** P3-07 passed with live local inference. P3-24, P3-27, P3-28 and P3-44 remained open at this checkpoint. [Incoming CI run for 9908234](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48236584895)
+
+## Final four-criterion remediation
+
+- **Qualification and candidature.** Added a deterministic assessment of declared conditions against the retained 2026–27 CET Cell brochure, including favourable, unfavourable, missing and official-verification-required results. The implementation checks first-year PCM pathways, DSE diploma/B.Sc./D.Voc., postgraduate degree requirements and applicable entrance conditions. It covers Types A–E and All India with explicit examination-location, domicile and parental conditions. It also cites the CET Cell rule for notified eligibility in institutional admissions. Personal condition declarations use yes/no fields and stay outside conversation history and provider input. Remaining gaps include the full non-PCM or alternative first-year pathways, route-specific postgraduate alternative qualification verification and unpublished institute-specific requirements.
+- **Scholarship.** Added scoped 2025–26 archived Panjabrao technical-education and Government of India Post-Matric SC guidance. The latter calculates explicitly selected group-based maintenance at archived hosteller or day-scholar rates for up to ten months. The Rajarshi path can calculate a tuition-only estimate using the matching FRA tuition record and archived rate. Examination fee records and approved individual awards remain separate. Applicable current-cycle instructions, complete renewal data and authoritative group assignment remain unverified. [MahaDBT student schemes portal](https://mahadbt2.maharashtra.gov.in/college-student)
+- **Documents.** Added 2026–27 CET Cell stages for verification, seat acceptance, original-document institute reporting and confirmation, preserving CAP category proofs. Added distinct institute-level, institutional quota and ACAP guidance under the state rule. The bounded official-source check found MMCOE admission notices and older or undated checklists. A complete year- and programme-specific institutional document schedule remains unverified. The chatbot cites the verified MMCOE address when referral is needed. [MMCOE admission notices](https://mmcoe.edu.in/admission/admission-notice/) · [MMCOE documents page](https://mmcoe.edu.in/admission/document-required/)
+- **Generation.** Directed campus-address answers to the archived official postal address and campus canteen location questions to the official facility page. The Marathi department case previously exceeded its 25-second provider timeout, so the local evaluation uses a 40-second upper bound and one call per case. No counselling office hours were verified in the archived MMCOE material. The original eligible scenarios and verdicts remain verbatim, and a separate 20-case answerable set plus three abstention cases was frozen before changes.
+
+| Live measure | Incoming run | Original set rerun | Independent set |
+| --- | --- | --- | --- |
+| Grounded responses / eligible | 14/18 (77.8%) | 17/18 (94.4%) | 9/20 (45.0%) |
+| Expected fact and relevance checks / genuine model responses | 14/16 (87.5%) | 17/17 (100%) | 9/14 (64.3%) |
+| Expected numeric answers / numeric scenarios | 5/5 | 5/5 | 2/6 |
+| Active official citation checks | 16/16 | 17/17 | 14/14 |
+| Separate deterministic and abstention checks | 12/12 | 12/12 | 3/3 |
+| Inference calls | 17 | 17 | 14 |
+| Median validated-response latency | 13.19 s | 9.32 s | 9.55 s |
+
+The original rerun fixed three failures, covering the canteen, Karvenagar and Marathi department questions. The counselling-hours request still abstained. The independent set returned five validly cited but topically insufficient extracts and fell back or abstained on six eligible requests. Generic diploma and income-rule wording hit the personal-attribute gate. Other cases exposed intent, follow-up or scope gaps for the innovation council, academic fee total, a fee-year follow-up and the cutoff phrasing. The independent run had zero provider errors and zero response-validation rejections. All generated extracts retained active official citations. None supplied a fabricated critical amount or promised admission. Both reruns together made 31 inference calls. Case-level reports are preserved in the ignored `data/reports/phase3-closure-generation-regression.json` and `data/reports/phase3-closure-generation-independent.json` files. The incoming report remains at its original path.
+
+The deterministic regression passed **154/154** with **100/100** held out, including 20 missing-information and 20 security scenarios. Targeted local testing passed **64 tests**, with the session lifecycle test kept in CI. Phase 2 exact structured and future-cycle regressions passed **13/13** and **18/18**. Ruff and formatting checks passed. The original database stayed at `0003_chat`, with matching fingerprints for **246 facts, 19,345 chunks and 19,345 vectors**.
+
+**Final acceptance remains 44/48 (91.67%).** The independent generation thresholds and the three remaining software and source requirements still need work. Phase 3 is partially complete. Phase 4 did not begin.
 
 ## Acceptance matrix
 
@@ -122,11 +145,11 @@ The corrected run recorded no output validation rejections and one provider erro
 | P3-21 | PASS | Both library regressions resolved. Supplemental tests verify direct versus related evidence and unknown capacity, hours and live availability. |
 | P3-22 | PASS | Unauthorised live requests, explicit missing years and contradictory verified facts handled separately from outages. |
 | P3-23 | PASS | Live DSE and JEE percentile examples and deterministic rank direction tested. |
-| P3-24 | FAIL | Verified marks pathways and official candidature guidance work. Full evaluation of compound qualification and candidature requirements is incomplete. |
+| P3-24 | FAIL | Compound checks now cover documented PCM, DSE, postgraduate and candidature pathways. Alternative first-year and route-specific postgraduate checks remain incomplete. |
 | P3-25 | PASS | Live two-branch intake and placement retrieval at a shared academic year, with missing metrics left explicit. |
 | P3-26 | PASS | Fixed-precision fee totals preserve components and deposits, and exclude unknown charges. |
-| P3-27 | FAIL | One archived scheme supports preliminary checks and calculated examples. Broader eligibility and actual year-specific awards remain incomplete. |
-| P3-28 | FAIL | Programme and category CAP application checklists are available for 2026–27. Institute-level, ACAP and reporting-stage completeness remain open. |
+| P3-27 | FAIL | Three archived schemes now support scoped advice or calculations. Current cycle, verified examination fees, group assignment and complete renewal coverage remain incomplete. |
+| P3-28 | FAIL | 2026–27 verification, allotment, reporting, confirmation and institute-level guidance are available. Programme-specific institutional and ACAP originals still need a verified MMCOE checklist. |
 | P3-29 | PASS | Versioned backend instructions restrict evidence selection and arbitrary operations. |
 | P3-30 | PASS | Bounded evidence payload and retrieval calls. No full conversations are sent. |
 | P3-31 | PASS | Validated schema accepts only retrieved evidence identifiers, with bounded fallback. |
@@ -142,7 +165,7 @@ The corrected run recorded no output validation rejections and one provider erro
 | P3-41 | PASS | Token isolation, expiry, body size checks, rate limits and history minimisation tested. |
 | P3-42 | PASS | Bounded provider retries, per-peer rate limits, concurrency and redacted structured logs. |
 | P3-43 | PASS | 154 cases across seven groups plus 47 canonical intent probes. |
-| P3-44 | FAIL | Live factual and relevance checks passed 14/16 generated responses and 14/18 eligible scenarios, below the 90% target. Exact numeric and citation checks passed. |
+| P3-44 | FAIL | The original rerun reached 17/18. Independent checks reached 9/14 generated responses and 9/20 eligible cases, below both 90% targets. Independent citations passed 14/14 and expected numeric scenarios passed 2/6. |
 | P3-45 | PASS | Exact arithmetic, missing information, privacy, conflict and isolation covered by tests and live checks. |
 | P3-46 | PASS | Local and matching GitHub CI passed at the verified starting commit. Remediation verification is tracked separately. |
 | P3-47 | PASS | This report records provider, API, checks, remaining gaps and Phase 4 handover. |

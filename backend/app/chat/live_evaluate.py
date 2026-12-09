@@ -208,12 +208,12 @@ def verify_citations(engine, answer, blocks):
         }
 
 
-def evaluate_live(engine, settings):
+def evaluate_live(engine, settings, cases=CASES):
     provider = MeteredProvider(settings)
     service = ChatService(KnowledgeService(engine), settings, provider)
     reference = ChatService(service.knowledge, settings)
     results = []
-    for query, expected, source, previous in CASES:
+    for query, expected, source, previous in cases:
         context, identifier = Context(), uuid4()
         if previous:
             _, context = reference.answer(previous, context, identifier)
@@ -275,7 +275,7 @@ def evaluate_live(engine, settings):
                 "latency_ms": elapsed,
             }
         )
-        print(f"{len(results)}/{len(CASES)} {answer.provider_status} {passed}", flush=True)
+        print(f"{len(results)}/{len(cases)} {answer.provider_status} {passed}", flush=True)
     generated = [row for row in results if row["provider_status"] == "validated_generation"]
     return {
         "model": settings.llm_model,
@@ -301,12 +301,15 @@ if __name__ == "__main__":
             llm_provider="llama_cpp",
             llm_enabled=True,
             llm_model="qwen2.5-1.5b-instruct-q4_k_m",
-            llm_timeout_seconds=25,
+            llm_timeout_seconds=40,
             llm_max_context_tokens=5000,
             llm_max_calls_per_request=1,
         )
-        report = evaluate_live(engine, settings)
-        save(DATA / "reports" / "phase3-live-generation.json", report)
-        print(json.dumps({key: value for key, value in report.items() if key != "results"}))
+        from .closure_cases import CASES as INDEPENDENT_CASES
+
+        for name, cases in (("regression", CASES), ("independent", INDEPENDENT_CASES)):
+            report = evaluate_live(engine, settings, cases)
+            save(DATA / "reports" / f"phase3-closure-generation-{name}.json", report)
+            print(json.dumps({key: value for key, value in report.items() if key != "results"}))
     finally:
         engine.dispose()

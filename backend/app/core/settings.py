@@ -30,7 +30,7 @@ class Settings(BaseSettings):
     llm_provider: Literal["deterministic", "gemini", "ollama", "llama_cpp"] = "deterministic"
     llm_model: str = ""
     llm_enabled: bool = False
-    llm_timeout_seconds: float = Field(8, ge=1, le=25)
+    llm_timeout_seconds: float = Field(8, ge=1, le=40)
     llm_max_output_tokens: int = Field(256, ge=64, le=512)
     llm_max_context_tokens: int = Field(3500, ge=512, le=5000)
     llm_max_calls_per_request: int = Field(2, ge=1, le=2)

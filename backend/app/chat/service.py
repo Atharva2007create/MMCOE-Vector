@@ -14,10 +14,15 @@ from .contracts import Answer, Block, Citation, Context
 from .document_support import direct_passage, requested_attributes
 from .generation import order_evidence
 from .published_guidance import (
+    CONTACT_VERSION,
+    PROFILE_FIELD,
     academic_guidance,
+    additional_scholarship,
     candidature_guidance,
     cap_checklist,
     rajarshi_guidance,
+    source_passage,
+    staged_checklist,
 )
 from .query import ACTION, HOSTILE, PRIVATE, SOURCE_CONFIG, safe_context, taxonomy, understand
 from .reasoning import comparison, fee_total, hsc_threshold_excerpt
@@ -154,6 +159,25 @@ class Evidence:
 
 
 class ChatService:
+    def admission_contact(self, evidence):
+        row = source_passage(
+            self,
+            evidence,
+            "institution",
+            CONTACT_VERSION,
+            "Karvenagar Pune Vandevi contact address",
+            "Karvenagar",
+        )
+        if not row:
+            return False
+        address = re.search(
+            r"Sr\.No\.[\s\S]{0,180}?Karvenagar, Pune\s*-\s*411052", row.content or "", re.I
+        )
+        if not address:
+            return False
+        evidence.add("contact_address", "Official address: " + " ".join(address[0].split()), [row])
+        return True
+
     def __init__(self, knowledge, settings, provider=None):
         self.knowledge = knowledge
         self.settings = settings
@@ -414,6 +438,8 @@ class ChatService:
             else query
         )
         attributes = requested_attributes(query) if topic == "institution" else set()
+        if anchor == "canteen" and re.search(r"\bwhere\b", query, re.I):
+            attributes.discard("access")
         if attributes and p.year:
             fields["academic_year"] = p.year
         rows = self.lookup(e, "hybrid", fields, reference)
@@ -612,7 +638,10 @@ class ChatService:
         }
         provider = (
             None
-            if sensitive or e.conflict or any(block.kind in personal_blocks for block in e.blocks)
+            if sensitive
+            or PROFILE_FIELD.search(query)
+            or e.conflict
+            or any(block.kind in personal_blocks for block in e.blocks)
             else self.provider
         )
         ordered, provider_status, calls, tokens = order_evidence(
@@ -777,7 +806,11 @@ class ChatService:
                     e.limits.append(
                         f"No comparable verified placement statistic was found for {branch} in {p.year}."
                     )
-        if "Q44" in intents:
+        if {"Q30", "Q44"} & intents and re.search(
+            r"\b(?:karvenagar|postal address|campus address|located)\b", query, re.I
+        ):
+            self.admission_contact(e)
+        if "Q44" in intents and not e.blocks:
             rows = self.facts(e, "official_contact")
             for row in rows[:2]:
                 detail = row.record["details"]
@@ -788,7 +821,9 @@ class ChatService:
                 if p.scheme
                 else query
             )
-            if not rajarshi_guidance(self, e, p, query):
+            if not (
+                rajarshi_guidance(self, e, p, query) or additional_scholarship(self, e, p, query)
+            ):
                 self.documents(e, reference, "scholarship", p, "scholarship_rule")
             e.limits.append(
                 "Check the applicable scheme cycle and official approval. A scholarship is not an automatic fee deduction, and combining awards requires published permission."
@@ -800,7 +835,7 @@ class ChatService:
         rules = intents & {"Q04", "Q07", "Q08", "Q09", "Q10", "Q12", "Q13", "Q16"}
         if rules and not ({"Q06", "Q47"} & intents and not rules & {"Q04", "Q12", "Q16"}):
             if "Q12" in rules:
-                handled_rules = cap_checklist(self, e, p)
+                handled_rules = staged_checklist(self, e, p, query) or cap_checklist(self, e, p)
             else:
                 handled_rules = candidature_guidance(self, e, p, query) if "Q04" in rules else False
                 if "Q04" in rules or "Q10" in rules:
@@ -829,6 +864,8 @@ class ChatService:
             anchor = (
                 "library"
                 if "Q27" in intents
+                else "canteen"
+                if "Q29" in intents and re.search(r"\bcanteen\b", query, re.I)
                 else "counselling"
                 if "Q43" in intents and re.search(r"counsell|समुपदेशन", query, re.I)
                 else None

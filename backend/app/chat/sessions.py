@@ -8,6 +8,7 @@ from fastapi import HTTPException
 from sqlalchemy import text
 
 from .contracts import Answer, Context, Session
+from .published_guidance import PROFILE_FIELD
 from .query import parsed
 
 
@@ -81,6 +82,7 @@ class SessionStore:
             }
             if (
                 not sensitive & fields.keys()
+                and not PROFILE_FIELD.search(message.message)
                 and "Q47" not in answer.intents
                 and answer.status
                 not in {"out_of_scope", "clarification_required", "service_unavailable"}

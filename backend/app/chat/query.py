@@ -203,7 +203,7 @@ def parsed(query):
         fields["candidature"] = candidature[1].upper()
     elif fields.get("quota") == "AI to AI":
         fields["candidature"] = "All India"
-    qualification = re.search(r"\b(?:diploma|hsc|b\.sc|bachelor|d\.?\s*voc)\b", value)
+    qualification = re.search(r"\b(?:diploma|hsc|b\.sc\b|bachelor|d\.?\s*voc)\b", value)
     if qualification:
         fields["qualification"] = qualification[0]
     for pattern, name in ((r"rajarshi|राजर्षी", "Rajarshi"), (r"panjabrao|पंजाबराव", "Panjabrao")):
@@ -211,6 +211,12 @@ def parsed(query):
             fields["scheme"] = name
     if re.search(r"hostel|accommodation|वसतिगृह|छात्रावास", value):
         fields["hostel"] = not bool(re.search(r"without hostel|no hostel", value))
+    if re.search(r"post[ -]?matric", value) and re.search(r"scholarship|\bsc\b|navbouddha", value):
+        fields["scheme"] = (
+            "Post-Matric SC"
+            if re.search(r"\bsc\b|scheduled caste|navbouddha|government of india", value)
+            else fields.get("scheme")
+        )
     return fields
 
 

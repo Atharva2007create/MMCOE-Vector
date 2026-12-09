@@ -7,7 +7,12 @@ from sqlalchemy import text
 
 from app.chat.contracts import Context
 from app.chat.document_support import direct_passage, requested_attributes
-from app.chat.published_guidance import reimbursement
+from app.chat.published_guidance import (
+    condition_outcome,
+    declared_condition,
+    maintenance_amount,
+    reimbursement,
+)
 from app.chat.query import parsed, safe_context, understand
 from app.chat.service import ChatService, official_url
 from app.core.settings import Settings
@@ -56,6 +61,33 @@ def test_reimbursement_applies_only_to_the_supplied_covered_components():
         reimbursement("1030.25", "NaN", "1")
     with pytest.raises(ValueError):
         reimbursement("1030.25", "0", "1.5")
+
+
+@pytest.mark.parametrize(
+    ("details", "outcome"),
+    [
+        ("Indian citizenship: yes, HSC mathematics: yes", "appears_satisfied"),
+        ("Indian citizenship: yes, HSC mathematics: no", "not_satisfied"),
+        ("Indian citizenship: yes", "additional_information_required"),
+        (
+            "Indian citizenship: yes, HSC mathematics: yes, HSC mathematics: no",
+            "additional_information_required",
+        ),
+    ],
+)
+def test_compound_conditions_require_all_applicable_claims(details, outcome):
+    conditions = {
+        label: declared_condition(details, label)
+        for label in ("indian citizenship", "hsc mathematics")
+    }
+    assert condition_outcome(conditions) == outcome
+
+
+def test_post_matric_maintenance_has_an_exact_ten_month_limit():
+    assert maintenance_amount("I", True, 10) == Decimal("12000")
+    assert maintenance_amount("IV", False, 1) == Decimal("230")
+    assert maintenance_amount("I", True, 11) is None
+    assert maintenance_amount("unknown", True, 10) is None
 
 
 def test_candidature_is_extracted_and_kept_out_of_persisted_context():
@@ -134,6 +166,36 @@ def archived_knowledge():
             "Can you confirm the Rajarshi EBC scholarship for 2027-28?",
             None,
             "information_unavailable",
+        ),
+        (
+            "For DSE CAP eligibility in 2026-27 my engineering diploma has 45%. Indian citizenship: yes, recognised engineering diploma: yes, qualifying diploma duration: yes.",
+            "eligibility_component",
+            "appears_satisfied",
+        ),
+        (
+            "Check Type C candidature 2026-27. Outside types A and B: yes, parent central government or undertaking employee: yes, parent reported to Maharashtra posting before CAP deadline: no.",
+            "candidature_rule",
+            "not_satisfied",
+        ),
+        (
+            "What B.Tech CAP documents are required when reporting after allotment in 2026-27?",
+            "document_item",
+            "institute reporting and confirmation",
+        ),
+        (
+            "B.Tech 2026-27 institutional quota admission document checklist.",
+            "document_item",
+            "institution_confirmation_required",
+        ),
+        (
+            "Government of India post-matric SC scholarship 2025-26 hypothetical group I hosteller 10 months.",
+            "scholarship_example",
+            "12000.00",
+        ),
+        (
+            "Panjabrao scholarship allowance for B.Tech in Pune for 2025-26.",
+            "scholarship_benefits",
+            "₹60,000",
         ),
     ],
 )
