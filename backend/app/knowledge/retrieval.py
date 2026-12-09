@@ -358,6 +358,14 @@ def rerank_evidence(fused, keywords, citations, document_ids, limit, *, query=""
     query_terms = set(METADATA_WORD.findall(keywords)) - COMMON_METADATA
     years = set(re.findall(r"(?<!\d)20\d{2}(?!\d)", search_form(query)))
     successor = bool(re.search(r"mahadbt\s*2(?:\.0)?", query, re.I))
+    literal_terms = set(METADATA_WORD.findall(keywords))
+    facility_terms = (
+        {"admission", "enquiry", "cell"}
+        if {"admission", "enquiry", "cell"} <= literal_terms
+        else {"sports", "gym"}
+        if {"sports", "gym"} <= literal_terms
+        else set()
+    )
     boosted = []
     for key, score, ranks in fused:
         labels = " ".join(
@@ -373,6 +381,12 @@ def rerank_evidence(fused, keywords, citations, document_ids, limit, *, query=""
         )
         generic = all(not unquote(urlsplit(c.url).path).strip("/") for c in citations[key])
         adjusted = score + 0.004 * min(4, len(matched)) + 0.002 * min(3, len(heading_hits))
+        if (
+            topic == "institution"
+            and facility_terms
+            and facility_terms <= set(METADATA_WORD.findall(normalised_labels))
+        ):
+            adjusted += 0.028
         if years & set(re.findall(r"(?<!\d)20\d{2}(?!\d)", normalised_labels)):
             adjusted += 0.008
         if successor and any(

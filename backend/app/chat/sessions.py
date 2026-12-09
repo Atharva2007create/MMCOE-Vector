@@ -7,7 +7,7 @@ from uuid import uuid4
 from fastapi import HTTPException
 from sqlalchemy import text
 
-from .contracts import Answer, Context, Session
+from .contracts import Answer, Context, LanguagePreference, Session
 from .published_guidance import PROFILE_FIELD
 from .query import parsed
 
@@ -63,7 +63,14 @@ class SessionStore:
     def send(self, identifier, token, message, service):
         with self.engine.begin() as conn:
             context = self.owned(conn, identifier, token)
-            answer, updated = service.answer(message.message, context, identifier, message.language)
+            answer, updated = service.answer(
+                message.message,
+                context,
+                identifier,
+                message.language,
+                message.response_language,
+                message.response_script,
+            )
             conn.execute(
                 text("UPDATE chat_conversation SET context=CAST(:context AS jsonb) WHERE id=:id"),
                 {"id": identifier, "context": updated.model_dump_json(exclude_none=True)},
@@ -103,6 +110,26 @@ class SessionStore:
                     {"id": identifier, "keep": self.settings.chat_history_limit},
                 )
             return answer
+
+    def preference(self, identifier, token, update=None):
+        with self.engine.begin() as conn:
+            context = self.owned(conn, identifier, token)
+            if update is None:
+                return LanguagePreference(
+                    language=context.language_preference, script=context.script_preference
+                )
+            updated = context.model_copy(
+                update={
+                    "language_preference": update.language,
+                    "script_preference": update.script,
+                    "established_language": None,
+                }
+            )
+            conn.execute(
+                text("UPDATE chat_conversation SET context=CAST(:context AS jsonb) WHERE id=:id"),
+                {"id": identifier, "context": updated.model_dump_json(exclude_none=True)},
+            )
+            return update
 
     def history(self, identifier, token):
         with self.engine.begin() as conn:

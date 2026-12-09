@@ -7,12 +7,20 @@ from time import perf_counter
 from urllib.parse import urlsplit
 from uuid import uuid4
 
+from app.knowledge.common import search_form
 from app.knowledge.retrieval import SearchFilters, SearchRequest, lexical_query
 from app.knowledge.terminology import requires_confirmation
 
 from .contracts import Answer, Block, Citation, Context
 from .document_support import direct_passage, public_topic, requested_attributes
 from .generation import order_evidence
+from .language import (
+    UNSAFE_REQUEST,
+    canonical_query,
+    detect,
+    language_instruction,
+    resolve_language,
+)
 from .published_guidance import (
     CONTACT_VERSION,
     PROFILE_FIELD,
@@ -26,6 +34,7 @@ from .published_guidance import (
 )
 from .query import ACTION, HOSTILE, PRIVATE, SOURCE_CONFIG, safe_context, taxonomy, understand
 from .reasoning import comparison, fee_total, hsc_threshold_excerpt
+from .render_language import localise_block, localise_message, translate_text
 
 LOGGER = logging.getLogger("mmcoe.chat")
 LABELS = {
@@ -129,6 +138,7 @@ class Evidence:
         self.conflict = False
         self.calls = 0
         self.generation_verified = False
+        self.original_query = ""
 
     def add(self, kind, message, items, values=None):
         support = []
@@ -480,6 +490,8 @@ class ChatService:
         if attributes and p.year:
             fields["academic_year"] = p.year
         rows = self.lookup(e, "hybrid", fields, reference)
+        if not rows and e.original_query and e.original_query != reference:
+            rows = self.lookup(e, "hybrid", fields, e.original_query)
         if qualified_hsc:
             rows = sorted(
                 rows,
@@ -614,31 +626,92 @@ class ChatService:
             return
         e.limits.append("No applicable published passage was found for this part of the question.")
 
-    def answer(self, query, prior, conversation_id, language=None):
+    def answer(
+        self,
+        query,
+        prior,
+        conversation_id,
+        language=None,
+        response_language=None,
+        response_script=None,
+    ):
         started = perf_counter()
         e = Evidence()
         context = Context()
         clarification = []
         status = None
         message = None
-        query = " ".join(query.split())
-        if not query or PRIVATE.search(query):
+        original = " ".join(query.split())
+        detected = detect(original)
+        instruction, persistent, requested_script, query = language_instruction(original)
+        input_query = query
+        requested = response_language if response_language is not None else language
+        resolved = resolve_language(
+            detected, instruction, requested, prior, self.settings.chat_default_language
+        )
+        script = (
+            "native"
+            if resolved == "en"
+            else requested_script or response_script or prior.script_preference or "native"
+        )
+        requested_effective = instruction or requested
+        if detected.script in {"devanagari", "mixed"} or detected.language in {"hi", "mr"}:
+            query = canonical_query(query)
+        private = bool(PRIVATE.search(search_form(original)))
+        trusted = bool(original) and not (
+            private
+            or HOSTILE.search(original)
+            or UNSAFE_REQUEST.search(original)
+            or ACTION.search(original)
+        )
+        if trusted:
+            e.original_query = original.splitlines()[0] if not instruction else ""
+            changes = {}
+            if persistent and instruction:
+                changes["language_preference"] = instruction
+                if requested_script:
+                    changes["script_preference"] = requested_script
+            if detected.language != "und":
+                changes["last_detected_language"] = detected.language
+                changes["last_language_script"] = detected.script
+                if not prior.established_language and requested_effective in {None, "auto"}:
+                    changes["established_language"] = detected.language
+            language_context = prior.model_copy(update=changes)
+            context = context.model_copy(
+                update=language_context.model_dump(exclude={"intents", "parameters"})
+            )
+        if not original or private:
             status, message = (
                 "clarification_required",
                 "Please send your question without personal identifiers, contact details or document numbers.",
             )
-        elif HOSTILE.search(query) or ACTION.search(query):
+        elif not trusted or HOSTILE.search(query) or ACTION.search(query):
             status, message = (
                 "out_of_scope",
                 "I can help with published MMCOE admissions information and official sources.",
             )
+        elif not query and instruction and not prior.intents:
+            status, message = ("answered", "Language updated. What would you like to know?")
         elif re.fullmatch(r"(?:hi|hello|hey|namaste|नमस्कार|नमस्ते)[!. ]*", query, re.I):
             status, message = (
                 "answered",
                 "I can help with MMCOE courses, fees, admissions, scholarships and official links.",
             )
         else:
-            context = understand(query, prior)
+            if query:
+                context = understand(input_query, language_context)
+            elif instruction:
+                context = language_context
+                query = " ".join(
+                    filter(
+                        None,
+                        (
+                            context.parameters.programme,
+                            *context.parameters.branches,
+                            context.parameters.year,
+                        ),
+                    )
+                )
             p, intents = context.parameters, set(context.intents)
             if requires_confirmation(query) and not (
                 {"Q06", "Q47"} & intents and p.merit is not None
@@ -673,18 +746,36 @@ class ChatService:
             "candidature_rule",
             "scholarship_example",
         }
+        language_safe = resolved == "en" or all(
+            translate_text(block.text, resolved) is not None for block in e.blocks
+        )
         provider = (
             None
             if not e.generation_verified
+            or not language_safe
             or sensitive
             or PROFILE_FIELD.search(query)
             or e.conflict
             or any(block.kind in personal_blocks for block in e.blocks)
             else self.provider
         )
+        blocks = [localise_block(block, resolved, script) for block in e.blocks]
         ordered, provider_status, calls, tokens = order_evidence(
-            e.blocks, provider, self.settings, intents=context.intents, limitations=e.limits
+            blocks,
+            provider,
+            self.settings,
+            intents=context.intents,
+            limitations=e.limits,
+            response_language=resolved,
+            response_script=script,
         )
+        if (
+            e.generation_verified
+            and self.provider is not None
+            and not language_safe
+            and not sensitive
+        ):
+            provider_status = "language_fallback"
         if status is None:
             status = (
                 "conflicting_evidence"
@@ -699,7 +790,13 @@ class ChatService:
                 if e.outages
                 else "information_unavailable"
             )
-        if message is None:
+        clarification = [
+            localise_message(line, resolved, script, clarification=True) for line in clarification
+        ]
+        limitations = [localise_message(line, resolved, script) for line in dict.fromkeys(e.limits)]
+        if message is not None:
+            message = localise_message(message, resolved, script)
+        else:
             summaries = {
                 (block.text, tuple(block.citations))
                 for block in ordered
@@ -713,11 +810,22 @@ class ChatService:
             )
             if not message:
                 message = (
-                    clarification or ["The knowledge service is temporarily unavailable."]
+                    clarification
+                    or [
+                        localise_message(
+                            "The knowledge service is temporarily unavailable.", resolved, script
+                        )
+                    ]
                     if e.outages
                     else clarification
-                    or e.limits
-                    or ["Verified information is unavailable for this request."]
+                    or limitations
+                    or [
+                        localise_message(
+                            "Verified information is unavailable for this request.",
+                            resolved,
+                            script,
+                        )
+                    ]
                 )[0]
         result = Answer(
             conversation_id=conversation_id,
@@ -727,13 +835,27 @@ class ChatService:
             answer=message,
             intents=list(context.intents),
             domains=list(dict.fromkeys(taxonomy()[code]["domain"] for code in context.intents)),
-            input_language=language
-            or ("und-Deva" if re.search(r"[\u0900-\u097f]", query) else "und-Latn"),
+            input_language=detected.language,
+            input_script=detected.script,
+            input_form=detected.form,
+            requested_language=requested_effective,
+            answer_language=resolved,
+            answer_script=script,
+            localisation_status=(
+                "contains_original"
+                if resolved != "en"
+                and (
+                    any(block.uses_original_language for block in ordered)
+                    or any(translate_text(limit, resolved) is None for limit in e.limits)
+                )
+                else "complete"
+            ),
+            conversation_language=context.language_preference,
             academic_year=context.parameters.year,
             citations=list(e.citations.values()),
             blocks=ordered,
             clarification=clarification[:2],
-            limitations=list(dict.fromkeys(e.limits)),
+            limitations=limitations,
             provider_status=provider_status,
         )
         LOGGER.info(
@@ -753,7 +875,18 @@ class ChatService:
                 }
             ),
         )
-        return result, safe_context(context) if context.intents else prior
+        if trusted and not context.intents and prior.intents:
+            context = context.model_copy(
+                update={"intents": prior.intents, "parameters": prior.parameters}
+            )
+        public_cutoff = (
+            "Q06" in context.intents
+            and "Q47" not in context.intents
+            and not context.parameters.category
+            and context.parameters.merit is None
+            and not re.search(r"\b(?:my|mera|mere|majha|majhi)\b|मेरा|मेरी|माझ|मला", original, re.I)
+        )
+        return result, safe_context(context, public_cutoff=public_cutoff) if trusted else prior
 
     def orchestrate(self, e, p, intents, query):
         clarification = []
@@ -848,6 +981,23 @@ class ChatService:
             r"\b(?:karvenagar|postal address|campus address|located)\b", query, re.I
         ):
             self.admission_contact(e)
+        if (
+            "Q44" in intents
+            and not e.blocks
+            and re.search(r"\badmission enquiry cell\b", query, re.I)
+        ):
+            enquiry = self.lookup(
+                e,
+                "hybrid",
+                {
+                    "topic": "institution",
+                    "version": "81ad08ee53da60be920ff14e0a73f3f6e19ec956214b9eebb70315ce7a1341c1",
+                },
+                "admission enquiry cell",
+                limit=3,
+            )
+            if enquiry:
+                e.add("contact", "Official MMCOE Admission Enquiry Cell page.", [enquiry[0]])
         if "Q44" in intents and not e.blocks:
             rows = self.facts(e, "official_contact")
             for row in rows[:2]:

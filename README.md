@@ -41,3 +41,5 @@ Phase 1 runs separately using the Python environment. See the [collection guide]
 The [Phase 2 report and execution guide](docs/phases/PHASE_2_REPORT.md) describe the PostgreSQL knowledge base, local model cache, retrieval interface and verification commands. Use `compose.knowledge.yaml` for optional localhost access to the existing development database from the Python CLI.
 
 Phase 3 exposes an admissions chat backend under `/api/v1/chat`. See the [Phase 3 report](docs/phases/PHASE_3_REPORT.md) for requests, source citations, anonymous session ownership and the provider gate. The final interface remains a later phase.
+
+Phase 4 adds English, Hindi and Marathi chat responses, Roman and mixed-language input, and per-conversation language preferences. See the [Phase 4 report](docs/phases/PHASE_4_REPORT.md) for the API, local evaluation commands and known localisation limits.

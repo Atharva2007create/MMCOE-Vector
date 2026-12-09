@@ -271,6 +271,29 @@ def test_anonymous_chat_lifecycle(monkeypatch):
             == "clarification_required"
         )
         assert len(client.get(base + "/messages", headers=token).json()) == 1
+        assert client.get(base + "/language", headers=other).status_code == 404
+        assert (
+            client.put(base + "/language", headers=other, json={"language": "mr"}).status_code
+            == 404
+        )
+        assert (
+            client.put(base + "/language", headers=token, json={"language": "ja"}).status_code
+            == 422
+        )
+        selected = client.put(base + "/language", headers=token, json={"language": "mr"}).json()
+        assert selected["language"] == "mr"
+        assert client.get(base + "/language", headers=token).json() == selected
+        one_time = client.post(
+            base + "/messages",
+            headers=token,
+            json={
+                "message": "hello",
+                "response_language": "hi",
+                "response_script": "roman",
+            },
+        ).json()
+        assert one_time["answer_language"] == "hi"
+        assert one_time["answer_script"] == "roman" and one_time["conversation_language"] == "mr"
         assert client.delete(base + "/context", headers=token).status_code == 204
         assert client.get(base + "/messages", headers=token).json() == []
         with client.app.state.engine.begin() as conn:

@@ -21,4 +21,6 @@ Phase 2 adds local corpus preparation, PostgreSQL source and evidence records, s
 
 Phase 3 adds anonymous PostgreSQL chat sessions and an evidence-grounded backend. The query and session layer calls the existing retrieval service, validates applicability and constructs citations. The backend owns factual rendering and uses provider output only to order approved evidence. See the [Phase 3 report](../phases/PHASE_3_REPORT.md).
 
+Phase 4 adds script and language detection before query analysis. A domain alias registry normalises recognized terms and Unicode digits. Structured and hybrid searches still use the same PostgreSQL knowledge base. The answer renderer applies localised templates to the same evidence blocks and typed values, with the original official citations retained. The optional local provider copies prevalidated descriptive text, bound to its citation. Session language preferences live in the existing protected conversation JSON, without a schema migration. See the [Phase 4 report](../phases/PHASE_4_REPORT.md).
+
 Future security work includes rate limiting, prompt-injection defences, checked source allowlists, session isolation, request limits, retention, attachment controls if approved, applicant privacy and AI usage monitoring. Hosting, sessions, uploads and use of institutional brand assets require the applicable decisions before launch.

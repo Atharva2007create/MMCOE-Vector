@@ -7,7 +7,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from starlette.concurrency import run_in_threadpool
 
-from app.chat.contracts import Answer, Message, Session, StatusResponse
+from app.chat.contracts import Answer, LanguagePreference, Message, Session, StatusResponse
 from app.chat.sessions import SessionStore
 
 router = APIRouter(prefix="/api/v1/chat", tags=["chat"])
@@ -92,6 +92,21 @@ async def send(identifier: UUID, request: Request, authorization: str | None = H
 @router.get("/conversations/{identifier}/messages", response_model=list[Answer])
 def history(identifier: UUID, request: Request, authorization: str | None = Header(None)):
     return run(request, "history", identifier, ownership(authorization))
+
+
+@router.get("/conversations/{identifier}/language", response_model=LanguagePreference)
+def get_language(identifier: UUID, request: Request, authorization: str | None = Header(None)):
+    return run(request, "preference", identifier, ownership(authorization))
+
+
+@router.put("/conversations/{identifier}/language", response_model=LanguagePreference)
+def set_language(
+    identifier: UUID,
+    preference: LanguagePreference,
+    request: Request,
+    authorization: str | None = Header(None),
+):
+    return run(request, "preference", identifier, ownership(authorization), preference)
 
 
 @router.delete("/conversations/{identifier}/context", status_code=204)

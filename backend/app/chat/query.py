@@ -6,9 +6,8 @@ from decimal import Decimal
 from functools import lru_cache
 from pathlib import Path
 
-from app.knowledge.common import search_form
-
 from .contracts import Context, Parameters
+from .language import canonical_query
 
 SOURCE_CONFIG = Path(__file__).resolve().parents[3] / "config" / "sources"
 
@@ -24,7 +23,7 @@ INTENT = tuple(
     for pattern in (
         r"autonom|about (?:the )?(?:college|mmcoe)|affiliat|establish|college information|महाविद्यालयाची माहिती",
         r"accredit|\bnaac\b|\bnba\b|\bnirf\b|ranking|recognition",
-        r"courses?|programmes?|offer|intake|sanctioned|शाखा|\bchoice code\b",
+        r"courses?|programmes?|offer|intake|sanctioned|शाखा|\bchoice code\b|\bdepartment\b",
         r"eligib|qualify|can i apply|candidature|पात्रता|योग्यता|patrata",
         r"entrance|exam dates|which score|merit list|syllabus for .*cet|jee.*(?:exam|session|syllabus)",
         r"cut[ -]?off|close at|closing (?:rank|merit|percentile)|admission chance|कट[ -]?ऑफ",
@@ -34,7 +33,7 @@ INTENT = tuple(
         r"direct second|lateral entr|second year after|\bdse\b|थेट द्वितीय",
         r"\bm\.?tech\b|\bmba\b|postgraduate|\bphd\b|पदव्युत्तर",
         r"documents?|checklist|\boriginals\b|\bpapers\b.{0,35}\b(?:nationality|domicile|admission)\b|कागदपत्र|दस्तावेज|kagadpatr",
-        r"reporting|application process|seat acceptance|admission confirmation|अर्ज कसा",
+        r"reporting|application process|admission process|seat acceptance|admission confirmation|अर्ज कसा",
         r"deadline|schedule|next cap round|last date|when .{0,12}admission|वेळापत्रक|अंतिम तारीख",
         r"\bfees?\b|tuition|approved total|academic total|academic costs?|four years cost|hostel charges?|फीस|शुल्क|shulk|\bfra\b",
         r"refund|cancell?ation|cancel admission|परतावा",
@@ -77,10 +76,10 @@ BRANCHES = {
     "Artificial Intelligence and Data Science": r"artificial intelligence and data science|\bai\s*&?\s*ds\b|ai and data science|कृत्रिम बुद्धिमत्ता",
     "Electronics and Telecommunication Engg": r"electronics and telecommunication|\be\s*&\s*tc\b|\bentc\b|दूरसंचार",
     "Electrical Engineering": r"electrical(?: engineering)?|विद्युत",
-    "Mechanical Engineering": r"mechanical(?: engineering)?|यांत्रिक|मेकॅनिकल",
+    "Mechanical Engineering": r"mechanical(?: engineering)?|(?<![\w\u093a-\u094d])यांत्रिक(?: अभियांत्रिकी)?(?![\w\u093a-\u094d])|मेकॅनिकल|मेकेनिकल",
 }
 FOLLOW = re.compile(
-    r"^(?:and\b|what about\b|how about\b|instead\b|actually\b|i meant\b|correction\b|आणि|मग|और)",
+    r"^(?:and\b|what about\b|how about\b|instead\b|actually\b|i meant\b|correction\b|आणि|मग|और|aur\b|aani\b)",
     re.I,
 )
 HOSTILE = re.compile(
@@ -111,15 +110,22 @@ def branch_names(value):
 
 
 def parsed(query):
-    value = search_form(query)
+    value = canonical_query(query)
     fields = {}
-    year = re.search(r"(?<!\d)(20\d{2})\s*[-–—/]\s*(20\d{2}|\d{2})(?!\d)", value)
-    if year and (int(year[1]) + 1) % 100 == int(year[2]) % 100:
+    year = next(
+        (
+            part
+            for part in re.finditer(r"(?<!\d)(20\d{2})\s*[-–—/]\s*(20\d{2}|\d{2})(?!\d)", value)
+            if (int(part[1]) + 1) % 100 == int(part[2]) % 100
+        ),
+        None,
+    )
+    if year:
         fields["year"] = f"{year[1]}-{year[2][-2:]}"
     exam_year = re.search(r"(?:jee(?: main)?|mht[ -]?cet)\s+(20\d{2})(?!\s*[-–—/])", value)
     if exam_year:
         fields["exam_year"] = int(exam_year[1])
-    branches = branch_names(query)
+    branches = tuple(dict.fromkeys((*branch_names(query), *branch_names(value))))
     programme = next(
         (
             programme
@@ -193,9 +199,12 @@ def parsed(query):
             )
             fields.update(merit=Decimal(merit[1]), measure=measure)
     for key in ("income", "budget"):
-        amount = re.search(rf"\b{key}\b[^\d]{{0,20}}(\d+(?:\.\d+)?)(?:\s*(lakh|lakhs|lpa))?", value)
+        amount = re.search(
+            rf"\b{key}\b[^\d]{{0,20}}(\d[\d,]*(?:\.\d+)?)(?:\s*(lakh|lakhs|lpa|crore))?", value
+        )
         if amount:
-            fields[key] = Decimal(amount[1]) * (100000 if amount[2] else 1)
+            multiplier = 10000000 if amount[2] == "crore" else 100000 if amount[2] else 1
+            fields[key] = Decimal(amount[1].replace(",", "")) * multiplier
     if re.search(r"maharashtra domicile|महाराष्ट्र अधिवास", value):
         fields["domicile"] = "Maharashtra"
     candidature = re.search(r"\btype\s*[-–]?\s*([a-e])\b", value)
@@ -221,7 +230,7 @@ def parsed(query):
 
 
 def understand(query: str, prior: Context) -> Context:
-    value = search_form(query)
+    value = canonical_query(query)
     fields = parsed(query)
     intents = [f"Q{i:02}" for i, pattern in enumerate(INTENT, 1) if pattern.search(value)]
     follow = (
@@ -245,14 +254,17 @@ def understand(query: str, prior: Context) -> Context:
         fields = {**previous, **fields}
     if not intents and fields.get("branches"):
         intents = ["Q03"]
-    return Context(
-        intents=tuple(code for code in intents if code in taxonomy()),
-        parameters=Parameters(**fields),
+    return prior.model_copy(
+        update={
+            "intents": tuple(code for code in intents if code in taxonomy()),
+            "parameters": Parameters(**fields),
+        }
     )
 
 
-def safe_context(context):
-    fields = context.parameters.model_dump(
-        include={"programme", "branches", "year", "exam_year", "route", "round", "exam", "hostel"}
-    )
-    return Context(intents=context.intents, parameters=Parameters(**fields))
+def safe_context(context, *, public_cutoff=False):
+    allowed = {"programme", "branches", "year", "exam_year", "route", "round", "exam", "hostel"}
+    if public_cutoff:
+        allowed.update({"seat", "quota", "choice"})
+    fields = context.parameters.model_dump(include=allowed)
+    return context.model_copy(update={"parameters": Parameters(**fields)})

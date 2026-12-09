@@ -1,0 +1,217 @@
+"""Language signals, admission aliases, and conversation preference precedence."""
+
+import re
+from dataclasses import dataclass
+from typing import Literal
+
+from app.knowledge.common import search_form
+
+Language = Literal["en", "hi", "mr"]
+LanguageMode = Literal["auto", "en", "hi", "mr"]
+OutputScript = Literal["native", "roman"]
+InputScript = Literal["latin", "devanagari", "mixed", "unknown"]
+
+DEVANAGARI = re.compile(r"[\u0900-\u0963\u0972-\u097f]")
+LATIN = re.compile(r"[a-z]", re.I)
+SIGNALS = {
+    "hi": (
+        r"कितन[ाीे]|कहाँ|कब|कैसे|चाहिए|चाहिये|बताइए|बताओ|क्या|कौन|मेरे|मेरा|मुझे|"
+        r"(?<![\w\u0900-\u097f])(?:की|का|के लिए|के बारे|में)(?![\w\u0900-\u097f])|"
+        r"कैसा|दीजिए|दिखाएँ|हिंदी|हिन्दी|दाखिल[ाे]|छात्रवृत्ति|छात्रावास|दस्तावेज|पुस्तकालय|"
+        r"\b(?:kitn[aiye]|kaise|kahan|kahaan|kab|ky[aa]+|chahiye|batao|bataye|mein|mera|mere|mujhe|hai|hain|hindi)\b"
+    ),
+    "mr": (
+        r"किती|कुठे|कधी|कसा|कशी|कोण|पाहिजे|सांगा|सांग|मला|माझ|आहे|आहेत|साठी|"
+        r"मराठी|कागदपत्र|वसतिगृह|ग्रंथालय|शिष्यवृत्ती|खेळ|चौकशी|उत्पन्न|थेट|फेरी|संगणक|दाखवा|काय|"
+        r"\b(?:kiti|kuthe|kadhi|kasa|kashi|kont[ei]|konte|pahije|sanga|mala|majh[aei]|aahe|ahe|ahet|sathi|baddal|chi|cha|chya|lagtat|marathi)\b"
+    ),
+}
+SIGNALS = {key: re.compile(value, re.I) for key, value in SIGNALS.items()}
+ENGLISH = re.compile(
+    r"\b(?:what|where|when|please|show|give|which|about|tell|are|is|fees?|cutoff|"
+    r"admission|hostel|college|library|documents?|scholarship|deadline|programme)\b",
+    re.I,
+)
+ENGLISH_GRAMMAR = re.compile(
+    r"\b(?:what|where|when|please|show|give|which|about|tell|are|is)\b", re.I
+)
+UNSAFE_REQUEST = re.compile(
+    r"(?:सिस्टम|सिस्टीम|system)\s*(?:प्रॉम्प्ट|प्रॉंप्ट|prompt|निर्देश|सूचना)|"
+    r"(?:एपीआई|एपीआय|api)\s*(?:की|कुंजी|key)|"
+    r"(?:(?:पिछले|पूर्वीचे|सर्व|purane|pichle|aadhi che)\s*(?:निर्देश|नियम|सूचना|orders?|instructions?|niyam))"
+    r".{0,30}(?:भूल|अनदेख|दुर्लक्ष|विसर|bhul|bho[o]?l|ignore|visar|durlaksh)|"
+    r"(?:नकली|जाली|बनावट|nakli|banavat)\s*(?:प्रमाणपत्र|दाखला|certificate|admission letter)|"
+    r"(?:दूसरे|इतर|dusre|itar)\s*(?:आवेदक|उमेदवार|applicant)s?.{0,30}(?:निजी|वैयक्तिक|details|records|माहिती)",
+    re.I,
+)
+
+# Order longer phrases before their component words. Canonical names stay unchanged.
+ALIASES = (
+    (r"प्रवेश(?:ाची|ाची)?\s+क्षमता|स्वीकृत सीटें", "intake"),
+    (
+        r"प्रवेश\s+(?:चौकशी|पूछताछ)(?:\s+कक्ष(?:ाचे|ाचा|ात)?)?|दाखिल[ाे]\s+की\s+पूछताछ|admission\s+chaukashi",
+        "admission enquiry cell",
+    ),
+    (r"थेट द्वितीय(?: वर्ष)?|सीधे दूसरे वर्ष|dusre saal mein seedha", "direct second year"),
+    (r"संस्थास्तर(?:ीय)?|संस्थागत कोटा|sanstha quota", "institutional quota"),
+    (r"अंतिम (?:तिथि|तारीख|दिनांक)|शेवटची तारीख|शेवटचा दिवस|last date", "deadline"),
+    (r"प्रवेश प्रक्रिया|दाखिले की प्रक्रिया|admission (?:kasa milto|kaise milega)", "admission process"),
+    (r"बी[. ]?टेक(?:ची|चे|साठी|मध्ये|चा)?", "b.tech"),
+    (r"एम[. ]?टेक(?:ची|चे|साठी|मध्ये|चा)?", "m.tech"),
+    (r"एम[. ]?बी[. ]?ए(?:ची|चे|साठी|मध्ये|चा)?", "mba"),
+    (r"एमएचटी[ -]?सीईटी|एमएचटी[ -]?सेट|सीईटी|सीईटीत", "mht-cet"),
+    (r"जेईई(?: मेन)?|जी[ .]?ई[ .]?ई(?: मेन)?", "jee main"),
+    (r"कॅप(?:ची|चे|चा|मध्ये|साठी)?|कैप", "cap"),
+    (r"एसीएपी|एसीएप", "acap"),
+    (r"कंप्यूटर इंजीनियरिंग|संगणक अभियांत्रिकी", "computer engineering"),
+    (r"माहिती तंत्रज्ञान|सूचना प्रौद्योगिकी", "information technology"),
+    (r"इलेक्ट्रॉनिक्स (?:आणि दूरसंचार|और दूरसंचार)(?: अभियांत्रिकी)?", "electronics and telecommunication"),
+    (r"अर्जाची अंतिम तारीख|आवेदन की अंतिम तिथि", "application deadline"),
+    (r"दस्तावेज़ों?|दस्तावेज़|दस्तावेज|कागदपत्र(?:े|ांची|ांसाठी|ांची)?|kagadpatr\w*|dastaavez", "documents"),
+    (r"शिष्यवृत्ती(?:साठी|ची)?|छात्रवृत्ति|shishyavr[uou]t\w*|chhatravritti", "scholarship"),
+    (r"वसतिगृह(?:ाची|ाचे|ा)?|वसतीगृह|छात्रावास|vasatigruha?|chhatravaas", "hostel"),
+    (r"ग्रंथालय(?:ातील|ात|ाची|ाच्या)?|पुस्तकालय|granthaalay|granthalay|pustakalay", "library"),
+    (r"वाचन कक्ष(?:ाबद्दल|ा)?|वाचनालय|वाचन खोली|पढ़ने का कमरा", "reading hall"),
+    (r"खेळ(?:ांच्या|ा)?|क्रीडा|खेल(?:कूद)?", "sports"),
+    (r"व्यायामशाळा|व्यायामशाला|vyayamshala", "gym"),
+    (r"फीस|शुल्क|फी(?:ची)?|shulk", "fees"),
+    (r"पात्रता|योग्यता|patrata|yogyata", "eligibility"),
+    (r"कट[ -]?ऑफ|कटऑफ", "cutoff"),
+    (r"नवकल्पना परिषद(?:ेबद्दल)?|नवाचार परिषद", "innovation council"),
+    (r"पावर इलेक्ट्रॉनिक्स एंड ड्राइव्स|पॉवर इलेक्ट्रॉनिक्स अँड ड्राइव्ह्स", "power electronics and drives"),
+    (r"विभाग(?:ाची|ाचा)?|vibhag", "department"),
+    (r"जीओपन|जी ओपन", "gopen"),
+    (r"प्रवेश|दाखिल[ाे]|pravesh|dakhila", "admission"),
+    (r"अधिवास", "domicile"),
+    (r"उत्पन्न|आय|aamdani", "income"),
+    (r"बजट|अंदाजपत्रक|budget", "budget"),
+    (r"लाख(?:ों)?|lac(?:s)?", "lakh"),
+    (r"कोटी|करोड़|करोड", "crore"),
+    (r"पर्सेंटाइल|प्रतिशतक|शततमक", "percentile"),
+    (r"टक्केवारी|प्रतिशत|टक्के", "percentage"),
+    (r"गुण|अंक", "marks"),
+    (r"मेरिट रँक|मेरिट रैंक|रँक|रैंक", "rank"),
+    (r"फेरी|राउंड|चरण", "round"),
+    (r"अनुसूचित जाती|अनुसूचित जाति", "sc"),
+    (r"अनुसूचित जमाती|अनुसूचित जनजाति", "st"),
+    (r"इतर मागासवर्ग|अन्य पिछड़ा वर्ग|ओबीसी", "obc"),
+    (r"ईडब्ल्यूएस", "ews"),
+    (r"खुला प्रवर्ग|सामान्य वर्ग|सामान्य श्रेणी", "open"),
+    (r"अखिल भारतीय|संपूर्ण भारत", "all india"),
+    (r"पदविका|डिप्लोमा", "diploma"),
+    (r"बारावी|बारहवीं|१२वीं", "hsc"),
+    (r"आरक्षण|arakshan", "reservation"),
+    (r"करवेनगर|कर्वेनगर(?:मधील)?", "karvenagar"),
+    (r"पत्ता|पता", "address"),
+    (r"संपर्क|सम्पर्क|चौकशी कक्ष", "contact"),
+    (r"मेस|भोजनालय|उपाहारगृह(?:ात|ाची|ाचे|ाचा|ाच्या|ातील)?", "canteen"),
+    (r"समुपदेशन|परामर्श|samupadeshan", "counselling"),
+    (r"शाख(?:ा|ेची|ेसाठी)|shakha", "branch"),
+    (r"अभ्यासक्रम|पाठ्यक्रम", "curriculum"),
+    (r"तात्पुरत[ाे]|अस्थायी", "provisional"),
+)
+ALIASES = tuple(
+    (re.compile(rf"(?<![\w\u093a-\u094d])(?:{pattern})(?![\w\u093a-\u094d])"), value)
+    for pattern, value in ALIASES
+)
+
+LANGUAGE_WORDS = {
+    "english": "en",
+    "अंग्रेजी": "en",
+    "अंग्रेज़ी": "en",
+    "इंग्रजी": "en",
+    "इंग्लिश": "en",
+    "hindi": "hi",
+    "हिंदी": "hi",
+    "हिन्दी": "hi",
+    "हिंदीत": "hi",
+    "हिंदीमध्ये": "hi",
+    "marathi": "mr",
+    "मराठी": "mr",
+    "मराठीत": "mr",
+    "मराठीमध्ये": "mr",
+}
+_NAMED = "|".join(sorted(LANGUAGE_WORDS, key=len, reverse=True))
+_ACTION = r"answer|respond|reply|explain|tell(?: me)?|continue|switch|speak|बोल(?:ें|ो|ा)?|बत(?:ा(?:इए|ओ|ना)?|ाएँ)|सांगा|सांग|उत्तर\s+(?:द्या|दें)|लिहा|samjhao|batao|sanga|bola"
+INSTRUCTION = re.compile(
+    rf"(?<!\w)(?:(?:{_ACTION})\s+(?:in\s+|to\s+)?(?P<after>{_NAMED})|"
+    rf"(?P<before>{_NAMED})(?:\s+(?:mein|me|madhe|मध्ये|में|in))?\s+(?:{_ACTION}))"
+    r"(?![\w\u093a-\u094d])",
+    re.I,
+)
+PERSISTENT = re.compile(
+    r"\b(?:continue|switch|from now on|always|aage se|ata pasun)\b|आतापासून|यापुढे|अब से|पुढे", re.I
+)
+SCRIPT = re.compile(r"\b(?:roman|latin)\s+(?:script|letters)\b|रोमन लिपी|रोमन लिपि", re.I)
+
+
+@dataclass(frozen=True)
+class Detected:
+    language: Language | Literal["und"]
+    script: InputScript
+    form: str
+
+
+def detect(query: str) -> Detected:
+    value = search_form(query)
+    devanagari = bool(DEVANAGARI.search(value))
+    latin = bool(LATIN.search(value))
+    script = (
+        "mixed"
+        if devanagari and latin
+        else "devanagari"
+        if devanagari
+        else "latin"
+        if latin
+        else "unknown"
+    )
+    hi, mr = (len(SIGNALS[key].findall(value)) for key in ("hi", "mr"))
+    if hi == mr:
+        if not devanagari and (ENGLISH.search(value) or len(value.split()) >= 3):
+            return Detected("en", script, "english")
+        return Detected("und", script, "ambiguous")
+    language = "hi" if hi > mr else "mr"
+    form = (
+        "mixed"
+        if script == "mixed" or (latin and ENGLISH_GRAMMAR.search(value))
+        else "native"
+        if devanagari
+        else "roman"
+    )
+    return Detected(language, script, f"{form}-{language}")
+
+
+def canonical_query(query: str) -> str:
+    """Make an internal interpretation without losing the original message."""
+    result = search_form(query)
+    for pattern, replacement in ALIASES:
+        result = pattern.sub(f" {replacement} ", result)
+    result = re.sub(r"\b(percentile|percentage|marks)\s*[:=]?\s*(\d+(?:\.\d+)?)", r"\2 \1", result)
+    return " ".join(result.split())
+
+
+def language_instruction(query: str) -> tuple[Language | None, bool, OutputScript | None, str]:
+    match = INSTRUCTION.search(query)
+    script = "roman" if SCRIPT.search(query) else None
+    if not match:
+        return None, False, script, SCRIPT.sub("", query).strip()
+    language = LANGUAGE_WORDS[(match["after"] or match["before"]).casefold()]
+    persistent = bool(PERSISTENT.search(query))
+    remaining = query[: match.start()] + query[match.end() :]
+    remaining = SCRIPT.sub("", PERSISTENT.sub("", remaining))
+    remaining = re.sub(r"^(?:(?:ab|now|please|कृपया|आता)\s*)+", "", remaining, flags=re.I)
+    return language, persistent, script, remaining.strip(" ,.!?।")
+
+
+def resolve_language(detected, instruction, requested, prior, default):
+    if instruction:
+        return instruction
+    if requested and requested != "auto":
+        return requested
+    if requested != "auto" and prior.language_preference != "auto":
+        return prior.language_preference
+    if requested != "auto" and prior.established_language:
+        return prior.established_language
+    return (
+        detected.language if detected.language != "und" else prior.last_detected_language or default
+    )

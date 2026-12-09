@@ -37,6 +37,7 @@ class Settings(BaseSettings):
     chat_retention_hours: int = Field(24, ge=1, le=168)
     chat_history_limit: int = Field(12, ge=2, le=24)
     chat_requests_per_minute: int = Field(12, ge=1, le=60)
+    chat_default_language: Literal["en", "hi", "mr"] = "en"
 
     @field_validator("database_url")
     @classmethod

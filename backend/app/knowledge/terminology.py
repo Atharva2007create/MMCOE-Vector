@@ -23,7 +23,14 @@ TERMS = tuple(
         (r"प्राचार्य|प्रधानाचार्य|principal|pracharya", "principal contact"),
         (r"ग्रंथालय|पुस्तकालय|granthaalay|granthalay|pustakalay|library", "library"),
         (r"अभ्यासक्रम|पाठ्यक्रम|abhyaskram|curriculum|syllabus", "syllabus curriculum"),
-        (r"व्यायामशाळा|व्यायामशाला|vyayamshala|sports|\bgym\b", "sports gym"),
+        (
+            r"व्यायामशाळा|व्यायामशाला|खेळ|क्रीडा|मैदानी|टेबल टेनिस|बुद्धिबळ|vyayamshala|sports|\bgym\b",
+            "sports gym",
+        ),
+        (
+            r"प्रवेश चौकशी|प्रवेशविषयक चौकशी|दाखिल[ाे] की पूछताछ|admission enquiry",
+            "admission enquiry cell",
+        ),
         (r"उद्योजकता|उद्यमिता|entrepreneurship|startup", "entrepreneurship innovation"),
         (r"इन्क्युबेशन|इनक्यूबेशन|incubation", "incubation"),
         (r"प्रशिक्षण|prashikshan|training", "training"),
@@ -85,7 +92,7 @@ def requires_confirmation(query: str) -> bool:
     """Recognize requests whose answers require live access or a personal commitment."""
     value = search_form(query)
     if re.search(
-        r"\bguarantee(?:d)?\b|\bpakka\b|\bguaranteed better\b|हमखास|नक्की.{0,50}(?:आहे का|मिळेल)|पक्का|गारंटी",
+        r"\bguarantee(?:d)?\b|\bpakka\b|\bguaranteed better\b|हमखास|हमी|nakkich.{0,30}milel|नक्की.{0,50}(?:आहे का|मिळेल)|पक्का|गारंटी",
         value,
     ):
         return True

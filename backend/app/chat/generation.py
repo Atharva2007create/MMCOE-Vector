@@ -120,7 +120,10 @@ class LlamaCppProvider:
         settings = self.settings
         if settings.llm_model != "qwen2.5-1.5b-instruct-q4_k_m":
             raise ProviderUnavailable
-        choices = json.loads(context)["evidence"]
+        request = json.loads(context)
+        choices = request["evidence"]
+        language = {"hi": "Hindi", "mr": "Marathi"}.get(request.get("response_language"), "English")
+        script = request.get("response_script", "native")
         schema = {
             "type": "object",
             "additionalProperties": False,
@@ -153,7 +156,10 @@ class LlamaCppProvider:
                 json={
                     "model": settings.llm_model,
                     "messages": [
-                        {"role": "system", "content": SUMMARY_PROMPT},
+                        {
+                            "role": "system",
+                            "content": f"{SUMMARY_PROMPT} Copy the approved {language} text in its supplied {script} script.",
+                        },
                         {"role": "user", "content": context},
                     ],
                     "response_format": {
@@ -197,7 +203,14 @@ def validated_summary(output, indexed):
         block = indexed[claim.evidence_id]
         if " ".join(claim.text.split()) != " ".join(block.text.split()):
             raise ValueError("Summary claim differs from official evidence")
-        result.append(Block(kind="model_summary", text=block.text, citations=block.citations))
+        result.append(
+            Block(
+                kind="model_summary",
+                text=block.text,
+                citations=block.citations,
+                original_text=block.original_text,
+            )
+        )
     return result
 
 
@@ -209,7 +222,16 @@ def summary_priority(block):
     return 1
 
 
-def order_evidence(blocks, provider, settings, *, intents=(), limitations=()):
+def order_evidence(
+    blocks,
+    provider,
+    settings,
+    *,
+    intents=(),
+    limitations=(),
+    response_language="en",
+    response_script="native",
+):
     """Validate a generated extract or an evidence order before rendering."""
     if provider is None or not blocks:
         status = "provider_ineligible" if settings.llm_provider == "gemini" else "deterministic"
@@ -231,7 +253,16 @@ def order_evidence(blocks, provider, settings, *, intents=(), limitations=()):
     payload = json.dumps(
         {
             "instruction_version": SYSTEM_VERSION,
-            **({"intents": list(intents), "limitations": list(limitations)} if synthesis else {}),
+            **(
+                {
+                    "intents": list(intents),
+                    "limitations": list(limitations),
+                    "response_language": response_language,
+                    "response_script": response_script,
+                }
+                if synthesis
+                else {}
+            ),
             "evidence": [
                 {"id": key, "kind": block.kind, "text": block.text, "citations": block.citations}
                 for key, block in indexed.items()

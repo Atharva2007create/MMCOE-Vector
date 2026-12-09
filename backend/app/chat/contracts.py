@@ -5,6 +5,8 @@ from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, Field
 
+from .language import InputScript, Language, LanguageMode, OutputScript
+
 Status = Literal[
     "answered",
     "partially_answered",
@@ -23,6 +25,13 @@ class Contract(BaseModel):
 class Message(Contract):
     message: str = Field(min_length=1, max_length=1500, repr=False)
     language: Literal["en", "hi", "mr"] | None = None
+    response_language: LanguageMode | None = None
+    response_script: OutputScript | None = None
+
+
+class LanguagePreference(Contract):
+    language: LanguageMode = "auto"
+    script: OutputScript | None = None
 
 
 class Parameters(Contract):
@@ -52,6 +61,11 @@ class Parameters(Contract):
 class Context(Contract):
     intents: tuple[str, ...] = ()
     parameters: Parameters = Field(default_factory=Parameters)
+    language_preference: LanguageMode = "auto"
+    script_preference: OutputScript | None = None
+    established_language: Language | None = None
+    last_detected_language: Language | None = None
+    last_language_script: InputScript | None = None
 
 
 class Citation(Contract):
@@ -71,6 +85,8 @@ class Block(Contract):
     text: str
     citations: list[str] = Field(default_factory=list)
     values: dict[str, str] = Field(default_factory=dict)
+    original_text: str | None = None
+    uses_original_language: bool = False
 
 
 class Answer(Contract):
@@ -81,8 +97,14 @@ class Answer(Contract):
     answer: str
     intents: list[str]
     domains: list[str]
-    answer_language: Literal["en"] = "en"
+    answer_language: Language = "en"
     input_language: str
+    input_script: InputScript | None = None
+    input_form: str | None = None
+    requested_language: LanguageMode | None = None
+    answer_script: OutputScript = "native"
+    localisation_status: Literal["complete", "contains_original"] = "complete"
+    conversation_language: LanguageMode = "auto"
     academic_year: str | None = None
     citations: list[Citation] = Field(default_factory=list)
     blocks: list[Block] = Field(default_factory=list)

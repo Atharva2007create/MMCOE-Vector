@@ -20,7 +20,11 @@ PUBLIC_TOPICS = (
         "library",
     ),
     (r"\bcanteen\b", "4b05caff06a5c0554323f03a512c689dff2ebe636b0976e5ddaf4c4e11dd27e5", "canteen"),
-    (r"\bgym\b", "698994b24122433f817b16245f3acc581e65f9f15e73cba92ec5a14abf4122a3", "gym"),
+    (
+        r"\bgym(?:nasium)?\b",
+        "698994b24122433f817b16245f3acc581e65f9f15e73cba92ec5a14abf4122a3",
+        "gym",
+    ),
     (
         r"\binnovation council\b|\binstitutions? innovation\b|\biic\b",
         "e94ff4fe2db06168ec746db62499988bc5ca03d27f26361b9f2c11a9f8b0be56",
