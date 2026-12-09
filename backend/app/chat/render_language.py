@@ -3,6 +3,8 @@
 import re
 import unicodedata
 
+from .render_templates import CONDITIONS, GUIDANCE
+
 # These are answer templates, independent of the source of the values.
 TEXT = {
     "Official MMCOE Admission Enquiry Cell page.": (
@@ -177,9 +179,36 @@ LABELS = {
     "Official address": ("आधिकारिक पता", "अधिकृत पत्ता"),
     "mandatory": ("अनिवार्य", "अनिवार्य"),
     "conditional": ("शर्त लागू होने पर", "अट लागू असल्यास"),
+    "CAP criteria": ("CAP के मानदंड", "CAP चे निकष"),
+    "See source": ("स्रोत देखें", "स्रोत पाहा"),
 }
 LABEL_PATTERNS = [(re.compile(rf"\b{re.escape(key)}\b"), value) for key, value in LABELS.items()]
 PATTERNS = [
+    (
+        r"(.+) · Department-wise placement percentage: ([\d.]+)%\.",
+        "{} · विभागवार प्लेसमेंट प्रतिशत: {}%।",
+        "{} · विभागनिहाय प्लेसमेंटची टक्केवारी: {}%.",
+    ),
+    (
+        r"No comparable verified placement statistic was found for (.+) in (\S+)\.",
+        "{} के लिए {} में प्लेसमेंट का कोई सत्यापित तुलनीय आँकड़ा नहीं मिला।",
+        "{} साठी {} मध्ये प्लेसमेंटची पडताळलेली तुलनीय आकडेवारी सापडली नाही.",
+    ),
+    (
+        r"No comparable intake record was found for (.+)\.",
+        "{} के लिए प्रवेश क्षमता का कोई तुलनीय अभिलेख नहीं मिला।",
+        "{} साठी प्रवेश क्षमतेची तुलनीय नोंद सापडली नाही.",
+    ),
+    (
+        r"Application submission: (\d{4}-\d{2}-\d{2}) \((.+)\)\.",
+        "आवेदन जमा करने की तारीख: {} ({})।",
+        "अर्ज सादर करण्याची तारीख: {} ({}).",
+    ),
+    (
+        r"Estimated tuition component only: (₹[\d.,]+) if approved\. The exam fee component is unavailable for this estimate\.",
+        "स्वीकृति मिलने पर केवल शिक्षण शुल्क का अनुमान {} है। इस अनुमान के लिए परीक्षा शुल्क की राशि उपलब्ध नहीं है।",
+        "मंजुरी मिळाल्यास केवळ शिक्षण शुल्काचा अंदाज {} आहे. या अंदाजासाठी परीक्षा शुल्काची रक्कम उपलब्ध नाही.",
+    ),
     (
         r"Please specify the (.+) for the cutoff\.",
         "कटऑफ के लिए बताएं: {}।",
@@ -232,8 +261,8 @@ PATTERNS = [
     ),
     (
         r"Published academic and hostel totals add to (₹[\d,.]+) for (\S+)\. This includes any listed refundable deposit and leaves unverified charges separate\.",
-        "{} का प्रकाशित शिक्षा और छात्रावास शुल्क मिलाकर {} वर्ष के लिए है। सूची में दर्ज वापसी योग्य जमा इसमें शामिल है। असत्यापित शुल्क अलग हैं।",
-        "{} इतकी प्रकाशित शिक्षण व वसतिगृह शुल्काची बेरीज {} साठी आहे. यादीतील परत मिळणारी अनामत यात आहे. अपडताळलेले शुल्क वेगळे आहे.",
+        "प्रकाशित शैक्षणिक और छात्रावास शुल्क मिलाकर {} हैं। यह राशि {} के लिए है। सूची में दर्ज वापसी योग्य जमा इसमें शामिल है। असत्यापित शुल्क अलग हैं।",
+        "प्रकाशित शैक्षणिक आणि वसतिगृह शुल्क मिळून {} होतात. ही रक्कम {} साठी आहे. यादीतील परत मिळणारी अनामत यात समाविष्ट आहे. पडताळणी न झालेले शुल्क वेगळे आहे.",
     ),
 ]
 
@@ -272,6 +301,10 @@ DESCRIPTIONS = {
     ),
 }
 ACADEMIC_PATHS = {
+    "For the PCM path, a qualifying 10+2 subject aggregate and a positive JEE Main score or nonzero PCM MHT-CET 2026 score. JEE Main takes preference.": (
+        "PCM मार्ग के लिए 10+2 के निर्धारित विषयों में अर्हता अंक चाहिए। JEE Main में सकारात्मक स्कोर या PCM MHT-CET 2026 में शून्य से अधिक स्कोर चाहिए। JEE Main को प्राथमिकता दी जाती है।",
+        "PCM मार्गासाठी 10+2 मधील निर्धारित विषयांचे पात्रता गुण आवश्यक आहेत. JEE Main चा सकारात्मक स्कोअर किंवा PCM MHT-CET 2026 चा शून्यापेक्षा जास्त स्कोअर आवश्यक आहे. JEE Main ला प्राधान्य दिले जाते.",
+    ),
     "10+2 with Physics, Mathematics and an approved third subject, plus a nonzero PCM MHT-CET 2026 score for Maharashtra candidature.": (
         "महाराष्ट्र उम्मीदवारी के लिए 10+2 में भौतिकी, गणित और एक मान्य तीसरा विषय तथा PCM MHT-CET 2026 में शून्य से अधिक स्कोर चाहिए।",
         "महाराष्ट्र उमेदवारीसाठी 10+2 मध्ये भौतिकशास्त्र, गणित आणि मान्य तिसरा विषय, तसेच PCM MHT-CET 2026 मध्ये शून्यापेक्षा जास्त स्कोअर आवश्यक आहे.",
@@ -344,11 +377,51 @@ def translate_text(text, language):
     if language == "en":
         return text
     index = language == "mr"
-    if text in TEXT:
-        return TEXT[text][index]
+    if terms := GUIDANCE.get(text) or TEXT.get(text):
+        return terms[index]
     excerpt = re.fullmatch(r"Official source excerpt: “(.+)”", text)
     if excerpt and excerpt[1] in DESCRIPTIONS:
         return DESCRIPTIONS[excerpt[1]][index]
+    scoped = re.fullmatch(r"(\d{4}-\d{2}.*?)\. (.+)", text)
+    if scoped and scoped[2] in GUIDANCE:
+        scope = scoped[1]
+        if scope.endswith(" candidature"):
+            scope = scope.removesuffix(" candidature") + (" उमेदवारी" if index else " उम्मीदवारी")
+        return f"{scope}. {GUIDANCE[scoped[2]][index]}"
+    claim = re.fullmatch(r"For a (.+) claim: (.+)", text)
+    if claim and claim[2] in GUIDANCE:
+        claim_type = claim[1]
+        documents = GUIDANCE[claim[2]][index]
+        return (
+            f"{claim_type} चा दावा करण्यासाठी: {documents}"
+            if index
+            else f"{claim_type} का दावा करने के लिए: {documents}"
+        )
+    institutional = re.fullmatch(
+        r"(.+) · (Institutional quota|Vacant seats after CAP|Institute-level admission) · (\d{4}-\d{2})\. "
+        r"Obtain document verification through the Competent Authority and apply to the institute under its notified process\.",
+        text,
+    )
+    if institutional:
+        routes = {
+            "Institutional quota": ("संस्थागत कोटा", "संस्थास्तरीय कोटा"),
+            "Vacant seats after CAP": ("CAP के बाद की रिक्त सीटें", "CAP नंतरच्या रिक्त जागा"),
+            "Institute-level admission": ("संस्थान स्तर पर प्रवेश", "संस्थास्तरीय प्रवेश"),
+        }
+        programme = institutional[1]
+        if programme == "Technical programme":
+            programme = "तांत्रिक अभ्यासक्रम" if index else "तकनीकी पाठ्यक्रम"
+        scope = f"{programme} · {routes[institutional[2]][index]} · {institutional[3]}"
+        return (
+            f"{scope}. सक्षम प्राधिकरणामार्फत कागदपत्रांची पडताळणी करून घ्या आणि संस्थेने जाहीर केलेल्या प्रक्रियेनुसार अर्ज करा."
+            if index
+            else f"{scope}। सक्षम प्राधिकारी से दस्तावेज़ों का सत्यापन कराएँ और संस्थान की घोषित प्रक्रिया के अनुसार आवेदन करें।"
+        )
+    condition, separator, caveat = text.partition(" The source's remaining")
+    if separator:
+        caveat = "The source's remaining" + caveat
+        if condition in GUIDANCE and caveat in GUIDANCE:
+            return f"{GUIDANCE[condition][index]} {GUIDANCE[caveat][index]}"
     for pattern, hi, mr in PATTERNS:
         match = re.fullmatch(pattern, text)
         if match:
@@ -359,6 +432,88 @@ def translate_text(text, language):
                 return (mr if index else hi).format(match[2], scope)
             return (mr if index else hi).format(*(labels(group, index) for group in match.groups()))
     return None
+
+
+def assessment_text(block, index):
+    results = {
+        "appears_satisfied": (
+            "दी गई जानकारी पर शर्तें पूरी होती दिखती हैं",
+            "दिलेल्या माहितीनुसार अटी पूर्ण होत असल्याचे दिसते",
+        ),
+        "not_satisfied": ("सभी शर्तें पूरी नहीं हैं", "सर्व अटी पूर्ण होत नाहीत"),
+        "additional_information_required": ("और जानकारी आवश्यक है", "अधिक माहिती आवश्यक आहे"),
+    }
+    statuses = {
+        "yes": ("हाँ", "होय"),
+        "no": ("नहीं", "नाही"),
+        "missing": ("जानकारी नहीं दी गई", "माहिती दिलेली नाही"),
+    }
+    outcome = results.get(block.values.get("outcome"))
+    details = []
+    for key, status in block.values.items():
+        if key == "outcome":
+            continue
+        if key not in CONDITIONS or status not in statuses:
+            return None
+        details.append(f"{CONDITIONS[key][index]} — {statuses[status][index]}")
+    if outcome is None or not details:
+        return None
+    statement = ", ".join(details)
+    return (
+        f"प्राथमिक निष्कर्ष: {outcome[index]}. {statement}. अधिकृत पडताळणी आवश्यक आहे."
+        if index
+        else f"प्रारंभिक निष्कर्ष: {outcome[index]}। {statement}। आधिकारिक सत्यापन आवश्यक है।"
+    )
+
+
+def source_quote(block, index, script):
+    excerpt = re.fullmatch(r"Official source excerpt: “(.+)”", block.text, flags=re.DOTALL)
+    if excerpt:
+        quote = excerpt[1]
+    elif block.kind == "document_item" and not block.values:
+        quote = block.text
+    else:
+        return None
+    purpose = {
+        "admission_rule": (
+            "प्रवेश की शर्तें समझने के लिए उद्धृत नियम को अपने कार्यक्रम और प्रवेश मार्ग के अनुसार पढ़ें।",
+            "प्रवेशाच्या अटींसाठी उद्धृत नियम आपल्या अभ्यासक्रम आणि प्रवेशमार्गानुसार वाचा.",
+        ),
+        "document_item": (
+            "दस्तावेज़ की यह शर्त लागू है या नहीं, इसकी पुष्टि अपने प्रवेश मार्ग और श्रेणी के अनुसार करें।",
+            "कागदपत्राची ही अट लागू आहे का, ते आपल्या प्रवेशमार्ग आणि प्रवर्गानुसार तपासा.",
+        ),
+        "document_checklist": (
+            "यह दस्तावेज़ सूची का अंश है। अपने प्रवेश मार्ग और श्रेणी की पूरी सूची मूल सूचना में देखें।",
+            "हा कागदपत्रांच्या यादीतील उतारा आहे. आपल्या प्रवेशमार्ग आणि प्रवर्गाची पूर्ण यादी मूळ सूचनेत पाहा.",
+        ),
+        "examination": (
+            "परीक्षा से जुड़े निर्देशों के लिए अधिसूचना में परीक्षा का नाम और वर्ष मिलाएँ।",
+            "परीक्षेच्या सूचनांसाठी अधिसूचनेतील परीक्षेचे नाव आणि वर्ष जुळते का ते तपासा.",
+        ),
+        "scholarship_rule": (
+            "छात्रवृत्ति के लिए इस नियम की पात्रता शर्तें लागू योजना और शैक्षणिक वर्ष के अनुसार जाँचें।",
+            "शिष्यवृत्तीसाठी या नियमातील पात्रता अटी लागू योजना आणि शैक्षणिक वर्षानुसार तपासा.",
+        ),
+    }
+    explanation = purpose.get(
+        block.kind,
+        (
+            "इस अंश का पूरा संदर्भ और लागू शर्तें उद्धृत स्रोत में देखें।",
+            "या उताऱ्याचा संपूर्ण संदर्भ आणि लागू अटी उद्धृत स्रोतात पाहा.",
+        ),
+    )
+    label = "मूळ भाषेतील अधिकृत उद्धरण" if index else "मूल भाषा में आधिकारिक उद्धरण"
+    introduction = f"{explanation[index]} {label}: "
+    if script == "roman":
+        introduction = romanise(introduction)
+    return block.model_copy(
+        update={
+            "text": f"{introduction}“{quote}”",
+            "original_text": block.text,
+            "uses_original_language": True,
+        }
+    )
 
 
 def localise_block(block, language, script):
@@ -377,7 +532,9 @@ def localise_block(block, language, script):
         if compare and (translated := translate_text(compare[0], language)):
             translation = translation[: translation.index("Your supplied ")] + translated
     if translation is None and block.kind == "intake":
-        translation = original.replace("published intake", "प्रकाशित प्रवेश क्षमता")
+        translation = original.replace(
+            "published intake", "प्रकाशित प्रवेशक्षमता" if index else "प्रकाशित प्रवेश क्षमता"
+        )
         translation = translation.replace(" seats.", " जागा." if index else " सीटें।")
         translation = translation.replace("Choice code", "निवड संकेतांक" if index else "विकल्प कोड")
     if translation is None and block.kind == "admission_rule":
@@ -386,7 +543,7 @@ def localise_block(block, language, script):
             original,
         )
         if rule and rule[2] in ACADEMIC_PATHS:
-            scope = rule[1].replace(
+            scope = labels(rule[1], index).replace(
                 "Maharashtra candidature pathway",
                 "महाराष्ट्र उमेदवारी मार्ग" if index else "महाराष्ट्र उम्मीदवारी मार्ग",
             )
@@ -403,11 +560,11 @@ def localise_block(block, language, script):
             "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojna (technical education, 2025–26)."
         )
     ):
-        scheme = original.split(").", 1)[0] + ")."
+        scheme = "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojna"
         translation = (
-            f"{scheme} भारतीय नागरिकत्व, महाराष्ट्र अधिवास, मान्य अभ्यासक्रमात EBC/EWS अंतर्गत CAP प्रवेश, कुटुंबाचे वार्षिक उत्पन्न ₹8 लाखांपर्यंत, इतर शिष्यवृत्ती किंवा मानधन नसणे, कुटुंबातील जास्तीत जास्त दोन लाभार्थी आणि अभ्यासक्रमातील खंड दोन वर्षांपेक्षा कमी असणे या अटी आहेत. नव्या प्रवेशाच्या पहिल्या सत्राचा अपवाद वगळता, मागील सत्राची किमान उपस्थिती 50% आहे."
+            f"{scheme} (तांत्रिक शिक्षण, 2025–26). भारतीय नागरिकत्व, महाराष्ट्र अधिवास, मान्य अभ्यासक्रमात पात्र EBC/EWS उमेदवार म्हणून CAP प्रवेश, कुटुंबाचे वार्षिक उत्पन्न ₹8 लाखांपर्यंत, त्याच काळात दुसरी शिष्यवृत्ती किंवा विद्यावेतन न घेणे, कुटुंबातील जास्तीत जास्त दोन लाभार्थी आणि शिक्षणातील खंड दोन वर्षांपेक्षा कमी असणे या अटी आहेत. नव्याने प्रवेश घेतलेल्या विद्यार्थ्यांच्या पहिल्या सत्राचा अपवाद वगळता, मागील सत्रात किमान 50% उपस्थिती आवश्यक आहे."
             if index
-            else f"{scheme} भारतीय नागरिकता, महाराष्ट्र अधिवास, मान्य कार्यक्रम में EBC/EWS के तहत CAP प्रवेश, परिवार की सालाना आय ₹8 लाख तक, कोई दूसरी छात्रवृत्ति या भत्ता न होना, परिवार में अधिकतम दो लाभार्थी और पढ़ाई में दो वर्ष से कम का अंतर ज़रूरी है। नए प्रवेश के पहले सेमेस्टर को छोड़कर पिछले सेमेस्टर में कम से कम 50% उपस्थिति चाहिए।"
+            else f"{scheme} (तकनीकी शिक्षा, 2025–26)। भारतीय नागरिकता, महाराष्ट्र अधिवास, मान्य पाठ्यक्रम में पात्र EBC/EWS उम्मीदवार के रूप में CAP प्रवेश, परिवार की सालाना आय ₹8 लाख तक, साथ में कोई दूसरी छात्रवृत्ति या वजीफ़ा न लेना, परिवार में अधिकतम दो लाभार्थी और पढ़ाई में दो वर्ष से कम का अंतर ज़रूरी है। नए प्रवेश के पहले सेमेस्टर को छोड़कर पिछले सेमेस्टर में कम से कम 50% उपस्थिति चाहिए।"
         )
     if translation is None and block.kind == "document_checklist":
         cap = re.fullmatch(
@@ -432,33 +589,19 @@ def localise_block(block, language, script):
             if cap[2] in qualifications:
                 degree = qualifications[cap[2]][index]
                 translation = (
-                    f"{cap[1]}. CAP अर्जासाठी SSC गुणपत्रक, {degree}, पात्रता परीक्षेचे गुणपत्रक आणि देशांतर्गत उमेदवारांसाठी भारतीय राष्ट्रीयत्वाचा पुरावा द्या."
+                    f"{labels(cap[1], index)}. CAP अर्जासाठी SSC गुणपत्रक, {degree}, पात्रता परीक्षेचे गुणपत्रक आणि देशांतर्गत उमेदवारांसाठी भारतीय राष्ट्रीयत्वाचा पुरावा द्या."
                     if index
-                    else f"{cap[1]}। CAP आवेदन के लिए SSC अंकतालिका, {degree}, अर्हता परीक्षा की अंकतालिका और घरेलू उम्मीदवारों के लिए भारतीय राष्ट्रीयता का प्रमाण दें।"
+                    else f"{labels(cap[1], index)}। CAP आवेदन के लिए SSC अंकतालिका, {degree}, अर्हता परीक्षा की अंकतालिका और घरेलू उम्मीदवारों के लिए भारतीय राष्ट्रीयता का प्रमाण दें।"
                 )
     if translation is None and block.kind in {
         "eligibility_component",
         "candidature_rule",
         "scholarship_assessment",
     }:
-        outcome = block.values.get("outcome")
-        words = {
-            "satisfied": ("शर्त पूरी है", "अट पूर्ण होते"),
-            "appears_satisfied": (
-                "दी गई जानकारी पर शर्त पूरी दिखती है",
-                "दिलेल्या माहितीनुसार अट पूर्ण होत असल्याचे दिसते",
-            ),
-            "not_satisfied": ("शर्त पूरी नहीं है", "अट पूर्ण होत नाही"),
-            "additional_information_required": ("और जानकारी आवश्यक है", "अधिक माहिती आवश्यक आहे"),
-            "official_verification_required": ("आधिकारिक सत्यापन आवश्यक है", "अधिकृत पडताळणी आवश्यक आहे"),
-        }
-        if outcome in words:
-            translation = (
-                f"प्राथमिक निष्कर्ष: {words[outcome][index]}. अटींचे मूळ तपशील सोबत आहेत."
-                if index
-                else f"प्रारंभिक निष्कर्ष: {words[outcome][index]}। शर्तों का मूल विवरण साथ दिया गया है।"
-            )
+        translation = assessment_text(block, index)
     if translation is None:
+        if quoted := source_quote(block, index, script):
+            return quoted
         return block.model_copy(
             update={
                 "text": localise_message(original, language, script),
@@ -481,7 +624,7 @@ def localise_message(text, language, script, *, clarification=False):
     if translation is None:
         if clarification:
             translation = (
-                "सही जानकारी ढूँढण्यासाठी कृपया अभ्यासक्रम, शैक्षणिक वर्ष आणि लागू प्रवेश निकष सांगा."
+                "योग्य माहिती शोधण्यासाठी कृपया अभ्यासक्रम, शैक्षणिक वर्ष आणि लागू प्रवेश निकष सांगा."
                 if language == "mr"
                 else "सही जानकारी खोजने के लिए कृपया कार्यक्रम, शैक्षणिक वर्ष और लागू प्रवेश विवरण बताएँ।"
             )

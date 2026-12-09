@@ -10,7 +10,7 @@ The retrieval path uses canonical terms and, on no candidate match, can retry th
 
 ## Language rendering and provider
 
-Reviewed Hindi and Marathi templates render verified factual values for common fees, cutoff, eligibility, scholarship, registration, reporting, contact, clarification and status responses. Numeric strings, official names, URLs, citation identifiers and source metadata stay attached to the same facts. Roman output is an opt-in orthographic transliteration of the localized text, with technical identifiers preserved. For an unmatched template, a localized label identifies the original English material and the typed response marks `contains_original`. Some long-form eligibility, scheme, comparison and archive-excerpt wording still needs reviewed translations.
+Reviewed Hindi and Marathi templates render verified factual values for fees, historical cutoffs, intake, eligibility, scholarships, registration, reporting, placement, contacts, clarification and status responses. Numeric strings, official names, URLs, citation identifiers and source metadata stay attached to the same facts. Roman output transliterates the localized wording and preserves technical identifiers. Archived passages without reviewed translations keep their original wording in a labelled quotation, with contextual guidance in the requested language and a `contains_original` indicator.
 
 Qwen remains opt-in and on loopback. Generation is limited to sufficient public descriptive evidence. The provider receives only a reviewed extract in the chosen language and script, with its approved evidence identifier. The schema and validator require the exact permitted text and citation. The provider copies and selects controlled text. It does not independently translate a source, calculate an award or change a verified claim. A missing translation, invalid output or provider failure retains deterministic rendering and a distinct provider status. Local inference verification uses the retained Q4_K_M model, four CPU threads, one slot and a 2,048-token context. No hosted provider or new model was used.
 
@@ -54,13 +54,21 @@ Run `python -m app.chat.multilingual_evaluate` from `backend` against the existi
 
 The original language evaluation found a miss in all enquiry-page variants because keyword-only retrieval returned no enquiry-page chunk. Resolving the official scoped version through hybrid retrieval corrected the issue. Wording that contained the Marathi word for engineering also triggered a partial Mechanical Engineering alias. The narrower phrase boundary removed the extra numeric cutoff from the Computer Engineering answer. Source agreement is checked without assuming identical rank when equivalent verified passages exist. Hindi and Marathi wording was manually spot-reviewed for fee components, historical cutoff comparisons, CAP originals, scholarship conditions and public descriptions. The evaluation does not include independent native-speaker review or general-purpose free-form translation.
 
-Separate probes in both Hindi and Marathi still returned labelled original language for archived Panjabrao eligibility and allowance details, institutional-quota reporting items and some placement-comparison limitations. This is the reason for the two remaining template criteria despite the measured frozen-set results.
+## Final localisation verification
+
+The remediation started at `818d47a`, verified on `origin/master` with ingestion, frontend, Compose and backend all passing. [Baseline GitHub Actions run](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48283702404)
+
+The focused renderer audit covered authored blocks, limitations, clarifications and status messages. The correction localizes the archived scholarship eligibility rules, allowance bands, estimated components and preliminary condition assessments. It also covers institutional-quota and post-CAP reporting steps, exact branch placement percentages and unavailable comparisons, candidature and admission variants, deadline labels and cutoff caveats. Source titles, URLs, programme and exam identifiers, academic years and typed values remain in the existing response contract.
+
+The post-change frozen regression passed 140/140 multilingual scenarios, 70/70 held-out scenarios, 35/35 numeric checks, 220/220 citation checks and 154/154 Phase 3 scenarios. The targeted backend suite passed 77 tests, including 13 added cases that cover Hindi and Marathi rendering, conditions, citations and unmodified quotations. Ruff lint and format checks passed.
+
+Live comparisons against the existing database produced the same block types, typed values and citations in English, Hindi and Marathi for Panjabrao and Post-Matric scholarships, institutional-quota and ACAP checklists, available and unavailable placement comparisons, and B.Tech eligibility. Two broad scholarship eligibility prompts also returned an unrelated archived admissions passage through the existing retrieval path. The scholarship blocks were fully localized and the additional passages remained explicitly labelled quotations. This is a retrieval limitation, and the localized context does not certify the applicability of those passages.
 
 At the end of local verification PostgreSQL remained at `0003_chat` with the three matching fingerprints and the same counts as the baseline. No migrations, source ingestion, vector generation or deployment tasks were run. The matching final run and branch state can be checked in [GitHub Actions for master](https://github.com/Atharva2007create/MMCOE-Vector/actions?query=branch%3Amaster).
 
 ## Acceptance matrix
 
-The covered multilingual backend is usable. Full Hindi and Marathi deterministic template coverage remains open. The closure score is **46/48 (95.83%)** when the matching final CI run and remote sync are confirmed. Keep the final frontend work out of Phase 4.
+The local evidence satisfies the two deterministic localisation criteria. **48/48 requires the remediation commit to be on `origin/master` and all four jobs to pass on that exact commit.** Those two external checks are identified in the matrix. [GitHub Actions for master](https://github.com/Atharva2007create/MMCOE-Vector/actions?query=branch%3Amaster)
 
 | Criterion | Status | Evidence |
 | --- | --- | --- |
@@ -90,8 +98,8 @@ The covered multilingual backend is usable. Full Hindi and Marathi deterministic
 | P4-24 | PASS | 20/20 cross-language meaning groups match the requested evidence or numbers. |
 | P4-25 | PASS | Calculations and scoped admission rules stay deterministic in all output languages. |
 | P4-26 | PASS | Original English behaviour verified through Phase 3 and the new grouped suite. |
-| P4-27 | FAIL | Common Hindi templates pass the frozen set. Some previously supported rule summaries, award details and institutional documents still retain labelled English. |
-| P4-28 | FAIL | Common Marathi templates pass the frozen set. The long-tail deterministic translation gaps also apply to Marathi. |
+| P4-27 | PASS | Hindi template audit, added regression cases and direct verification of scholarship, institutional reporting and placement responses on the official data. |
+| P4-28 | PASS | Marathi template audit, added regression cases and direct verification of scholarship, institutional reporting and placement responses on the official data. |
 | P4-29 | PASS | Explicit Roman Hindi and Marathi render without Devanagari, retaining identifiers and numbers. |
 | P4-30 | PASS | Genuine local output in all three languages via the existing Qwen provider. |
 | P4-31 | PASS | Validated localized extract or marked deterministic fallback. |
@@ -109,6 +117,6 @@ The covered multilingual backend is usable. Full Hindi and Marathi deterministic
 | P4-43 | PASS | 140 labelled answerable cases, 70 held out, plus dedicated safety and all-category intent probes. |
 | P4-44 | PASS | Frozen held-out, form, language, numeric and citation targets met on the measured set. |
 | P4-45 | PASS | Initial live generation exceeded 90% overall. The single Marathi fallback passed a targeted real-call replay. |
-| P4-46 | PASS | Local regression verified. The hosted portion is auditable through the linked Actions run for the final commit. |
+| P4-46 | External check | Local regression passed. All four hosted jobs must pass on the remediation commit. |
 | P4-47 | PASS | Architecture, evaluation commands and frontend API handover documented here. |
-| P4-48 | PASS | Only Phase 4 changes are in the closure commit. Verify the commit against GitHub master and its matching Actions run. |
+| P4-48 | External check | The remediation contains Phase 4 changes only. Verify its commit against `origin/master`. |
