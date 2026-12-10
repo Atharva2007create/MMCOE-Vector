@@ -9,25 +9,39 @@ const browser = await chromium.launch({
 
 try {
   const page = await browser.newPage();
-  const healthUrl = new URL("/health", backend).href;
-  // The development frontend can abort an initial fetch during hydration.
-  const healthResponse = page
+  const health = await page.request.get(new URL("/health", backend).href);
+  assert.equal(health.status(), 200);
+  assert.deepEqual(await health.json(), { status: "ok" });
+  const chatUrl = new URL("/api/v1/chat/status", backend).href;
+  const chatResponse = page
     .waitForEvent(
       "requestfinished",
-      (request) => request.url() === healthUrl && request.method() === "GET",
+      (request) => request.url() === chatUrl && request.method() === "GET",
     )
     .then(async (request) => {
       const response = await request.response();
-      assert.ok(response, "Completed health request must have a response");
+      assert.ok(
+        response,
+        "Completed browser chat status request must have a response",
+      );
       return { status: response.status(), body: await response.json() };
     });
-  const [health] = await Promise.all([healthResponse, page.goto(frontend)]);
-  await page.getByRole("heading", { name: "MMCOE Vector" }).waitFor();
-  assert.equal(health.status, 200);
-  assert.deepEqual(health.body, { status: "ok" });
-  await page.getByText("Backend is reachable.").waitFor();
+  const [chat] = await Promise.all([chatResponse, page.goto(frontend)]);
+  await page.getByRole("heading", { name: "Hello!" }).waitFor();
+  assert.equal(chat.status, 200);
+  assert.equal(typeof chat.body.available, "boolean");
+  await page
+    .getByText("Checking chat availability…")
+    .waitFor({ state: "hidden" });
+  await page
+    .getByRole("textbox", { name: "Type your admission question…" })
+    .fill("What is MMCOE?");
+  assert.equal(
+    await page.getByRole("button", { name: "Send question" }).isEnabled(),
+    chat.body.available,
+  );
   console.log(
-    "Browser loaded the development page and received the live API health response.",
+    "Browser loaded the Phase 5 welcome and received live chat availability. The existing health endpoint also passed.",
   );
 } finally {
   await browser.close();

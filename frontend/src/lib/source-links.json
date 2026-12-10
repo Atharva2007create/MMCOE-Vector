@@ -1,0 +1,256 @@
+[
+  {
+    "id": "MMCOE",
+    "name": "Marathwada Mitra Mandal’s College of Engineering",
+    "url": "https://mmcoe.edu.in/",
+    "scopes": [
+      {
+        "host": "mmcoe.edu.in",
+        "paths": [],
+        "prefixes": ["/"]
+      }
+    ]
+  },
+  {
+    "id": "MAHA_CET",
+    "name": "Maharashtra State CET Cell",
+    "url": "https://cetcell.mahacet.org/",
+    "scopes": [
+      {
+        "host": "cetcell.mahacet.org",
+        "paths": [],
+        "prefixes": ["/"]
+      },
+      {
+        "host": "fe2025.mahacet.org",
+        "paths": [
+          "/",
+          "/StaticPages/HomePage",
+          "/StaticPages/frmInstituteSummary",
+          "/ViewPublicDocument",
+          "/ViewPublicDocument.aspx"
+        ],
+        "prefixes": []
+      },
+      {
+        "host": "fe2026.mahacet.org",
+        "paths": [
+          "/",
+          "/StaticPages/HomePage",
+          "/StaticPages/frmInstituteSummary",
+          "/ViewPublicDocument",
+          "/ViewPublicDocument.aspx"
+        ],
+        "prefixes": []
+      },
+      {
+        "host": "cappublicdocs2026.blob.core.windows.net",
+        "paths": [
+          "/documents/2026ENGG_CAP4_MH_CutOff.pdf",
+          "/documents/2026ENGG_CAP4_AI_CutOff.pdf",
+          "/documents/2026ENGG_CAP3_MH_CutOff.pdf",
+          "/documents/2026ENGG_CAP3_AI_CutOff.pdf",
+          "/documents/2026ENGG_CAP2_AI_CutOff.pdf",
+          "/documents/2026ENGG_CAP2_MH_CutOff.pdf",
+          "/documents/2026ENGG_CAP1_AI_CutOff.pdf",
+          "/documents/FE2026_Vacancy_For_ACAP.pdf",
+          "/documents/FE2026_Vacancy_For_CAP4.pdf",
+          "/documents/2026_fe_seatmatrix_V1.pdf",
+          "/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf"
+        ],
+        "prefixes": []
+      },
+      {
+        "host": "fe2024.mahacet.org",
+        "paths": [
+          "/2023/2023ENGG_CAP1_AI_CutOff.pdf",
+          "/2023/2023ENGG_CAP1_CutOff.pdf",
+          "/2023/2023ENGG_CAP2_AI_CutOff.pdf",
+          "/2023/2023ENGG_CAP2_CutOff.pdf",
+          "/2023/2023ENGG_CAP3_AI_CutOff.pdf",
+          "/2023/2023ENGG_CAP3_CutOff_Diploma.pdf",
+          "/2023/2023ENGG_CAP3_CutOff.pdf",
+          "/2023/2023SeatMatrix.pdf",
+          "/StaticPages/HomePage",
+          "/StaticPages/frmInstituteSummary",
+          "/ViewPublicDocument",
+          "/ViewPublicDocument.aspx"
+        ],
+        "prefixes": []
+      },
+      {
+        "host": "fe2023.maha-ara.org",
+        "paths": ["/"],
+        "prefixes": []
+      },
+      {
+        "host": "me2024.mahacet.org",
+        "paths": [
+          "/StaticPages/HomePage",
+          "/ViewPublicDocument.aspx",
+          "/ViewPublicDocument"
+        ],
+        "prefixes": []
+      },
+      {
+        "host": "me2025.mahacet.org",
+        "paths": [
+          "/StaticPages/HomePage",
+          "/ViewPublicDocument.aspx",
+          "/ViewPublicDocument"
+        ],
+        "prefixes": []
+      },
+      {
+        "host": "me2026.mahacet.org",
+        "paths": [
+          "/StaticPages/HomePage",
+          "/StaticPages/frmImportantDates",
+          "/StaticPages/frmImportantDates.aspx"
+        ],
+        "prefixes": []
+      },
+      {
+        "host": "cappublicdocs2026.blob.core.windows.net",
+        "paths": [
+          "/documents/ME2026_SeatMatrix.pdf",
+          "/documents/2026MTECH_CAP1_MH_CutOff.pdf",
+          "/documents/ME2026_Vacancy_For_CAP2.pdf",
+          "/documents/2026MTECH_CAP2_MH_CutOff.pdf",
+          "/documents/ME2026_Vacancy_For_CAP3.pdf",
+          "/documents/2026MTECH_CAP3_MH_CutOff.pdf",
+          "/documents/ME2026_Vacancy_For_CAP4.pdf",
+          "/documents/2026MTECH_CAP4_MH_CutOff.pdf",
+          "/documents/ME2026_Vacancy_For_ACAP_V1.pdf"
+        ],
+        "prefixes": []
+      },
+      {
+        "host": "dse2024.mahacet.org.in",
+        "paths": [
+          "/dse24/staticFiles/Provisional Cutoff List of CAP Round I DSE.pdf",
+          "/dse24/staticFiles/Provisional Cutoff List of CAP Round II DSE.pdf",
+          "/dse24/staticFiles/Provisional cutoff List of CAP Round III DSE.pdf"
+        ],
+        "prefixes": []
+      },
+      {
+        "host": "dse2025.mahacet.org.in",
+        "paths": [
+          "/dse25/",
+          "/dse25/staticFiles/DSE_CAP1_CutOff_2025_26.pdf",
+          "/dse25/staticFiles/dse_cap2_cut_off_2025_26.pdf",
+          "/dse25/staticFiles/dse_cap_iv_vacancy_31082025_for_publish.pdf",
+          "/dse25/staticFiles/dse_seat_matrix_15082024.pdf",
+          "/dse25/staticFiles/DSE_CAP_ROUND_I_CUTOFF_2024_25.pdf",
+          "/dse25/staticFiles/DSE_CAP_ROUND_II_CUTOFF_2024_25.pdf"
+        ],
+        "prefixes": []
+      },
+      {
+        "host": "dsewp2024.mahacet.org.in",
+        "paths": ["/dsewp24/staticFiles/DSE_Provisional_SD_CAP_I_2023.pdf"],
+        "prefixes": []
+      },
+      {
+        "host": "dse2026.mahacet.org.in",
+        "paths": ["/dse_26/home"],
+        "prefixes": []
+      },
+      {
+        "host": "dse2024.mahacet.org.in",
+        "paths": ["/dse24/"],
+        "prefixes": []
+      }
+    ]
+  },
+  {
+    "id": "NTA_JEE",
+    "name": "National Testing Agency JEE Main",
+    "url": "https://jeemain.nta.nic.in/",
+    "scopes": [
+      {
+        "host": "jeemain.nta.nic.in",
+        "paths": [],
+        "prefixes": ["/"]
+      },
+      {
+        "host": "cdnbbsr.s3waas.gov.in",
+        "paths": [
+          "/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+          "/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+          "/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201718701424.pdf"
+        ],
+        "prefixes": []
+      }
+    ]
+  },
+  {
+    "id": "MAHADBT",
+    "name": "MahaDBT",
+    "url": "https://mahadbt.maharashtra.gov.in/",
+    "scopes": [
+      {
+        "host": "mahadbt.maharashtra.gov.in",
+        "paths": [],
+        "prefixes": ["/"]
+      },
+      {
+        "host": "mahadbt2.maharashtra.gov.in",
+        "paths": ["/", "/faq", "/college-student"],
+        "prefixes": []
+      }
+    ]
+  },
+  {
+    "id": "MAHA_FRA",
+    "name": "Maharashtra Fees Regulating Authority",
+    "url": "https://mahafra.org/",
+    "scopes": [
+      {
+        "host": "mahafra.org",
+        "paths": [],
+        "prefixes": ["/"]
+      },
+      {
+        "host": "ay27-28.mahafraportal.org",
+        "paths": ["/ssi_prp_26/"],
+        "prefixes": []
+      },
+      {
+        "host": "ay26-27.mahafraportal.org",
+        "paths": [
+          "/ssi_prp_25/outer.php",
+          "/ssi_prp_25/admin/reports/ajax/get_report_ajax.php"
+        ],
+        "prefixes": []
+      },
+      {
+        "host": "ay25-26.mahafraportal.org",
+        "paths": ["/ssi_prp_24/outer.php"],
+        "prefixes": []
+      },
+      {
+        "host": "ay25-26.mahafraportal.org",
+        "paths": ["/ssi_prp_24/admin/reports/ajax/get_report_ajax.php"],
+        "prefixes": []
+      },
+      {
+        "host": "ay24-25.mahafraportal.org",
+        "paths": [
+          "/ssi_prp_23/outer.php",
+          "/ssi_prp_23/admin/reports/ajax/get_report_ajax.php"
+        ],
+        "prefixes": []
+      },
+      {
+        "host": "ay23-24.mahafraportal.org",
+        "paths": [
+          "/ssi_prp_22/outer.php",
+          "/ssi_prp_22/admin/reports/ajax/get_report_ajax.php"
+        ],
+        "prefixes": []
+      }
+    ]
+  }
+]

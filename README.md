@@ -1,6 +1,6 @@
 # MMCOE Vector
 
-Independent admissions guidance for prospective MMCOE students and families. The planned application covers 47 query categories in English, Hindi and Marathi, including Roman and mixed input. Phase 0 provides a minimal development page and service health endpoints.
+Independent admissions guidance for prospective MMCOE students and families. MMCOE Vector covers 47 query categories in English, Hindi and Marathi, including Roman and mixed input.
 
 - `frontend/` — Next.js App Router, React, TypeScript, Tailwind, Lucide and Vitest.
 - `backend/` — FastAPI, Pydantic Settings, SQLAlchemy, Psycopg, Alembic and Pytest.
@@ -43,3 +43,5 @@ The [Phase 2 report and execution guide](docs/phases/PHASE_2_REPORT.md) describe
 Phase 3 exposes an admissions chat backend under `/api/v1/chat`. See the [Phase 3 report](docs/phases/PHASE_3_REPORT.md) for requests, source citations, anonymous session ownership and the provider gate. The final interface remains a later phase.
 
 Phase 4 adds English, Hindi and Marathi chat responses, Roman and mixed-language input, and per-conversation language preferences. See the [Phase 4 report](docs/phases/PHASE_4_REPORT.md) for the API, local evaluation commands and known localisation limits.
+
+Phase 5 provides the responsive multilingual frontend. See the [Phase 5 report](docs/phases/PHASE_5_REPORT.md) for the supported interface, verification commands and Phase 6 integration handover.

@@ -1,16 +1,15 @@
 import { cleanup, render, screen } from "@testing-library/react";
 import { afterEach, expect, it, vi } from "vitest";
-import Page from "../src/app/page";
+import { BackendHealth } from "../src/components/backend-health";
 import { checkBackendHealth } from "../src/lib/api";
 
 afterEach(cleanup);
 
-it("identifies the project and reports a successful health response", async () => {
+it("reports a successful health response", async () => {
   const fetch = vi.fn().mockResolvedValue(Response.json({ status: "ok" }));
   vi.stubGlobal("fetch", fetch);
   vi.stubEnv("NEXT_PUBLIC_API_BASE_URL", "http://localhost:9090");
-  render(<Page />);
-  expect(screen.getByRole("heading", { name: "MMCOE Vector" })).toBeTruthy();
+  render(<BackendHealth />);
   expect(screen.getByText("Checking backend…")).toBeTruthy();
   expect(await screen.findByText("Backend is reachable.")).toBeTruthy();
   expect(fetch.mock.calls[0][0].href).toBe("http://localhost:9090/health");
@@ -21,7 +20,7 @@ it("shows unavailable after a network failure", async () => {
     "fetch",
     vi.fn().mockRejectedValue(new TypeError("Network failure")),
   );
-  render(<Page />);
+  render(<BackendHealth />);
   expect(await screen.findByText("Backend is unavailable.")).toBeTruthy();
 });
 
