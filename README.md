@@ -47,3 +47,5 @@ Phase 4 adds English, Hindi and Marathi chat responses, Roman and mixed-language
 Phase 5 provides the responsive multilingual frontend. See the [Phase 5 report](docs/phases/PHASE_5_REPORT.md) for the supported interface, verification commands and Phase 6 integration handover.
 
 Phase 6 integrates the live admissions API, anonymous sessions, reply preferences and reliable retries. See the [Phase 6 report](docs/phases/PHASE_6_REPORT.md) for the integration contract, local checks and acceptance status.
+
+Phase 7 evaluates the integrated system against a frozen independent benchmark. The [Phase 7 report](docs/phases/PHASE_7_REPORT.md) records the targeted fixes, remaining quality gates and deployment-readiness decision.

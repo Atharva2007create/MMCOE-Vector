@@ -17,6 +17,8 @@ Set-Location backend
 
 Recreate the `original` checkpoint from the Phase 6 baseline application code. Recreate the `final` checkpoint from the Phase 7 correction. Use a fresh checkpoint filename for a changed dataset or implementation. The runner tracks the full dataset hash, Git revision, tracked application diff, completed rows and pending IDs. It appends results in batches and keeps the original independent held-out grades. The checkpoint files contain no raw applicant records or bearer tokens. Per-case results in this directory provide a smaller version of those local checkpoints.
 
+After both runs complete, execute `.\.venv\Scripts\python.exe benchmarks/phase7/export.py` from the repository root to reproduce the per-case and aggregate files. The intermediate 206/700 checkpoint stays in local `data/reports/phase7-first-remediation.json`.
+
 For browser and capacity checks, reuse the published local endpoints and check that the selected test does not overlap another test sharing the same chat rate quota.
 
 ```powershell

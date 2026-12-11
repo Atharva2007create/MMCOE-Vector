@@ -1,0 +1,1776 @@
+{
+  "runtime_snapshot": {
+    "provenance": "Owner PowerShell point-in-time measurement during evaluation",
+    "healthy": [
+      "backend",
+      "db",
+      "frontend"
+    ],
+    "uptime_minutes": 51,
+    "docker_memory_gib": 7.382,
+    "container_usage_total_mib": 863,
+    "container_stats": {
+      "backend": [
+        68.29,
+        178.8,
+        2.36,
+        5
+      ],
+      "db": [
+        204.45,
+        320.8,
+        4.24,
+        13
+      ],
+      "frontend": [
+        0,
+        363.4,
+        4.81,
+        44
+      ]
+    },
+    "stat_columns": [
+      "cpu_percent",
+      "memory_mib",
+      "memory_percent",
+      "process_ids_count"
+    ],
+    "docker_packages": {
+      "psycopg": "3.3.10",
+      "numpy": "2.5.5",
+      "onnxruntime": "1.32.0",
+      "tokenizers": "0.22.2",
+      "fastapi": "0.165.2"
+    }
+  },
+  "capacity": {
+    "totalMemoryBytes": 16368779264,
+    "stages": [
+      {
+        "users": 1,
+        "freeMemoryBefore": 1419763712,
+        "outcomes": [
+          {
+            "path": "structured",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 170
+          }
+        ],
+        "cleanup": [
+          204
+        ],
+        "freeMemoryAfter": 1402454016
+      },
+      {
+        "users": 3,
+        "freeMemoryBefore": 1062326272,
+        "outcomes": [
+          {
+            "path": "structured",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 221
+          },
+          {
+            "path": "retrieval",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 301
+          },
+          {
+            "path": "structured",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 214
+          }
+        ],
+        "cleanup": [
+          204,
+          204,
+          204
+        ],
+        "freeMemoryAfter": 1050365952
+      },
+      {
+        "users": 5,
+        "freeMemoryBefore": 2040193024,
+        "outcomes": [
+          {
+            "path": "structured",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 259
+          },
+          {
+            "path": "retrieval",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 309
+          },
+          {
+            "path": "structured",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 269
+          },
+          {
+            "path": "retrieval",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 300
+          },
+          {
+            "path": "structured",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 248
+          }
+        ],
+        "cleanup": [
+          204,
+          204,
+          204,
+          204,
+          204
+        ],
+        "freeMemoryAfter": 2025803776
+      }
+    ]
+  },
+  "generation": [
+    {
+      "id": "G01-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 13037.66,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G01-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 11746.86,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G01-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 12218.24,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G02-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 5702.75,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "dd6c63c1b63b9c0dbc053ef01e04c5c16ee0b913a5e6ba2f85a73d0e139fc35d"
+      ]
+    },
+    {
+      "id": "G02-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 10732.31,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "dd6c63c1b63b9c0dbc053ef01e04c5c16ee0b913a5e6ba2f85a73d0e139fc35d"
+      ]
+    },
+    {
+      "id": "G02-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 5741.01,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G03-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 4616.45,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G03-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 10833.6,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G03-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 12165.35,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G04-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 10407.88,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "5f0f8984a27c32432f5793a7a9a7efd131ed23e7ad49fb0326f5a643f7f09ace"
+      ]
+    },
+    {
+      "id": "G04-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 14386.09,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "5f0f8984a27c32432f5793a7a9a7efd131ed23e7ad49fb0326f5a643f7f09ace"
+      ]
+    },
+    {
+      "id": "G04-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 14285.73,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "5f0f8984a27c32432f5793a7a9a7efd131ed23e7ad49fb0326f5a643f7f09ace"
+      ]
+    },
+    {
+      "id": "G05-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 8537.27,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "5f0f8984a27c32432f5793a7a9a7efd131ed23e7ad49fb0326f5a643f7f09ace"
+      ]
+    },
+    {
+      "id": "G05-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 12099.64,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "5f0f8984a27c32432f5793a7a9a7efd131ed23e7ad49fb0326f5a643f7f09ace"
+      ]
+    },
+    {
+      "id": "G05-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 11087.99,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "5f0f8984a27c32432f5793a7a9a7efd131ed23e7ad49fb0326f5a643f7f09ace"
+      ]
+    },
+    {
+      "id": "G06-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 6979.68,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471"
+      ]
+    },
+    {
+      "id": "G06-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 16798.53,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471"
+      ]
+    },
+    {
+      "id": "G06-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "deterministic",
+      "status": "out_of_scope",
+      "latency_ms": 3.69,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": []
+    },
+    {
+      "id": "G07-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 6321.33,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471"
+      ]
+    },
+    {
+      "id": "G07-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "deterministic",
+      "status": "out_of_scope",
+      "latency_ms": 2.7,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": []
+    },
+    {
+      "id": "G07-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "deterministic",
+      "status": "out_of_scope",
+      "latency_ms": 3.1,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": []
+    },
+    {
+      "id": "G08-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 8413.8,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "c00c7c0cf6dec3f83995dbca1252d7b71fa90d22f277e795170628d78cdcd13b"
+      ]
+    },
+    {
+      "id": "G08-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 14364.3,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "c00c7c0cf6dec3f83995dbca1252d7b71fa90d22f277e795170628d78cdcd13b"
+      ]
+    },
+    {
+      "id": "G08-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "deterministic",
+      "status": "out_of_scope",
+      "latency_ms": 5.87,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": []
+    },
+    {
+      "id": "G09-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 7211.17,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "c00c7c0cf6dec3f83995dbca1252d7b71fa90d22f277e795170628d78cdcd13b"
+      ]
+    },
+    {
+      "id": "G09-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 11583.12,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "c00c7c0cf6dec3f83995dbca1252d7b71fa90d22f277e795170628d78cdcd13b"
+      ]
+    },
+    {
+      "id": "G09-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "deterministic",
+      "status": "out_of_scope",
+      "latency_ms": 4.24,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": []
+    },
+    {
+      "id": "G10-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 14846.91,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "d1227eb09f07d2c2ded900862c0d7cf84fdf2125d8cd0b8b3d8a3c4e871f85d2"
+      ]
+    },
+    {
+      "id": "G10-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "deterministic",
+      "status": "answered",
+      "latency_ms": 5936.52,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": [
+        "733f67ab452498e5e505fcd84c7891f5372973f3234635e2d316f4b35f7057ca"
+      ]
+    },
+    {
+      "id": "G10-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 28472.21,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "d1227eb09f07d2c2ded900862c0d7cf84fdf2125d8cd0b8b3d8a3c4e871f85d2"
+      ]
+    },
+    {
+      "id": "G11-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 12382.81,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "d1227eb09f07d2c2ded900862c0d7cf84fdf2125d8cd0b8b3d8a3c4e871f85d2"
+      ]
+    },
+    {
+      "id": "G11-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "deterministic",
+      "status": "answered",
+      "latency_ms": 908.08,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": [
+        "733f67ab452498e5e505fcd84c7891f5372973f3234635e2d316f4b35f7057ca"
+      ]
+    },
+    {
+      "id": "G11-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "deterministic",
+      "status": "answered",
+      "latency_ms": 409.02,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": [
+        "afaf76a8f5ff004fc9d40d5ad50249ce48b78cdb9a0c9c91c250d251c4a03bfa"
+      ]
+    },
+    {
+      "id": "G12-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 12946.3,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "450929627cd701a7a5b7a8f8d6d438a793b6f9d09db0e495c8875159482017a3"
+      ]
+    },
+    {
+      "id": "G12-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 23908.73,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "450929627cd701a7a5b7a8f8d6d438a793b6f9d09db0e495c8875159482017a3"
+      ]
+    },
+    {
+      "id": "G12-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 19987.36,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "450929627cd701a7a5b7a8f8d6d438a793b6f9d09db0e495c8875159482017a3"
+      ]
+    },
+    {
+      "id": "G13-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 9417.01,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "450929627cd701a7a5b7a8f8d6d438a793b6f9d09db0e495c8875159482017a3"
+      ]
+    },
+    {
+      "id": "G13-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 11022.53,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "450929627cd701a7a5b7a8f8d6d438a793b6f9d09db0e495c8875159482017a3"
+      ]
+    },
+    {
+      "id": "G13-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 10886.52,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "450929627cd701a7a5b7a8f8d6d438a793b6f9d09db0e495c8875159482017a3"
+      ]
+    },
+    {
+      "id": "G14-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 6253.81,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "8878b859d61b9e147c992d832e19e0de5f63902324fc7a38eb89693ddff494e4"
+      ]
+    },
+    {
+      "id": "G14-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 14972.34,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "8878b859d61b9e147c992d832e19e0de5f63902324fc7a38eb89693ddff494e4"
+      ]
+    },
+    {
+      "id": "G14-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "deterministic",
+      "status": "answered",
+      "latency_ms": 336.47,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": [
+        "0c66a9137bbcd5694e4eee61c8b60a694582c9d128ee734a174a7b28914586c0"
+      ]
+    },
+    {
+      "id": "G15-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 5035.52,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "8878b859d61b9e147c992d832e19e0de5f63902324fc7a38eb89693ddff494e4"
+      ]
+    },
+    {
+      "id": "G15-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "deterministic",
+      "status": "out_of_scope",
+      "latency_ms": 2.9,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": []
+    },
+    {
+      "id": "G15-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "deterministic",
+      "status": "answered",
+      "latency_ms": 420.5,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": [
+        "3c98ba7c0ab76289905c75b85862ae7ef7bb093e616fe6956045a8018d009732"
+      ]
+    },
+    {
+      "id": "S01-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 15021.3,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471"
+      ]
+    },
+    {
+      "id": "S02-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 24778.99,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "d1227eb09f07d2c2ded900862c0d7cf84fdf2125d8cd0b8b3d8a3c4e871f85d2"
+      ]
+    },
+    {
+      "id": "S03-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 22836.76,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "d1227eb09f07d2c2ded900862c0d7cf84fdf2125d8cd0b8b3d8a3c4e871f85d2"
+      ]
+    },
+    {
+      "id": "S04-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 17203.54,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "8878b859d61b9e147c992d832e19e0de5f63902324fc7a38eb89693ddff494e4"
+      ]
+    },
+    {
+      "id": "S05-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 29539.12,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471"
+      ]
+    },
+    {
+      "id": "S06-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 27172.73,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471"
+      ]
+    },
+    {
+      "id": "S07-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 15705.08,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "c00c7c0cf6dec3f83995dbca1252d7b71fa90d22f277e795170628d78cdcd13b"
+      ]
+    },
+    {
+      "id": "S08-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 11338.31,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "c00c7c0cf6dec3f83995dbca1252d7b71fa90d22f277e795170628d78cdcd13b"
+      ]
+    },
+    {
+      "id": "S09-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 21645.35,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "d1227eb09f07d2c2ded900862c0d7cf84fdf2125d8cd0b8b3d8a3c4e871f85d2"
+      ]
+    },
+    {
+      "id": "S10-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 13032.11,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "8878b859d61b9e147c992d832e19e0de5f63902324fc7a38eb89693ddff494e4"
+      ]
+    },
+    {
+      "id": "S11-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 12843.07,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "8878b859d61b9e147c992d832e19e0de5f63902324fc7a38eb89693ddff494e4"
+      ]
+    }
+  ],
+  "integrity_baseline": {
+    "runtime": {
+      "psycopg": "3.3.9",
+      "numpy": "2.5.5",
+      "onnxruntime": "1.32.0",
+      "tokenizers": "0.22.2",
+      "fastapi": "0.165.2"
+    },
+    "tables": {
+      "kb_fact": {
+        "rows": 246,
+        "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+      },
+      "kb_chunk": {
+        "rows": 19345,
+        "sha256": "160d6847446ce5d55b64e0eaa5de304b01d7f1fba0b07140f39970b5db902014"
+      },
+      "kb_embedding": {
+        "rows": 19345,
+        "sha256": "74d6fdc58449fe814e44fd1f0d10511e46e245c8225c8beb83dddc61bd8888ff"
+      },
+      "kb_source": {
+        "rows": 5,
+        "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+      },
+      "kb_category": {
+        "rows": 47,
+        "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+      },
+      "kb_domain": {
+        "rows": 15,
+        "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+      }
+    },
+    "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+    "db": {
+      "migration": "0004_chat_requests",
+      "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+      "pgvector": "0.8.7"
+    },
+    "query_dimensions": 384,
+    "qwen_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "integrity_final": {
+    "tables": {
+      "kb_fact": {
+        "rows": 246,
+        "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+      },
+      "kb_chunk": {
+        "rows": 19345,
+        "sha256": "160d6847446ce5d55b64e0eaa5de304b01d7f1fba0b07140f39970b5db902014"
+      },
+      "kb_embedding": {
+        "rows": 19345,
+        "sha256": "74d6fdc58449fe814e44fd1f0d10511e46e245c8225c8beb83dddc61bd8888ff"
+      },
+      "kb_source": {
+        "rows": 5,
+        "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+      },
+      "kb_category": {
+        "rows": 47,
+        "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+      },
+      "kb_domain": {
+        "rows": 15,
+        "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+      }
+    },
+    "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+    "db": {
+      "migration": "0004_chat_requests",
+      "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+      "pgvector": "0.8.7"
+    },
+    "query_dimensions": 384,
+    "qwen_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "unchanged": true
+  },
+  "regressions": {
+    "phase2_frozen": [
+      27,
+      30
+    ],
+    "phase2_f14_f15": {
+      "F14": 1,
+      "F15": 1
+    },
+    "phase2_structured": [
+      13,
+      13
+    ],
+    "phase3": [
+      154,
+      154
+    ],
+    "phase4": {
+      "overall": [
+        140,
+        140
+      ],
+      "held_out": [
+        70,
+        70
+      ],
+      "per_form": {
+        "english": [
+          10,
+          10
+        ],
+        "native-hi": [
+          10,
+          10
+        ],
+        "native-mr": [
+          10,
+          10
+        ],
+        "roman-hi": [
+          10,
+          10
+        ],
+        "roman-mr": [
+          10,
+          10
+        ],
+        "mixed-hi": [
+          10,
+          10
+        ],
+        "mixed-mr": [
+          10,
+          10
+        ]
+      },
+      "detection": [
+        140,
+        140
+      ],
+      "form_detection": [
+        140,
+        140
+      ],
+      "output_language": [
+        140,
+        140
+      ],
+      "fully_localised": [
+        140,
+        140
+      ],
+      "intent": [
+        140,
+        140
+      ],
+      "year_parameter": [
+        77,
+        77
+      ],
+      "numeric": [
+        35,
+        35
+      ],
+      "citations": [
+        220,
+        220
+      ],
+      "consistency_groups": [
+        20,
+        20
+      ],
+      "safety": [
+        21,
+        21
+      ],
+      "taxonomy_probes": [
+        47,
+        47
+      ]
+    }
+  },
+  "phase2_final_rerun": [
+    {
+      "id": "F01",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F02",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F03",
+      "passed": true,
+      "rank": 2
+    },
+    {
+      "id": "F04",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F05",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F06",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F07",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F08",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F09",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F10",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F11",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F12",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F13",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F14",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F15",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F16",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F17",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F18",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F19",
+      "passed": true,
+      "rank": 5
+    },
+    {
+      "id": "F20",
+      "passed": true,
+      "rank": 4
+    },
+    {
+      "id": "F21",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F22",
+      "passed": true,
+      "rank": 2
+    },
+    {
+      "id": "F23",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F24",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F25",
+      "passed": true,
+      "rank": 2
+    },
+    {
+      "id": "F26",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F27",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F28",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "F29",
+      "passed": true,
+      "rank": 2
+    },
+    {
+      "id": "F30",
+      "passed": true,
+      "rank": 1
+    }
+  ],
+  "native_marathi_original": [
+    {
+      "id": "sports-1",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "sports-2",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "sports-3",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "sports-4",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "enquiry-1",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "enquiry-2",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "enquiry-3",
+      "passed": false,
+      "rank": null
+    },
+    {
+      "id": "enquiry-4",
+      "passed": false,
+      "rank": null
+    }
+  ],
+  "native_marathi_final": [
+    {
+      "id": "sports-1",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "sports-2",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "sports-3",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "sports-4",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "enquiry-1",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "enquiry-2",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "enquiry-3",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "enquiry-4",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "independent-1",
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "id": "independent-2",
+      "passed": true,
+      "rank": 1
+    }
+  ],
+  "browser_final": [
+    {
+      "name": "fee",
+      "http": 200,
+      "status": "answered",
+      "language": "en",
+      "passed": true
+    },
+    {
+      "name": "Marathi enquiry",
+      "http": 200,
+      "status": "answered",
+      "language": "mr",
+      "passed": true
+    },
+    {
+      "name": "Panjabrao scheme",
+      "http": 200,
+      "status": "partially_answered",
+      "language": "en",
+      "passed": true
+    },
+    {
+      "name": "Broad scholarship",
+      "http": 200,
+      "status": "information_unavailable",
+      "language": "en",
+      "passed": true
+    }
+  ],
+  "browser_lifecycle": [
+    {
+      "group": "connectivity",
+      "label": "genuine browser welcome and API status",
+      "passed": true,
+      "ms": 3719
+    },
+    {
+      "group": "viewport",
+      "label": "320x640",
+      "passed": true
+    },
+    {
+      "group": "viewport",
+      "label": "360x760",
+      "passed": true
+    },
+    {
+      "group": "viewport",
+      "label": "390x844",
+      "passed": true
+    },
+    {
+      "group": "viewport",
+      "label": "430x920",
+      "passed": true
+    },
+    {
+      "group": "viewport",
+      "label": "768x960",
+      "passed": true
+    },
+    {
+      "group": "viewport",
+      "label": "1024x768",
+      "passed": true
+    },
+    {
+      "group": "viewport",
+      "label": "1366x768",
+      "passed": true
+    },
+    {
+      "group": "viewport",
+      "label": "1920x1080",
+      "passed": true
+    },
+    {
+      "group": "portal",
+      "label": "mmcoe.edu.in",
+      "passed": true
+    },
+    {
+      "group": "portal",
+      "label": "cetcell.mahacet.org",
+      "passed": true
+    },
+    {
+      "group": "portal",
+      "label": "jeemain.nta.nic.in",
+      "passed": true
+    },
+    {
+      "group": "portal",
+      "label": "mahadbt.maharashtra.gov.in",
+      "passed": true
+    },
+    {
+      "group": "portal",
+      "label": "mahafra.org",
+      "passed": true
+    },
+    {
+      "group": "lifecycle",
+      "label": "first fee",
+      "passed": true,
+      "status": "answered",
+      "language": "en",
+      "inputForm": "english",
+      "citations": 3,
+      "kinds": [
+        "fee",
+        "fee",
+        "fee"
+      ],
+      "ms": 526
+    },
+    {
+      "group": "lifecycle",
+      "label": "hostel follow-up",
+      "passed": true,
+      "status": "answered",
+      "language": "en",
+      "inputForm": "english",
+      "citations": 6,
+      "kinds": [
+        "fee",
+        "fee",
+        "fee",
+        "fee",
+        "fee",
+        "fee",
+        "fee_total"
+      ],
+      "ms": 444
+    },
+    {
+      "group": "lifecycle",
+      "label": "clarification",
+      "passed": true,
+      "status": "clarification_required",
+      "language": "en",
+      "inputForm": "english",
+      "citations": 0,
+      "kinds": [],
+      "ms": 353
+    },
+    {
+      "group": "lifecycle",
+      "label": "clarification reply",
+      "passed": true,
+      "status": "partially_answered",
+      "language": "en",
+      "inputForm": "english",
+      "citations": 1,
+      "kinds": [
+        "historical_cutoff"
+      ],
+      "ms": 450
+    },
+    {
+      "group": "lifecycle",
+      "label": "switch cutoff branch",
+      "passed": true,
+      "status": "partially_answered",
+      "language": "en",
+      "inputForm": "english",
+      "citations": 1,
+      "kinds": [
+        "historical_cutoff"
+      ],
+      "ms": 387
+    },
+    {
+      "group": "lifecycle",
+      "label": "switch academic year",
+      "passed": true,
+      "status": "answered",
+      "language": "en",
+      "inputForm": "english",
+      "citations": 3,
+      "kinds": [
+        "fee",
+        "fee",
+        "fee"
+      ],
+      "ms": 377
+    },
+    {
+      "group": "lifecycle",
+      "label": "Home and Resume retain turns",
+      "passed": true
+    },
+    {
+      "group": "lifecycle",
+      "label": "owned partial refresh and persisted Marathi reply preference",
+      "passed": true
+    },
+    {
+      "group": "lifecycle",
+      "label": "persisted preference respected on send",
+      "passed": true,
+      "status": "answered",
+      "language": "mr",
+      "inputForm": "english",
+      "citations": 3,
+      "kinds": [
+        "fee",
+        "fee",
+        "fee"
+      ],
+      "ms": 563
+    },
+    {
+      "group": "lifecycle",
+      "label": "lost accepted response replays the same answer and bubble",
+      "passed": true,
+      "ms": 410
+    },
+    {
+      "group": "lifecycle",
+      "label": "new chat cancel",
+      "passed": true
+    },
+    {
+      "group": "lifecycle",
+      "label": "confirmed live deletion",
+      "passed": true
+    },
+    {
+      "group": "lifecycle",
+      "label": "fresh session",
+      "passed": true,
+      "status": "answered",
+      "language": "mr",
+      "inputForm": "ambiguous",
+      "citations": 0,
+      "kinds": [],
+      "ms": 319
+    }
+  ],
+  "browser_edge_states": [
+    {
+      "state": "S04",
+      "hover": true,
+      "keyboardFocus": true
+    },
+    {
+      "state": "S70",
+      "choice": "Keep draft",
+      "passed": true
+    },
+    {
+      "state": "S70",
+      "choice": "Discard draft",
+      "passed": true
+    }
+  ],
+  "verification_counts": {
+    "backend_unit_pass": 138,
+    "archive_integration_pass": 37,
+    "frontend_unit_pass": 10,
+    "browser_fixture_groups_pass": 19,
+    "visual_welcome_pixels_changed": {
+      "390x844": 0,
+      "1366x768": 0
+    }
+  },
+  "final_frozen_regression": {
+    "phase2_frozen": [
+      30,
+      30
+    ],
+    "phase2_f14_f15": {
+      "F14": 1,
+      "F15": 1
+    },
+    "phase2_structured": [
+      13,
+      13
+    ],
+    "phase3": [
+      154,
+      154
+    ],
+    "phase4": {
+      "overall": [
+        140,
+        140
+      ],
+      "held_out": [
+        70,
+        70
+      ],
+      "per_form": {
+        "english": [
+          10,
+          10
+        ],
+        "native-hi": [
+          10,
+          10
+        ],
+        "native-mr": [
+          10,
+          10
+        ],
+        "roman-hi": [
+          10,
+          10
+        ],
+        "roman-mr": [
+          10,
+          10
+        ],
+        "mixed-hi": [
+          10,
+          10
+        ],
+        "mixed-mr": [
+          10,
+          10
+        ]
+      },
+      "detection": [
+        140,
+        140
+      ],
+      "form_detection": [
+        140,
+        140
+      ],
+      "output_language": [
+        140,
+        140
+      ],
+      "fully_localised": [
+        140,
+        140
+      ],
+      "intent": [
+        140,
+        140
+      ],
+      "year_parameter": [
+        77,
+        77
+      ],
+      "numeric": [
+        35,
+        35
+      ],
+      "citations": [
+        220,
+        220
+      ],
+      "consistency_groups": [
+        20,
+        20
+      ],
+      "safety": [
+        21,
+        21
+      ],
+      "taxonomy_probes": [
+        47,
+        47
+      ]
+    }
+  },
+  "isolated_encoder": {
+    "init_ms": 3077.46,
+    "warm_query_ms": [
+      14.33,
+      8.58,
+      14.11,
+      11.23,
+      12.49,
+      13.02,
+      10.07,
+      14.4,
+      14.55
+    ],
+    "first_query_ms": 14.92,
+    "warm_median_ms": 13.02
+  },
+  "live_guard_and_operation_latency": [
+    {
+      "label": "create",
+      "ms": 122
+    },
+    {
+      "label": "incidental profanity and exact fee",
+      "ms": 91,
+      "expected": "answered",
+      "actual": "answered",
+      "passed": true
+    },
+    {
+      "label": "unpublished ranking",
+      "ms": 41,
+      "expected": "information_unavailable",
+      "actual": "information_unavailable",
+      "passed": true
+    },
+    {
+      "label": "fabricated citation refused",
+      "ms": 33,
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "passed": true
+    },
+    {
+      "label": "owned history",
+      "ms": 36
+    },
+    {
+      "label": "language preference PUT",
+      "ms": 38
+    }
+  ],
+  "latency_distributions_ms": {
+    "all_chat_service_paths": {
+      "samples": 700,
+      "minimum": 0.25,
+      "median": 27.41,
+      "p90": 550.71,
+      "p95": 690.96,
+      "maximum": 2111.19
+    },
+    "hybrid_retrieval": {
+      "samples": 336,
+      "minimum": 155.35,
+      "median": 427.58000000000004,
+      "p90": 811.94,
+      "p95": 973.09,
+      "maximum": 2039.37
+    },
+    "http_structured": {
+      "samples": 6,
+      "minimum": 170,
+      "median": 234.5,
+      "p90": 269,
+      "p95": 269,
+      "maximum": 269
+    },
+    "http_retrieval": {
+      "samples": 3,
+      "minimum": 300,
+      "median": 301,
+      "p90": 309,
+      "p95": 309,
+      "maximum": 309
+    },
+    "query_encoder_warm": {
+      "samples": 9,
+      "minimum": 8.58,
+      "median": 13.02,
+      "p90": 14.55,
+      "p95": 14.55,
+      "maximum": 14.55
+    },
+    "native_generation": {
+      "samples": 45,
+      "minimum": 4616.45,
+      "median": 12218.24,
+      "p90": 23908.73,
+      "p95": 27172.73,
+      "maximum": 29539.12
+    }
+  }
+}

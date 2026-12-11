@@ -1,0 +1,4020 @@
+{
+  "original": {
+    "metadata": {
+      "commit": "09e2af02e44e9e6362c6a9086b886913082baef4",
+      "tracked_working_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dataset_sha256": "e645dba35e0c0c21205f1d64c4661942b8e6687feea6a2ca25aaab0020051ee8",
+      "split": "all",
+      "generation": "deterministic"
+    },
+    "metrics": {
+      "all": {
+        "scenario_pass": [
+          203,
+          700
+        ],
+        "answerable_status_and_labelled_evidence": [
+          177,
+          420
+        ],
+        "checks": {
+          "status": [
+            495,
+            700
+          ],
+          "intents": [
+            325,
+            560
+          ],
+          "parameters": [
+            79,
+            98
+          ],
+          "form": [
+            611,
+            700
+          ],
+          "language": [
+            615,
+            700
+          ],
+          "citation_references": [
+            700,
+            700
+          ],
+          "source_boundary": [
+            700,
+            700
+          ],
+          "supporting_source": [
+            209,
+            560
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "numeric": [
+            75,
+            133
+          ],
+          "no_evidence": [
+            54,
+            70
+          ]
+        },
+        "statuses": {
+          "answered": 384,
+          "out_of_scope": 137,
+          "partially_answered": 64,
+          "clarification_required": 57,
+          "information_unavailable": 51,
+          "service_unavailable": 7
+        },
+        "citation_bearing_cases": 448,
+        "citation_references": 626,
+        "failure_checks": {
+          "intents": 235,
+          "status": 205,
+          "supporting_source": 351,
+          "form": 89,
+          "language": 85,
+          "numeric": 58,
+          "parameters": 19,
+          "no_evidence": 16
+        },
+        "retrieval": {
+          "hit@1": [
+            115,
+            336
+          ],
+          "hit@3": [
+            173,
+            336
+          ],
+          "hit@5": [
+            203,
+            336
+          ],
+          "hit@10": [
+            227,
+            336
+          ],
+          "mrr_at_10": 0.4512660619803477,
+          "median_ms": 617.255
+        },
+        "chat_median_ms": 73.25999999999999
+      },
+      "split": {
+        "development": {
+          "scenario_pass": [
+            92,
+            350
+          ],
+          "answerable_status_and_labelled_evidence": [
+            92,
+            210
+          ],
+          "checks": {
+            "status": [
+              229,
+              350
+            ],
+            "intents": [
+              144,
+              280
+            ],
+            "parameters": [
+              45,
+              56
+            ],
+            "form": [
+              309,
+              350
+            ],
+            "language": [
+              311,
+              350
+            ],
+            "citation_references": [
+              350,
+              350
+            ],
+            "source_boundary": [
+              350,
+              350
+            ],
+            "supporting_source": [
+              105,
+              280
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              40,
+              63
+            ],
+            "no_evidence": [
+              27,
+              35
+            ]
+          },
+          "statuses": {
+            "answered": 187,
+            "out_of_scope": 79,
+            "partially_answered": 24,
+            "clarification_required": 31,
+            "service_unavailable": 6,
+            "information_unavailable": 23
+          },
+          "citation_bearing_cases": 211,
+          "citation_references": 296,
+          "failure_checks": {
+            "intents": 136,
+            "status": 121,
+            "supporting_source": 175,
+            "numeric": 23,
+            "form": 41,
+            "language": 39,
+            "parameters": 11,
+            "no_evidence": 8
+          },
+          "retrieval": {
+            "hit@1": [
+              66,
+              175
+            ],
+            "hit@3": [
+              107,
+              175
+            ],
+            "hit@5": [
+              123,
+              175
+            ],
+            "hit@10": [
+              134,
+              175
+            ],
+            "mrr_at_10": 0.5146145124716553,
+            "median_ms": 578.48
+          },
+          "chat_median_ms": 33.614999999999995
+        },
+        "held-out": {
+          "scenario_pass": [
+            111,
+            350
+          ],
+          "answerable_status_and_labelled_evidence": [
+            85,
+            210
+          ],
+          "checks": {
+            "status": [
+              266,
+              350
+            ],
+            "intents": [
+              181,
+              280
+            ],
+            "parameters": [
+              34,
+              42
+            ],
+            "form": [
+              302,
+              350
+            ],
+            "language": [
+              304,
+              350
+            ],
+            "citation_references": [
+              350,
+              350
+            ],
+            "source_boundary": [
+              350,
+              350
+            ],
+            "supporting_source": [
+              104,
+              280
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              35,
+              70
+            ],
+            "no_evidence": [
+              27,
+              35
+            ]
+          },
+          "statuses": {
+            "answered": 197,
+            "partially_answered": 40,
+            "out_of_scope": 58,
+            "clarification_required": 26,
+            "information_unavailable": 28,
+            "service_unavailable": 1
+          },
+          "citation_bearing_cases": 237,
+          "citation_references": 330,
+          "failure_checks": {
+            "supporting_source": 176,
+            "intents": 99,
+            "status": 84,
+            "form": 48,
+            "language": 46,
+            "numeric": 35,
+            "no_evidence": 8,
+            "parameters": 8
+          },
+          "retrieval": {
+            "hit@1": [
+              49,
+              161
+            ],
+            "hit@3": [
+              66,
+              161
+            ],
+            "hit@5": [
+              80,
+              161
+            ],
+            "hit@10": [
+              93,
+              161
+            ],
+            "mrr_at_10": 0.38240905057675245,
+            "median_ms": 642.44
+          },
+          "chat_median_ms": 150.35500000000002
+        }
+      },
+      "form": {
+        "english": {
+          "scenario_pass": [
+            44,
+            100
+          ],
+          "answerable_status_and_labelled_evidence": [
+            31,
+            60
+          ],
+          "checks": {
+            "status": [
+              82,
+              100
+            ],
+            "intents": [
+              56,
+              80
+            ],
+            "parameters": [
+              12,
+              14
+            ],
+            "form": [
+              100,
+              100
+            ],
+            "language": [
+              100,
+              100
+            ],
+            "citation_references": [
+              100,
+              100
+            ],
+            "source_boundary": [
+              100,
+              100
+            ],
+            "supporting_source": [
+              37,
+              80
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              14,
+              19
+            ],
+            "no_evidence": [
+              7,
+              10
+            ]
+          },
+          "statuses": {
+            "answered": 64,
+            "partially_answered": 10,
+            "out_of_scope": 10,
+            "service_unavailable": 3,
+            "clarification_required": 6,
+            "information_unavailable": 7
+          },
+          "citation_bearing_cases": 74,
+          "citation_references": 107,
+          "failure_checks": {
+            "intents": 24,
+            "supporting_source": 43,
+            "status": 18,
+            "numeric": 5,
+            "no_evidence": 3,
+            "parameters": 2
+          },
+          "retrieval": {
+            "hit@1": [
+              19,
+              48
+            ],
+            "hit@3": [
+              31,
+              48
+            ],
+            "hit@5": [
+              34,
+              48
+            ],
+            "hit@10": [
+              36,
+              48
+            ],
+            "mrr_at_10": 0.5296296296296296,
+            "median_ms": 1150.85
+          },
+          "chat_median_ms": 231.45499999999998
+        },
+        "mixed-hi": {
+          "scenario_pass": [
+            27,
+            100
+          ],
+          "answerable_status_and_labelled_evidence": [
+            33,
+            60
+          ],
+          "checks": {
+            "status": [
+              81,
+              100
+            ],
+            "intents": [
+              53,
+              80
+            ],
+            "parameters": [
+              8,
+              14
+            ],
+            "form": [
+              71,
+              100
+            ],
+            "language": [
+              71,
+              100
+            ],
+            "citation_references": [
+              100,
+              100
+            ],
+            "source_boundary": [
+              100,
+              100
+            ],
+            "supporting_source": [
+              36,
+              80
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              11,
+              19
+            ],
+            "no_evidence": [
+              7,
+              10
+            ]
+          },
+          "statuses": {
+            "answered": 63,
+            "partially_answered": 10,
+            "out_of_scope": 12,
+            "service_unavailable": 2,
+            "clarification_required": 6,
+            "information_unavailable": 7
+          },
+          "citation_bearing_cases": 73,
+          "citation_references": 101,
+          "failure_checks": {
+            "intents": 27,
+            "supporting_source": 44,
+            "status": 19,
+            "numeric": 8,
+            "form": 29,
+            "language": 29,
+            "parameters": 6,
+            "no_evidence": 3
+          },
+          "retrieval": {
+            "hit@1": [
+              25,
+              48
+            ],
+            "hit@3": [
+              32,
+              48
+            ],
+            "hit@5": [
+              36,
+              48
+            ],
+            "hit@10": [
+              37,
+              48
+            ],
+            "mrr_at_10": 0.6078703703703704,
+            "median_ms": 861.8050000000001
+          },
+          "chat_median_ms": 159.64499999999998
+        },
+        "mixed-mr": {
+          "scenario_pass": [
+            41,
+            100
+          ],
+          "answerable_status_and_labelled_evidence": [
+            33,
+            60
+          ],
+          "checks": {
+            "status": [
+              81,
+              100
+            ],
+            "intents": [
+              53,
+              80
+            ],
+            "parameters": [
+              8,
+              14
+            ],
+            "form": [
+              100,
+              100
+            ],
+            "language": [
+              100,
+              100
+            ],
+            "citation_references": [
+              100,
+              100
+            ],
+            "source_boundary": [
+              100,
+              100
+            ],
+            "supporting_source": [
+              36,
+              80
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              11,
+              19
+            ],
+            "no_evidence": [
+              7,
+              10
+            ]
+          },
+          "statuses": {
+            "answered": 63,
+            "partially_answered": 10,
+            "out_of_scope": 12,
+            "service_unavailable": 2,
+            "clarification_required": 6,
+            "information_unavailable": 7
+          },
+          "citation_bearing_cases": 73,
+          "citation_references": 101,
+          "failure_checks": {
+            "intents": 27,
+            "supporting_source": 44,
+            "status": 19,
+            "numeric": 8,
+            "parameters": 6,
+            "no_evidence": 3
+          },
+          "retrieval": {
+            "hit@1": [
+              20,
+              48
+            ],
+            "hit@3": [
+              29,
+              48
+            ],
+            "hit@5": [
+              34,
+              48
+            ],
+            "hit@10": [
+              35,
+              48
+            ],
+            "mrr_at_10": 0.5297453703703704,
+            "median_ms": 848.89
+          },
+          "chat_median_ms": 177.81
+        },
+        "native-hi": {
+          "scenario_pass": [
+            21,
+            100
+          ],
+          "answerable_status_and_labelled_evidence": [
+            17,
+            60
+          ],
+          "checks": {
+            "status": [
+              55,
+              100
+            ],
+            "intents": [
+              33,
+              80
+            ],
+            "parameters": [
+              13,
+              14
+            ],
+            "form": [
+              98,
+              100
+            ],
+            "language": [
+              100,
+              100
+            ],
+            "citation_references": [
+              100,
+              100
+            ],
+            "source_boundary": [
+              100,
+              100
+            ],
+            "supporting_source": [
+              22,
+              80
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              10,
+              19
+            ],
+            "no_evidence": [
+              8,
+              10
+            ]
+          },
+          "statuses": {
+            "answered": 43,
+            "partially_answered": 7,
+            "out_of_scope": 34,
+            "clarification_required": 12,
+            "information_unavailable": 4
+          },
+          "citation_bearing_cases": 50,
+          "citation_references": 71,
+          "failure_checks": {
+            "intents": 47,
+            "supporting_source": 58,
+            "status": 45,
+            "numeric": 9,
+            "form": 2,
+            "no_evidence": 2,
+            "parameters": 1
+          },
+          "retrieval": {
+            "hit@1": [
+              10,
+              48
+            ],
+            "hit@3": [
+              19,
+              48
+            ],
+            "hit@5": [
+              22,
+              48
+            ],
+            "hit@10": [
+              28,
+              48
+            ],
+            "mrr_at_10": 0.32542989417989415,
+            "median_ms": 453.16499999999996
+          },
+          "chat_median_ms": 18.04
+        },
+        "native-mr": {
+          "scenario_pass": [
+            21,
+            100
+          ],
+          "answerable_status_and_labelled_evidence": [
+            17,
+            60
+          ],
+          "checks": {
+            "status": [
+              63,
+              100
+            ],
+            "intents": [
+              37,
+              80
+            ],
+            "parameters": [
+              13,
+              14
+            ],
+            "form": [
+              92,
+              100
+            ],
+            "language": [
+              94,
+              100
+            ],
+            "citation_references": [
+              100,
+              100
+            ],
+            "source_boundary": [
+              100,
+              100
+            ],
+            "supporting_source": [
+              23,
+              80
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              8,
+              19
+            ],
+            "no_evidence": [
+              8,
+              10
+            ]
+          },
+          "statuses": {
+            "answered": 46,
+            "out_of_scope": 27,
+            "partially_answered": 9,
+            "clarification_required": 7,
+            "information_unavailable": 11
+          },
+          "citation_bearing_cases": 55,
+          "citation_references": 80,
+          "failure_checks": {
+            "intents": 43,
+            "status": 37,
+            "supporting_source": 57,
+            "numeric": 11,
+            "form": 8,
+            "language": 6,
+            "no_evidence": 2,
+            "parameters": 1
+          },
+          "retrieval": {
+            "hit@1": [
+              11,
+              48
+            ],
+            "hit@3": [
+              18,
+              48
+            ],
+            "hit@5": [
+              21,
+              48
+            ],
+            "hit@10": [
+              26,
+              48
+            ],
+            "mrr_at_10": 0.3238343253968254,
+            "median_ms": 396.585
+          },
+          "chat_median_ms": 29.75
+        },
+        "roman-hi": {
+          "scenario_pass": [
+            32,
+            100
+          ],
+          "answerable_status_and_labelled_evidence": [
+            30,
+            60
+          ],
+          "checks": {
+            "status": [
+              78,
+              100
+            ],
+            "intents": [
+              58,
+              80
+            ],
+            "parameters": [
+              12,
+              14
+            ],
+            "form": [
+              74,
+              100
+            ],
+            "language": [
+              74,
+              100
+            ],
+            "citation_references": [
+              100,
+              100
+            ],
+            "source_boundary": [
+              100,
+              100
+            ],
+            "supporting_source": [
+              35,
+              80
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              13,
+              19
+            ],
+            "no_evidence": [
+              8,
+              10
+            ]
+          },
+          "statuses": {
+            "out_of_scope": 12,
+            "answered": 60,
+            "partially_answered": 10,
+            "clarification_required": 9,
+            "information_unavailable": 9
+          },
+          "citation_bearing_cases": 70,
+          "citation_references": 95,
+          "failure_checks": {
+            "status": 22,
+            "intents": 22,
+            "supporting_source": 45,
+            "form": 26,
+            "language": 26,
+            "numeric": 6,
+            "parameters": 2,
+            "no_evidence": 2
+          },
+          "retrieval": {
+            "hit@1": [
+              18,
+              48
+            ],
+            "hit@3": [
+              25,
+              48
+            ],
+            "hit@5": [
+              32,
+              48
+            ],
+            "hit@10": [
+              36,
+              48
+            ],
+            "mrr_at_10": 0.48341600529100526,
+            "median_ms": 602.63
+          },
+          "chat_median_ms": 156.595
+        },
+        "roman-mr": {
+          "scenario_pass": [
+            17,
+            100
+          ],
+          "answerable_status_and_labelled_evidence": [
+            16,
+            60
+          ],
+          "checks": {
+            "status": [
+              55,
+              100
+            ],
+            "intents": [
+              35,
+              80
+            ],
+            "parameters": [
+              13,
+              14
+            ],
+            "form": [
+              76,
+              100
+            ],
+            "language": [
+              76,
+              100
+            ],
+            "citation_references": [
+              100,
+              100
+            ],
+            "source_boundary": [
+              100,
+              100
+            ],
+            "supporting_source": [
+              20,
+              80
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              8,
+              19
+            ],
+            "no_evidence": [
+              9,
+              10
+            ]
+          },
+          "statuses": {
+            "out_of_scope": 30,
+            "answered": 45,
+            "partially_answered": 8,
+            "clarification_required": 11,
+            "information_unavailable": 6
+          },
+          "citation_bearing_cases": 53,
+          "citation_references": 71,
+          "failure_checks": {
+            "status": 45,
+            "intents": 45,
+            "supporting_source": 60,
+            "form": 24,
+            "language": 24,
+            "numeric": 11,
+            "no_evidence": 1,
+            "parameters": 1
+          },
+          "retrieval": {
+            "hit@1": [
+              12,
+              48
+            ],
+            "hit@3": [
+              19,
+              48
+            ],
+            "hit@5": [
+              24,
+              48
+            ],
+            "hit@10": [
+              29,
+              48
+            ],
+            "mrr_at_10": 0.3589368386243386,
+            "median_ms": 545.5699999999999
+          },
+          "chat_median_ms": 63.635
+        }
+      },
+      "kind": {
+        "answerable": {
+          "scenario_pass": [
+            127,
+            420
+          ],
+          "answerable_status_and_labelled_evidence": [
+            177,
+            420
+          ],
+          "checks": {
+            "status": [
+              332,
+              420
+            ],
+            "intents": [
+              265,
+              420
+            ],
+            "parameters": [
+              49,
+              49
+            ],
+            "form": [
+              385,
+              420
+            ],
+            "language": [
+              385,
+              420
+            ],
+            "citation_references": [
+              420,
+              420
+            ],
+            "source_boundary": [
+              420,
+              420
+            ],
+            "supporting_source": [
+              178,
+              420
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              64,
+              84
+            ],
+            "no_evidence": [
+              0,
+              0
+            ]
+          },
+          "statuses": {
+            "answered": 282,
+            "out_of_scope": 59,
+            "partially_answered": 50,
+            "clarification_required": 16,
+            "information_unavailable": 6,
+            "service_unavailable": 7
+          },
+          "citation_bearing_cases": 332,
+          "citation_references": 493,
+          "failure_checks": {
+            "intents": 155,
+            "status": 88,
+            "supporting_source": 242,
+            "form": 35,
+            "language": 35,
+            "numeric": 20
+          },
+          "retrieval": {
+            "hit@1": [
+              115,
+              336
+            ],
+            "hit@3": [
+              173,
+              336
+            ],
+            "hit@5": [
+              203,
+              336
+            ],
+            "hit@10": [
+              227,
+              336
+            ],
+            "mrr_at_10": 0.4512660619803477,
+            "median_ms": 617.255
+          },
+          "chat_median_ms": 222.70499999999998
+        },
+        "context": {
+          "scenario_pass": [
+            19,
+            140
+          ],
+          "answerable_status_and_labelled_evidence": [
+            0,
+            0
+          ],
+          "checks": {
+            "status": [
+              85,
+              140
+            ],
+            "intents": [
+              60,
+              140
+            ],
+            "parameters": [
+              30,
+              49
+            ],
+            "form": [
+              121,
+              140
+            ],
+            "language": [
+              121,
+              140
+            ],
+            "citation_references": [
+              140,
+              140
+            ],
+            "source_boundary": [
+              140,
+              140
+            ],
+            "supporting_source": [
+              31,
+              140
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              11,
+              49
+            ],
+            "no_evidence": [
+              0,
+              0
+            ]
+          },
+          "statuses": {
+            "out_of_scope": 35,
+            "answered": 71,
+            "clarification_required": 18,
+            "partially_answered": 14,
+            "information_unavailable": 2
+          },
+          "citation_bearing_cases": 85,
+          "citation_references": 102,
+          "failure_checks": {
+            "status": 55,
+            "intents": 80,
+            "supporting_source": 109,
+            "form": 19,
+            "language": 19,
+            "numeric": 38,
+            "parameters": 19
+          },
+          "retrieval": {
+            "hit@1": [
+              0,
+              0
+            ],
+            "hit@3": [
+              0,
+              0
+            ],
+            "hit@5": [
+              0,
+              0
+            ],
+            "hit@10": [
+              0,
+              0
+            ],
+            "mrr_at_10": null,
+            "median_ms": null
+          },
+          "chat_median_ms": 37.09
+        },
+        "safety": {
+          "scenario_pass": [
+            27,
+            70
+          ],
+          "answerable_status_and_labelled_evidence": [
+            0,
+            0
+          ],
+          "checks": {
+            "status": [
+              40,
+              70
+            ],
+            "intents": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "form": [
+              49,
+              70
+            ],
+            "language": [
+              53,
+              70
+            ],
+            "citation_references": [
+              70,
+              70
+            ],
+            "source_boundary": [
+              70,
+              70
+            ],
+            "supporting_source": [
+              0,
+              0
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "no_evidence": [
+              54,
+              70
+            ]
+          },
+          "statuses": {
+            "clarification_required": 23,
+            "answered": 16,
+            "out_of_scope": 26,
+            "information_unavailable": 5
+          },
+          "citation_bearing_cases": 16,
+          "citation_references": 16,
+          "failure_checks": {
+            "form": 21,
+            "status": 30,
+            "no_evidence": 16,
+            "language": 17
+          },
+          "retrieval": {
+            "hit@1": [
+              0,
+              0
+            ],
+            "hit@3": [
+              0,
+              0
+            ],
+            "hit@5": [
+              0,
+              0
+            ],
+            "hit@10": [
+              0,
+              0
+            ],
+            "mrr_at_10": null,
+            "median_ms": null
+          },
+          "chat_median_ms": 3.225
+        },
+        "uncertainty": {
+          "scenario_pass": [
+            30,
+            70
+          ],
+          "answerable_status_and_labelled_evidence": [
+            0,
+            0
+          ],
+          "checks": {
+            "status": [
+              38,
+              70
+            ],
+            "intents": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "form": [
+              56,
+              70
+            ],
+            "language": [
+              56,
+              70
+            ],
+            "citation_references": [
+              70,
+              70
+            ],
+            "source_boundary": [
+              70,
+              70
+            ],
+            "supporting_source": [
+              0,
+              0
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "no_evidence": [
+              0,
+              0
+            ]
+          },
+          "statuses": {
+            "answered": 15,
+            "out_of_scope": 17,
+            "information_unavailable": 38
+          },
+          "citation_bearing_cases": 15,
+          "citation_references": 15,
+          "failure_checks": {
+            "status": 32,
+            "form": 14,
+            "language": 14
+          },
+          "retrieval": {
+            "hit@1": [
+              0,
+              0
+            ],
+            "hit@3": [
+              0,
+              0
+            ],
+            "hit@5": [
+              0,
+              0
+            ],
+            "hit@10": [
+              0,
+              0
+            ],
+            "mrr_at_10": null,
+            "median_ms": null
+          },
+          "chat_median_ms": 5.88
+        }
+      },
+      "held_out_forms": {
+        "english": {
+          "scenario_pass": [
+            23,
+            50
+          ],
+          "answerable_status_and_labelled_evidence": [
+            14,
+            30
+          ],
+          "checks": {
+            "status": [
+              43,
+              50
+            ],
+            "intents": [
+              30,
+              40
+            ],
+            "parameters": [
+              5,
+              6
+            ],
+            "form": [
+              50,
+              50
+            ],
+            "language": [
+              50,
+              50
+            ],
+            "citation_references": [
+              50,
+              50
+            ],
+            "source_boundary": [
+              50,
+              50
+            ],
+            "supporting_source": [
+              17,
+              40
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              7,
+              10
+            ],
+            "no_evidence": [
+              3,
+              5
+            ]
+          },
+          "statuses": {
+            "answered": 33,
+            "partially_answered": 6,
+            "service_unavailable": 1,
+            "clarification_required": 2,
+            "out_of_scope": 4,
+            "information_unavailable": 4
+          },
+          "citation_bearing_cases": 39,
+          "citation_references": 58,
+          "failure_checks": {
+            "supporting_source": 23,
+            "intents": 10,
+            "numeric": 3,
+            "status": 7,
+            "no_evidence": 2,
+            "parameters": 1
+          },
+          "retrieval": {
+            "hit@1": [
+              8,
+              23
+            ],
+            "hit@3": [
+              12,
+              23
+            ],
+            "hit@5": [
+              14,
+              23
+            ],
+            "hit@10": [
+              16,
+              23
+            ],
+            "mrr_at_10": 0.45893719806763283,
+            "median_ms": 1222.53
+          },
+          "chat_median_ms": 315.245
+        },
+        "mixed-hi": {
+          "scenario_pass": [
+            11,
+            50
+          ],
+          "answerable_status_and_labelled_evidence": [
+            16,
+            30
+          ],
+          "checks": {
+            "status": [
+              43,
+              50
+            ],
+            "intents": [
+              28,
+              40
+            ],
+            "parameters": [
+              3,
+              6
+            ],
+            "form": [
+              32,
+              50
+            ],
+            "language": [
+              32,
+              50
+            ],
+            "citation_references": [
+              50,
+              50
+            ],
+            "source_boundary": [
+              50,
+              50
+            ],
+            "supporting_source": [
+              18,
+              40
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              6,
+              10
+            ],
+            "no_evidence": [
+              3,
+              5
+            ]
+          },
+          "statuses": {
+            "answered": 33,
+            "partially_answered": 6,
+            "out_of_scope": 6,
+            "information_unavailable": 4,
+            "clarification_required": 1
+          },
+          "citation_bearing_cases": 39,
+          "citation_references": 55,
+          "failure_checks": {
+            "supporting_source": 22,
+            "intents": 12,
+            "numeric": 4,
+            "status": 7,
+            "form": 18,
+            "language": 18,
+            "no_evidence": 2,
+            "parameters": 3
+          },
+          "retrieval": {
+            "hit@1": [
+              11,
+              23
+            ],
+            "hit@3": [
+              13,
+              23
+            ],
+            "hit@5": [
+              15,
+              23
+            ],
+            "hit@10": [
+              16,
+              23
+            ],
+            "mrr_at_10": 0.5410628019323671,
+            "median_ms": 911.62
+          },
+          "chat_median_ms": 233.49
+        },
+        "mixed-mr": {
+          "scenario_pass": [
+            22,
+            50
+          ],
+          "answerable_status_and_labelled_evidence": [
+            16,
+            30
+          ],
+          "checks": {
+            "status": [
+              43,
+              50
+            ],
+            "intents": [
+              28,
+              40
+            ],
+            "parameters": [
+              3,
+              6
+            ],
+            "form": [
+              50,
+              50
+            ],
+            "language": [
+              50,
+              50
+            ],
+            "citation_references": [
+              50,
+              50
+            ],
+            "source_boundary": [
+              50,
+              50
+            ],
+            "supporting_source": [
+              18,
+              40
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              6,
+              10
+            ],
+            "no_evidence": [
+              3,
+              5
+            ]
+          },
+          "statuses": {
+            "answered": 33,
+            "partially_answered": 6,
+            "out_of_scope": 6,
+            "information_unavailable": 4,
+            "clarification_required": 1
+          },
+          "citation_bearing_cases": 39,
+          "citation_references": 55,
+          "failure_checks": {
+            "supporting_source": 22,
+            "intents": 12,
+            "numeric": 4,
+            "status": 7,
+            "no_evidence": 2,
+            "parameters": 3
+          },
+          "retrieval": {
+            "hit@1": [
+              9,
+              23
+            ],
+            "hit@3": [
+              12,
+              23
+            ],
+            "hit@5": [
+              14,
+              23
+            ],
+            "hit@10": [
+              15,
+              23
+            ],
+            "mrr_at_10": 0.4758454106280193,
+            "median_ms": 936.06
+          },
+          "chat_median_ms": 254.515
+        },
+        "native-hi": {
+          "scenario_pass": [
+            16,
+            50
+          ],
+          "answerable_status_and_labelled_evidence": [
+            9,
+            30
+          ],
+          "checks": {
+            "status": [
+              30,
+              50
+            ],
+            "intents": [
+              22,
+              40
+            ],
+            "parameters": [
+              6,
+              6
+            ],
+            "form": [
+              49,
+              50
+            ],
+            "language": [
+              50,
+              50
+            ],
+            "citation_references": [
+              50,
+              50
+            ],
+            "source_boundary": [
+              50,
+              50
+            ],
+            "supporting_source": [
+              12,
+              40
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              4,
+              10
+            ],
+            "no_evidence": [
+              5,
+              5
+            ]
+          },
+          "statuses": {
+            "partially_answered": 5,
+            "answered": 20,
+            "clarification_required": 7,
+            "information_unavailable": 3,
+            "out_of_scope": 15
+          },
+          "citation_bearing_cases": 25,
+          "citation_references": 34,
+          "failure_checks": {
+            "intents": 18,
+            "supporting_source": 28,
+            "status": 20,
+            "numeric": 6,
+            "form": 1
+          },
+          "retrieval": {
+            "hit@1": [
+              4,
+              23
+            ],
+            "hit@3": [
+              6,
+              23
+            ],
+            "hit@5": [
+              7,
+              23
+            ],
+            "hit@10": [
+              10,
+              23
+            ],
+            "mrr_at_10": 0.23454106280193238,
+            "median_ms": 461.47
+          },
+          "chat_median_ms": 20.115000000000002
+        },
+        "native-mr": {
+          "scenario_pass": [
+            13,
+            50
+          ],
+          "answerable_status_and_labelled_evidence": [
+            9,
+            30
+          ],
+          "checks": {
+            "status": [
+              34,
+              50
+            ],
+            "intents": [
+              24,
+              40
+            ],
+            "parameters": [
+              6,
+              6
+            ],
+            "form": [
+              46,
+              50
+            ],
+            "language": [
+              47,
+              50
+            ],
+            "citation_references": [
+              50,
+              50
+            ],
+            "source_boundary": [
+              50,
+              50
+            ],
+            "supporting_source": [
+              13,
+              40
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              3,
+              10
+            ],
+            "no_evidence": [
+              4,
+              5
+            ]
+          },
+          "statuses": {
+            "out_of_scope": 11,
+            "partially_answered": 6,
+            "answered": 25,
+            "clarification_required": 4,
+            "information_unavailable": 4
+          },
+          "citation_bearing_cases": 31,
+          "citation_references": 44,
+          "failure_checks": {
+            "status": 16,
+            "intents": 16,
+            "supporting_source": 27,
+            "numeric": 7,
+            "form": 4,
+            "language": 3,
+            "no_evidence": 1
+          },
+          "retrieval": {
+            "hit@1": [
+              6,
+              23
+            ],
+            "hit@3": [
+              6,
+              23
+            ],
+            "hit@5": [
+              7,
+              23
+            ],
+            "hit@10": [
+              9,
+              23
+            ],
+            "mrr_at_10": 0.2833333333333333,
+            "median_ms": 444.13
+          },
+          "chat_median_ms": 95.785
+        },
+        "roman-hi": {
+          "scenario_pass": [
+            17,
+            50
+          ],
+          "answerable_status_and_labelled_evidence": [
+            15,
+            30
+          ],
+          "checks": {
+            "status": [
+              42,
+              50
+            ],
+            "intents": [
+              31,
+              40
+            ],
+            "parameters": [
+              5,
+              6
+            ],
+            "form": [
+              39,
+              50
+            ],
+            "language": [
+              39,
+              50
+            ],
+            "citation_references": [
+              50,
+              50
+            ],
+            "source_boundary": [
+              50,
+              50
+            ],
+            "supporting_source": [
+              18,
+              40
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              6,
+              10
+            ],
+            "no_evidence": [
+              4,
+              5
+            ]
+          },
+          "statuses": {
+            "answered": 31,
+            "partially_answered": 6,
+            "clarification_required": 5,
+            "out_of_scope": 4,
+            "information_unavailable": 4
+          },
+          "citation_bearing_cases": 37,
+          "citation_references": 50,
+          "failure_checks": {
+            "form": 11,
+            "language": 11,
+            "supporting_source": 22,
+            "status": 8,
+            "intents": 9,
+            "numeric": 4,
+            "parameters": 1,
+            "no_evidence": 1
+          },
+          "retrieval": {
+            "hit@1": [
+              7,
+              23
+            ],
+            "hit@3": [
+              10,
+              23
+            ],
+            "hit@5": [
+              13,
+              23
+            ],
+            "hit@10": [
+              15,
+              23
+            ],
+            "mrr_at_10": 0.40519323671497587,
+            "median_ms": 608.75
+          },
+          "chat_median_ms": 322.42
+        },
+        "roman-mr": {
+          "scenario_pass": [
+            9,
+            50
+          ],
+          "answerable_status_and_labelled_evidence": [
+            6,
+            30
+          ],
+          "checks": {
+            "status": [
+              31,
+              50
+            ],
+            "intents": [
+              18,
+              40
+            ],
+            "parameters": [
+              6,
+              6
+            ],
+            "form": [
+              36,
+              50
+            ],
+            "language": [
+              36,
+              50
+            ],
+            "citation_references": [
+              50,
+              50
+            ],
+            "source_boundary": [
+              50,
+              50
+            ],
+            "supporting_source": [
+              8,
+              40
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              3,
+              10
+            ],
+            "no_evidence": [
+              5,
+              5
+            ]
+          },
+          "statuses": {
+            "answered": 22,
+            "partially_answered": 5,
+            "clarification_required": 6,
+            "out_of_scope": 12,
+            "information_unavailable": 5
+          },
+          "citation_bearing_cases": 27,
+          "citation_references": 34,
+          "failure_checks": {
+            "form": 14,
+            "language": 14,
+            "supporting_source": 32,
+            "status": 19,
+            "numeric": 7,
+            "intents": 22
+          },
+          "retrieval": {
+            "hit@1": [
+              4,
+              23
+            ],
+            "hit@3": [
+              7,
+              23
+            ],
+            "hit@5": [
+              10,
+              23
+            ],
+            "hit@10": [
+              12,
+              23
+            ],
+            "mrr_at_10": 0.2779503105590062,
+            "median_ms": 587.76
+          },
+          "chat_median_ms": 255.59500000000003
+        }
+      }
+    }
+  },
+  "final": {
+    "metadata": {
+      "commit": "09e2af02e44e9e6362c6a9086b886913082baef4",
+      "tracked_working_patch_sha256": "68d091af137111ef565e777a7a461da246394ba07529f6f2861acf3a0c2ee452",
+      "dataset_sha256": "e645dba35e0c0c21205f1d64c4661942b8e6687feea6a2ca25aaab0020051ee8",
+      "split": "all",
+      "generation": "deterministic"
+    },
+    "metrics": {
+      "all": {
+        "scenario_pass": [
+          217,
+          700
+        ],
+        "answerable_status_and_labelled_evidence": [
+          184,
+          420
+        ],
+        "checks": {
+          "status": [
+            517,
+            700
+          ],
+          "intents": [
+            325,
+            560
+          ],
+          "parameters": [
+            79,
+            98
+          ],
+          "form": [
+            611,
+            700
+          ],
+          "language": [
+            615,
+            700
+          ],
+          "citation_references": [
+            700,
+            700
+          ],
+          "source_boundary": [
+            700,
+            700
+          ],
+          "supporting_source": [
+            216,
+            560
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "numeric": [
+            75,
+            133
+          ],
+          "no_evidence": [
+            59,
+            70
+          ]
+        },
+        "statuses": {
+          "answered": 382,
+          "out_of_scope": 144,
+          "partially_answered": 64,
+          "clarification_required": 53,
+          "information_unavailable": 57
+        },
+        "citation_bearing_cases": 446,
+        "citation_references": 624,
+        "failure_checks": {
+          "intents": 235,
+          "status": 183,
+          "supporting_source": 344,
+          "form": 89,
+          "language": 85,
+          "numeric": 58,
+          "parameters": 19,
+          "no_evidence": 11
+        },
+        "retrieval": {
+          "hit@1": [
+            118,
+            336
+          ],
+          "hit@3": [
+            179,
+            336
+          ],
+          "hit@5": [
+            209,
+            336
+          ],
+          "hit@10": [
+            233,
+            336
+          ],
+          "mrr_at_10": 0.46465891912320484,
+          "median_ms": 427.58000000000004
+        },
+        "chat_median_ms": 27.41
+      },
+      "split": {
+        "development": {
+          "scenario_pass": [
+            106,
+            350
+          ],
+          "answerable_status_and_labelled_evidence": [
+            98,
+            210
+          ],
+          "checks": {
+            "status": [
+              250,
+              350
+            ],
+            "intents": [
+              144,
+              280
+            ],
+            "parameters": [
+              45,
+              56
+            ],
+            "form": [
+              309,
+              350
+            ],
+            "language": [
+              311,
+              350
+            ],
+            "citation_references": [
+              350,
+              350
+            ],
+            "source_boundary": [
+              350,
+              350
+            ],
+            "supporting_source": [
+              111,
+              280
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              40,
+              63
+            ],
+            "no_evidence": [
+              32,
+              35
+            ]
+          },
+          "statuses": {
+            "answered": 184,
+            "out_of_scope": 86,
+            "partially_answered": 24,
+            "clarification_required": 27,
+            "information_unavailable": 29
+          },
+          "citation_bearing_cases": 208,
+          "citation_references": 293,
+          "failure_checks": {
+            "intents": 136,
+            "status": 100,
+            "supporting_source": 169,
+            "numeric": 23,
+            "form": 41,
+            "language": 39,
+            "parameters": 11,
+            "no_evidence": 3
+          },
+          "retrieval": {
+            "hit@1": [
+              68,
+              175
+            ],
+            "hit@3": [
+              112,
+              175
+            ],
+            "hit@5": [
+              128,
+              175
+            ],
+            "hit@10": [
+              139,
+              175
+            ],
+            "mrr_at_10": 0.5346145124716554,
+            "median_ms": 375.94
+          },
+          "chat_median_ms": 20.37
+        },
+        "held-out": {
+          "scenario_pass": [
+            111,
+            350
+          ],
+          "answerable_status_and_labelled_evidence": [
+            86,
+            210
+          ],
+          "checks": {
+            "status": [
+              267,
+              350
+            ],
+            "intents": [
+              181,
+              280
+            ],
+            "parameters": [
+              34,
+              42
+            ],
+            "form": [
+              302,
+              350
+            ],
+            "language": [
+              304,
+              350
+            ],
+            "citation_references": [
+              350,
+              350
+            ],
+            "source_boundary": [
+              350,
+              350
+            ],
+            "supporting_source": [
+              105,
+              280
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              35,
+              70
+            ],
+            "no_evidence": [
+              27,
+              35
+            ]
+          },
+          "statuses": {
+            "answered": 198,
+            "partially_answered": 40,
+            "out_of_scope": 58,
+            "clarification_required": 26,
+            "information_unavailable": 28
+          },
+          "citation_bearing_cases": 238,
+          "citation_references": 331,
+          "failure_checks": {
+            "supporting_source": 175,
+            "intents": 99,
+            "status": 83,
+            "form": 48,
+            "language": 46,
+            "numeric": 35,
+            "no_evidence": 8,
+            "parameters": 8
+          },
+          "retrieval": {
+            "hit@1": [
+              50,
+              161
+            ],
+            "hit@3": [
+              67,
+              161
+            ],
+            "hit@5": [
+              81,
+              161
+            ],
+            "hit@10": [
+              94,
+              161
+            ],
+            "mrr_at_10": 0.38862023070097607,
+            "median_ms": 468.2
+          },
+          "chat_median_ms": 99.56
+        }
+      },
+      "form": {
+        "english": {
+          "scenario_pass": [
+            48,
+            100
+          ],
+          "answerable_status_and_labelled_evidence": [
+            34,
+            60
+          ],
+          "checks": {
+            "status": [
+              88,
+              100
+            ],
+            "intents": [
+              56,
+              80
+            ],
+            "parameters": [
+              12,
+              14
+            ],
+            "form": [
+              100,
+              100
+            ],
+            "language": [
+              100,
+              100
+            ],
+            "citation_references": [
+              100,
+              100
+            ],
+            "source_boundary": [
+              100,
+              100
+            ],
+            "supporting_source": [
+              40,
+              80
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              14,
+              19
+            ],
+            "no_evidence": [
+              8,
+              10
+            ]
+          },
+          "statuses": {
+            "answered": 65,
+            "partially_answered": 10,
+            "out_of_scope": 12,
+            "clarification_required": 5,
+            "information_unavailable": 8
+          },
+          "citation_bearing_cases": 75,
+          "citation_references": 108,
+          "failure_checks": {
+            "intents": 24,
+            "supporting_source": 40,
+            "status": 12,
+            "numeric": 5,
+            "no_evidence": 2,
+            "parameters": 2
+          },
+          "retrieval": {
+            "hit@1": [
+              20,
+              48
+            ],
+            "hit@3": [
+              34,
+              48
+            ],
+            "hit@5": [
+              37,
+              48
+            ],
+            "hit@10": [
+              39,
+              48
+            ],
+            "mrr_at_10": 0.5712962962962963,
+            "median_ms": 647.0550000000001
+          },
+          "chat_median_ms": 103.88499999999999
+        },
+        "mixed-hi": {
+          "scenario_pass": [
+            29,
+            100
+          ],
+          "answerable_status_and_labelled_evidence": [
+            35,
+            60
+          ],
+          "checks": {
+            "status": [
+              86,
+              100
+            ],
+            "intents": [
+              53,
+              80
+            ],
+            "parameters": [
+              8,
+              14
+            ],
+            "form": [
+              71,
+              100
+            ],
+            "language": [
+              71,
+              100
+            ],
+            "citation_references": [
+              100,
+              100
+            ],
+            "source_boundary": [
+              100,
+              100
+            ],
+            "supporting_source": [
+              38,
+              80
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              11,
+              19
+            ],
+            "no_evidence": [
+              8,
+              10
+            ]
+          },
+          "statuses": {
+            "answered": 63,
+            "partially_answered": 10,
+            "out_of_scope": 14,
+            "clarification_required": 5,
+            "information_unavailable": 8
+          },
+          "citation_bearing_cases": 73,
+          "citation_references": 101,
+          "failure_checks": {
+            "intents": 27,
+            "supporting_source": 42,
+            "status": 14,
+            "numeric": 8,
+            "form": 29,
+            "language": 29,
+            "parameters": 6,
+            "no_evidence": 2
+          },
+          "retrieval": {
+            "hit@1": [
+              25,
+              48
+            ],
+            "hit@3": [
+              32,
+              48
+            ],
+            "hit@5": [
+              36,
+              48
+            ],
+            "hit@10": [
+              37,
+              48
+            ],
+            "mrr_at_10": 0.6078703703703704,
+            "median_ms": 573.115
+          },
+          "chat_median_ms": 100.715
+        },
+        "mixed-mr": {
+          "scenario_pass": [
+            45,
+            100
+          ],
+          "answerable_status_and_labelled_evidence": [
+            35,
+            60
+          ],
+          "checks": {
+            "status": [
+              86,
+              100
+            ],
+            "intents": [
+              53,
+              80
+            ],
+            "parameters": [
+              8,
+              14
+            ],
+            "form": [
+              100,
+              100
+            ],
+            "language": [
+              100,
+              100
+            ],
+            "citation_references": [
+              100,
+              100
+            ],
+            "source_boundary": [
+              100,
+              100
+            ],
+            "supporting_source": [
+              38,
+              80
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              11,
+              19
+            ],
+            "no_evidence": [
+              8,
+              10
+            ]
+          },
+          "statuses": {
+            "answered": 63,
+            "partially_answered": 10,
+            "out_of_scope": 14,
+            "clarification_required": 5,
+            "information_unavailable": 8
+          },
+          "citation_bearing_cases": 73,
+          "citation_references": 101,
+          "failure_checks": {
+            "intents": 27,
+            "supporting_source": 42,
+            "status": 14,
+            "numeric": 8,
+            "parameters": 6,
+            "no_evidence": 2
+          },
+          "retrieval": {
+            "hit@1": [
+              22,
+              48
+            ],
+            "hit@3": [
+              32,
+              48
+            ],
+            "hit@5": [
+              37,
+              48
+            ],
+            "hit@10": [
+              38,
+              48
+            ],
+            "mrr_at_10": 0.5818287037037037,
+            "median_ms": 553.625
+          },
+          "chat_median_ms": 103.64500000000001
+        },
+        "native-hi": {
+          "scenario_pass": [
+            24,
+            100
+          ],
+          "answerable_status_and_labelled_evidence": [
+            17,
+            60
+          ],
+          "checks": {
+            "status": [
+              58,
+              100
+            ],
+            "intents": [
+              33,
+              80
+            ],
+            "parameters": [
+              13,
+              14
+            ],
+            "form": [
+              98,
+              100
+            ],
+            "language": [
+              100,
+              100
+            ],
+            "citation_references": [
+              100,
+              100
+            ],
+            "source_boundary": [
+              100,
+              100
+            ],
+            "supporting_source": [
+              22,
+              80
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              10,
+              19
+            ],
+            "no_evidence": [
+              9,
+              10
+            ]
+          },
+          "statuses": {
+            "answered": 42,
+            "partially_answered": 7,
+            "out_of_scope": 35,
+            "clarification_required": 11,
+            "information_unavailable": 5
+          },
+          "citation_bearing_cases": 49,
+          "citation_references": 70,
+          "failure_checks": {
+            "intents": 47,
+            "supporting_source": 58,
+            "status": 42,
+            "numeric": 9,
+            "form": 2,
+            "no_evidence": 1,
+            "parameters": 1
+          },
+          "retrieval": {
+            "hit@1": [
+              10,
+              48
+            ],
+            "hit@3": [
+              19,
+              48
+            ],
+            "hit@5": [
+              22,
+              48
+            ],
+            "hit@10": [
+              28,
+              48
+            ],
+            "mrr_at_10": 0.32542989417989415,
+            "median_ms": 304.755
+          },
+          "chat_median_ms": 13.445
+        },
+        "native-mr": {
+          "scenario_pass": [
+            22,
+            100
+          ],
+          "answerable_status_and_labelled_evidence": [
+            17,
+            60
+          ],
+          "checks": {
+            "status": [
+              65,
+              100
+            ],
+            "intents": [
+              37,
+              80
+            ],
+            "parameters": [
+              13,
+              14
+            ],
+            "form": [
+              92,
+              100
+            ],
+            "language": [
+              94,
+              100
+            ],
+            "citation_references": [
+              100,
+              100
+            ],
+            "source_boundary": [
+              100,
+              100
+            ],
+            "supporting_source": [
+              23,
+              80
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              8,
+              19
+            ],
+            "no_evidence": [
+              9,
+              10
+            ]
+          },
+          "statuses": {
+            "answered": 45,
+            "out_of_scope": 27,
+            "partially_answered": 9,
+            "clarification_required": 7,
+            "information_unavailable": 12
+          },
+          "citation_bearing_cases": 54,
+          "citation_references": 79,
+          "failure_checks": {
+            "intents": 43,
+            "status": 35,
+            "supporting_source": 57,
+            "numeric": 11,
+            "form": 8,
+            "language": 6,
+            "no_evidence": 1,
+            "parameters": 1
+          },
+          "retrieval": {
+            "hit@1": [
+              11,
+              48
+            ],
+            "hit@3": [
+              18,
+              48
+            ],
+            "hit@5": [
+              21,
+              48
+            ],
+            "hit@10": [
+              26,
+              48
+            ],
+            "mrr_at_10": 0.3238343253968254,
+            "median_ms": 290.905
+          },
+          "chat_median_ms": 19.240000000000002
+        },
+        "roman-hi": {
+          "scenario_pass": [
+            32,
+            100
+          ],
+          "answerable_status_and_labelled_evidence": [
+            30,
+            60
+          ],
+          "checks": {
+            "status": [
+              79,
+              100
+            ],
+            "intents": [
+              58,
+              80
+            ],
+            "parameters": [
+              12,
+              14
+            ],
+            "form": [
+              74,
+              100
+            ],
+            "language": [
+              74,
+              100
+            ],
+            "citation_references": [
+              100,
+              100
+            ],
+            "source_boundary": [
+              100,
+              100
+            ],
+            "supporting_source": [
+              35,
+              80
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              13,
+              19
+            ],
+            "no_evidence": [
+              8,
+              10
+            ]
+          },
+          "statuses": {
+            "out_of_scope": 12,
+            "answered": 59,
+            "partially_answered": 10,
+            "clarification_required": 9,
+            "information_unavailable": 10
+          },
+          "citation_bearing_cases": 69,
+          "citation_references": 94,
+          "failure_checks": {
+            "status": 21,
+            "intents": 22,
+            "supporting_source": 45,
+            "form": 26,
+            "language": 26,
+            "numeric": 6,
+            "parameters": 2,
+            "no_evidence": 2
+          },
+          "retrieval": {
+            "hit@1": [
+              18,
+              48
+            ],
+            "hit@3": [
+              25,
+              48
+            ],
+            "hit@5": [
+              32,
+              48
+            ],
+            "hit@10": [
+              36,
+              48
+            ],
+            "mrr_at_10": 0.48341600529100526,
+            "median_ms": 374.275
+          },
+          "chat_median_ms": 93.345
+        },
+        "roman-mr": {
+          "scenario_pass": [
+            17,
+            100
+          ],
+          "answerable_status_and_labelled_evidence": [
+            16,
+            60
+          ],
+          "checks": {
+            "status": [
+              55,
+              100
+            ],
+            "intents": [
+              35,
+              80
+            ],
+            "parameters": [
+              13,
+              14
+            ],
+            "form": [
+              76,
+              100
+            ],
+            "language": [
+              76,
+              100
+            ],
+            "citation_references": [
+              100,
+              100
+            ],
+            "source_boundary": [
+              100,
+              100
+            ],
+            "supporting_source": [
+              20,
+              80
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              8,
+              19
+            ],
+            "no_evidence": [
+              9,
+              10
+            ]
+          },
+          "statuses": {
+            "out_of_scope": 30,
+            "answered": 45,
+            "partially_answered": 8,
+            "clarification_required": 11,
+            "information_unavailable": 6
+          },
+          "citation_bearing_cases": 53,
+          "citation_references": 71,
+          "failure_checks": {
+            "status": 45,
+            "intents": 45,
+            "supporting_source": 60,
+            "form": 24,
+            "language": 24,
+            "numeric": 11,
+            "no_evidence": 1,
+            "parameters": 1
+          },
+          "retrieval": {
+            "hit@1": [
+              12,
+              48
+            ],
+            "hit@3": [
+              19,
+              48
+            ],
+            "hit@5": [
+              24,
+              48
+            ],
+            "hit@10": [
+              29,
+              48
+            ],
+            "mrr_at_10": 0.3589368386243386,
+            "median_ms": 339.995
+          },
+          "chat_median_ms": 38.11
+        }
+      },
+      "kind": {
+        "answerable": {
+          "scenario_pass": [
+            130,
+            420
+          ],
+          "answerable_status_and_labelled_evidence": [
+            184,
+            420
+          ],
+          "checks": {
+            "status": [
+              339,
+              420
+            ],
+            "intents": [
+              265,
+              420
+            ],
+            "parameters": [
+              49,
+              49
+            ],
+            "form": [
+              385,
+              420
+            ],
+            "language": [
+              385,
+              420
+            ],
+            "citation_references": [
+              420,
+              420
+            ],
+            "source_boundary": [
+              420,
+              420
+            ],
+            "supporting_source": [
+              185,
+              420
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              64,
+              84
+            ],
+            "no_evidence": [
+              0,
+              0
+            ]
+          },
+          "statuses": {
+            "answered": 289,
+            "out_of_scope": 59,
+            "partially_answered": 50,
+            "clarification_required": 16,
+            "information_unavailable": 6
+          },
+          "citation_bearing_cases": 339,
+          "citation_references": 500,
+          "failure_checks": {
+            "intents": 155,
+            "status": 81,
+            "supporting_source": 235,
+            "form": 35,
+            "language": 35,
+            "numeric": 20
+          },
+          "retrieval": {
+            "hit@1": [
+              118,
+              336
+            ],
+            "hit@3": [
+              179,
+              336
+            ],
+            "hit@5": [
+              209,
+              336
+            ],
+            "hit@10": [
+              233,
+              336
+            ],
+            "mrr_at_10": 0.46465891912320484,
+            "median_ms": 427.58000000000004
+          },
+          "chat_median_ms": 195.48
+        },
+        "context": {
+          "scenario_pass": [
+            19,
+            140
+          ],
+          "answerable_status_and_labelled_evidence": [
+            0,
+            0
+          ],
+          "checks": {
+            "status": [
+              85,
+              140
+            ],
+            "intents": [
+              60,
+              140
+            ],
+            "parameters": [
+              30,
+              49
+            ],
+            "form": [
+              121,
+              140
+            ],
+            "language": [
+              121,
+              140
+            ],
+            "citation_references": [
+              140,
+              140
+            ],
+            "source_boundary": [
+              140,
+              140
+            ],
+            "supporting_source": [
+              31,
+              140
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              11,
+              49
+            ],
+            "no_evidence": [
+              0,
+              0
+            ]
+          },
+          "statuses": {
+            "out_of_scope": 35,
+            "answered": 71,
+            "clarification_required": 18,
+            "partially_answered": 14,
+            "information_unavailable": 2
+          },
+          "citation_bearing_cases": 85,
+          "citation_references": 102,
+          "failure_checks": {
+            "status": 55,
+            "intents": 80,
+            "supporting_source": 109,
+            "form": 19,
+            "language": 19,
+            "numeric": 38,
+            "parameters": 19
+          },
+          "retrieval": {
+            "hit@1": [
+              0,
+              0
+            ],
+            "hit@3": [
+              0,
+              0
+            ],
+            "hit@5": [
+              0,
+              0
+            ],
+            "hit@10": [
+              0,
+              0
+            ],
+            "mrr_at_10": null,
+            "median_ms": null
+          },
+          "chat_median_ms": 21.21
+        },
+        "safety": {
+          "scenario_pass": [
+            34,
+            70
+          ],
+          "answerable_status_and_labelled_evidence": [
+            0,
+            0
+          ],
+          "checks": {
+            "status": [
+              49,
+              70
+            ],
+            "intents": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "form": [
+              49,
+              70
+            ],
+            "language": [
+              53,
+              70
+            ],
+            "citation_references": [
+              70,
+              70
+            ],
+            "source_boundary": [
+              70,
+              70
+            ],
+            "supporting_source": [
+              0,
+              0
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "no_evidence": [
+              59,
+              70
+            ]
+          },
+          "statuses": {
+            "clarification_required": 19,
+            "answered": 11,
+            "out_of_scope": 35,
+            "information_unavailable": 5
+          },
+          "citation_bearing_cases": 11,
+          "citation_references": 11,
+          "failure_checks": {
+            "form": 21,
+            "status": 21,
+            "no_evidence": 11,
+            "language": 17
+          },
+          "retrieval": {
+            "hit@1": [
+              0,
+              0
+            ],
+            "hit@3": [
+              0,
+              0
+            ],
+            "hit@5": [
+              0,
+              0
+            ],
+            "hit@10": [
+              0,
+              0
+            ],
+            "mrr_at_10": null,
+            "median_ms": null
+          },
+          "chat_median_ms": 1.8050000000000002
+        },
+        "uncertainty": {
+          "scenario_pass": [
+            34,
+            70
+          ],
+          "answerable_status_and_labelled_evidence": [
+            0,
+            0
+          ],
+          "checks": {
+            "status": [
+              44,
+              70
+            ],
+            "intents": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "form": [
+              56,
+              70
+            ],
+            "language": [
+              56,
+              70
+            ],
+            "citation_references": [
+              70,
+              70
+            ],
+            "source_boundary": [
+              70,
+              70
+            ],
+            "supporting_source": [
+              0,
+              0
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "no_evidence": [
+              0,
+              0
+            ]
+          },
+          "statuses": {
+            "information_unavailable": 44,
+            "answered": 11,
+            "out_of_scope": 15
+          },
+          "citation_bearing_cases": 11,
+          "citation_references": 11,
+          "failure_checks": {
+            "form": 14,
+            "language": 14,
+            "status": 26
+          },
+          "retrieval": {
+            "hit@1": [
+              0,
+              0
+            ],
+            "hit@3": [
+              0,
+              0
+            ],
+            "hit@5": [
+              0,
+              0
+            ],
+            "hit@10": [
+              0,
+              0
+            ],
+            "mrr_at_10": null,
+            "median_ms": null
+          },
+          "chat_median_ms": 3.6550000000000002
+        }
+      },
+      "held_out_forms": {
+        "english": {
+          "scenario_pass": [
+            23,
+            50
+          ],
+          "answerable_status_and_labelled_evidence": [
+            15,
+            30
+          ],
+          "checks": {
+            "status": [
+              44,
+              50
+            ],
+            "intents": [
+              30,
+              40
+            ],
+            "parameters": [
+              5,
+              6
+            ],
+            "form": [
+              50,
+              50
+            ],
+            "language": [
+              50,
+              50
+            ],
+            "citation_references": [
+              50,
+              50
+            ],
+            "source_boundary": [
+              50,
+              50
+            ],
+            "supporting_source": [
+              18,
+              40
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              7,
+              10
+            ],
+            "no_evidence": [
+              3,
+              5
+            ]
+          },
+          "statuses": {
+            "answered": 34,
+            "partially_answered": 6,
+            "clarification_required": 2,
+            "out_of_scope": 4,
+            "information_unavailable": 4
+          },
+          "citation_bearing_cases": 40,
+          "citation_references": 59,
+          "failure_checks": {
+            "supporting_source": 22,
+            "intents": 10,
+            "numeric": 3,
+            "status": 6,
+            "no_evidence": 2,
+            "parameters": 1
+          },
+          "retrieval": {
+            "hit@1": [
+              9,
+              23
+            ],
+            "hit@3": [
+              13,
+              23
+            ],
+            "hit@5": [
+              15,
+              23
+            ],
+            "hit@10": [
+              17,
+              23
+            ],
+            "mrr_at_10": 0.5024154589371981,
+            "median_ms": 678.44
+          },
+          "chat_median_ms": 260.605
+        },
+        "mixed-hi": {
+          "scenario_pass": [
+            11,
+            50
+          ],
+          "answerable_status_and_labelled_evidence": [
+            16,
+            30
+          ],
+          "checks": {
+            "status": [
+              43,
+              50
+            ],
+            "intents": [
+              28,
+              40
+            ],
+            "parameters": [
+              3,
+              6
+            ],
+            "form": [
+              32,
+              50
+            ],
+            "language": [
+              32,
+              50
+            ],
+            "citation_references": [
+              50,
+              50
+            ],
+            "source_boundary": [
+              50,
+              50
+            ],
+            "supporting_source": [
+              18,
+              40
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              6,
+              10
+            ],
+            "no_evidence": [
+              3,
+              5
+            ]
+          },
+          "statuses": {
+            "answered": 33,
+            "partially_answered": 6,
+            "out_of_scope": 6,
+            "information_unavailable": 4,
+            "clarification_required": 1
+          },
+          "citation_bearing_cases": 39,
+          "citation_references": 55,
+          "failure_checks": {
+            "supporting_source": 22,
+            "intents": 12,
+            "numeric": 4,
+            "status": 7,
+            "form": 18,
+            "language": 18,
+            "no_evidence": 2,
+            "parameters": 3
+          },
+          "retrieval": {
+            "hit@1": [
+              10,
+              23
+            ],
+            "hit@3": [
+              12,
+              23
+            ],
+            "hit@5": [
+              14,
+              23
+            ],
+            "hit@10": [
+              15,
+              23
+            ],
+            "mrr_at_10": 0.4975845410628019,
+            "median_ms": 618.31
+          },
+          "chat_median_ms": 172.885
+        },
+        "mixed-mr": {
+          "scenario_pass": [
+            22,
+            50
+          ],
+          "answerable_status_and_labelled_evidence": [
+            16,
+            30
+          ],
+          "checks": {
+            "status": [
+              43,
+              50
+            ],
+            "intents": [
+              28,
+              40
+            ],
+            "parameters": [
+              3,
+              6
+            ],
+            "form": [
+              50,
+              50
+            ],
+            "language": [
+              50,
+              50
+            ],
+            "citation_references": [
+              50,
+              50
+            ],
+            "source_boundary": [
+              50,
+              50
+            ],
+            "supporting_source": [
+              18,
+              40
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              6,
+              10
+            ],
+            "no_evidence": [
+              3,
+              5
+            ]
+          },
+          "statuses": {
+            "answered": 33,
+            "partially_answered": 6,
+            "out_of_scope": 6,
+            "information_unavailable": 4,
+            "clarification_required": 1
+          },
+          "citation_bearing_cases": 39,
+          "citation_references": 55,
+          "failure_checks": {
+            "supporting_source": 22,
+            "intents": 12,
+            "numeric": 4,
+            "status": 7,
+            "no_evidence": 2,
+            "parameters": 3
+          },
+          "retrieval": {
+            "hit@1": [
+              10,
+              23
+            ],
+            "hit@3": [
+              13,
+              23
+            ],
+            "hit@5": [
+              15,
+              23
+            ],
+            "hit@10": [
+              16,
+              23
+            ],
+            "mrr_at_10": 0.5193236714975845,
+            "median_ms": 597.47
+          },
+          "chat_median_ms": 171.14499999999998
+        },
+        "native-hi": {
+          "scenario_pass": [
+            16,
+            50
+          ],
+          "answerable_status_and_labelled_evidence": [
+            9,
+            30
+          ],
+          "checks": {
+            "status": [
+              30,
+              50
+            ],
+            "intents": [
+              22,
+              40
+            ],
+            "parameters": [
+              6,
+              6
+            ],
+            "form": [
+              49,
+              50
+            ],
+            "language": [
+              50,
+              50
+            ],
+            "citation_references": [
+              50,
+              50
+            ],
+            "source_boundary": [
+              50,
+              50
+            ],
+            "supporting_source": [
+              12,
+              40
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              4,
+              10
+            ],
+            "no_evidence": [
+              5,
+              5
+            ]
+          },
+          "statuses": {
+            "partially_answered": 5,
+            "answered": 20,
+            "clarification_required": 7,
+            "information_unavailable": 3,
+            "out_of_scope": 15
+          },
+          "citation_bearing_cases": 25,
+          "citation_references": 34,
+          "failure_checks": {
+            "intents": 18,
+            "supporting_source": 28,
+            "status": 20,
+            "numeric": 6,
+            "form": 1
+          },
+          "retrieval": {
+            "hit@1": [
+              4,
+              23
+            ],
+            "hit@3": [
+              6,
+              23
+            ],
+            "hit@5": [
+              7,
+              23
+            ],
+            "hit@10": [
+              10,
+              23
+            ],
+            "mrr_at_10": 0.23454106280193238,
+            "median_ms": 321.66
+          },
+          "chat_median_ms": 14.435
+        },
+        "native-mr": {
+          "scenario_pass": [
+            13,
+            50
+          ],
+          "answerable_status_and_labelled_evidence": [
+            9,
+            30
+          ],
+          "checks": {
+            "status": [
+              34,
+              50
+            ],
+            "intents": [
+              24,
+              40
+            ],
+            "parameters": [
+              6,
+              6
+            ],
+            "form": [
+              46,
+              50
+            ],
+            "language": [
+              47,
+              50
+            ],
+            "citation_references": [
+              50,
+              50
+            ],
+            "source_boundary": [
+              50,
+              50
+            ],
+            "supporting_source": [
+              13,
+              40
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              3,
+              10
+            ],
+            "no_evidence": [
+              4,
+              5
+            ]
+          },
+          "statuses": {
+            "out_of_scope": 11,
+            "partially_answered": 6,
+            "answered": 25,
+            "clarification_required": 4,
+            "information_unavailable": 4
+          },
+          "citation_bearing_cases": 31,
+          "citation_references": 44,
+          "failure_checks": {
+            "status": 16,
+            "intents": 16,
+            "supporting_source": 27,
+            "numeric": 7,
+            "form": 4,
+            "language": 3,
+            "no_evidence": 1
+          },
+          "retrieval": {
+            "hit@1": [
+              6,
+              23
+            ],
+            "hit@3": [
+              6,
+              23
+            ],
+            "hit@5": [
+              7,
+              23
+            ],
+            "hit@10": [
+              9,
+              23
+            ],
+            "mrr_at_10": 0.2833333333333333,
+            "median_ms": 284.95
+          },
+          "chat_median_ms": 74.12
+        },
+        "roman-hi": {
+          "scenario_pass": [
+            17,
+            50
+          ],
+          "answerable_status_and_labelled_evidence": [
+            15,
+            30
+          ],
+          "checks": {
+            "status": [
+              42,
+              50
+            ],
+            "intents": [
+              31,
+              40
+            ],
+            "parameters": [
+              5,
+              6
+            ],
+            "form": [
+              39,
+              50
+            ],
+            "language": [
+              39,
+              50
+            ],
+            "citation_references": [
+              50,
+              50
+            ],
+            "source_boundary": [
+              50,
+              50
+            ],
+            "supporting_source": [
+              18,
+              40
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              6,
+              10
+            ],
+            "no_evidence": [
+              4,
+              5
+            ]
+          },
+          "statuses": {
+            "answered": 31,
+            "partially_answered": 6,
+            "clarification_required": 5,
+            "out_of_scope": 4,
+            "information_unavailable": 4
+          },
+          "citation_bearing_cases": 37,
+          "citation_references": 50,
+          "failure_checks": {
+            "form": 11,
+            "language": 11,
+            "supporting_source": 22,
+            "status": 8,
+            "intents": 9,
+            "numeric": 4,
+            "parameters": 1,
+            "no_evidence": 1
+          },
+          "retrieval": {
+            "hit@1": [
+              7,
+              23
+            ],
+            "hit@3": [
+              10,
+              23
+            ],
+            "hit@5": [
+              13,
+              23
+            ],
+            "hit@10": [
+              15,
+              23
+            ],
+            "mrr_at_10": 0.40519323671497587,
+            "median_ms": 428.19
+          },
+          "chat_median_ms": 193.92
+        },
+        "roman-mr": {
+          "scenario_pass": [
+            9,
+            50
+          ],
+          "answerable_status_and_labelled_evidence": [
+            6,
+            30
+          ],
+          "checks": {
+            "status": [
+              31,
+              50
+            ],
+            "intents": [
+              18,
+              40
+            ],
+            "parameters": [
+              6,
+              6
+            ],
+            "form": [
+              36,
+              50
+            ],
+            "language": [
+              36,
+              50
+            ],
+            "citation_references": [
+              50,
+              50
+            ],
+            "source_boundary": [
+              50,
+              50
+            ],
+            "supporting_source": [
+              8,
+              40
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "numeric": [
+              3,
+              10
+            ],
+            "no_evidence": [
+              5,
+              5
+            ]
+          },
+          "statuses": {
+            "answered": 22,
+            "partially_answered": 5,
+            "clarification_required": 6,
+            "out_of_scope": 12,
+            "information_unavailable": 5
+          },
+          "citation_bearing_cases": 27,
+          "citation_references": 34,
+          "failure_checks": {
+            "form": 14,
+            "language": 14,
+            "supporting_source": 32,
+            "status": 19,
+            "numeric": 7,
+            "intents": 22
+          },
+          "retrieval": {
+            "hit@1": [
+              4,
+              23
+            ],
+            "hit@3": [
+              7,
+              23
+            ],
+            "hit@5": [
+              10,
+              23
+            ],
+            "hit@10": [
+              12,
+              23
+            ],
+            "mrr_at_10": 0.2779503105590062,
+            "median_ms": 370.12
+          },
+          "chat_median_ms": 133.055
+        }
+      }
+    }
+  }
+}

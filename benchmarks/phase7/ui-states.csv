@@ -2,7 +2,7 @@ state,v2_slide,behaviour,approved_treatment,phase5_evidence,phase7_evidence
 S01,7,"English welcome, six tiles and idle Send",Implemented,B U V,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
 S02,8,Hindi welcome with the common components and translated labels,Implemented,B U V,Phase 7 rerun of browser contract fixtures
 S03,9,Marathi welcome with wrapped Devanagari labels,Implemented,B U V,Phase 7 rerun of browser contract fixtures
-S04,10,"Red card hover, press and visible keyboard focus",Implemented,C V,Previous state evidence and unchanged contract. No dedicated Phase 7 probe.
+S04,10,"Red card hover, press and visible keyboard focus",Implemented,C V,Live Chrome hover and visible keyboard focus.
 S05,11,About menu opens five rows without submitting,Implemented,B U,Phase 7 rerun of browser contract fixtures
 S06,12,Courses menu opens five programme prompts,Implemented,B U,Phase 7 rerun of browser contract fixtures
 S07,13,Admission menu opens five CAP and eligibility prompts,Implemented,B U V,Phase 7 rerun of browser contract fixtures
@@ -47,7 +47,7 @@ S45,51,Future file failure,Future only,C,Future-only capability gate. Release ex
 S46,52,Stop waiting locally and discard late result from UI,Alternative,B,Phase 7 rerun of browser contract fixtures
 S47,53,Connection error preserves the question and warns of uncertain completion,Implemented,B V,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
 S48,54,Busy/rate-limit shows guarded Retry and official portal,Implemented,B,Phase 7 rerun of browser contract fixtures
-S49,55,Retry reuses the question bubble and reconciles available history,Alternative,B,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S49,55,Retry reuses the same owned request UUID and renders one recovered reply.,Alternative,B,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
 S50,56,Unavailable information shows status and no invented fact,Implemented,B L,Phase 7 rerun of browser contract fixtures; Phase 7 backend benchmark or archived regression
 S51,57,Conflict badge and returned limitations,Implemented,B,Phase 7 rerun of browser contract fixtures
 S52,58,Out-of-scope reply stays within admissions,Implemented,B L,Phase 7 rerun of browser contract fixtures
@@ -68,7 +68,7 @@ S66,76,Offline entry keeps portal navigation and visible retry,Implemented,B V,P
 S67,77,Pending reply keeps its settings after a locale change,Implemented,B,Phase 7 rerun of browser contract fixtures
 S68,78,Confirm new chat while waiting and isolate late response,Implemented,B,Phase 7 rerun of browser contract fixtures
 S69,79,Repeated input events create one visible pending turn,Implemented,B,Phase 7 rerun of browser contract fixtures
-S70,80,Expiry while sending can keep or discard unsent draft,Implemented,C,Previous state evidence and unchanged contract. No dedicated Phase 7 probe.
+S70,80,Expiry while sending can keep or discard unsent draft,Implemented,C,Controlled live Chrome clock. Keep draft and Discard draft both verified.
 S71,81,Partial evidence shows separate limitations and applicable sources,Implemented,B U V,Phase 7 rerun of browser contract fixtures; Phase 7 backend benchmark or archived regression
 S72,82,Privacy dialog and confirmed owned deletion,Implemented,B L V,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
 S73,83,Three primary locale pills and secondary Auto/script controls,Implemented,B V,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
