@@ -42,6 +42,21 @@ def test_taxonomy_and_context_correction():
     corrected = understand("Actually 2025-26", safe_context(next_turn))
     assert corrected.parameters.year == "2025-26"
     assert corrected.parameters.branches == next_turn.parameters.branches
+    cap = understand("How do I apply through CAP for B.Tech in 2026-27?", Context())
+    assert "Q07" in cap.intents
+    assert cap.parameters.route == "CAP"
+    assert cap.parameters.programme == "B.Tech"
+    assert cap.parameters.year == "2026-27"
+    cutoff = understand("What is the last published cutoff?", Context())
+    clarified = understand("2025-26 Computer Engineering DSE CAP round 1 GOPEN", cutoff)
+    assert clarified.intents == ("Q06",)
+    assert clarified.parameters.seat == "GOPEN"
+    assert clarified.parameters.round == "1"
+    branch_switch = understand("What about Information Technology?", clarified)
+    assert branch_switch.intents == ("Q06",)
+    assert branch_switch.parameters.branches == ("Information Technology",)
+    assert branch_switch.parameters.year == "2025-26"
+    assert "Q04" in understand("DSE eligibility for my diploma", cutoff).intents
 
 
 def test_descriptive_scope_excludes_fee_and_live_questions():

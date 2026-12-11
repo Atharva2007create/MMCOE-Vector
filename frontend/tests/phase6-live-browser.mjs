@@ -5,6 +5,7 @@ import { chromium } from "playwright-core";
 
 const base = process.env.SMOKE_FRONTEND_URL ?? "http://localhost:3000";
 const output = process.env.PHASE6_EVIDENCE;
+const only = new Set(process.env.PHASE6_ONLY?.split(",") ?? []);
 const admissions = [
   [
     "institution",
@@ -59,6 +60,11 @@ const admissions = [
     "partial",
     "Compare placement percentages for Information Technology and Robotics 2023-24.",
     "partially_answered",
+  ],
+  [
+    "reimbursement-example",
+    "How much Rajarshi EBC scholarship for a male student in 2025-26 with hypothetical tuition 2310.25 exam fee 115.75?",
+    "scholarship_example",
   ],
 ];
 // Representative scenarios from the frozen Phase 4 suite.
@@ -288,12 +294,36 @@ try {
     await submit(
       "clarification reply",
       ask("2025-26 Computer Engineering DSE CAP round 1 GOPEN"),
-      (a) => a.intents.includes("Q06"),
+      (a) => a.intents.includes("Q06") && supported(a),
+      "lifecycle",
+    );
+    await submit(
+      "switch cutoff branch",
+      ask("What about Information Technology?"),
+      (a) =>
+        a.intents.includes("Q06") &&
+        a.academic_year === "2025-26" &&
+        (a.blocks.some(
+          (block) =>
+            block.kind === "historical_cutoff" &&
+            block.values.branch === "Information Technology",
+        ) ||
+          a.limitations.some((limit) =>
+            limit.includes("Information Technology"),
+          )),
+      "lifecycle",
+    );
+    await submit(
+      "switch academic year",
+      ask("What was the approved B.Tech fee for 2023-24 instead?"),
+      (a) =>
+        a.academic_year === "2023-24" &&
+        a.blocks.some((block) => block.values.INR === "80000"),
       "lifecycle",
     );
     await button("Home").click();
     await button("Resume chat").click();
-    assert.equal(await page.locator(".user-bubble").count(), 4);
+    assert.equal(await page.locator(".user-bubble").count(), 6);
     row("lifecycle", "Home and Resume retain turns", true);
     await button("Reply language & script").click();
     await pace();
@@ -305,13 +335,25 @@ try {
       .getByRole("button", { name: "मराठी", exact: true })
       .click();
     assert.equal((await saved).status(), 200);
+    await pace();
+    const savedScript = page.waitForResponse((response) =>
+      chatResponse(response, "PUT", "/language"),
+    );
+    await page
+      .getByRole("dialog")
+      .getByRole("button", { name: /Roman/ })
+      .click();
+    assert.equal((await savedScript).status(), 200);
     await button("Close").click();
     await pace();
     const restored = page.waitForResponse((response) =>
       chatResponse(response, "GET", "/language"),
     );
     await page.reload();
-    assert.equal((await (await restored).json()).language, "mr");
+    assert.deepEqual(await (await restored).json(), {
+      language: "mr",
+      script: "roman",
+    });
     await page.getByText(/Only saved assistant replies/).waitFor();
     assert.equal(await page.locator(".user-bubble").count(), 0);
     row(
@@ -322,7 +364,7 @@ try {
     await submit(
       "persisted preference respected on send",
       ask(admissions[7][1]),
-      (a) => a.answer_language === "mr",
+      (a) => a.answer_language === "mr" && a.answer_script === "roman",
       "lifecycle",
     );
     const retryQuestion = "What is the approved MBA fee for 2026-27?";
@@ -348,6 +390,7 @@ try {
     const retried = page.waitForResponse((response) =>
       chatResponse(response, "POST", "/messages"),
     );
+    const retryStarted = performance.now();
     await button("Retry").click();
     const response = await retried;
     assert.equal(response.status(), 200);
@@ -367,6 +410,7 @@ try {
       "lifecycle",
       "lost accepted response replays the same answer and bubble",
       true,
+      { ms: Math.round(performance.now() - retryStarted) },
     );
     await button("New chat").click();
     await button("Cancel").click();
@@ -391,12 +435,15 @@ try {
       "lifecycle",
     );
   } else {
-    for (const title of [
-      "About MMCOE",
-      "Courses & Branches",
-      "Admission Process",
-      "Fees & Scholarships",
-    ]) {
+    const menus = only.size
+      ? []
+      : [
+          "About MMCOE",
+          "Courses & Branches",
+          "Admission Process",
+          "Fees & Scholarships",
+        ];
+    for (const title of menus) {
       for (let i = 0; i < 5; i++) {
         await page.getByRole("button", { name: new RegExp(title) }).click();
         const menu = page.locator(".topic-menu li button");
@@ -407,6 +454,7 @@ try {
       }
     }
     for (const [label, question, expected] of admissions) {
+      if (only.size && !only.has(label)) continue;
       await submit(
         label,
         ask(question),
@@ -420,6 +468,14 @@ try {
             return a.status === expected;
           const block = a.blocks.find((b) => b.kind === expected);
           if (!block) return false;
+          if (expected === "scholarship_example") {
+            return (
+              block.values.INR === "1213.00" &&
+              block.values.estimate === "hypothetical_reimbursement" &&
+              block.citations.length > 0 &&
+              a.limitations.length > 0
+            );
+          }
           const key = {
             fee: "INR",
             historical_cutoff: "recorded_cutoff",
@@ -437,13 +493,14 @@ try {
     }
     for (const [language, cases] of Object.entries(localeProbes)) {
       for (const [query, form, scenario] of cases) {
+        if (only.size && !only.has(`${form}/${scenario}`)) continue;
         await submit(
           `${form}/${scenario}`,
           ask(query),
           (a) =>
             a.answer_language === language &&
             a.input_form === form &&
-            a.status === "answered" &&
+            ["answered", "partially_answered"].includes(a.status) &&
             expectedLocaleClaims[scenario](a),
           "language",
         );

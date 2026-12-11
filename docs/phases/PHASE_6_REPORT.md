@@ -1,6 +1,6 @@
 # Phase 6 — Frontend–backend integration and system stability
 
-Phase 6 verification is in progress. The working baseline was `master` at `66d31bfaf704d746b4f20994cfc2db9d4ae25fd4`. Local and remote commits matched, the Phase 5 report recorded 48 accepted criteria, and all four jobs in [Phase 5 CI](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48744000195) passed.
+The working baseline was `master` at `66d31bfaf704d746b4f20994cfc2db9d4ae25fd4`. Local and remote commits matched, the Phase 5 report recorded 48 accepted criteria, and all four jobs in [Phase 5 CI](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48744000195) passed.
 
 ## Running system and API
 
@@ -52,8 +52,24 @@ node frontend/tests/phase6-live-api.mjs
 | Phase 4 answer consistency, safety and taxonomy | 20/20, 21/21 and 47/47 |
 | Backend local tests | 130 passed, 24 disposable-database tests deselected |
 | Frontend lint, format, TypeScript, unit tests and production build | Passed, including 10/10 unit tests |
-| Frontend browser fixtures | 18 groups passed, including landscape, 200% reflow, keyboard and recovery |
+| Frontend browser fixtures | 19 groups passed, including landscape, 200% reflow, keyboard, timeout, malformed payload handling and safe text rendering |
 | Pinned local Qwen on nine live requests | 9/9 evidence-validated responses, three per language, 12.93 seconds median, zero fallbacks |
+
+The rebuilt local stack served the approved welcome and live API at the required IPv4 address. All eight viewport configurations fit the composer without horizontal document overflow. The 1366 × 768 welcome capture matched the baseline pixel for pixel. At 390 × 844, the only changed region was the development indicator area in the bottom-left corner. These were Chrome viewport checks.
+
+The 60-question browser sweep measured 3.31 seconds to welcome and API readiness, 561 ms median for guided prompts, 700 ms for the admissions set and 694 ms for the multilingual set. Browser request timings include rendering and exclude pacing between questions. The cold first retrieval took 6.94 seconds and one contact request took 7.10 seconds. A warm archive address response took 414 ms. The lost-response retry restored the accepted reply in 280 ms. The local generation measurement is separate from these deterministic browser paths.
+
+Initial browser coverage found the CAP routing gap and a clarification reply that was classified as general DSE guidance. Routing now recognizes explicit CAP application questions and retains cutoff intent when the user supplies the missing round and category in a DSE clarification reply. The separate general DSE eligibility intent still applies to eligibility questions. A test expectation for the archived cutoff also required a fully answered status even though the real response correctly provides both the exact cited cutoff and source limitations. The rerun checks the numeric value and citation with either evidence-backed status.
+
+### Integration coverage
+
+All 20 guided prompts were submitted through the real browser API. The five portal controls opened the expected authority URLs in the link confirmation. The 19 live admissions scenarios covered institution, programmes, branch, admissions, eligibility, CAP, archived cutoff, fee, hostel, scholarship, net fee, reporting documents, second year, postgraduate, comparison, contact, future year, vacancies and partial records. The conflict presentation was verified in a controlled browser contract fixture. The supplemental live scholarship example returned the cited conditional amount ₹1,213.00 and included the applicable limitations. The general net-fee query returned verified unavailability.
+
+The 21 browser language scenarios cover English and native, Roman and mixed Hindi and Marathi for the approved B.Tech fee, archived DSE cutoff and official postal address. The run checks the returned input form and output language, exact numeric amounts or official address citation, and the rendered card. API and fixture checks supplement these runs with direct ownership, input limits, timeout, malformed-response recovery, safe markup and session expiry coverage.
+
+The lifecycle coverage spans anonymous creation, first turn, retained follow-up context, ambiguity and clarification, clarification reply, branch and year switches, Home and Resume, New Chat confirmation and cancellation, fresh-session isolation, partial refresh, expiry, owned deletion, cross-session history and cross-session delete. The final live browser run confirms the user-facing flow. New Chat pending-response rejection and expiry UI were exercised using controlled fixtures. Ownership and inaccessible history were verified against the live API.
+
+GitHub `master` was verified at `9621982ba9b6bb25945455e16d3eb21fabeb39d6`. Ingestion, Backend, Frontend and Compose passed for that implementation checkpoint. The Compose job used the required IPv4 browser address. [Implementation CI run](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48762654246).
 
 | Knowledge table | Rows | Identical before and after migration |
 | --- | ---: | --- |
@@ -63,6 +79,8 @@ node frontend/tests/phase6-live-api.mjs
 
 ## Acceptance matrix
 
+47 criteria passed before publication. P6-48 requires the GitHub `master` ref and all four checks for the follow-up commit. See the [master workflow runs](https://github.com/Atharva2007create/MMCOE-Vector/actions?query=branch%3Amaster) for publication evidence.
+
 | ID | Requirement | Status | Evidence and remaining verification |
 | --- | --- | --- | --- |
 | P6-01 | Repository, branch, baseline and Phase 5 closure | PASS | Matching Phase 5 SHA and four successful baseline jobs. |
@@ -70,7 +88,7 @@ node frontend/tests/phase6-live-api.mjs
 | P6-03 | Phase 5 visual identity | PASS | Artwork, stylesheet and shell preserved. Initial desktop capture matched pixel for pixel and mobile difference was confined to the development indicator area. |
 | P6-04 | Docker, database and inference | PASS | Rebuilt Docker encoder returned 384 dimensions, database ready, and native Qwen verified. |
 | P6-05 | Actual browser-to-backend connectivity | PASS | Browser reached real chat status and admission answers. |
-| P6-06 | Local and Docker configuration | BLOCKED | Compose validation and host verification passed. Docker rebuild result is pending. |
+| P6-06 | Local and Docker configuration | PASS | Compose validation, both rebuilds, host API checks and the IPv4 browser smoke job passed. |
 | P6-07 | CORS or same-origin integration | PASS | Actual IPv4 loopback `PUT` preflight and CORS regression test passed. |
 | P6-08 | Typed API operations | PASS | Client includes status, create, send, history, clear, preference GET and PUT, and deletion. TypeScript passed. |
 | P6-09 | Service availability and degradation | PASS | Browser fixture and actual Docker application-unavailable response during runtime diagnosis. |
@@ -78,7 +96,7 @@ node frontend/tests/phase6-live-api.mjs
 | P6-11 | Anonymous session creation and ownership | PASS | Live synthetic sessions and owner checks. |
 | P6-12 | Live submission and rendering | PASS | Actual browser responses and structured answer cards observed. |
 | P6-13 | Follow-up context | PASS | Live hostel follow-up retained the context year and returned typed fees. |
-| P6-14 | Clarification and reply | BLOCKED | Backend and browser fixture checks passed. Final live browser lifecycle run is pending. |
+| P6-14 | Clarification and reply | PASS | The live browser asked for cutoff details and then returned the cited historical value from the user's clarification reply. |
 | P6-15 | Home and Resume | PASS | Live Home and Resume retained all four turns. |
 | P6-16 | New Chat isolation | PASS | Browser isolation and stale-result fixtures plus live separate-session request verification. |
 | P6-17 | Privacy-safe refresh and partial history | PASS | Live refresh restored owned assistant-only history and no user bubbles. |
@@ -86,16 +104,16 @@ node frontend/tests/phase6-live-api.mjs
 | P6-19 | Authorised deletion | PASS | Live owned deletion and inaccessible history verified. |
 | P6-20 | Cross-session access and deletion protection | PASS | Live owner mismatch returned 404 for history and delete. |
 | P6-21 | Persistent browser language settings | PASS | Live PUT saved Marathi, owned GET restored it on refresh, and the English input received a Marathi answer. |
-| P6-22 | Auto reply-language detection | BLOCKED | Deterministic multilingual bench passed. Final live browser sweep is pending. |
-| P6-23 | Seven live input forms | BLOCKED | Final browser multilingual sweep is pending. |
-| P6-24 | English, Hindi and Marathi rendering | BLOCKED | Localised deterministic and native inference suites passed. Final live browser sweep is pending. |
-| P6-25 | Native/Roman script and precedence | PASS | Phase 4 language regression and browser script/options fixtures. |
+| P6-22 | Auto reply-language detection | PASS | The live browser detected and used each expected language in Auto mode. |
+| P6-23 | Seven live input forms | PASS | Twenty-one real browser submissions covered English and native, Roman and mixed Hindi and Marathi. |
+| P6-24 | English, Hindi and Marathi rendering | PASS | All three languages rendered real fee, cutoff and address answers. |
+| P6-25 | Native/Roman script and precedence | PASS | Browser fixtures and real saved Roman Marathi output on an English input. |
 | P6-26 | Pending language changes and cross-language context | PASS | Frozen multilingual continuity checks and pending locale isolation fixture. |
 | P6-27 | Live fee breakdown | PASS | Live fee response and fee card observed. Phase 2 verified exact amounts and years. |
-| P6-28 | Live cutoff | BLOCKED | Structured retrieval for cutoff passed. Final live browser scenario is pending. |
-| P6-29 | Scholarship and conditional net fees | BLOCKED | Prior numeric and evidence suites passed. Final live browser scenario is pending. |
-| P6-30 | Eligibility and documents | BLOCKED | Prior deterministic and locale cases passed. Final live browser scenario is pending. |
-| P6-31 | Comparison, roadmap and unavailability | BLOCKED | Prior deterministic and browser fixture cases passed. Final live browser scenario is pending. |
+| P6-28 | Live cutoff | PASS | Real browser returned and rendered the typed historical cutoff with its citation and source limitations. |
+| P6-29 | Scholarship and conditional net fees | PASS | Live scholarship rules, a cited ₹1,213.00 conditional reimbursement example and honest net-fee unavailability. |
+| P6-30 | Eligibility and documents | PASS | Real eligibility and reporting-document scenarios rendered the available conditions and limitations. |
+| P6-31 | Comparison, roadmap and unavailability | PASS | Live branch comparison, admission process, partial placement data, future-year and vacancy unavailability. |
 | P6-32 | Citation association | PASS | Frozen citation validation, typed claim references and answer-card sources. |
 | P6-33 | Source destinations and link safety | PASS | Five real browser portal destinations and unsafe-link fixture coverage. |
 | P6-34 | Exact numbers, partial information and conflicts | PASS | Numeric and structured suites. Conflict rendering exercised with controlled fixtures. |
@@ -107,8 +125,8 @@ node frontend/tests/phase6-live-api.mjs
 | P6-40 | Moderation, scope and prompt injection | PASS | Frozen safety and taxonomy suites with existing safety boundaries. |
 | P6-41 | Privacy, ownership, safe rendering and secrets | PASS | Live wrong-owner, no-token and non-replayable private-input probes, with client and repository checks. |
 | P6-42 | Disabled optional capabilities | PASS | Disabled attachment control and local-only Stop. Chat has no streaming endpoint. |
-| P6-43 | Live admissions and guided navigation coverage | BLOCKED | Initial browser sweep identified stale frontend assets and missing Docker embedding runtime. Final sweep is pending. |
-| P6-44 | Live multilingual and actual inference coverage | BLOCKED | Native Qwen passed 9/9. The 21 real browser queries are pending. |
+| P6-43 | Live admissions and guided navigation coverage | PASS | 20 guided and 19 admissions scenarios exercised live, with controlled conflicting-evidence presentation and an extra live conditional example. |
+| P6-44 | Live multilingual and actual inference coverage | PASS | 21 live browser queries across seven input forms, plus 9/9 validated native Qwen generations. |
 | P6-45 | Responsiveness, accessibility and visual regression | PASS | Eight live viewport widths, desktop and mobile comparison, browser fixture keyboard and reflow. Real assistive technology evaluation remains for Phase 7. |
 | P6-46 | Existing frontend and backend regressions | PASS | Local backend and frontend suites plus frozen Phase 2–4 regressions. |
 | P6-47 | Fingerprints and documentation | PASS | Three before/after fingerprints and this report. |

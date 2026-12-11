@@ -96,13 +96,18 @@ try {
         waitForRelease = resolve;
       });
     if (status === "network") return route.abort().catch(() => {});
+    if (status === "timed-out") return route.abort("timedout").catch(() => {});
+    if (status === "malformed") return respond({ status: "answered" });
     if (status === "busy") return respond({}, 429);
     const record = {
       conversation_id: id,
       message_id: randomUUID(),
       timestamp: new Date().toISOString(),
-      status,
-      answer: "Fixture response for browser QA.",
+      status: status === "unsafe-markup" ? "answered" : status,
+      answer:
+        status === "unsafe-markup"
+          ? '<img src="phase6-test" alt="Fixture markup">'
+          : "Fixture response for browser QA.",
       input_language: "en",
       answer_language:
         payload.response_language === "auto" ? "en" : payload.response_language,
@@ -313,6 +318,26 @@ try {
   check(
     "clarification follow-up, unavailable/conflict/scope, network, retry and rate limit",
   );
+
+  messageResponse = "timed-out";
+  await send("Fixture transport timeout");
+  await page
+    .locator(".turn")
+    .last()
+    .getByText(/No response was received/)
+    .waitFor();
+  messageResponse = "malformed";
+  await send("Fixture malformed answer");
+  await page
+    .getByText("The service returned an unexpected response.")
+    .waitFor();
+  messageResponse = "unsafe-markup";
+  await send("Fixture answer containing markup");
+  await page
+    .getByText('<img src="phase6-test" alt="Fixture markup">')
+    .waitFor();
+  assert.equal(await page.locator('img[src="phase6-test"]').count(), 0);
+  check("transport timeout, malformed answer and literal markup safety");
 
   messageResponse = "answered";
   outstanding = true;

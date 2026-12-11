@@ -27,7 +27,7 @@ INTENT = tuple(
         r"eligib|qualify|can i apply|candidature|पात्रता|योग्यता|patrata",
         r"entrance|exam dates|which score|merit list|syllabus for .*cet|jee.*(?:exam|session|syllabus)",
         r"cut[ -]?off|close at|closing (?:rank|merit|percentile)|admission chance|कट[ -]?ऑफ",
-        r"\bcap\b.{0,20}process|process.{0,20}\bcap\b|list .* in cap|steps? for (?:cap|admission)|seat allotment|cap कसे",
+        r"\bcap\b.{0,20}process|process.{0,20}\bcap\b|\bapply (?:through|via) (?:the )?cap\b|list .* in cap|steps? for (?:cap|admission)|seat allotment|cap कसे",
         r"\bacap\b|institute.level|institutional quota|against cap|संस्थास्तर",
         r"reservation|caste validity|reserved categor|आरक्षण",
         r"direct second|lateral entr|second year after|\bdse\b|थेट द्वितीय",
@@ -233,8 +233,18 @@ def understand(query: str, prior: Context) -> Context:
     value = canonical_query(query)
     fields = parsed(query)
     intents = [f"Q{i:02}" for i, pattern in enumerate(INTENT, 1) if pattern.search(value)]
+    cutoff_reply = (
+        "Q06" in prior.intents
+        and not (prior.parameters.round and prior.parameters.seat)
+        and intents == ["Q10"]
+        and fields.get("round")
+        and fields.get("seat")
+    )
+    if cutoff_reply:
+        intents = ["Q06"]
     follow = (
-        bool(FOLLOW.search(query))
+        cutoff_reply
+        or bool(FOLLOW.search(query))
         or (not intents and bool(fields) and len(value.split()) < 7)
         or (
             not intents
