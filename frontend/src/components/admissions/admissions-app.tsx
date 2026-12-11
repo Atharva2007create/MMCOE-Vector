@@ -110,7 +110,7 @@ function TranscriptTurn({
   let label: Label = "pending";
   if (outcome.kind === "failed") label = outcome.reason;
   if (outcome.kind === "stopped") label = "stopped";
-  if (outcome.kind === "recovered") label = "recovered";
+  if (outcome.kind === "finished") label = outcome.reason;
   const uncertain =
     outcome.kind === "failed" || outcome.kind === "stopped"
       ? outcome.uncertain
@@ -144,7 +144,7 @@ function TranscriptTurn({
           <p className={`notice ${outcome.kind}`} role="status">
             {t(label)}
           </p>
-          {uncertain && <p>{t("duplicateRisk")}</p>}
+          {uncertain && <p>{t("sameRequest")}</p>}
           {(outcome.kind === "failed" || outcome.kind === "stopped") &&
             retryButton}
           {outcome.kind === "failed" &&
@@ -549,7 +549,23 @@ export function AdmissionsApp() {
               </button>
             </div>
           </fieldset>
-          {controls(null, "close")}
+          {chat.preferenceFailed && (
+            <p role="status" className="notice">
+              {t("preferenceFailed")}
+            </p>
+          )}
+          {controls(
+            chat.preferenceFailed ? (
+              <button
+                type="button"
+                className="action secondary"
+                onClick={chat.savePreference}
+              >
+                {t("retry")}
+              </button>
+            ) : null,
+            "close",
+          )}
         </Dialog>
       ) : modal === "attachment" ? (
         <Dialog key="attachment" title={t("attachmentTitle")} close={close}>

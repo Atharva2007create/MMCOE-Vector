@@ -156,6 +156,7 @@ class Evidence:
                         section=raw.section,
                         page=raw.page,
                         record_id=item.id if item.type == "fact" else None,
+                        published_on=raw.published_on,
                     )
                 support.append(self.citations[key].id)
         if support:
@@ -324,7 +325,11 @@ class ChatService:
                 "fee_total",
                 f"Published academic and hostel totals add to ₹{value:,} for {p.year}. This includes any listed refundable deposit and leaves unverified charges separate.",
                 [academic_total[1], hostel_total[1]],
-                {"INR": str(value)},
+                {
+                    "INR": str(value),
+                    "academic_year": p.year,
+                    "fee_component": "academic_and_hostel_total",
+                },
             )
         return []
 
@@ -363,7 +368,16 @@ class ChatService:
                 "fee",
                 f"{programme or 'Accommodation'} · {year} · {LABELS[key]}: ₹{row.record['amount']}.",
                 [row],
-                {"INR": row.record["amount"]},
+                {
+                    "INR": row.record["amount"],
+                    "fee_component": key,
+                    "academic_year": year,
+                    **{
+                        name: row.record[name]
+                        for name in ("programme", "route")
+                        if row.record.get(name)
+                    },
+                },
             )
         if total is None:
             evidence.limits.append("The published total could not be verified.")
@@ -426,8 +440,27 @@ class ChatService:
                     else f"{amount} {row.record.get('unit', '')}".strip()
                 )
                 text = f"{branch or p.choice} · {p.year} · {p.route} round {p.round} · {p.seat}: historical cutoff {record_format}."
-                values = {"recorded_cutoff": amount}
+                values = {
+                    "recorded_cutoff": amount,
+                    "academic_year": row.academic_year or p.year,
+                    **{
+                        key: str(row.record[key])
+                        for key in (
+                            "programme",
+                            "branch",
+                            "round",
+                            "route",
+                            "seat_category",
+                            "exam",
+                            "unit",
+                            "quota",
+                            "choice_code",
+                        )
+                        if row.record.get(key) is not None
+                    },
+                }
                 if rank is not None:
+                    values["closing_rank"] = str(rank)
                     text += f" Published closing merit rank: {rank}."
                 if personalised:
                     historical = (
@@ -932,6 +965,12 @@ class ChatService:
                             "intake",
                             f"{record['branch']} · {p.year} · {record.get('quota') or 'published intake'}: {record['amount']} seats. Choice code {record['choice_code']}.",
                             [row],
+                            {
+                                "seats": str(record["amount"]),
+                                "branch": record["branch"],
+                                "academic_year": p.year,
+                                "choice_code": record["choice_code"],
+                            },
                         )
                     if not rows:
                         e.limits.append(
@@ -944,10 +983,18 @@ class ChatService:
                 e, "deadline", academic_year=p.year, programme=p.programme, route=p.route
             )
             for item in rows[:2]:
+                published_date = item.record.get("event_date")
+                if published_date is None:
+                    continue
                 e.add(
                     "deadline",
                     f"{item.record['details']['metric']}: {item.record['event_date']} ({p.year}, {item.route}).",
                     [item],
+                    {
+                        "date": str(published_date),
+                        "academic_year": p.year,
+                        **({"route": item.route} if item.route else {}),
+                    },
                 )
             if not rows and p.year >= "2027-28":
                 e.limits.append(
@@ -972,6 +1019,12 @@ class ChatService:
                             "placement",
                             f"{branch} · {p.year} · {record['details']['metric']}: {record['amount']}%.",
                             [item],
+                            {
+                                "percentage": str(record["amount"]),
+                                "branch": branch,
+                                "academic_year": p.year,
+                                "metric": record["details"]["metric"],
+                            },
                         )
                 if not rows:
                     e.limits.append(

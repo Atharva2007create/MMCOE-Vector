@@ -60,6 +60,17 @@ def test_cors(client):
     assert allowed.headers["access-control-allow-origin"] == "http://localhost:3000"
     blocked = client.get("/health", headers={"Origin": "https://other.invalid"})
     assert "access-control-allow-origin" not in blocked.headers
+    assert "Retry-After" in allowed.headers["access-control-expose-headers"]
+    saved_settings = client.options(
+        "/api/v1/chat/conversations/00000000-0000-4000-8000-000000000000/language",
+        headers={
+            "Origin": "http://127.0.0.1:3000",
+            "Access-Control-Request-Method": "PUT",
+            "Access-Control-Request-Headers": "Authorization,Content-Type",
+        },
+    )
+    assert saved_settings.status_code == 200
+    assert saved_settings.headers["access-control-allow-origin"] == "http://127.0.0.1:3000"
 
 
 def test_configuration(monkeypatch):

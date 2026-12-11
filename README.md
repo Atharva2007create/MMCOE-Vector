@@ -45,3 +45,5 @@ Phase 3 exposes an admissions chat backend under `/api/v1/chat`. See the [Phase 
 Phase 4 adds English, Hindi and Marathi chat responses, Roman and mixed-language input, and per-conversation language preferences. See the [Phase 4 report](docs/phases/PHASE_4_REPORT.md) for the API, local evaluation commands and known localisation limits.
 
 Phase 5 provides the responsive multilingual frontend. See the [Phase 5 report](docs/phases/PHASE_5_REPORT.md) for the supported interface, verification commands and Phase 6 integration handover.
+
+Phase 6 integrates the live admissions API, anonymous sessions, reply preferences and reliable retries. See the [Phase 6 report](docs/phases/PHASE_6_REPORT.md) for the integration contract, local checks and acceptance status.

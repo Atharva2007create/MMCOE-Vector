@@ -1,5 +1,6 @@
 const config = {
   agentRules: false,
+  allowedDevOrigins: ["127.0.0.1"],
   experimental: { agentUpgrade: false },
   poweredByHeader: false,
   async headers() {

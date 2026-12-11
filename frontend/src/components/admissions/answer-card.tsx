@@ -35,6 +35,14 @@ const requirements: Record<string, Label> = {
   conditional: "ifApplicable",
   institution_confirmation_required: "confirmInstitution",
 };
+const feeLabels: Record<string, Label> = {
+  tuition: "tuition",
+  development: "developmentFee",
+  approved_total: "approvedFee",
+  fee_and_mess: "hostelMess",
+  refundable_deposit: "refundableDeposit",
+  total: "hostelTotal",
+};
 
 function SourceList({ sources, t }: { sources: Citation[]; t: Translate }) {
   if (!sources.length) return null;
@@ -57,6 +65,8 @@ function SourceList({ sources, t }: { sources: Citation[]; t: Translate }) {
                   {[
                     authority(source.source_family)?.name,
                     source.academic_year,
+                    source.published_on &&
+                      `${t("publishedOn")} ${source.published_on}`,
                     source.page != null && `${t("page")} ${source.page}`,
                     source.section,
                   ]
@@ -88,7 +98,22 @@ function BlockGroup({ group, t }: { group: Block[]; t: Translate }) {
   const kind = group[0].kind;
   const text = (block: Block) => (
     <>
-      {block.text}
+      {block.kind === "fee" &&
+      Object.hasOwn(feeLabels, block.values.fee_component) ? (
+        <>
+          <strong>{t(feeLabels[block.values.fee_component])}</strong>
+          <br />
+          {[
+            block.values.programme,
+            block.values.academic_year,
+            block.values.route,
+          ]
+            .filter(Boolean)
+            .join(" · ")}
+        </>
+      ) : (
+        block.text
+      )}
       {block.citations.length > 0 && (
         <span className="citation-mark">
           {" "}
@@ -103,7 +128,9 @@ function BlockGroup({ group, t }: { group: Block[]; t: Translate }) {
     ? "INR"
     : kind === "historical_cutoff"
       ? "recorded_cutoff"
-      : null;
+      : kind === "placement"
+        ? "percentage"
+        : null;
   const rows = valueKey && group.every((block) => !!block.values[valueKey]);
   const label = groupLabels[kind];
   return (
@@ -114,7 +141,9 @@ function BlockGroup({ group, t }: { group: Block[]; t: Translate }) {
           <thead>
             <tr>
               <th scope="col">{t("evidence")}</th>
-              <th scope="col">{t(money ? "amount" : "cutoff")}</th>
+              <th scope="col">
+                {t(money || kind === "placement" ? "amount" : "cutoff")}
+              </th>
             </tr>
           </thead>
           <tbody>
@@ -124,6 +153,7 @@ function BlockGroup({ group, t }: { group: Block[]; t: Translate }) {
                 <td className="verified-value">
                   {money ? "₹" : ""}
                   {block.values[valueKey]}
+                  {kind === "placement" && "%"}
                 </td>
               </tr>
             ))}
@@ -134,7 +164,7 @@ function BlockGroup({ group, t }: { group: Block[]; t: Translate }) {
           {group.map((block, i) => (
             <li key={i}>
               {text(block)}
-              {block.values.requirement in requirements && (
+              {Object.hasOwn(requirements, block.values.requirement) && (
                 <small>{t(requirements[block.values.requirement])}</small>
               )}
             </li>

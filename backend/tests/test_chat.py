@@ -1,5 +1,6 @@
 import json
 import os
+from concurrent.futures import ThreadPoolExecutor
 from decimal import Decimal
 from pathlib import Path
 from uuid import uuid4
@@ -314,3 +315,59 @@ def test_anonymous_chat_lifecycle(monkeypatch):
         with pytest.raises(HTTPException) as error:
             limiter.rate("isolated-test-peer")
         assert error.value.status_code == 429
+
+
+@pytest.mark.integration
+def test_owned_request_replay_and_privacy(monkeypatch):
+    url = os.environ.get("TEST_DATABASE_URL")
+    if not url:
+        pytest.skip("Dedicated PostgreSQL required")
+    monkeypatch.setenv("DATABASE_URL", url)
+    command.upgrade(Config(str(Path(__file__).resolve().parents[1] / "alembic.ini")), "head")
+    with TestClient(create_app(Settings(app_env="test", chat_requests_per_minute=60))) as client:
+
+        def session():
+            value = client.post("/api/v1/chat/conversations").json()
+            return (
+                f"/api/v1/chat/conversations/{value['conversation_id']}",
+                {"Authorization": f"Bearer {value['token']}"},
+            )
+
+        route, token = session()
+        other_route, other_token = session()
+        payload = {"message": "hello", "request_id": str(uuid4())}
+
+        def send():
+            return client.post(route + "/messages", headers=token, json=payload)
+
+        try:
+            with ThreadPoolExecutor(max_workers=2) as pool:
+                replies = list(pool.map(lambda _: send(), range(2)))
+            assert [reply.status_code for reply in replies] == [200, 200]
+            assert replies[0].json() == replies[1].json()
+            assert len(client.get(route + "/messages", headers=token).json()) == 1
+            assert (
+                client.post(
+                    route + "/messages", headers=token, json={**payload, "message": "different"}
+                ).status_code
+                == 409
+            )
+            assert (
+                client.post(route + "/messages", headers=other_token, json=payload).status_code
+                == 404
+            )
+            assert client.delete(route, headers=other_token).status_code == 404
+            other = client.post(other_route + "/messages", headers=other_token, json=payload)
+            assert other.status_code == 200
+            assert other.json()["message_id"] != replies[0].json()["message_id"]
+
+            private = {"message": "My email is student@example.invalid", "request_id": str(uuid4())}
+            initial = client.post(route + "/messages", headers=token, json=private)
+            assert initial.json()["status"] == "clarification_required"
+            assert client.post(route + "/messages", headers=token, json=private).status_code == 410
+            assert len(client.get(route + "/messages", headers=token).json()) == 1
+            assert client.delete(route + "/context", headers=token).status_code == 204
+            assert send().status_code == 410
+        finally:
+            assert client.delete(route, headers=token).status_code == 204
+            assert client.delete(other_route, headers=other_token).status_code == 204

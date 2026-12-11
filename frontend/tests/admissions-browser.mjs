@@ -42,6 +42,7 @@ try {
   let outstanding = false;
   let messages = [];
   const sessions = new Map();
+  const preferences = new Map();
   const context = await browser.newContext({
     viewport: { width: 1440, height: 1024 },
     reducedMotion: "reduce",
@@ -58,6 +59,7 @@ try {
       const id = randomUUID();
       const token = "T".repeat(43);
       sessions.set(id, []);
+      preferences.set(id, { language: "auto", script: null });
       return respond(
         {
           conversation_id: id,
@@ -76,7 +78,13 @@ try {
       return respond({}, 404);
     if (request.method() === "DELETE") {
       sessions.delete(id);
+      preferences.delete(id);
       return route.fulfill({ status: 204 });
+    }
+    if (parts.at(-1) === "language") {
+      if (request.method() === "PUT")
+        preferences.set(id, request.postDataJSON());
+      return respond(preferences.get(id));
     }
     if (request.method() === "GET") return respond(history);
     const payload = request.postDataJSON();

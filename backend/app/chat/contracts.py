@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetime import date, datetime
 from decimal import Decimal
 from typing import Literal
 from uuid import UUID
@@ -23,10 +23,11 @@ class Contract(BaseModel):
 
 
 class Message(Contract):
-    message: str = Field(min_length=1, max_length=1500, repr=False)
+    message: str = Field(min_length=1, max_length=1500, pattern=r"\S", repr=False)
     language: Literal["en", "hi", "mr"] | None = None
     response_language: LanguageMode | None = None
     response_script: OutputScript | None = None
+    request_id: UUID | None = None
 
 
 class LanguagePreference(Contract):
@@ -78,6 +79,7 @@ class Citation(Contract):
     section: str | None = None
     page: int | None = None
     record_id: str | None = None
+    published_on: date | None = None
 
 
 class Block(Contract):

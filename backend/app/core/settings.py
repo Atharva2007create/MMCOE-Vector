@@ -21,7 +21,7 @@ class Settings(BaseSettings):
     postgres_user: str = "mmcoe_vector"
     postgres_password: SecretStr | None = None
     database_url: SecretStr | None = None
-    cors_allowed_origins: str = "http://localhost:3000"
+    cors_allowed_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
     ai_provider: str = "gemini"
     gemini_api_key: SecretStr | None = None
     gemini_model: str = ""

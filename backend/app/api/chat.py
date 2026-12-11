@@ -41,7 +41,10 @@ def status(request: Request):
     try:
         with store(request).engine.connect() as conn:
             available = bool(
-                conn.scalar(text("SELECT to_regclass('chat_conversation') IS NOT NULL"))
+                conn.scalar(
+                    text("""SELECT to_regclass('chat_conversation') IS NOT NULL
+                    AND to_regclass('chat_request') IS NOT NULL""")
+                )
             )
     except (SQLAlchemyError, HTTPException):
         pass
@@ -64,6 +67,10 @@ def create(request: Request):
 @router.post(
     "/conversations/{identifier}/messages",
     response_model=Answer,
+    responses={
+        409: {"description": "Request identifier already used with a different payload."},
+        410: {"description": "Request completed, but its reply is unavailable for replay."},
+    },
     openapi_extra={
         "requestBody": {
             "required": True,

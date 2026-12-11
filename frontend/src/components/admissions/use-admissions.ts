@@ -10,6 +10,7 @@ import {
   type Answer,
   type ChatApi,
   type Message,
+  type Preference,
   type ReplyLanguage,
   type ReplyScript,
   type Session,
@@ -23,13 +24,14 @@ type Outcome =
   | { kind: "answer"; answer: Answer }
   | { kind: "failed"; reason: Failure; uncertain: boolean; retryAt?: number }
   | { kind: "stopped"; uncertain: boolean }
-  | { kind: "recovered" };
+  | { kind: "finished"; reason: "replyUnavailable" | "requestConflict" };
 export type Turn = {
   id: string;
   payload?: Message;
   outcome: Outcome;
 };
 const sessionKey = "mmcoe:owner-session";
+const validationId = "00000000-0000-4000-8000-000000000000";
 const allowedViews = new Set<View>([
   "home",
   "links",
@@ -97,7 +99,12 @@ export function useAdmissions(api: ChatApi = chatApi) {
   const [session, setSession] = useState<Session | null>(null);
   const [turns, setTurns] = useState<Turn[]>([]);
   const [notice, setNotice] = useState<
-    "deleted" | "restored" | "expired" | "unavailableSession" | null
+    | "deleted"
+    | "restored"
+    | "historyUnavailable"
+    | "expired"
+    | "unavailableSession"
+    | null
   >(null);
   const [recovering, setRecovering] = useState(true);
   const [freshDialog, setFreshDialog] = useState(false);
@@ -112,8 +119,10 @@ export function useAdmissions(api: ChatApi = chatApi) {
   const scrollPositions = useRef(new Map<View, number>());
   const region = useRef<HTMLElement>(null);
   const currentView = useRef<View>("home");
-  const known = useRef(new Set<string>());
-  const attemptedAt = useRef(new Map<string, number>());
+  const selection = useRef<Preference>({ language: "auto", script: "native" });
+  const dirtyPreference = useRef<Preference | null>(null);
+  const preferenceQueue = useRef<Promise<void>>(Promise.resolve());
+  const [preferenceFailed, setPreferenceFailed] = useState(false);
 
   const changeView = useCallback(
     (target: View, historyMode: "push" | "replace" | "pop" = "push") => {
@@ -153,6 +162,36 @@ export function useAdmissions(api: ChatApi = chatApi) {
     request?.controller.abort();
     return request;
   }, []);
+
+  const savePreference = useCallback(() => {
+    const session = owner.current;
+    const preference = dirtyPreference.current;
+    if (!session || !preference || active.current || deleteAction.current)
+      return;
+    dirtyPreference.current = null;
+    preferenceQueue.current = preferenceQueue.current.then(async () => {
+      if (owner.current !== session || selection.current !== preference) return;
+      try {
+        await api.setPreference(session, preference, AbortSignal.timeout(9000));
+        if (owner.current === session && selection.current === preference)
+          setPreferenceFailed(false);
+      } catch {
+        if (owner.current === session && selection.current === preference) {
+          dirtyPreference.current ??= preference;
+          setPreferenceFailed(true);
+        }
+      }
+    });
+  }, [api]);
+
+  function changePreference(preference: Preference) {
+    selection.current = preference;
+    dirtyPreference.current = preference;
+    setReplyLanguage(preference.language);
+    setScript(preference.script ?? "native");
+    setPreferenceFailed(false);
+    savePreference();
+  }
 
   const checkAvailability = useCallback(
     async (signal = AbortSignal.timeout(6000)) => {
@@ -196,16 +235,31 @@ export function useAdmissions(api: ChatApi = chatApi) {
         return;
       }
       try {
-        const answers = await api.history(
-          saved,
-          AbortSignal.any([lifetime.signal, AbortSignal.timeout(9000)]),
-        );
+        const signal = AbortSignal.any([
+          lifetime.signal,
+          AbortSignal.timeout(9000),
+        ]);
+        const initialPreference = selection.current;
+        const [answers, preference] = await Promise.allSettled([
+          api.history(saved, signal),
+          api.getPreference(saved, signal),
+        ]);
         if (lifetime.signal.aborted) return;
+        if (answers.status === "rejected") throw answers.reason;
         updateOwner(saved);
-        known.current = new Set(answers.map((answer) => answer.message_id));
-        setTurns(storedTurns(answers));
+        if (
+          preference.status === "fulfilled" &&
+          selection.current === initialPreference &&
+          !dirtyPreference.current
+        ) {
+          selection.current = preference.value;
+          setReplyLanguage(preference.value.language);
+          setScript(preference.value.script ?? "native");
+        }
+        savePreference();
+        setTurns(storedTurns(answers.value));
         setNotice("restored");
-        if (answers.length) changeView("chat", "replace");
+        if (answers.value.length) changeView("chat", "replace");
       } catch (error) {
         if (lifetime.signal.aborted) return;
         if (error instanceof ApiError && [401, 404].includes(error.status)) {
@@ -214,7 +268,7 @@ export function useAdmissions(api: ChatApi = chatApi) {
         } else {
           // Keep an owned handle so a temporary outage can be retried without discarding it.
           updateOwner(saved);
-          setNotice("restored");
+          setNotice("historyUnavailable");
         }
       } finally {
         if (!lifetime.signal.aborted) setRecovering(false);
@@ -235,7 +289,14 @@ export function useAdmissions(api: ChatApi = chatApi) {
       window.removeEventListener("popstate", handlePop);
       window.removeEventListener("hashchange", handlePop);
     };
-  }, [api, changeView, checkAvailability, endRequest, updateOwner]);
+  }, [
+    api,
+    changeView,
+    checkAvailability,
+    endRequest,
+    savePreference,
+    updateOwner,
+  ]);
 
   function setOutcome(id: string, outcome: Outcome) {
     setTurns((entries) =>
@@ -246,8 +307,8 @@ export function useAdmissions(api: ChatApi = chatApi) {
   function clearConversation() {
     endRequest();
     updateOwner(null);
-    known.current.clear();
-    attemptedAt.current.clear();
+    dirtyPreference.current = selection.current;
+    setPreferenceFailed(false);
     scrollPositions.current.delete("chat");
     setTurns([]);
     changeView("home", "replace");
@@ -267,6 +328,7 @@ export function useAdmissions(api: ChatApi = chatApi) {
     message,
     response_language: replyLanguage,
     response_script: script,
+    request_id: validationId,
   });
 
   async function run(payload: Message, previous?: Turn) {
@@ -289,6 +351,8 @@ export function useAdmissions(api: ChatApi = chatApi) {
     }
 
     const id = previous?.id ?? crypto.randomUUID();
+    const body = { ...payload, request_id: id };
+    const preferenceAtSend = selection.current;
     const controller = new AbortController();
     const request = { id, controller, submitted: false };
     active.current = request;
@@ -302,56 +366,66 @@ export function useAdmissions(api: ChatApi = chatApi) {
     else {
       setTurns((entries) => [
         ...entries,
-        { id, payload, outcome: { kind: "pending" } },
+        { id, payload: body, outcome: { kind: "pending" } },
       ]);
       if (draft === payload.message) setDraft("");
     }
 
     try {
       let owned = owner.current;
-      const uncertain =
-        previous?.outcome.kind === "stopped" ||
-        previous?.outcome.kind === "failed"
-          ? previous.outcome.uncertain
-          : false;
-      if (owned && uncertain) {
-        const existing = await api.history(owned, signal);
-        if (!isCurrent()) return;
-        // History carries assistant replies but cannot prove which prompt produced one.
-        const candidates = existing.filter(
-          (item) =>
-            !known.current.has(item.message_id) &&
-            Date.parse(item.timestamp) >=
-              (attemptedAt.current.get(id) ?? Infinity),
-        );
-        if (candidates.length) {
-          candidates.forEach((item) => known.current.add(item.message_id));
-          setOutcome(id, { kind: "recovered" });
-          setTurns((items) => [...items, ...storedTurns(candidates)]);
-          return;
-        }
-      }
+      await preferenceQueue.current;
+      if (!isCurrent()) return;
       if (!owned) {
         owned = await api.create(signal);
         if (!isCurrent()) return;
         updateOwner(owned);
       }
-      attemptedAt.current.set(id, Date.now());
       request.submitted = true;
-      const result = await api.send(owned, payload, signal);
+      const result = await api.send(owned, body, signal);
       if (!isCurrent()) return;
-      known.current.add(result.message_id);
-      setOutcome(id, { kind: "answer", answer: result });
+      if (
+        !previous &&
+        !dirtyPreference.current &&
+        selection.current === preferenceAtSend &&
+        (result.conversation_language !== preferenceAtSend.language ||
+          (result.answer_language !== "en" &&
+            result.answer_script !== body.response_script))
+      ) {
+        const saved = await api
+          .getPreference(
+            owned,
+            AbortSignal.any([signal, AbortSignal.timeout(4000)]),
+          )
+          .catch(() => null);
+        if (saved && isCurrent() && selection.current === preferenceAtSend) {
+          selection.current = saved;
+          setReplyLanguage(saved.language);
+          setScript(saved.script ?? "native");
+        }
+      }
+      if (isCurrent()) {
+        setOutcome(id, { kind: "answer", answer: result });
+        if (previous && result.status !== "service_unavailable")
+          setDraft((current) => (current === payload.message ? "" : current));
+      }
     } catch (error) {
       if (!isCurrent()) return;
       if (error instanceof ApiError && [401, 404].includes(error.status))
         loseSession("unavailableSession", payload.message);
-      else {
+      else if (error instanceof ApiError && [409, 410].includes(error.status)) {
+        setOutcome(id, {
+          kind: "finished",
+          reason: error.status === 410 ? "replyUnavailable" : "requestConflict",
+        });
+      } else {
         setOutcome(id, failure(error, request.submitted));
         setDraft((current) => current || payload.message);
       }
     } finally {
-      if (isCurrent()) active.current = null;
+      if (isCurrent()) {
+        active.current = null;
+        savePreference();
+      }
     }
   }
 
@@ -382,7 +456,7 @@ export function useAdmissions(api: ChatApi = chatApi) {
 
   function chooseLocale(value: Locale) {
     setLocale(value);
-    setReplyLanguage(value);
+    changePreference({ ...selection.current, language: value });
   }
   useEffect(() => {
     document.documentElement.lang = locale;
@@ -393,9 +467,13 @@ export function useAdmissions(api: ChatApi = chatApi) {
     locale,
     chooseLocale,
     replyLanguage,
-    setReplyLanguage,
+    setReplyLanguage: (language: ReplyLanguage) =>
+      changePreference({ ...selection.current, language }),
     script,
-    setScript,
+    setScript: (script: ReplyScript) =>
+      changePreference({ ...selection.current, script }),
+    preferenceFailed,
+    savePreference,
     draft,
     setDraft,
     availability,

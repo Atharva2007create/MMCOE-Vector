@@ -748,6 +748,7 @@ def additional_scholarship(service, evidence, params, query):
                 "scholarship_example",
                 f"The example maintenance allowance is ₹{result:.2f}.",
                 [benefits],
+                {"INR": f"{result:.2f}", "estimate": "maintenance_example"},
             )
     evidence.limits.append(
         "Current-cycle terms and any actual award need official confirmation. No award is deducted from payable fees."
@@ -839,6 +840,7 @@ def rajarshi_guidance(service, evidence, params, query):
             "scholarship_example",
             f"The covered components in that hypothetical example total ₹{amount:.2f}.",
             [benefits],
+            {"INR": f"{amount:.2f}", "estimate": "hypothetical_reimbursement"},
         )
     if (
         not example
@@ -862,7 +864,7 @@ def rajarshi_guidance(service, evidence, params, query):
                 "scholarship_example",
                 f"Estimated tuition component only: ₹{amount:.2f} if approved. The exam fee component is unavailable for this estimate.",
                 [benefits, tuition[0]],
-                {"estimate": "tuition_only"},
+                {"estimate": "tuition_only", "INR": f"{amount:.2f}"},
             )
     evidence.limits.append(
         "The official application is linked from the cited MahaDBT scheme. Confirm the application window, individual eligibility, approval and actual payable fees separately."

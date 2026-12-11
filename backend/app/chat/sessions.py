@@ -16,6 +16,11 @@ def digest(value):
     return hashlib.sha256(value.encode()).hexdigest()
 
 
+def payload_mac(message, token):
+    payload = message.model_dump_json(exclude={"request_id"}).encode()
+    return hmac.new(token.encode(), payload, hashlib.sha256).hexdigest()
+
+
 class SessionStore:
     def __init__(self, engine, settings):
         self.engine = engine
@@ -63,6 +68,26 @@ class SessionStore:
     def send(self, identifier, token, message, service):
         with self.engine.begin() as conn:
             context = self.owned(conn, identifier, token)
+            request = None
+            if message.request_id is not None:
+                request = {
+                    "conversation": identifier,
+                    "request": message.request_id,
+                    "mac": payload_mac(message, token),
+                }
+                previous = conn.execute(
+                    text("""SELECT r.payload_mac, m.response FROM chat_request r
+                    LEFT JOIN chat_message m ON m.id = r.response_id
+                        AND m.conversation_id = r.conversation_id
+                    WHERE r.conversation_id = :conversation AND r.request_id = :request"""),
+                    request,
+                ).first()
+                if previous is not None:
+                    if not hmac.compare_digest(previous.payload_mac, request["mac"]):
+                        raise HTTPException(409)
+                    if previous.response is None:
+                        raise HTTPException(410)
+                    return Answer.model_validate(previous.response)
             answer, updated = service.answer(
                 message.message,
                 context,
@@ -71,6 +96,9 @@ class SessionStore:
                 message.response_language,
                 message.response_script,
             )
+            if request is not None and answer.status == "service_unavailable":
+                # A failed retrieval can be retried without committing context or a result.
+                return answer
             conn.execute(
                 text("UPDATE chat_conversation SET context=CAST(:context AS jsonb) WHERE id=:id"),
                 {"id": identifier, "context": updated.model_dump_json(exclude_none=True)},
@@ -87,13 +115,14 @@ class SessionStore:
                 "qualification",
                 "candidature",
             }
-            if (
+            retain_answer = (
                 not sensitive & fields.keys()
                 and not PROFILE_FIELD.search(message.message)
                 and "Q47" not in answer.intents
                 and answer.status
                 not in {"out_of_scope", "clarification_required", "service_unavailable"}
-            ):
+            )
+            if retain_answer:
                 conn.execute(
                     text("""INSERT INTO chat_message(id, conversation_id, created_at, response)
                     VALUES (:message_id, :id, :time, CAST(:response AS jsonb))"""),
@@ -108,6 +137,12 @@ class SessionStore:
                     text("""DELETE FROM chat_message WHERE conversation_id=:id AND id IN (
                     SELECT id FROM chat_message WHERE conversation_id=:id ORDER BY created_at DESC, id DESC OFFSET :keep)"""),
                     {"id": identifier, "keep": self.settings.chat_history_limit},
+                )
+            if request is not None:
+                conn.execute(
+                    text("""INSERT INTO chat_request (conversation_id, request_id, payload_mac, response_id)
+                    VALUES (:conversation, :request, :mac, :response)"""),
+                    {**request, "response": answer.message_id if retain_answer else None},
                 )
             return answer
 

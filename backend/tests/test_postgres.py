@@ -28,7 +28,10 @@ def test_migrate_connect_and_verify_vector(monkeypatch):
         assert client.get("/ready").json() == {"status": "ready", "database_ready": True}
         assert client.get("/api/v1/status").json()["database_ready"] is True
         with client.app.state.engine.connect() as connection:
-            assert connection.scalar(text("SELECT version_num FROM alembic_version")) == "0003_chat"
+            assert (
+                connection.scalar(text("SELECT version_num FROM alembic_version"))
+                == "0004_chat_requests"
+            )
             version = connection.scalar(
                 text("SELECT extversion FROM pg_extension WHERE extname='vector'")
             )

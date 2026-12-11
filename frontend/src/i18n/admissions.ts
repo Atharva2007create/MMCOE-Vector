@@ -152,10 +152,10 @@ const words = {
     "उत्तर प्राप्त नहीं हुआ। संभव है कि सेवा ने प्रश्न स्वीकार कर लिया हो।",
     "उत्तर मिळाले नाही. सेवेने प्रश्न स्वीकारला असण्याची शक्यता आहे.",
   ],
-  duplicateRisk: [
-    "Retry may submit the question again.",
-    "फिर कोशिश करने पर प्रश्न दोबारा भेजा जा सकता है।",
-    "पुन्हा प्रयत्न केल्यास प्रश्न पुन्हा पाठवला जाऊ शकतो.",
+  sameRequest: [
+    "Retry checks the same request.",
+    "फिर कोशिश करने पर उसी अनुरोध की स्थिति जाँची जाएगी।",
+    "पुन्हा प्रयत्न केल्यावर त्याच विनंतीची स्थिती तपासली जाईल.",
   ],
   busy: [
     "The service is busy. Wait before trying again.",
@@ -205,10 +205,39 @@ const words = {
     "रीफ़्रेश के बाद केवल सहेजे गए सहायक उत्तर उपलब्ध हैं।",
     "पान पुन्हा उघडल्यावर फक्त जतन केलेली सहाय्यकाची उत्तरे उपलब्ध असतात.",
   ],
-  recovered: [
-    "A saved reply for this conversation is available. Review it before resending.",
-    "इस बातचीत का एक सहेजा गया उत्तर उपलब्ध है। दोबारा भेजने से पहले उसे देखें।",
-    "या संभाषणाचे जतन केलेले उत्तर उपलब्ध आहे. प्रश्न पुन्हा पाठवण्यापूर्वी ते पाहा.",
+  historyUnavailable: [
+    "Saved replies could not be loaded.",
+    "सहेजे गए उत्तर लोड नहीं हो सके।",
+    "जतन केलेली उत्तरे उघडता आली नाहीत.",
+  ],
+  replyUnavailable: [
+    "The request completed and its reply is unavailable for recovery.",
+    "अनुरोध पूरा हो गया, लेकिन उसका उत्तर फिर से प्राप्त नहीं किया जा सकता।",
+    "विनंती पूर्ण झाली आहे, पण तिचे उत्तर पुन्हा मिळवता येत नाही.",
+  ],
+  requestConflict: [
+    "This request identifier was already used. Send a new question to continue.",
+    "इस अनुरोध का पहचान क्रमांक पहले इस्तेमाल हो चुका है। आगे बढ़ने के लिए नया प्रश्न भेजें।",
+    "हा विनंती क्रमांक आधी वापरला आहे. पुढे जाण्यासाठी नवीन प्रश्न पाठवा.",
+  ],
+  preferenceFailed: [
+    "Reply settings could not be saved to this conversation.",
+    "इस बातचीत के लिए उत्तर की सेटिंग सहेजी नहीं जा सकी।",
+    "या संभाषणासाठी उत्तराची सेटिंग जतन झाली नाही.",
+  ],
+  publishedOn: ["Published", "प्रकाशित", "प्रकाशित"],
+  tuition: ["Tuition", "शिक्षण शुल्क", "शिक्षण शुल्क"],
+  developmentFee: ["Development fee", "विकास शुल्क", "विकास शुल्क"],
+  hostelMess: ["Hostel and mess", "छात्रावास और भोजन", "वसतिगृह व भोजन"],
+  refundableDeposit: [
+    "Refundable deposit",
+    "वापसी योग्य जमा",
+    "परत मिळणारी अनामत",
+  ],
+  hostelTotal: [
+    "Published hostel total",
+    "प्रकाशित कुल आवास शुल्क",
+    "प्रकाशित एकूण निवास शुल्क",
   ],
   partial: ["Partial evidence", "आंशिक प्रमाण", "अंशतः उपलब्ध पुरावे"],
   conflict: ["Conflicting evidence", "परस्पर विरोधी प्रमाण", "परस्परविरोधी पुरावे"],

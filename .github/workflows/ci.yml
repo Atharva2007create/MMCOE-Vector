@@ -86,6 +86,8 @@ jobs:
           docker compose --env-file .env.example config --quiet
           docker compose --env-file .env.example up --build --wait --wait-timeout 120
       - name: Check the real HTTP and database services
+        env:
+          SMOKE_FRONTEND_URL: http://127.0.0.1:3000
         run: |
           curl -fsS http://localhost:8000/health
           curl -fsS http://localhost:8000/ready

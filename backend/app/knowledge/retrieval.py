@@ -201,6 +201,7 @@ class Citation(BaseModel):
     table_no: int | None
     row_no: int | None
     active: bool
+    published_on: date | None = None
 
 
 class EvidenceResult(BaseModel):
@@ -228,7 +229,7 @@ class SearchResponse(BaseModel):
 
 CITATION_SELECT = """v.title, r.source_id AS source, r.url, v.final_url AS resolved_url,
     v.id AS version, v.artifact_id AS artifact, v.academic_year, v.examination_year,
-    v.language, e.page, e.section, e.table_no, e.row_no, v.active, v.review_status"""
+    v.language, e.page, e.section, e.table_no, e.row_no, v.active, v.review_status, v.published_on"""
 EVIDENCE_JOIN = """JOIN kb_version v ON v.id=e.version_id
     JOIN kb_document d ON d.id=v.document_id JOIN kb_resource r ON r.id=v.resource_id"""
 

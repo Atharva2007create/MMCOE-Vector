@@ -10,6 +10,7 @@ export type Message = {
   message: string;
   response_language: ReplyLanguage;
   response_script: ReplyScript;
+  request_id?: string;
 };
 export type Session = {
   conversation_id: string;
@@ -26,6 +27,7 @@ export type Citation = {
   section?: string | null;
   page?: number | null;
   record_id?: string | null;
+  published_on?: string | null;
 };
 export type Block = {
   kind: string;
@@ -99,7 +101,7 @@ const citation = (v: unknown): v is Citation =>
   ["id", "evidence_id", "source_family", "title", "url"].every((key) =>
     string(v[key]),
   ) &&
-  ["academic_year", "section", "record_id"].every((key) =>
+  ["academic_year", "section", "record_id", "published_on"].every((key) =>
     maybeString(v[key]),
   ) &&
   (v.page == null ||
