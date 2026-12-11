@@ -4,6 +4,11 @@ import re
 
 from .common import search_form
 
+MARATHI_ADMISSION_ENQUIRY = (
+    r"(?:प्रवेश(?:विषयक|ाची)?\s+(?:चौकशी|विचारपूस)(?:\s+कक्ष(?:ाचे|ाचा|ात)?)?"
+    r"|प्रवेशाबद्दल(?=.{0,42}चौकशी\s+(?:केंद्र|कक्ष)))"
+)
+
 # Retain the user text and add only the lexical equivalents of recognized terms.
 TERMS = tuple(
     (re.compile(pattern), aliases)
@@ -28,7 +33,7 @@ TERMS = tuple(
             "sports gym",
         ),
         (
-            r"प्रवेश चौकशी|प्रवेशविषयक चौकशी|दाखिल[ाे] की पूछताछ|admission enquiry",
+            MARATHI_ADMISSION_ENQUIRY + r"|दाखिल[ाे] की पूछताछ|admission enquiry",
             "admission enquiry cell",
         ),
         (r"उद्योजकता|उद्यमिता|entrepreneurship|startup", "entrepreneurship innovation"),
@@ -91,6 +96,8 @@ def aliases_for(query: str) -> list[str]:
 def requires_confirmation(query: str) -> bool:
     """Recognize requests whose answers require live access or a personal commitment."""
     value = search_form(query)
+    if re.search(r"\bunpublished\b|अप्रकाशित|अजून.{0,15}जाहीर\s+झालेल[ेी]\s+नाही", value):
+        return True
     if re.search(
         r"\bguarantee(?:d)?\b|\bpakka\b|\bguaranteed better\b|हमखास|हमी|nakkich.{0,30}milel|नक्की.{0,50}(?:आहे का|मिळेल)|पक्का|गारंटी",
         value,

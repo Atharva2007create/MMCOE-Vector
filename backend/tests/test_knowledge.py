@@ -4,6 +4,8 @@ from types import SimpleNamespace
 import pytest
 from pydantic import ValidationError
 
+from app.chat.contracts import Context
+from app.chat.query import understand
 from app.knowledge.common import stable_id
 from app.knowledge.corpus import academic_year, normalise, segments
 from app.knowledge.embeddings import DIMENSIONS, vector_literal
@@ -33,6 +35,28 @@ def test_normalises_real_year_shapes_and_preserves_indic_text():
     assert academic_year(None) is None
     assert normalise("  प्रवेश\t पात्रता\r\n  शिष्यवृत्ती\u0000  ") == "प्रवेश पात्रता\nशिष्यवृत्ती"
     assert stable_id("2025-26", "0615624511T") != stable_id("2026-27", "0615624511T")
+
+
+@pytest.mark.parametrize(
+    "question",
+    [
+        "प्रवेशाची विचारपूस कोणत्या अधिकृत कक्षाकडे करावी?",
+        "प्रवेशाबद्दल प्रश्न आहे. चौकशी केंद्राचे महाविद्यालयीन पान दाखवा.",
+        "प्रवेशाची विचारपूस करायला कोणाशी संपर्क करावा?",
+    ],
+)
+def test_marathi_admission_enquiry_matches_the_official_cell(question):
+    keywords, _ = document_keywords(question, "institution")
+    assert {"admission", "enquiry", "cell"} <= set(keywords.split())
+    assert "Q44" in understand(question, Context()).intents
+    unrelated, _ = document_keywords("फी भरण्याची चौकशी कुठे करावी?", "institution")
+    assert "enquiry" not in unrelated.split()
+
+
+def test_unpublished_claim_requires_confirmation():
+    assert requires_confirmation("Can you confirm the unpublished college ranking?")
+    assert requires_confirmation("अप्रकाशित क्रमवारी निश्चित सांगा.")
+    assert not requires_confirmation("Where is the published institute ranking report?")
 
 
 def test_chunks_keep_official_page_headings_and_labelled_table_cells():

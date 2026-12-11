@@ -113,6 +113,43 @@ def archived_knowledge():
 
 @pytest.mark.integration
 @pytest.mark.parametrize(
+    "question",
+    [
+        "What scholarship eligibility criteria apply to engineering students at MMCOE?",
+        "Scholarship eligibility and hostel support in 2025-26?",
+        "अभियांत्रिकीच्या विद्यार्थ्यांसाठी कोणत्या शिष्यवृत्तीच्या पात्रता अटी आहेत?",
+        "२०२५–२६ के लिए पंजाबराव छात्रावास भत्ता और छात्रवृत्ति की पात्रता बताइए।",
+    ],
+)
+def test_scholarship_criteria_do_not_cite_independent_admissions_rules(
+    archived_knowledge, question
+):
+    _, service = archived_knowledge
+    answer, _ = service.answer(question, Context(), uuid4())
+    assert "Q17" in answer.intents
+    assert answer.status in {"answered", "partially_answered", "information_unavailable"}
+    assert all(
+        block.kind not in {"admission_rule", "document_checklist"} for block in answer.blocks
+    )
+    assert all(citation.source_family == "MAHADBT" for citation in answer.citations)
+    if "पंजाबराव" in question:
+        assert any(block.kind == "scholarship_benefits" for block in answer.blocks)
+
+
+@pytest.mark.integration
+def test_explicit_admission_eligibility_remains_in_compound_scholarship_answer(archived_knowledge):
+    _, service = archived_knowledge
+    answer, _ = service.answer(
+        "Explain first-year B.Tech admission eligibility in 2026-27 and MahaDBT scholarships.",
+        Context(),
+        uuid4(),
+    )
+    assert {"Q04", "Q17"} <= set(answer.intents)
+    assert any(block.kind == "admission_rule" for block in answer.blocks)
+
+
+@pytest.mark.integration
+@pytest.mark.parametrize(
     ("query", "kind", "expected"),
     [
         (

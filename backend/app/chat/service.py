@@ -1074,6 +1074,24 @@ class ChatService:
                     "Your supplied attributes do not establish eligibility without a verified, applicable rule for each condition."
                 )
         rules = intents & {"Q04", "Q07", "Q08", "Q09", "Q10", "Q12", "Q13", "Q16"}
+        if "Q17" in intents:
+            # Eligibility and documents can describe the award rather than academic entry.
+            if not re.search(
+                r"\b(?:admission|academic|hsc|diploma)\s+eligib|"
+                r"\b(?:eligib\w*|qualify|apply)\s+(?:for|to)\b.{0,28}\badmission\b|"
+                r"प्रवेश.{0,14}पात्रता|प्रवेश.{0,14}योग्यता",
+                query,
+                re.I,
+            ):
+                rules.discard("Q04")
+            if not re.search(
+                r"\b(?:admission|cap|acap|reporting)\s+(?:documents?|checklist|originals)\b|"
+                r"\b(?:documents?|checklist|originals)\s+for\b.{0,28}\b(?:admission|reporting)\b|"
+                r"प्रवेश.{0,14}(?:कागदपत्र|दस्तावेज)",
+                query,
+                re.I,
+            ):
+                rules.discard("Q12")
         if rules and not ({"Q06", "Q47"} & intents and not rules & {"Q04", "Q12", "Q16"}):
             if "Q12" in rules:
                 handled_rules = staged_checklist(self, e, p, query) or cap_checklist(self, e, p)

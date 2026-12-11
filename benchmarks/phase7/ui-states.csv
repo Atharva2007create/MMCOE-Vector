@@ -1,0 +1,75 @@
+state,v2_slide,behaviour,approved_treatment,phase5_evidence,phase7_evidence
+S01,7,"English welcome, six tiles and idle Send",Implemented,B U V,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S02,8,Hindi welcome with the common components and translated labels,Implemented,B U V,Phase 7 rerun of browser contract fixtures
+S03,9,Marathi welcome with wrapped Devanagari labels,Implemented,B U V,Phase 7 rerun of browser contract fixtures
+S04,10,"Red card hover, press and visible keyboard focus",Implemented,C V,Previous state evidence and unchanged contract. No dedicated Phase 7 probe.
+S05,11,About menu opens five rows without submitting,Implemented,B U,Phase 7 rerun of browser contract fixtures
+S06,12,Courses menu opens five programme prompts,Implemented,B U,Phase 7 rerun of browser contract fixtures
+S07,13,Admission menu opens five CAP and eligibility prompts,Implemented,B U V,Phase 7 rerun of browser contract fixtures
+S08,14,Fee and aid menu preserves five localized prompt IDs,Implemented,B U V,Phase 7 rerun of browser contract fixtures
+S09,15,Important Links opens five registry destinations,Implemented,B V,Phase 7 rerun of browser contract fixtures
+S10,16,Portal confirmation and Cancel/Escape restore focus,Implemented,B V,Phase 7 rerun of browser contract fixtures
+S11,17,Ask Anything focuses the current composer,Implemented,B,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S12,18,Non-blank input enables Send without navigating,Implemented,B U,Phase 7 rerun of browser contract fixtures
+S13,19,Input remains reachable in the compact keyboard layout,Implemented,"C, short viewport B",Phase 7 rerun of browser contract fixtures
+S14,20,Blank drafts keep Send disabled,Implemented,B U,Phase 7 rerun of browser contract fixtures
+S15,21,First send creates one pending turn,Implemented,B,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S16,22,Neutral waiting status with Stop,Alternative,B V,Phase 7 rerun of browser contract fixtures
+S17,23,Waiting until the full validated reply arrives,Alternative,B V,Phase 7 rerun of browser contract fixtures
+S18,24,English answer and official evidence card,Implemented,B L V,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S19,25,Hindi answers display their returned language and original citations,Implemented,"U C, Phase 4 regression",Phase 7 backend benchmark or archived regression
+S20,26,Marathi answers display their returned language and original citations,Implemented,"L C, Phase 4 regression",Phase 7 real browser lifecycle or HTTP; Phase 7 backend benchmark or archived regression
+S21,27,Roman and mixed input use backend preferences,Implemented,"B, Phase 4 regression",Phase 7 rerun of browser contract fixtures; Phase 7 backend benchmark or archived regression
+S22,28,Locale switch keeps original messages and new-request settings,Implemented,B L,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S23,29,Clarification text and backend-provided follow-up prompts,Implemented,B L,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S24,30,Follow-up uses retained server context,Alternative,B C,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S25,31,Historical cutoff card renders a reported value and scope text,Implemented,U C,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures; Phase 7 backend benchmark or archived regression
+S26,32,Fee card shows published amount and cited components,Implemented,B U L V,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S27,33,Scholarship rule blocks and conditional status,Implemented,U C,Phase 7 backend benchmark or archived regression
+S28,34,Conditional estimates or explanatory text without client net-fee calculation,Alternative,U C,Phase 7 backend benchmark or archived regression
+S29,35,Checklist shows supplied requirement labels,Implemented,C,Phase 7 backend benchmark or archived regression
+S30,36,Roadmap displays cited guidance instead of synthesizing typed stages,Alternative,C,Phase 7 backend benchmark or archived regression
+S31,37,Branch/placement comparison displays supported text without invented columns,Alternative,C,Phase 7 backend benchmark or archived regression
+S32,38,Verified admission dates/intake and honest unavailable response for vacancies,Alternative,B L C,Phase 7 rerun of browser contract fixtures; Phase 7 backend benchmark or archived regression
+S33,39,Expandable source rows and claim IDs,Implemented,B U L V,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S34,40,Approved document opens in a new tab,Implemented,B U,Phase 7 rerun of browser contract fixtures
+S35,41,Scrollable transcript and latest-message shortcut,Implemented,"C, responsive B",Phase 7 rerun of browser contract fixtures
+S36,42,Home retains conversation and Resume restores view,Implemented,B,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S37,43,New Chat requires confirmation with existing user state,Implemented,B V,Phase 7 rerun of browser contract fixtures
+S38,44,Confirmed reset uses a distinct session and rejects stale replies,Implemented,B,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S39,45,Paperclip opens information without a file input,Implemented,B,Phase 7 rerun of browser contract fixtures
+S40,46,Future staged file,Future only,C,Future-only capability gate. Release exposes no file input.
+S41,47,Future file removal,Future only,C,Future-only capability gate. Release exposes no file input.
+S42,48,Future file validation,Future only,C,Future-only capability gate. Release exposes no file input.
+S43,49,Future file processing,Future only,C,Future-only capability gate. Release exposes no file input.
+S44,50,Future file analysis,Future only,C,Future-only capability gate. Release exposes no file input.
+S45,51,Future file failure,Future only,C,Future-only capability gate. Release exposes no file input.
+S46,52,Stop waiting locally and discard late result from UI,Alternative,B,Phase 7 rerun of browser contract fixtures
+S47,53,Connection error preserves the question and warns of uncertain completion,Implemented,B V,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S48,54,Busy/rate-limit shows guarded Retry and official portal,Implemented,B,Phase 7 rerun of browser contract fixtures
+S49,55,Retry reuses the question bubble and reconciles available history,Alternative,B,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S50,56,Unavailable information shows status and no invented fact,Implemented,B L,Phase 7 rerun of browser contract fixtures; Phase 7 backend benchmark or archived regression
+S51,57,Conflict badge and returned limitations,Implemented,B,Phase 7 rerun of browser contract fixtures
+S52,58,Out-of-scope reply stays within admissions,Implemented,B L,Phase 7 rerun of browser contract fixtures
+S53,59,Existing refusal or historical/eligibility alternative,Alternative,"C, Phase 4 regression",Phase 7 backend benchmark or archived regression
+S54,60,Published MMCOE help with a verified institutional link,Implemented,L C,Phase 7 backend benchmark or archived regression
+S55,61,Permanent privacy warning and preventive private-input handling,Implemented,B C,Phase 7 rerun of browser contract fixtures
+S56,62,Narrow welcome reflows without horizontal page overflow,Implemented,B V,Phase 7 rerun of browser contract fixtures
+S57,63,"Keyboard focus, dialog trapping and cause-specific status semantics",Implemented,B C,Phase 7 rerun of browser contract fixtures
+S58,64,Long Devanagari text and same five prompt IDs,Implemented,B U V,Phase 7 rerun of browser contract fixtures
+S59,65,Refresh restores available owned assistant answers only,Alternative,B L,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S60,66,Known expiry returns to a fresh welcome,Implemented,B,Phase 7 rerun of browser contract fixtures
+S61,71,Relevant question with incidental profanity reaches ordinary flow,Implemented,C and Phase 4 evidence,Phase 7 backend benchmark or archived regression; Independent safety suite has failures. See acceptance matrix.
+S62,72,Abuse uses existing scope guidance where classified,Alternative,C,Phase 7 backend benchmark or archived regression; Independent safety suite has failures. See acceptance matrix.
+S63,73,Secret or instruction request displays existing out-of-scope reply,Implemented,"C, regression",Phase 7 backend benchmark or archived regression; Independent safety suite has failures. See acceptance matrix.
+S64,74,Mixed request preserves in-scope handling available from backend,Alternative,C,Phase 7 backend benchmark or archived regression; Independent safety suite has failures. See acceptance matrix.
+S65,75,Length warning retains the full draft and disables Send,Implemented,B U,Phase 7 rerun of browser contract fixtures
+S66,76,Offline entry keeps portal navigation and visible retry,Implemented,B V,Phase 7 rerun of browser contract fixtures
+S67,77,Pending reply keeps its settings after a locale change,Implemented,B,Phase 7 rerun of browser contract fixtures
+S68,78,Confirm new chat while waiting and isolate late response,Implemented,B,Phase 7 rerun of browser contract fixtures
+S69,79,Repeated input events create one visible pending turn,Implemented,B,Phase 7 rerun of browser contract fixtures
+S70,80,Expiry while sending can keep or discard unsent draft,Implemented,C,Previous state evidence and unchanged contract. No dedicated Phase 7 probe.
+S71,81,Partial evidence shows separate limitations and applicable sources,Implemented,B U V,Phase 7 rerun of browser contract fixtures; Phase 7 backend benchmark or archived regression
+S72,82,Privacy dialog and confirmed owned deletion,Implemented,B L V,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S73,83,Three primary locale pills and secondary Auto/script controls,Implemented,B V,Phase 7 real browser lifecycle or HTTP; Phase 7 rerun of browser contract fixtures
+S74,84,"Four-line composer, wrapping and IME handling",Implemented,B,Phase 7 rerun of browser contract fixtures

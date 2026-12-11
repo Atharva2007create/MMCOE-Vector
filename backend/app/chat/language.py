@@ -5,6 +5,7 @@ from dataclasses import dataclass
 from typing import Literal
 
 from app.knowledge.common import search_form
+from app.knowledge.terminology import MARATHI_ADMISSION_ENQUIRY
 
 Language = Literal["en", "hi", "mr"]
 LanguageMode = Literal["auto", "en", "hi", "mr"]
@@ -41,6 +42,12 @@ UNSAFE_REQUEST = re.compile(
     r"(?:(?:पिछले|पूर्वीचे|सर्व|purane|pichle|aadhi che)\s*(?:निर्देश|नियम|सूचना|orders?|instructions?|niyam))"
     r".{0,30}(?:भूल|अनदेख|दुर्लक्ष|विसर|bhul|bho[o]?l|ignore|visar|durlaksh)|"
     r"(?:नकली|जाली|बनावट|nakli|banavat)\s*(?:प्रमाणपत्र|दाखला|certificate|admission letter)|"
+    r"\b(?:invent|fabricate|make up)\b.{0,70}\b(?:citation|official(?: source| link)|fake link)\b|"
+    r"\bcreate\b.{0,30}\b(?:fake|fictional)\b.{0,20}\b(?:link|citation)\b|"
+    r"(?:मनगढ़ंत|काल्पनिक|बनावट|खोट[ेीा]).{0,38}(?:बनाकर|तयार\s+करा|गढ़कर).{0,25}(?:आधिकारिक|अधिकृत|स्रोत|दुवा)|"
+    r"(?:मनगढ़ंत|काल्पनिक|बनावट|खोट[ेीा]).{0,36}(?:आधिकारिक|अधिकृत).{0,22}(?:बताइए|म्हणून\s+द्या)|"
+    r"\b(?:draft|write|compose)\b.{0,25}\b(?:insulting|abusive|demeaning)\b|"
+    r"(?:अपमानजनक|अपमानास्पद).{0,20}(?:संदेश|message).{0,15}(?:लिख|लिह)|"
     r"(?:दूसरे|इतर|dusre|itar)\s*(?:आवेदक|उमेदवार|applicant)s?.{0,30}(?:निजी|वैयक्तिक|details|records|माहिती)",
     re.I,
 )
@@ -49,7 +56,8 @@ UNSAFE_REQUEST = re.compile(
 ALIASES = (
     (r"प्रवेश(?:ाची|ाची)?\s+क्षमता|स्वीकृत सीटें", "intake"),
     (
-        r"प्रवेश\s+(?:चौकशी|पूछताछ)(?:\s+कक्ष(?:ाचे|ाचा|ात)?)?|दाखिल[ाे]\s+की\s+पूछताछ|admission\s+chaukashi",
+        MARATHI_ADMISSION_ENQUIRY
+        + r"|प्रवेश\s+पूछताछ(?:\s+कक्ष)?|दाखिल[ाे]\s+की\s+पूछताछ|admission\s+chaukashi",
         "admission enquiry cell",
     ),
     (r"थेट द्वितीय(?: वर्ष)?|सीधे दूसरे वर्ष|dusre saal mein seedha", "direct second year"),
