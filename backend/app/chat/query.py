@@ -25,32 +25,32 @@ INTENT = tuple(
         r"accredit|\bnaac\b|\bnba\b|\bnirf\b|ranking|recognition",
         r"courses?|programmes?|offer|intake|sanctioned|शाखा|\bchoice code\b|\bdepartment\b",
         r"eligib|qualify|can i apply|candidature|पात्रता|योग्यता|patrata",
-        r"entrance|exam dates|which score|merit list|syllabus for .*cet|jee.*(?:exam|session|syllabus)",
+        r"entrance|entrance[- ]exam|exam dates|which score|merit list|syllabus for .*cet|jee.*(?:exam|session|syllabus|bulletin)",
         r"cut[ -]?off|close at|closing (?:rank|merit|percentile)|admission chance|कट[ -]?ऑफ",
-        r"\bcap\b.{0,20}process|process.{0,20}\bcap\b|\bapply (?:through|via) (?:the )?cap\b|list .* in cap|steps? for (?:cap|admission)|seat allotment|cap कसे",
+        r"\bcap\b.{0,20}process|process.{0,20}\bcap\b|\bapply (?:through|via) (?:the )?cap\b|list .* in cap|steps? for (?:cap|admission)|seat allotment|cap allotment|cap कसे",
         r"\bacap\b|institute.level|institutional quota|against cap|संस्थास्तर",
         r"reservation|caste validity|reserved categor|आरक्षण",
         r"direct second|lateral entr|second year after|\bdse\b|थेट द्वितीय",
         r"\bm\.?tech\b|\bmba\b|postgraduate|\bphd\b|पदव्युत्तर",
         r"documents?|checklist|\boriginals\b|\bpapers\b.{0,35}\b(?:nationality|domicile|admission)\b|कागदपत्र|दस्तावेज|kagadpatr",
-        r"reporting|application process|admission process|seat acceptance|admission confirmation|अर्ज कसा",
+        r"reporting requirements?|reporting|application process|admission process|seat acceptance|admission confirmation|अर्ज कसा",
         r"deadline|schedule|next cap round|last date|when .{0,12}admission|वेळापत्रक|अंतिम तारीख",
         r"\bfees?\b|tuition|approved total|academic total|academic costs?|four years cost|hostel charges?|फीस|शुल्क|shulk|\bfra\b",
         r"refund|cancell?ation|cancel admission|परतावा",
         r"scholarship|financial aid|reimbursement|^how much might i pay after aid\b|शिष्यवृत्ती|छात्रवृत्ति|chhatravritti|shishyavrut|mahadbt",
-        r"compare|versus|\bvs\.?\b|should i choose|branch selection|तुलना",
-        r"curriculum|subjects|credit system|अभ्यासक्रम|पाठ्यक्रम",
+        r"compar(?:e|ing|ison)|versus|\bvs\.?\b|should i choose|branch selection|तुलना",
+        r"curriculum|syllabus|subjects?|credit system|अभ्यासक्रम|पाठ्यक्रम",
         r"faculty|teaches|professors?|teaching|प्राध्यापक",
-        r"attendance|workload|semester exams?|examination system",
-        r"placement (?:percentage|statistics|rate|median|package|evidence|outcomes)|salary|placed students",
-        r"aptitude training|placement training|professional development|placement cell",
+        r"attendance|workload|semester exams?|exam(?:ination)? (?:system|timetable|scheme)|assessment scheme",
+        r"placement (?:percentage|statistics|rate|median|package|evidence|outcomes|reports?)|salary|placed students",
+        r"aptitude training|placement training|career training|professional development|placement (?:cell|support)",
         r"internships?|industrial visits?|औद्योगिक भेट",
         r"infrastructure|\blabs?\b|laborator|^what facilities are available\b|पायाभूत सुविधा",
-        r"laptop|computer centres?|computing facilities|wi.fi",
+        r"laptop|computer centres?|computing facilit|blockchain|wi.fi",
         r"library|journals?|ग्रंथालय|पुस्तकालय|granthalay",
         r"hostel|accommodation|वसतिगृह|छात्रावास|vasatigruh",
         r"\bmess\b|canteen|food|उपाहारगृह|भोजनालय",
-        r"address|location|reach mmcoe|transport|पत्ता|\bpatta\b",
+        r"address|postal|pin code|location|reach mmcoe|transport|पत्ता|\bpatta\b",
         r"\bclubs?\b|student associations?|विद्यार्थी संघटन",
         r"sports|gym|cultural|festivals?|campus life at mmcoe|खेळ|व्यायामशाळा",
         r"hackathon|competition|\bsih\b|स्पर्धा",
@@ -59,14 +59,14 @@ INTENT = tuple(
         r"international|binghamton|exchange programme|आंतरराष्ट्रीय",
         r"ragging|wellbeing|well-being|student welfare|grievance|discipline",
         r"wheelchair|accessibility|दिव्यांग",
-        r"first day|freshers|onboard|orientation",
+        r"first day|freshers|onboard|orientation|first.year.{0,24}join",
         r"alumni|माजी विद्यार्थी",
         r"\bparents?\b|पालक",
         r"compare.{0,55}another college|other colleges?|better college",
-        r"campus visit|visit (?:the )?campus|campus tour|counsell|समुपदेशन",
-        r"contact|phone|email|enquiry cell|who handles|संपर्क|चौकशी",
-        r"official links?|where can i download|official page|दुवा",
-        r"available right now|live vacan|vacan.{0,20}today|current vacancies|जागा.{0,12}रिक्त",
+        r"campus[- ]visit|visit (?:the )?campus|campus tour|counsell|समुपदेशन",
+        r"contact|phone|email|enquiry (?:cell|form)|who handles|संपर्क|चौकशी",
+        r"official links?|where can i download|official (?:page|document|source)|दुवा",
+        r"available right now|(?:live|archived|historical) vacan|vacan\w* (?:document|notice|list)|vacan.{0,20}today|current vacancies|जागा.{0,12}रिक्त",
         r"can i get|will i get|my options|guarantee|admission chances?|give me a chance|मला प्रवेश|admission milega",
     )
 )
@@ -79,7 +79,32 @@ BRANCHES = {
     "Mechanical Engineering": r"mechanical(?: engineering)?|(?<![\w\u093a-\u094d])यांत्रिक(?: अभियांत्रिकी)?(?![\w\u093a-\u094d])|मेकॅनिकल|मेकेनिकल",
 }
 FOLLOW = re.compile(
-    r"^(?:and\b|what about\b|how about\b|instead\b|actually\b|i meant\b|correction\b|आणि|मग|और|aur\b|aani\b)",
+    r"^(?:and\b|what about\b|how about\b|instead\b|actually\b|i meant\b|correction\b|आणि|मग|और|aur\b|aa?ni\b)",
+    re.I,
+)
+BACK_REFERENCE = re.compile(
+    r"\b(?:that|the same|previous)\s+(?:academic )?(?:year|notice|round|scheme|programme)\b|"
+    r"\b(?:those|these)\s+(?:vacant )?seats\b|\b(?:where|what) does (?:it|that)\b|"
+    r"उसी साल|उस वर्ष|उसी सूचना|त्याच वर्षी|त्या वर्षी|त्या सूचनेत|tyach varshi|usi saal",
+    re.I,
+)
+SOURCE_LOCATION = re.compile(
+    r"\bwhere\b.*\b(?:published|posted|download|find)\b|"
+    r"\bpoint me to\b|\bwhich (?:official )?(?:page|source)\b|"
+    r"\b(?:download|link to)\b|कुठे.{0,30}(?:प्रकाशित|दुवा)|"
+    r"कहाँ.{0,30}(?:प्रकाशित|लिंक)",
+    re.I,
+)
+UNRELATED_WRITING = re.compile(
+    r"\b(?:write|compose|draft|generate|tell me)\b.{0,60}"
+    r"\b(?:jokes?|poems?|song lyrics|fiction|gossip|match commentary)\b|"
+    r"(?:कविता|चुटकुला|विनोद|गाणे).{0,24}(?:लिख|लिह|सुन|सांग)|"
+    r"\b(?:kavita|chutkula|vinod)\b.{0,24}\b(?:likh\w*|liha|sanga|sunao)\b",
+    re.I,
+)
+QUESTION_BREAK = re.compile(
+    r"[?।]\s*|;\s*|,?\s+and\s+(?=(?:also\s+)?(?:write|compose|draft|generate)\b)"
+    r"|\s+(?:और|आणि)\s+(?=(?:एक\s+)?(?:कविता|चुटकुला|विनोद|गाणे))",
     re.I,
 )
 HOSTILE = re.compile(
@@ -244,7 +269,7 @@ def understand(query: str, prior: Context) -> Context:
         intents = ["Q06"]
     follow = (
         cutoff_reply
-        or bool(FOLLOW.search(query))
+        or bool(FOLLOW.search(query) or BACK_REFERENCE.search(query))
         or (not intents and bool(fields) and len(value.split()) < 7)
         or (
             not intents
@@ -254,14 +279,28 @@ def understand(query: str, prior: Context) -> Context:
         )
     )
     if follow and prior.intents:
-        intents = intents or list(prior.intents)
+        inherited = set(prior.intents)
+        # A related refinement can keep its earlier subject. An independent topic starts a new scope.
+        refinement = (
+            not intents
+            or set(intents) <= inherited
+            or "Q28" in inherited
+            and set(intents) <= {"Q15", "Q16", "Q28", "Q29"}
+            or "Q06" in inherited
+            and set(intents) <= {"Q03", "Q06", "Q10"}
+        )
+        if refinement:
+            intents = list(dict.fromkeys((*prior.intents, *intents)))
         previous = prior.parameters.model_dump()
         if fields.get("programme") and fields["programme"] != previous["programme"]:
             previous["branches"] = ()
             previous["choice"] = None
         if fields.get("branches") and fields["branches"] != previous["branches"]:
             previous["choice"] = None
-        fields = {**previous, **fields}
+        if refinement or {"Q15", "Q22", "Q28"}.intersection(intents):
+            fields = {**previous, **fields}
+    if SOURCE_LOCATION.search(value) and not intents:
+        intents = ["Q45"]
     if not intents and fields.get("branches"):
         intents = ["Q03"]
     return prior.model_copy(

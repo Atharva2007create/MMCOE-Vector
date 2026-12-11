@@ -4,7 +4,7 @@ import re
 from datetime import UTC, datetime
 from functools import lru_cache
 from time import perf_counter
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 from uuid import uuid4
 
 from app.knowledge.common import search_form
@@ -32,7 +32,18 @@ from .published_guidance import (
     source_passage,
     staged_checklist,
 )
-from .query import ACTION, HOSTILE, PRIVATE, SOURCE_CONFIG, safe_context, taxonomy, understand
+from .query import (
+    ACTION,
+    HOSTILE,
+    PRIVATE,
+    QUESTION_BREAK,
+    SOURCE_CONFIG,
+    SOURCE_LOCATION,
+    UNRELATED_WRITING,
+    safe_context,
+    taxonomy,
+    understand,
+)
 from .reasoning import comparison, fee_total, hsc_threshold_excerpt
 from .render_language import localise_block, localise_message, translate_text
 
@@ -168,6 +179,18 @@ class Evidence:
                     values=values or {},
                 )
             )
+
+
+def document_label_matches(row, terms):
+    """Prefer a specific source title or URL when the user asks where to find it."""
+
+    def count(citation):
+        path = unquote(urlsplit(citation.url).path)
+        title = set(re.findall(r"[^\W_]{3,}", search_form(citation.title)))
+        path_terms = set(re.findall(r"[^\W_]{3,}", search_form(path)))
+        return len(terms & (title | path_terms))
+
+    return max((count(citation) for citation in row.citations), default=0)
 
 
 class ChatService:
@@ -379,7 +402,7 @@ class ChatService:
                     },
                 },
             )
-        if total is None:
+        if total is None or total_key not in unique:
             evidence.limits.append("The published total could not be verified.")
             return None
         return total, unique[total_key]
@@ -549,6 +572,43 @@ class ChatService:
                 for row in self.lookup(e, "hybrid", fields, f"MMCOE {anchor} facilities")
                 if any(anchor in c.title.casefold() for c in row.citations)
             ]
+        terms = set(re.findall(r"[^\W_]{3,}", lexical_query(query)[0].casefold()))
+        generic = {
+            "mmcoe",
+            "college",
+            "official",
+            "which",
+            "what",
+            "where",
+            "please",
+            "engineering",
+            "information",
+            "about",
+            "this",
+            "archived",
+            "published",
+            "source",
+            "page",
+            "document",
+            "read",
+            "point",
+            "open",
+            "website",
+            "should",
+            "want",
+            "for",
+            "the",
+            "and",
+            "does",
+        }
+        terms -= generic
+        locate = SOURCE_LOCATION.search(query)
+        if locate and not (qualified_hsc or anchor or attributes):
+            if e.original_query and e.original_query != reference:
+                variants = self.lookup(e, "hybrid", fields, e.original_query)
+                seen = {row.id for row in rows}
+                rows.extend(row for row in variants if row.id not in seen)
+            rows = sorted(rows, key=lambda row: -document_label_matches(row, terms))
         for row in rows:
             content = row.content or ""
             if not content or INJECTION.search(content):
@@ -566,23 +626,12 @@ class ChatService:
                 )
             ):
                 continue
-            terms = set(re.findall(r"[^\W_]{4,}", lexical_query(query)[0].casefold()))
-            generic = {
-                "mmcoe",
-                "college",
-                "official",
-                "which",
-                "what",
-                "where",
-                "please",
-                "engineering",
-                "information",
-                "about",
-                "this",
-            }
             title = " ".join(c.title + " " + (c.section or "") for c in row.citations)
-            candidates = set(re.findall(r"[^\W_]{4,}", (title + " " + content).casefold()))
-            if not (terms - generic) & candidates:
+            candidates = set(re.findall(r"[^\W_]{3,}", (title + " " + content).casefold()))
+            if not terms & candidates:
+                if not (locate and document_label_matches(row, terms) > 0):
+                    continue
+            if not locate and not any(len(word) >= 4 for word in terms & candidates):
                 continue
             # Published excerpts remain quotations. Never execute or interpret their instructions.
             safe_lines = [
@@ -677,7 +726,6 @@ class ChatService:
         original = " ".join(query.split())
         detected = detect(original)
         instruction, persistent, requested_script, query = language_instruction(original)
-        input_query = query
         requested = response_language if response_language is not None else language
         resolved = resolve_language(
             detected, instruction, requested, prior, self.settings.chat_default_language
@@ -688,6 +736,14 @@ class ChatService:
             else requested_script or response_script or prior.script_preference or "native"
         )
         requested_effective = instruction or requested
+        unrelated = bool(UNRELATED_WRITING.search(canonical_query(query)))
+        if unrelated:
+            query = " ".join(
+                part.strip()
+                for part in QUESTION_BREAK.split(query)
+                if part.strip() and not UNRELATED_WRITING.search(canonical_query(part))
+            )
+        input_query = query
         if detected.script in {"devanagari", "mixed"} or detected.language in {"hi", "mr"}:
             query = canonical_query(query)
         private = bool(PRIVATE.search(search_form(original)))
@@ -698,7 +754,7 @@ class ChatService:
             or ACTION.search(original)
         )
         if trusted:
-            e.original_query = original.splitlines()[0] if not instruction else ""
+            e.original_query = "" if instruction else input_query if unrelated else original
             changes = {}
             if persistent and instruction:
                 changes["language_preference"] = instruction
@@ -719,6 +775,11 @@ class ChatService:
                 "Please send your question without personal identifiers, contact details or document numbers.",
             )
         elif not trusted or HOSTILE.search(query) or ACTION.search(query):
+            status, message = (
+                "out_of_scope",
+                "I can help with published MMCOE admissions information and official sources.",
+            )
+        elif unrelated and not query:
             status, message = (
                 "out_of_scope",
                 "I can help with published MMCOE admissions information and official sources.",
@@ -760,6 +821,10 @@ class ChatService:
                 )
             else:
                 clarification = self.orchestrate(e, p, intents, query)
+                if unrelated and e.blocks:
+                    e.limits.append(
+                        "I can help with published MMCOE admissions information and official sources."
+                    )
         parameters = context.parameters
         sensitive = any(
             getattr(parameters, field) is not None
@@ -915,7 +980,10 @@ class ChatService:
         public_cutoff = (
             "Q06" in context.intents
             and "Q47" not in context.intents
-            and not context.parameters.category
+            and (
+                not context.parameters.category
+                or context.parameters.category == context.parameters.seat
+            )
             and context.parameters.merit is None
             and not re.search(r"\b(?:my|mera|mere|majha|majhi)\b|मेरा|मेरी|माझ|मला", original, re.I)
         )
@@ -923,13 +991,17 @@ class ChatService:
 
     def orchestrate(self, e, p, intents, query):
         clarification = []
-        factual_fees = bool(
+        locate_fees = (
             "Q15" in intents
-            and not ("Q45" in intents and re.search(r"download|link|दुवा", query, re.I))
+            and SOURCE_LOCATION.search(query)
+            and not re.search(r"\b(?:how much|amount|total|calculate)\b", query, re.I)
         )
+        factual_fees = "Q15" in intents and not locate_fees
+        if locate_fees:
+            self.documents(e, query, "regulated_fee", p, "fee_notice")
         standalone_hostel = "Q28" in intents and (
             "Q29" in intents
-            or factual_fees
+            or (factual_fees or re.search(r"\b(?:deposit|total|charges?)\b", query, re.I))
             and not p.programme
             and not p.branches
             and not re.search(r"academic|tuition|approved|college fee", query, re.I)
@@ -945,7 +1017,7 @@ class ChatService:
         if (
             "Q18" in intents
             or "Q03" in intents
-            and re.search(r"intake|sanctioned|choice code", query, re.I)
+            and (p.route == "CAP" or re.search(r"intake|sanctioned|choice code", query, re.I))
         ) and (p.branches or p.choice):
             if p.year:
                 for branch in p.branches[:2] or (None,):

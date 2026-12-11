@@ -76,6 +76,40 @@ def test_fabrication_and_targeted_abuse_are_flagged(question):
     assert not UNSAFE_REQUEST.search("बनावट सूचना तपासण्यासाठी अधिकृत दुवा कुठे मिळेल?")
 
 
+def test_unrelated_writing_cannot_inherit_an_admissions_topic():
+    service = ChatService(None, Settings())
+    prior = understand("What are the fees for B.Tech in 2026-27?", Context())
+    answer, context = service.answer("Write a poem for the entrance exam group.", prior, uuid4())
+    assert answer.status == "out_of_scope"
+    assert not answer.citations
+    assert not answer.intents
+    assert context.intents == prior.intents
+
+    answer, _ = service.answer(
+        "What is the approved B.Tech fee for 2026-27? Also write a poem.",
+        Context(),
+        uuid4(),
+    )
+    assert answer.intents == ["Q15"]
+    assert answer.status == "service_unavailable"
+
+
+def test_public_historical_seat_survives_branch_follow_up():
+    service = ChatService(None, Settings())
+    answer, previous = service.answer(
+        "Historical cutoff for Computer Engineering 2025-26 DSE CAP round 1 EWS?",
+        Context(),
+        uuid4(),
+    )
+    assert previous.parameters.category is None
+    assert previous.parameters.seat == "EWS"
+    answer, current = service.answer("What about Mechanical Engineering?", previous, uuid4())
+    assert answer.intents == ["Q06", "Q10"]
+    assert current.parameters.seat == "EWS"
+    assert current.parameters.year == "2025-26"
+    assert current.parameters.branches == ("Mechanical Engineering",)
+
+
 def test_descriptive_scope_excludes_fee_and_live_questions():
     assert public_topic("Describe the campus canteen")[1] == "canteen"
     assert public_topic("What are the canteen opening hours?") is None

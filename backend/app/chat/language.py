@@ -18,13 +18,13 @@ SIGNALS = {
     "hi": (
         r"कितन[ाीे]|कहाँ|कब|कैसे|चाहिए|चाहिये|बताइए|बताओ|क्या|कौन|मेरे|मेरा|मुझे|"
         r"(?<![\w\u0900-\u097f])(?:की|का|के लिए|के बारे|में)(?![\w\u0900-\u097f])|"
-        r"कैसा|दीजिए|दिखाएँ|हिंदी|हिन्दी|दाखिल[ाे]|छात्रवृत्ति|छात्रावास|दस्तावेज|पुस्तकालय|"
-        r"\b(?:kitn[aiye]|kaise|kahan|kahaan|kab|ky[aa]+|chahiye|batao|bataye|mein|mera|mere|mujhe|hai|hain|hindi)\b"
+        r"यह|पूछनी|बताएँ|(?:है|हैं)(?![\w\u0900-\u097f])|कैसा|दीजिए|दिखाएँ|हिंदी|हिन्दी|दाखिल[ाे]|छात्रवृत्ति|छात्रावास|दस्तावेज|पुस्तकालय|"
+        r"\b(?:kitn[aiye]|kaise|kahan|kahaan|kab|ky[aa]+|chahiye|batao|bataye|mein|mera|mere|mujhe|hai|hain|hindi|poochna|poochho|dikhaiye|karein|kaunsa)\b"
     ),
     "mr": (
         r"किती|कुठे|कधी|कसा|कशी|कोण|पाहिजे|सांगा|सांग|मला|माझ|आहे|आहेत|साठी|"
-        r"मराठी|कागदपत्र|वसतिगृह|ग्रंथालय|शिष्यवृत्ती|खेळ|चौकशी|उत्पन्न|थेट|फेरी|संगणक|दाखवा|काय|"
-        r"\b(?:kiti|kuthe|kadhi|kasa|kashi|kont[ei]|konte|pahije|sanga|mala|majh[aei]|aahe|ahe|ahet|sathi|baddal|chi|cha|chya|lagtat|marathi)\b"
+        r"त्याच|त्यावर|याचा|जागा|च्यासाठी|म्हणून|दाखव|मराठी|कागदपत्र|वसतिगृह|ग्रंथालय|शिष्यवृत्ती|खेळ|चौकशी|उत्पन्न|थेट|फेरी|संगणक|दाखवा|काय|"
+        r"\b(?:kiti|kuthe|kadhi|kasa|kashi|kont[ei]|konte|pahije|sanga|mala|majh[aei]|aahe|ahe|ahet|sathi|baddal|chi|cha|chya|lagtat|marathi|kontya|kon|kay|yacha|adhikrut|dakhv\w*|vyayamshala|aani|ani|tyach|madhye|madhe|nakki|dya|liha|aahet|mahit[iy])\b"
     ),
 }
 SIGNALS = {key: re.compile(value, re.I) for key, value in SIGNALS.items()}
@@ -109,6 +109,17 @@ ALIASES = (
     (r"पदविका|डिप्लोमा", "diploma"),
     (r"बारावी|बारहवीं|१२वीं", "hsc"),
     (r"आरक्षण|arakshan", "reservation"),
+    (r"प्रवेशक्षमता|सीटों की क्षमता|praveshkshamata|seat capacity|sanctioned seats", "intake"),
+    (r"प्लेसमेंट|niyukti", "placement"),
+    (r"प्राध्यापक(?:ांची|ों की)?|अध्यापक|pradhyapak|adhyapak", "faculty"),
+    (r"विद्युत अभियांत्रिकी(?:ची|की)?|इलेक्ट्रिकल इंजिनिअरिंग", "electrical engineering"),
+    (r"यांत्रिक अभियांत्रिकी(?:ची|की)?|मैकेनिकल इंजीनियरिंग", "mechanical engineering"),
+    (r"परीक्षा वेळापत्रक|परीक्षा समय-सारणी|parikshecha velapatrak", "exam timetable"),
+    (r"अभ्यासक्रमाची|अभ्यासक्रमाचे|abhyaskram\w*|pathyakram", "curriculum"),
+    (r"प्रशिक्षण|prashikshan", "training"),
+    (r"इंटर्नशिप", "internship"),
+    (r"टपाल पत्ता|डाक पता|postal patta", "postal address"),
+    (r"दुवा|adhikrut srot|adhikrut link", "official link"),
     (r"करवेनगर|कर्वेनगर(?:मधील)?", "karvenagar"),
     (r"पत्ता|पता", "address"),
     (r"संपर्क|सम्पर्क|चौकशी कक्ष", "contact"),
