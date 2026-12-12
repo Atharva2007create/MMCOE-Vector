@@ -1,6 +1,8 @@
 """Check requested documentary attributes before selecting an excerpt."""
 
 import re
+from dataclasses import dataclass
+from urllib.parse import unquote, urlsplit
 
 ATTRIBUTES = {
     "reading hall": r"\breading (?:hall|room)s?\b|\breading\b.{0,22}\b(?:exam|examination)s?\b",
@@ -8,8 +10,68 @@ ATTRIBUTES = {
     "hours": r"\b(?:opening|closing|hours?|timings?)\b",
     "speaker": r"\b(?:speaker|who (?:spoke|presented))\b",
     "access": r"\b(?:access|permission|allowed|can (?:i|students) use)\b",
+    "mobile phone": r"\b(?:mobile phones?|cell phones?|mobile handset)\b|मोबाइल|मोबाईल",
+    "fire safety": r"\b(?:fire safety|fire protection|fire[- ]fighting|fire extinguishers?)\b|अग्निसुरक्षा",
+    "circulation": r"\b(?:book circulation|circulation method|borrowing process)\b|पुस्तक देवघेव",
+    "reference books": r"\b(?:reference books?|dictionar(?:y|ies))\b|शब्दकोश|संदर्भ पुस्तक",
     "availability": r"\b(?:available|availability|vacanc(?:y|ies)|vacant|appointments?)\b",
 }
+
+
+@dataclass(frozen=True)
+class DocumentScope:
+    programme_level: str | None
+    document_type: str | None
+
+    @classmethod
+    def from_query(cls, query, programme):
+        lower = query.casefold()
+        profile = re.search(r"\b(?:profile|department|about|introduction|overview)\b", lower)
+        postgraduate = programme in {"M.Tech", "MBA"} or re.search(
+            r"postgraduate|post graduate|\bp\.?g\.? programme", lower
+        )
+        undergraduate = programme == "B.Tech" or re.search(
+            r"undergraduate|under graduate|\bu\.?g\.? programme", lower
+        )
+        level = ("pg" if postgraduate else "ug" if undergraduate else None) if profile else None
+        expected_type = (
+            "syllabus"
+            if re.search(r"\b(?:syllabus|curriculum)\b", lower)
+            else "exam_planner"
+            if re.search(r"\b(?:examination|exam|academic)\b", lower)
+            and re.search(r"\b(?:planner|timetable)\b", lower)
+            else None
+        )
+        return cls(level, expected_type)
+
+    def accepts(self, citations):
+        for citation in citations:
+            path = unquote(urlsplit(citation.url).path).lower()
+            title = citation.title.lower()
+            heading = (citation.section or "").lower()
+            label = re.sub(r"[_/.-]+", " ", f"{title} {path} {heading}")
+            postgraduate = bool(
+                re.search(
+                    r"\b(?:pg programme|postgraduate|post graduate|m tech|mtech|mba)\b", label
+                )
+            )
+            undergraduate = bool(
+                re.search(r"\b(?:ug programme|undergraduate|under graduate|b tech|btech)\b", label)
+            )
+            if self.programme_level == "pg" and not postgraduate:
+                continue
+            if self.programme_level == "ug" and postgraduate and not undergraduate:
+                continue
+            if self.document_type == "syllabus" and not re.search(r"syllabus|curriculum", label):
+                continue
+            if self.document_type == "exam_planner" and not re.search(
+                r"planner|timetable|time table|academic calendar", label
+            ):
+                continue
+            return True
+        return False
+
+
 LIVE = re.compile(r"\b(?:currently|today|tomorrow|now|live|this (?:week|month))\b", re.I)
 QUANTITY = re.compile(r"\b\d[\d,.]*\b")
 

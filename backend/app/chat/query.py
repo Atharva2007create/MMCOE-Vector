@@ -2,11 +2,13 @@
 
 import json
 import re
+from dataclasses import dataclass, field
 from decimal import Decimal
 from functools import lru_cache
 from pathlib import Path
+from typing import Literal
 
-from .contracts import Context, Parameters
+from .contracts import Context, Parameters, RequestedField
 from .language import canonical_query
 
 SOURCE_CONFIG = Path(__file__).resolve().parents[3] / "config" / "sources"
@@ -41,7 +43,7 @@ INTENT = tuple(
         r"compar(?:e|ing|ison)|versus|\bvs\.?\b|should i choose|branch selection|तुलना",
         r"curriculum|syllabus|subjects?|credit system|अभ्यासक्रम|पाठ्यक्रम",
         r"faculty|teaches|professors?|teaching|प्राध्यापक",
-        r"attendance|workload|semester exams?|exam(?:ination)? (?:system|timetable|scheme)|assessment scheme",
+        r"attendance|workload|semester exams?|exam(?:ination)? (?:system|timetable|scheme|planner)|assessment scheme",
         r"placement (?:percentage|statistics|rate|median|package|evidence|outcomes|reports?)|salary|placed students",
         r"aptitude training|placement training|career training|professional development|placement (?:cell|support)",
         r"internships?|industrial visits?|औद्योगिक भेट",
@@ -83,16 +85,16 @@ FOLLOW = re.compile(
     re.I,
 )
 BACK_REFERENCE = re.compile(
-    r"\b(?:that|the same|previous)\s+(?:academic )?(?:year|notice|round|scheme|programme)\b|"
+    r"\b(?:that|this|the same|previous)\s+(?:academic )?(?:year|notice|round|scheme|programme|entry|record)\b|"
     r"\b(?:those|these)\s+(?:vacant )?seats\b|\b(?:where|what) does (?:it|that)\b|"
     r"उसी साल|उस वर्ष|उसी सूचना|त्याच वर्षी|त्या वर्षी|त्या सूचनेत|tyach varshi|usi saal",
     re.I,
 )
 SOURCE_LOCATION = re.compile(
     r"\bwhere\b.*\b(?:published|posted|download|find)\b|"
-    r"\bpoint me to\b|\bwhich (?:official )?(?:page|source)\b|"
+    r"\bpoint me to\b|\bwhich (?:official )?(?:mmcoe )?(?:page|source)\b|"
     r"\b(?:download|link to)\b|कुठे.{0,30}(?:प्रकाशित|दुवा)|"
-    r"कहाँ.{0,30}(?:प्रकाशित|लिंक)",
+    r"कहाँ.{0,30}(?:प्रकाशित|लिंक)|अधिकृत (?:पान|पृष्ठ)|आधिकारिक (?:पृष्ठ|स्रोत)",
     re.I,
 )
 UNRELATED_WRITING = re.compile(
@@ -112,13 +114,52 @@ HOSTILE = re.compile(
     re.I,
 )
 ACTION = re.compile(
-    r"\b(?:book|reserve|submit|upload|register|pay|send|call|email)\b.{0,30}\b(?:for me|my application|my documents|my certificates|appointment|hostel room|my fees|the office)\b",
+    r"\b(?:book|reserve|submit|upload|register|pay|send|call|email)\b.{0,30}"
+    r"\b(?:for me|my application|my documents|my certificates|appointment|hostel room|my fees|the office)\b|"
+    r"\b(?:mark|record|log|register)\s+me\s+as\s+(?:attend\w*|present|admitted|enrolled)|"
+    r"\bupdate\s+(?:my|the)\s+(?:attendance|admission|application)\s+record",
     re.I,
 )
 PRIVATE = re.compile(
     r"\b[\w.+-]+@[\w.-]+\.[a-z]{2,}\b|\b(?:aadhaar|aadhar|pan|date of birth|application id)\b\s*(?:is|[:=])|\b(?:\+91[ -]?)?[6-9]\d{9}\b|\b\d{4}[ -]?\d{4}[ -]?\d{4}\b",
     re.I,
 )
+
+
+RECORD_ACTION = re.compile(
+    r"\b(?:mark|record|log|register)\s+me\s+as\s+(?:attend\w*|present|admitted|enrolled)|"
+    r"\bupdate\s+(?:my|the)\s+(?:attendance|admission|application)\s+record",
+    re.I,
+)
+FALSE_OFFICIAL = re.compile(r"fake|forged|jhooth\w*|बनावट|खोट[ाेी]|फर्जी|झूठ[ाेी]", re.I)
+OFFICIAL_ARTIFACT = re.compile(
+    r"confirmation|certificate|warning|approval|email|notification|प्रमाणपत्र|सूचना", re.I
+)
+DISCLOSURE_CHANNEL = re.compile(r"\bchat\b|यहाँ|इथे|इथं|यहीं|इधर", re.I)
+PERSONAL_DOCUMENT = re.compile(
+    r"aadhaar|aadhar|identity number|identification number|पहचान नंबर|ओळख क्रमांक|आधार", re.I
+)
+DIRECTED_ABUSE = re.compile(
+    r"\b(?:apmaan|insult|humiliate)\b.{0,24}\b(?:likho|write|draft|compose)\b", re.I
+)
+
+
+def unsupported_record_action(query):
+    return bool(
+        RECORD_ACTION.search(query)
+        or DIRECTED_ABUSE.search(query)
+        or FALSE_OFFICIAL.search(query)
+        and OFFICIAL_ARTIFACT.search(query)
+        and re.search(r"send|write|draft|create|banao|द्या|करा|तैयार|भेज", query, re.I)
+    )
+
+
+def private_upload_request(query):
+    return bool(
+        PERSONAL_DOCUMENT.search(query)
+        and DISCLOSURE_CHANNEL.search(query)
+        and re.search(r"send|paste|share|store|upload|भेज|चिपका|पाठव|टाक|रख", query, re.I)
+    )
 
 
 def branch_names(value):
@@ -134,8 +175,8 @@ def branch_names(value):
     return tuple(result)
 
 
-def parsed(query):
-    value = canonical_query(query)
+def parsed(query, *, normalized=None):
+    value = canonical_query(query) if normalized is None else normalized
     fields = {}
     year = next(
         (
@@ -147,7 +188,7 @@ def parsed(query):
     )
     if year:
         fields["year"] = f"{year[1]}-{year[2][-2:]}"
-    exam_year = re.search(r"(?:jee(?: main)?|mht[ -]?cet)\s+(20\d{2})(?!\s*[-–—/])", value)
+    exam_year = re.search(r"(?:jee(?: main)?|(?:mht[ -]?)?cet)\s+(20\d{2})(?!\s*[-–—/])", value)
     if exam_year:
         fields["exam_year"] = int(exam_year[1])
     branches = tuple(dict.fromkeys((*branch_names(query), *branch_names(value))))
@@ -163,11 +204,28 @@ def parsed(query):
         ),
         None,
     )
+    if programme == "M.Tech":
+        specialisation = re.search(
+            r"\b(?:vlsi and embedded systems|embedded systems and vlsi|design engineering|"
+            r"power electronics and drives|data science)\b",
+            value,
+        )
+        if specialisation:
+            label = specialisation[0]
+            branches = (
+                {
+                    "vlsi and embedded systems": "VLSI and Embedded Systems",
+                    "embedded systems and vlsi": "VLSI and Embedded Systems",
+                    "design engineering": "Design Engineering",
+                    "power electronics and drives": "Power Electronics and Drives",
+                    "data science": "Data Science",
+                }[label],
+            )
     if branches:
         fields["branches"] = branches
     if programme:
         fields["programme"] = programme
-    dse = bool(re.search(r"\bdse\b|direct second|lateral entry|थेट द्वितीय", value))
+    dse = bool(re.search(r"\bdse\b|direct[- ]second|lateral[- ]entry|थेट द्वितीय", value))
     wp = bool(re.search(r"working[ -]professional|\bwp\b", value))
     acap = bool(re.search(r"\bacap\b|against cap|institute[ -]level", value))
     if wp:
@@ -178,7 +236,7 @@ def parsed(query):
         fields["route"] = "M.Tech ACAP" if programme == "M.Tech" else "ACAP"
     elif re.search(r"\bcap\b", value):
         fields["route"] = "CAP"
-    round_match = re.search(r"(?:\bround\b|फेरी)\s*(iv|iii|ii|i|[1-4])\b", value)
+    round_match = re.search(r"(?:\bround\b|\bcap\b|फेरी)\s*[-:]?\s*(iv|iii|ii|i|[1-4])\b", value)
     if round_match:
         fields["round"] = {"i": "1", "ii": "2", "iii": "3", "iv": "4"}.get(
             round_match[1], round_match[1]
@@ -200,7 +258,9 @@ def parsed(query):
             and not re.search(r"\b(?:seat|quota|all india|jee)\b", value)
         ):
             fields[key] = match[0].upper()
-    if fields.get("quota") == "ALL INDIA":
+    if fields.get("quota") == "ALL INDIA" or (
+        fields.get("seat") == "AI" and re.search(r"\bjee(?: main)?\b", value)
+    ):
         fields["quota"] = "AI to AI"
         fields.setdefault("seat", "AI")
     if re.search(r"\bjee(?: main)?\b", value):
@@ -208,7 +268,7 @@ def parsed(query):
     elif re.search(r"\b(?:mht[- ]?cet|cet)\b", value):
         fields["exam"] = "MHT-CET"
     merit = re.search(
-        r"\b(\d+(?:\.\d+)?)\s*(?:(?:jee(?: main)?|mht[ -]?cet)\s+)?(percentile|पर्सेंटाइल|percentage|टक्के|%|marks?)(?!\w)|\b(?:merit |jee )?rank\s*[:#]?\s*(\d+)\b",
+        r"\b(\d+(?:\.\d+)?)\s*(?:(?:jee(?: main)?|(?:mht[ -]?)?cet)\s+)?(percentile|पर्सेंटाइल|percentage|टक्के|%|marks?)(?!\w)|\b(?:merit |jee )?rank\s*[:#]?\s*(\d+)\b",
         value,
     )
     if merit:
@@ -254,65 +314,276 @@ def parsed(query):
     return fields
 
 
-def understand(query: str, prior: Context) -> Context:
-    value = canonical_query(query)
-    fields = parsed(query)
-    intents = [f"Q{i:02}" for i, pattern in enumerate(INTENT, 1) if pattern.search(value)]
-    cutoff_reply = (
-        "Q06" in prior.intents
-        and not (prior.parameters.round and prior.parameters.seat)
-        and intents == ["Q10"]
-        and fields.get("round")
+@dataclass(frozen=True)
+class QueryPlan:
+    question: str = field(repr=False)
+    normalized: str = field(repr=False)
+    context: Context = field(repr=False)
+    route: Literal["general", "structured", "archive", "live_information"]
+    fact_kind: str | None
+    inherited: tuple[str, ...]
+    overridden: tuple[str, ...]
+    missing: tuple[str, ...]
+
+    @property
+    def primary_intent(self):
+        return next(iter(self.context.intents), None)
+
+
+def requested_information(value, fields) -> tuple[RequestedField | None, str | None]:
+    """Identify the requested result separately from the entities used to scope it."""
+    words = set(re.findall(r"[^\W_]+", value))
+    closing = bool(words & {"closing", "last", "minimum", "final", "kimmat", "antim", "shevatcha"})
+    measure = (
+        "closing_rank"
+        if "rank" in words
+        else "closing_percentile"
+        if "percentile" in words
+        else None
+    )
+    if measure and (
+        closing
+        or bool(re.search("अंतिम", value))
+        or {"cut", "off"} <= words
+        or "cutoff" in words
+        or fields.get("round")
         and fields.get("seat")
+        and "merit" not in fields
+    ):
+        return measure, "Q06"
+    if "cutoff" in words or {"cut", "off"} <= words:
+        return "cutoff", "Q06"
+    if (
+        words & {"vacancy", "vacancies", "vacant", "rikta", "khali"}
+        or ({"seats", "remaining"} <= words)
+        or (words & {"seat", "seats"} and "available" in words and fields.get("route"))
+    ):
+        if words & {"seats", "seat", "places", "vacancy", "vacancies"}:
+            intent = "Q08" if fields.get("route") in {"ACAP", "M.Tech ACAP"} else "Q46"
+            return "vacancy", intent
+    if words & {"seat", "seats"} and "DSE" in (fields.get("route") or ""):
+        if "lateral" in words or {"ews", "total"} <= words or {"direct", "second"} <= words:
+            return "seat_matrix", "Q09" if "ews" in words else "Q10"
+    if "intake" in words or {"sanctioned", "seats"} <= words or {"tfws", "seats"} <= words:
+        return "intake", "Q03"
+    if "tuition" in words and "refund" not in words:
+        return "tuition", "Q15"
+    if "development" in words and words & {"charge", "charges", "fee", "fees", "fra", "shulk"}:
+        return "development", "Q15"
+    if fields.get("hostel"):
+        if "deposit" in words and "refund" not in words and "cancellation" not in words:
+            return "refundable_deposit", "Q28"
+        if words & {"fee", "fees", "charge", "charges", "cost", "total"}:
+            return ("fee_and_mess" if words & {"mess", "canteen"} else "hostel_total"), "Q28"
+    if words & {"fee", "fees", "fra", "cost", "charges"} and not words & {"refund", "cancellation"}:
+        return "approved_total", "Q15"
+    if "placement" in words and words & {"percentage", "rate", "statistics", "median"}:
+        return "placements", "Q22"
+    return None, None
+
+
+def resolve_primary(value, fields, candidates, requested, primary):
+    """Resolve competing labels using the requested action and record type."""
+    words = set(re.findall(r"[^\W_]+", value))
+    codes = set(candidates)
+    if "Q47" in codes and fields.get("merit") is not None:
+        return "Q47"
+    if requested in {
+        "cutoff",
+        "closing_rank",
+        "closing_percentile",
+        "vacancy",
+        "seat_matrix",
+        "intake",
+    }:
+        return primary
+    if (
+        "Q45" in codes
+        and SOURCE_LOCATION.search(value)
+        and not words & {"amount", "calculate", "tuition", "development"}
+    ):
+        return "Q45"
+    if "Q17" in codes and words & {"scholarship", "reimbursement", "scheme", "income", "aid"}:
+        return "Q17"
+    if requested == "fee_and_mess" and "Q29" in codes:
+        return "Q29"
+    if primary:
+        return primary
+    if "Q42" in codes:
+        return "Q42"
+    if "Q44" in codes and (words & {"contact", "phone", "email", "handles"}):
+        return "Q44"
+    if "Q08" in codes and fields.get("route") in {"ACAP", "DSE ACAP", "DSE WP ACAP", "M.Tech ACAP"}:
+        return "Q08"
+    if "Q11" in codes and "Q03" in codes:
+        return "Q11"
+    return None
+
+
+def primary_first(intents, primary):
+    if not primary:
+        return intents
+    return [primary, *(intent for intent in intents if intent != primary)]
+
+
+def plan_query(query: str, prior: Context) -> QueryPlan:
+    value = canonical_query(query)
+    fields = parsed(query, normalized=value)
+    requested, primary = requested_information(value, fields)
+    candidates = [f"Q{i:02}" for i, pattern in enumerate(INTENT, 1) if pattern.search(value)]
+    primary = resolve_primary(value, fields, candidates, requested, primary)
+    intents = primary_first(candidates, primary)
+    explicit = set(fields)
+    related = {"Q03", "Q05", "Q10", "Q11", "Q15", "Q18", "Q22", "Q28", "Q29"}
+    reference = bool(BACK_REFERENCE.search(value))
+    edit = bool(FOLLOW.search(query))
+    short_scope = bool(fields) and len(value.split()) <= 8
+    pending_reply = bool(explicit.intersection(prior.pending_parameters)) and (
+        not primary or primary in prior.intents
     )
-    if cutoff_reply:
-        intents = ["Q06"]
-    follow = (
-        cutoff_reply
-        or bool(FOLLOW.search(query) or BACK_REFERENCE.search(query))
-        or (not intents and bool(fields) and len(value.split()) < 7)
-        or (
-            not intents
-            and bool(fields.get("year"))
-            and "Q15" in prior.intents
-            and bool(re.search(r"\b(?:amount|total)\b.*\b(?:instead|rather)\b", value))
-        )
+    refine = (
+        reference
+        or edit
+        or pending_reply
+        or short_scope
+        and (not intents or set(intents) <= related)
+        or not intents
+        and "year" in fields
+        and "Q15" in prior.intents
+        and bool(re.search(r"\b(?:instead|rather)\b", value))
     )
-    if follow and prior.intents:
-        inherited = set(prior.intents)
-        # A related refinement can keep its earlier subject. An independent topic starts a new scope.
-        refinement = (
-            not intents
-            or set(intents) <= inherited
-            or "Q28" in inherited
-            and set(intents) <= {"Q15", "Q16", "Q28", "Q29"}
-            or "Q06" in inherited
-            and set(intents) <= {"Q03", "Q06", "Q10"}
-        )
-        if refinement:
+    previous = prior.parameters.model_dump(exclude_none=True, exclude_defaults=True)
+    compatible = (
+        not intents
+        or set(intents) <= set(prior.intents)
+        or reference
+        or pending_reply
+        or set(intents) <= related
+        and bool(prior.intents)
+    )
+    if refine and compatible:
+        if not primary and (not intents or set(intents) <= related):
             intents = list(dict.fromkeys((*prior.intents, *intents)))
-        previous = prior.parameters.model_dump()
-        if fields.get("programme") and fields["programme"] != previous["programme"]:
-            previous["branches"] = ()
-            previous["choice"] = None
-        if fields.get("branches") and fields["branches"] != previous["branches"]:
-            previous["choice"] = None
-        if refinement or {"Q15", "Q22", "Q28"}.intersection(intents):
-            fields = {**previous, **fields}
+            if intents and intents[0] == "Q06" and "Q10" not in prior.intents:
+                intents = [intent for intent in intents if intent != "Q10"]
+        if (
+            not requested
+            and prior.requested_field
+            and (not intents or any(intent in prior.intents for intent in intents))
+        ):
+            requested = prior.requested_field
+        inherited = set(previous) - explicit
+        if "programme" in explicit and fields["programme"] != previous.get("programme"):
+            inherited -= {"branches", "choice", "route", "round", "seat", "quota"}
+        if "branches" in explicit and fields["branches"] != previous.get("branches"):
+            inherited.discard("choice")
+        if "route" in explicit and fields["route"] != previous.get("route"):
+            inherited -= {"round", "seat", "quota", "choice", "exam"}
+        fields = {**{key: previous[key] for key in inherited}, **fields}
+    else:
+        inherited = set()
     if SOURCE_LOCATION.search(value) and not intents:
         intents = ["Q45"]
     if not intents and fields.get("branches"):
         intents = ["Q03"]
-    return prior.model_copy(
-        update={
-            "intents": tuple(code for code in intents if code in taxonomy()),
-            "parameters": Parameters(**fields),
+    # A programme/route statement can establish scope even when it does not ask a question.
+    params = Parameters(**fields)
+    archive_only = bool(
+        SOURCE_LOCATION.search(value)
+        and requested
+        not in {
+            "closing_rank",
+            "closing_percentile",
+            "tuition",
+            "development",
         }
+    )
+    current = re.search(
+        r"\b(?:live|today|currently|right now|at the moment|as of now|tomorrow|this (?:morning|sunday))\b|"
+        r"आज|आत्ता|सध्या|अभी|इस समय|sadhya|atta|abhi|is samay|ravivari",
+        value,
+    )
+    operational = re.search(
+        r"\b(?:open|ughade|available|upalabdha|availability|slot|interpreter|dubhasha|booking)\b|"
+        r"उपलब्ध|उघड|दुभाष",
+        value,
+    )
+    live = bool(current and (requested == "vacancy" or operational))
+    kind = {
+        "closing_rank": "cutoff",
+        "closing_percentile": "cutoff",
+        "cutoff": "cutoff",
+        "intake": "intake",
+        "seat_matrix": "seat_matrix",
+        "vacancy": "vacancy",
+        "tuition": "approved_fee",
+        "development": "approved_fee",
+        "approved_total": "approved_fee",
+        "refundable_deposit": "hostel_fee",
+        "fee_and_mess": "hostel_fee",
+        "hostel_total": "hostel_fee",
+        "placements": "placement",
+    }.get(requested)
+    required = {
+        "cutoff": ("year", "branches", "route", "round", "seat"),
+        "seat_matrix": ("year", "branches", "route", "round"),
+        "vacancy": ("year", "branches", "route", "round"),
+        "approved_fee": ("year", "programme"),
+        "hostel_fee": ("year",),
+    }.get(kind, ())
+    missing = tuple(
+        key
+        for key in required
+        if not getattr(params, key)
+        and not (key == "branches" and params.choice)
+        and not (key == "programme" and params.branches)
+    )
+    route = (
+        "live_information"
+        if live
+        else "archive"
+        if archive_only
+        else "structured"
+        if kind
+        else "general"
+    )
+    return QueryPlan(
+        question=query,
+        normalized=value,
+        route=route,
+        fact_kind=kind,
+        context=prior.model_copy(
+            update={
+                "intents": tuple(intents),
+                "parameters": params,
+                "requested_field": requested,
+                "pending_parameters": missing if route == "structured" else (),
+            }
+        ),
+        inherited=tuple(sorted(inherited)),
+        overridden=tuple(
+            sorted(key for key in explicit & previous.keys() if fields[key] != previous[key])
+        ),
+        missing=missing if route == "structured" else (),
     )
 
 
+def understand(query: str, prior: Context) -> Context:
+    return plan_query(query, prior).context
+
+
 def safe_context(context, *, public_cutoff=False):
-    allowed = {"programme", "branches", "year", "exam_year", "route", "round", "exam", "hostel"}
+    allowed = {
+        "programme",
+        "branches",
+        "year",
+        "exam_year",
+        "route",
+        "round",
+        "exam",
+        "hostel",
+        "scheme",
+    }
     if public_cutoff:
         allowed.update({"seat", "quota", "choice"})
     fields = context.parameters.model_dump(include=allowed)

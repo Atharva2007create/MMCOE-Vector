@@ -238,7 +238,7 @@ def test_telephone_privacy_filter_normalises_devanagari_digits():
 def test_conflicting_evidence_status_stays_localised(monkeypatch):
     service = ChatService(None, Settings())
 
-    def conflicting(evidence, params, intents, query):
+    def conflicting(evidence, params, intents, query, *, plan):
         evidence.conflict = True
         evidence.limits.append("Applicable fee records disagree. A total cannot be calculated.")
         return []

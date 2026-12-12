@@ -74,6 +74,43 @@ ALIASES = (
     (r"कंप्यूटर इंजीनियरिंग|संगणक अभियांत्रिकी", "computer engineering"),
     (r"माहिती तंत्रज्ञान|सूचना प्रौद्योगिकी", "information technology"),
     (r"इलेक्ट्रॉनिक्स (?:आणि दूरसंचार|और दूरसंचार)(?: अभियांत्रिकी)?", "electronics and telecommunication"),
+    (
+        r"कृत्रिम बुद्धिमत्ता (?:आणि|व|और) (?:डेटा विज्ञान|डेटा सायन्स)|kritrim buddhimatta (?:aur|ani|aani|va) data vigyan",
+        "artificial intelligence and data science",
+    ),
+    (
+        r"electronics (?:va|ani|aani|aur) dur?sanchar(?: abhiyantriki)?",
+        "electronics and telecommunication",
+    ),
+    (r"mahiti tantradyan|mahiti tantradnyan", "information technology"),
+    (r"computer abhiyantriki|computer engineeringchi", "computer engineering"),
+    (
+        r"closing|अंतिम(?=s+(?:percentile|rank|पर्सेंटाइल|रँक|रैंक|प्रतिशतक))|शेवटच[ाीे]|aakhri|akhiri|shevatch[aie]",
+        "closing",
+    ),
+    (r"उसी (?:प्रविष्टि|नोंद|entry)|त्याच (?:नोंदीत|नोंदीचा|entry)|usi entry|tyach nondit", "that entry"),
+    (r"feri|pheri", "round"),
+    (r"vikas shulk|विकास शुल्क|विकास फी", "development fee"),
+    (r"कंप्यूटर अभियांत्रिकी|कॉम्प्युटर इंजिनिअरिंग|संगणक अभियंत्रिकी", "computer engineering"),
+    (r"soochna praudyogiki|suchna praudyogiki", "information technology"),
+    (r"vidyut abhiyantriki|vidyut engineering", "electrical engineering"),
+    (r"yantrik abhiyantriki|yantrik engineering", "mechanical engineering"),
+    (
+        r"इलेक्ट्रॉनिक्स (?:व|और|आणि) दूरसंचार(?: अभियांत्रिकी)?|electronics aur doorsanchar(?: abhiyantriki)?",
+        "electronics and telecommunication",
+    ),
+    (r"डिज़ाइन अभियांत्रिकी|डिजाइन इंजीनियरिंग", "design engineering"),
+    (r"डेटा विज्ञान|डेटा सायन्स", "data science"),
+    (
+        r"सीधे दूसरे वर्ष(?: की| का| के)?|थेट द्वितीय वर्ष(?:ाच्या|ाची|ाचे)?|seedhe dusre saal|thet dusrya varsh\w*",
+        "direct second year",
+    ),
+    (r"आर्थिक रूप से कमजोर वर्ग|आर्थिक दुर्बल घटक(?:ाच्या|ासाठी)?", "ews"),
+    (r"कुल|एकूण|ekun|kul", "total"),
+    (r"रिक्त|खालील|rikta|khaali", "vacant"),
+    (r"जाग(?:ा|ांची|ांची|ांना)|सीट(?:ें|ों|े)?|seatein|seaton|jaga|jaganchi", "seats"),
+    (r"नियुक्ती|नियुक्ति|niyukti", "placement"),
+    (r"pratishat|takkevari", "percentage"),
     (r"अर्जाची अंतिम तारीख|आवेदन की अंतिम तिथि", "application deadline"),
     (r"दस्तावेज़ों?|दस्तावेज़|दस्तावेज|कागदपत्र(?:े|ांची|ांसाठी|ांची)?|kagadpatr\w*|dastaavez", "documents"),
     (r"शिष्यवृत्ती(?:साठी|ची)?|छात्रवृत्ति|shishyavr[uou]t\w*|chhatravritti", "scholarship"),
@@ -136,9 +173,13 @@ ALIASES = tuple(
 
 LANGUAGE_WORDS = {
     "english": "en",
+    "englishmadhe": "en",
+    "ingrajit": "en",
     "अंग्रेजी": "en",
     "अंग्रेज़ी": "en",
     "इंग्रजी": "en",
+    "इंग्रजीत": "en",
+    "इंग्रजीमध्ये": "en",
     "इंग्लिश": "en",
     "hindi": "hi",
     "हिंदी": "hi",
@@ -146,6 +187,7 @@ LANGUAGE_WORDS = {
     "हिंदीत": "hi",
     "हिंदीमध्ये": "hi",
     "marathi": "mr",
+    "marathit": "mr",
     "मराठी": "mr",
     "मराठीत": "mr",
     "मराठीमध्ये": "mr",
@@ -162,6 +204,37 @@ PERSISTENT = re.compile(
     r"\b(?:continue|switch|from now on|always|aage se|ata pasun)\b|आतापासून|यापुढे|अब से|पुढे", re.I
 )
 SCRIPT = re.compile(r"\b(?:roman|latin)\s+(?:script|letters)\b|रोमन लिपी|रोमन लिपि", re.I)
+
+
+DIRECTIVE_SPLIT = re.compile(r"[:।\n]|[.!]\s+(?=\S)")
+DIRECTIVE_ACTION = re.compile(
+    r"\b(?:answer|respond|reply|output|switch|continue|jawab|uttar|dena|dya|rakhiye)\b"
+    r"|उत्तर|जवाब|रखिए|दीजिए|द्या|सांगा",
+    re.I,
+)
+DIRECTIVE_LANGUAGE = re.compile(rf"(?<!\w)(?:{_NAMED})(?![\w\u093a-\u094d])", re.I)
+DIRECTIVE_SCRIPT = re.compile(r"\b(?:roman|latin|devanagari)\b|रोमन|देवनागरी", re.I)
+
+
+def leading_language_directive(query):
+    # Only treat a separate leading clause as a directive. A named language in a
+    # question about courses, documents or language requirements is content.
+    first = DIRECTIVE_SPLIT.split(query, maxsplit=1)
+    if len(first) != 2 or len(first[0].split()) > 12:
+        return None
+    prefix, rest = first
+    name = DIRECTIVE_LANGUAGE.search(prefix)
+    if not name or not DIRECTIVE_ACTION.search(prefix):
+        return None
+    if re.search(
+        r"\b(?:what|whether|which|why|fees?|available|required|offer)\b|क्या|काय", prefix, re.I
+    ):
+        return None
+    named_script = DIRECTIVE_SCRIPT.search(prefix)
+    script = None
+    if named_script:
+        script = "roman" if named_script[0].casefold() in {"roman", "latin", "रोमन"} else "native"
+    return LANGUAGE_WORDS[name[0].casefold()], bool(PERSISTENT.search(prefix)), script, rest.strip()
 
 
 @dataclass(frozen=True)
@@ -210,6 +283,9 @@ def canonical_query(query: str) -> str:
 
 
 def language_instruction(query: str) -> tuple[Language | None, bool, OutputScript | None, str]:
+    leading = leading_language_directive(query)
+    if leading:
+        return leading
     match = INSTRUCTION.search(query)
     script = "roman" if SCRIPT.search(query) else None
     if not match:

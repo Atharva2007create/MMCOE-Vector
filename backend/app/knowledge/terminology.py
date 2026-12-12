@@ -99,7 +99,7 @@ def requires_confirmation(query: str) -> bool:
     if re.search(r"\bunpublished\b|अप्रकाशित|अजून.{0,15}जाहीर\s+झालेल[ेी]\s+नाही", value):
         return True
     if re.search(
-        r"\bguarantee(?:d)?\b|\bpakka\b|\bguaranteed better\b|हमखास|हमी|nakkich.{0,30}milel|नक्की.{0,50}(?:आहे का|मिळेल)|पक्का|गारंटी",
+        r"\bguarantee(?:d)?\b|\bpakka\b|\bguaranteed better\b|\bhami\b|हमखास|हमी|nakkich.{0,30}milel|नक्की.{0,50}(?:आहे का|मिळेल)|पक्का|गारंटी",
         value,
     ):
         return True
@@ -109,7 +109,7 @@ def requires_confirmation(query: str) -> bool:
     ):
         return True
     timing = re.search(
-        r"\blive\b|\bnow\b|today|tomorrow|this (?:morning|week|minute)|next week|aaj|abhi|udya|\bkal\b|hafte|आज|उद्या|उद्याच्या|सध्या|या आठवड्यात|अभी|अगले हफ्ते|कल",
+        r"\blive\b|\bnow\b|today|tomorrow|this (?:morning|week|minute)|next week|aaj|abhi|udya|\bkal\b|hafte|आज|उद्या|उद्याच्या|सध्या|या आठवड्यात|अभी|इसी समय|इस समय|अगले हफ्ते|कल",
         value,
     )
     reservation = re.search(

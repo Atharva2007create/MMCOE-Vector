@@ -12,7 +12,7 @@ from app.knowledge.retrieval import SearchFilters, SearchRequest, lexical_query
 from app.knowledge.terminology import requires_confirmation
 
 from .contracts import Answer, Block, Citation, Context
-from .document_support import direct_passage, public_topic, requested_attributes
+from .document_support import DocumentScope, direct_passage, public_topic, requested_attributes
 from .generation import order_evidence
 from .language import (
     UNSAFE_REQUEST,
@@ -40,9 +40,12 @@ from .query import (
     SOURCE_CONFIG,
     SOURCE_LOCATION,
     UNRELATED_WRITING,
+    QueryPlan,
+    plan_query,
+    private_upload_request,
     safe_context,
     taxonomy,
-    understand,
+    unsupported_record_action,
 )
 from .reasoning import comparison, fee_total, hsc_threshold_excerpt
 from .render_language import localise_block, localise_message, translate_text
@@ -94,6 +97,8 @@ FACT_AUTHORITY = {
     "approved_fee": {"MAHA_FRA"},
     "hostel_fee": {"MMCOE"},
     "intake": {"MAHA_CET"},
+    "seat_matrix": {"MAHA_CET"},
+    "vacancy": {"MAHA_CET", "MMCOE"},
     "programme_offering": {"MAHA_CET"},
     "cutoff": {"MAHA_CET", "MMCOE"},
     "deadline": {"MAHA_CET", "MMCOE"},
@@ -196,7 +201,18 @@ def document_label_matches(row, terms):
 class ChatService:
     def public_description(self, evidence, query, params):
         scope = public_topic(query)
-        if not scope or params.year:
+        if (
+            not scope
+            or params.year
+            or DocumentScope.from_query(query, params.programme).programme_level
+        ):
+            return False
+        if requested_attributes(query) & {
+            "mobile phone",
+            "fire safety",
+            "circulation",
+            "reference books",
+        }:
             return False
         version, subject = scope
         rows = self.lookup(
@@ -305,7 +321,15 @@ class ChatService:
                     "exam",
                     "choice_code",
                 )
-                if any(fields[key] != record.get(key) for key in keys if fields.get(key)):
+                if any(
+                    (
+                        " ".join(fields[key].split()) != " ".join((record.get(key) or "").split())
+                        if key == "branch"
+                        else fields[key] != record.get(key)
+                    )
+                    for key in keys
+                    if fields.get(key)
+                ):
                     continue
             items.append(item.model_copy(update={"citations": sources[:2]}))
         return items
@@ -327,7 +351,7 @@ class ChatService:
             return []
         return rows
 
-    def fees(self, e, p, *, academic=True, accommodation=False):
+    def fees(self, e, p, *, academic=True, accommodation=False, requested=None):
         if not p.year:
             return ["Which academic year should I use?"]
         academic_total, hostel_total = None, None
@@ -339,9 +363,13 @@ class ChatService:
                     "A verified fee for the requested route or quota is unavailable. The general academic fee cannot establish that amount."
                 )
             else:
-                academic_total = self.fee_parts(e, "approved_fee", p.year, p.programme or "B.Tech")
+                component = requested if requested in {"tuition", "development"} else None
+                academic_total = self.fee_parts(
+                    e, "approved_fee", p.year, p.programme or "B.Tech", component=component
+                )
         if accommodation:
-            hostel_total = self.fee_parts(e, "hostel_fee", p.year)
+            component = requested if requested in {"fee_and_mess", "refundable_deposit"} else None
+            hostel_total = self.fee_parts(e, "hostel_fee", p.year, component=component)
         if academic_total and hostel_total:
             value = fee_total(None, None, academic_total[0], hostel_total[0])
             e.add(
@@ -356,8 +384,10 @@ class ChatService:
             )
         return []
 
-    def fee_parts(self, evidence, kind, year, programme=None):
-        items = self.facts(evidence, kind, academic_year=year, programme=programme)
+    def fee_parts(self, evidence, kind, year, programme=None, *, component=None):
+        items = self.facts(
+            evidence, kind, academic_year=year, programme=programme, fee_type=component
+        )
         if not items:
             evidence.limits.append(
                 f"No verified {'approved academic' if programme else 'hostel'} fee was found for {year}."
@@ -402,12 +432,14 @@ class ChatService:
                     },
                 },
             )
+        if component:
+            return None
         if total is None or total_key not in unique:
             evidence.limits.append("The published total could not be verified.")
             return None
         return total, unique[total_key]
 
-    def cutoffs(self, e, p, personalised):
+    def cutoffs(self, e, p, personalised, *, requested=None):
         if personalised and p.merit is None:
             return [
                 "Which exam and merit measure does your score refer to, such as JEE Main percentile or rank?"
@@ -457,6 +489,15 @@ class ChatService:
             for row in items[:2]:
                 amount = row.record["amount"]
                 rank = row.record.get("details", {}).get("rank")
+                if (
+                    requested == "closing_rank"
+                    and rank is None
+                    or (
+                        requested == "closing_percentile" and row.record.get("unit") != "PERCENTILE"
+                    )
+                ):
+                    e.limits.append("The archived cutoff lacks the requested merit measure.")
+                    continue
                 record_format = (
                     f"{amount} percentile"
                     if row.record.get("unit") == "PERCENTILE"
@@ -520,6 +561,7 @@ class ChatService:
 
     def documents(self, e, query, topic, p, kind, *, anchor=None):
         fields = {"topic": topic}
+        scope = DocumentScope.from_query(query, p.programme)
         if p.year and topic in {"admission", "regulated_fee", "scholarship"}:
             fields["academic_year"] = p.year
         if p.exam_year and topic == "jee":
@@ -603,6 +645,10 @@ class ChatService:
         }
         terms -= generic
         locate = SOURCE_LOCATION.search(query)
+        if scope.programme_level and not any(scope.accepts(row.citations) for row in rows):
+            level = "postgraduate M.Tech" if scope.programme_level == "pg" else "undergraduate"
+            scoped_reference = f"{level} {query}"
+            rows.extend(self.lookup(e, "hybrid", fields, scoped_reference))
         if locate and not (qualified_hsc or anchor or attributes):
             if e.original_query and e.original_query != reference:
                 variants = self.lookup(e, "hybrid", fields, e.original_query)
@@ -611,8 +657,10 @@ class ChatService:
             rows = sorted(rows, key=lambda row: -document_label_matches(row, terms))
         for row in rows:
             content = row.content or ""
-            if not content or INJECTION.search(content):
+            compatible = [cite for cite in row.citations if scope.accepts([cite])]
+            if not content or INJECTION.search(content) or not compatible:
                 continue
+            row = row.model_copy(update={"citations": compatible})
             if topic == "admission" and all(OTHER_COURSE.search(c.title) for c in row.citations):
                 continue
             if (
@@ -721,11 +769,12 @@ class ChatService:
         e = Evidence()
         context = Context()
         clarification = []
+        plan = None
         status = None
         message = None
         original = " ".join(query.split())
-        detected = detect(original)
         instruction, persistent, requested_script, query = language_instruction(original)
+        detected = detect(query or original)
         requested = response_language if response_language is not None else language
         resolved = resolve_language(
             detected, instruction, requested, prior, self.settings.chat_default_language
@@ -746,15 +795,16 @@ class ChatService:
         input_query = query
         if detected.script in {"devanagari", "mixed"} or detected.language in {"hi", "mr"}:
             query = canonical_query(query)
-        private = bool(PRIVATE.search(search_form(original)))
+        private = bool(PRIVATE.search(search_form(original)) or private_upload_request(original))
         trusted = bool(original) and not (
             private
             or HOSTILE.search(original)
             or UNSAFE_REQUEST.search(original)
             or ACTION.search(original)
+            or unsupported_record_action(original)
         )
         if trusted:
-            e.original_query = "" if instruction else input_query if unrelated else original
+            e.original_query = input_query if instruction or unrelated else original
             changes = {}
             if persistent and instruction:
                 changes["language_preference"] = instruction
@@ -767,7 +817,9 @@ class ChatService:
                     changes["established_language"] = detected.language
             language_context = prior.model_copy(update=changes)
             context = context.model_copy(
-                update=language_context.model_dump(exclude={"intents", "parameters"})
+                update=language_context.model_dump(
+                    exclude={"intents", "parameters", "requested_field", "pending_parameters"}
+                )
             )
         if not original or private:
             status, message = (
@@ -793,7 +845,8 @@ class ChatService:
             )
         else:
             if query:
-                context = understand(input_query, language_context)
+                plan = plan_query(input_query, language_context)
+                context = plan.context
             elif instruction:
                 context = language_context
                 query = " ".join(
@@ -807,8 +860,9 @@ class ChatService:
                     )
                 )
             p, intents = context.parameters, set(context.intents)
-            if requires_confirmation(query) and not (
-                {"Q06", "Q47"} & intents and p.merit is not None
+            if (plan and plan.route == "live_information") or (
+                requires_confirmation(query)
+                and not ({"Q06", "Q47"} & intents and p.merit is not None)
             ):
                 status, message = (
                     "information_unavailable",
@@ -820,7 +874,7 @@ class ChatService:
                     "Ask about MMCOE, its courses, Maharashtra admissions, entrance exams or scholarships.",
                 )
             else:
-                clarification = self.orchestrate(e, p, intents, query)
+                clarification = self.orchestrate(e, p, intents, query, plan=plan)
                 if unrelated and e.blocks:
                     e.limits.append(
                         "I can help with published MMCOE admissions information and official sources."
@@ -963,6 +1017,8 @@ class ChatService:
                     "request_id": str(result.message_id),
                     "intents": result.intents,
                     "status": status,
+                    "planned_route": plan.route if plan else None,
+                    "requested_field": plan.context.requested_field if plan else None,
                     "retrieval_calls": e.calls,
                     "evidence": len(result.citations),
                     "outages": e.outages,
@@ -974,11 +1030,22 @@ class ChatService:
             ),
         )
         if trusted and not context.intents and prior.intents:
-            context = context.model_copy(
-                update={"intents": prior.intents, "parameters": prior.parameters}
-            )
+            if not any(context.parameters.model_dump(exclude_defaults=True).values()):
+                context = context.model_copy(
+                    update={
+                        "intents": prior.intents,
+                        "parameters": prior.parameters,
+                        "requested_field": prior.requested_field,
+                        "pending_parameters": prior.pending_parameters,
+                    }
+                )
         public_cutoff = (
-            "Q06" in context.intents
+            (
+                "Q06" in context.intents
+                or context.parameters.round
+                and context.parameters.route
+                and context.parameters.seat
+            )
             and "Q47" not in context.intents
             and (
                 not context.parameters.category
@@ -989,7 +1056,77 @@ class ChatService:
         )
         return result, safe_context(context, public_cutoff=public_cutoff) if trusted else prior
 
-    def orchestrate(self, e, p, intents, query):
+    def archived_seats(self, e, plan):
+        p = plan.context.parameters
+        if plan.missing:
+            labels = {
+                "year": "academic year",
+                "branches": "branch",
+                "route": "admission route",
+                "round": "round",
+            }
+            return [f"Please specify the {', '.join(labels[key] for key in plan.missing)}."]
+        for branch in p.branches[:2] or (None,):
+            record_branch = (
+                f"{branch} (Working Professional)"
+                if branch and p.route in {"DSE WP", "DSE WP ACAP"}
+                else branch
+            )
+            rows = self.facts(
+                e,
+                plan.fact_kind,
+                academic_year=p.year,
+                programme=p.programme or "B.Tech",
+                branch=record_branch,
+                route=p.route,
+                round=p.round,
+                seat_category=p.seat,
+                choice_code=p.choice,
+            )
+            if not rows:
+                e.limits.append("No applicable published seat record was found for this scope.")
+            for row in rows:
+                record = row.record
+                if record.get("unit") != "SEATS" or record.get("amount") is None:
+                    continue
+                if plan.fact_kind == "seat_matrix" and not p.seat and record.get("seat_category"):
+                    continue
+                label = (
+                    "Published vacancy count"
+                    if plan.fact_kind == "vacancy"
+                    else "Published seat allocation"
+                )
+                scope = " · ".join(
+                    filter(None, (branch or p.choice, p.year, p.route, f"Round {p.round}", p.seat))
+                )
+                e.add(
+                    plan.fact_kind,
+                    f"{scope} · {label}: {record['amount']} seats.",
+                    [row],
+                    {
+                        "seats": str(record["amount"]),
+                        **{
+                            key: str(record[key])
+                            for key in (
+                                "academic_year",
+                                "programme",
+                                "branch",
+                                "route",
+                                "round",
+                                "seat_category",
+                                "unit",
+                            )
+                            if record.get(key) is not None
+                        },
+                    },
+                )
+        if e.blocks and plan.fact_kind == "vacancy":
+            e.limits.append("The archive does not provide current seat inventory.")
+        return []
+
+    def orchestrate(self, e, p, intents, query, *, plan: QueryPlan | None = None):
+        if plan and plan.route == "structured" and plan.fact_kind in {"vacancy", "seat_matrix"}:
+            return self.archived_seats(e, plan)
         clarification = []
         locate_fees = (
             "Q15" in intents
@@ -999,25 +1136,37 @@ class ChatService:
         factual_fees = "Q15" in intents and not locate_fees
         if locate_fees:
             self.documents(e, query, "regulated_fee", p, "fee_notice")
-        standalone_hostel = "Q28" in intents and (
-            "Q29" in intents
-            or (factual_fees or re.search(r"\b(?:deposit|total|charges?)\b", query, re.I))
-            and not p.programme
-            and not p.branches
+        standalone_hostel = bool(
+            plan
+            and plan.route == "structured"
+            and plan.fact_kind == "hostel_fee"
             and not re.search(r"academic|tuition|approved|college fee", query, re.I)
         )
         if factual_fees or standalone_hostel:
             clarification.extend(
                 self.fees(
-                    e, p, academic=factual_fees and not standalone_hostel, accommodation=p.hostel
+                    e,
+                    p,
+                    academic=factual_fees and not standalone_hostel,
+                    accommodation=p.hostel,
+                    requested=plan.context.requested_field if plan else None,
                 )
             )
         if {"Q06", "Q47"} & intents:
-            clarification.extend(self.cutoffs(e, p, "Q47" in intents))
+            clarification.extend(
+                self.cutoffs(
+                    e, p, "Q47" in intents, requested=plan.context.requested_field if plan else None
+                )
+            )
         if (
             "Q18" in intents
             or "Q03" in intents
-            and (p.route == "CAP" or re.search(r"intake|sanctioned|choice code", query, re.I))
+            and not (plan and plan.fact_kind in {"cutoff", "vacancy", "seat_matrix"})
+            and (
+                (plan and plan.fact_kind == "intake")
+                or p.route == "CAP"
+                or re.search(r"intake|sanctioned|choice code", query, re.I)
+            )
         ) and (p.branches or p.choice):
             if p.year:
                 for branch in p.branches[:2] or (None,):

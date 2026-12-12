@@ -273,6 +273,13 @@ def document_keywords(query, topic):
     return keywords, identifiers
 
 
+def fact_condition(field):
+    if field == "branch":
+        # PDF table cells can retain line breaks within the verified branch label.
+        return "trim(regexp_replace(f.branch, '[[:space:]]+', ' ', 'g'))=:branch"
+    return f"f.{('kind' if field == 'fact_kind' else field)}=:{field}"
+
+
 def query_conditions(filters, fact=False):
     params = {}
     checks = ["v.review_status <> 'WITHHELD'"]
@@ -322,15 +329,14 @@ def query_conditions(filters, fact=False):
         # Scope descriptive evidence only when structured metadata actually links to the same official version.
         checks.append(
             "EXISTS (SELECT 1 FROM kb_fact f JOIN kb_evidence fe ON fe.id=f.evidence_id WHERE fe.version_id=v.id AND f.active AND "
-            + " AND ".join(
-                f"f.{(field if field != 'fact_kind' else 'kind')}=:{field}" for field in fields
-            )
+            + " AND ".join(fact_condition(field) for field in fields)
             + ")"
         )
     for field in fields:
         if fact:
-            checks.append(f"f.{(field if field != 'fact_kind' else 'kind')}=:{field}")
-        params[field] = getattr(filters, field)
+            checks.append(fact_condition(field))
+        value = getattr(filters, field)
+        params[field] = " ".join(value.split()) if field == "branch" else value
     return " AND ".join(checks), params
 
 

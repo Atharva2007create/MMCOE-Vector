@@ -59,8 +59,27 @@ class Parameters(Contract):
     hostel: bool = False
 
 
+RequestedField = Literal[
+    "closing_percentile",
+    "closing_rank",
+    "cutoff",
+    "intake",
+    "seat_matrix",
+    "vacancy",
+    "tuition",
+    "development",
+    "approved_total",
+    "refundable_deposit",
+    "fee_and_mess",
+    "hostel_total",
+    "placements",
+]
+
+
 class Context(Contract):
     intents: tuple[str, ...] = ()
+    requested_field: RequestedField | None = None
+    pending_parameters: tuple[str, ...] = ()
     parameters: Parameters = Field(default_factory=Parameters)
     language_preference: LanguageMode = "auto"
     script_preference: OutputScript | None = None

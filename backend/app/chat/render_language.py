@@ -135,6 +135,10 @@ TEXT = {
         "प्रकाशित कुल राशि सत्यापित नहीं हो सकी।",
         "प्रकाशित एकूण रक्कम पडताळता आली नाही.",
     ),
+    "No applicable published seat record was found for this scope.": (
+        "इस कार्यक्रम और प्रवेश विवरण के लिए सीटों का कोई लागू प्रकाशित रिकॉर्ड नहीं मिला।",
+        "या अभ्यासक्रम आणि प्रवेश तपशीलांसाठी जागांची लागू प्रकाशित नोंद सापडली नाही.",
+    ),
     "The archive does not provide current seat inventory.": (
         "अभिलेख में मौजूदा खाली सीटों की संख्या नहीं है।",
         "अभिलेखात सध्या रिक्त असलेल्या जागांची संख्या उपलब्ध नाही.",
@@ -537,6 +541,15 @@ def localise_block(block, language, script):
         )
         translation = translation.replace(" seats.", " जागा." if index else " सीटें।")
         translation = translation.replace("Choice code", "निवड संकेतांक" if index else "विकल्प कोड")
+    if translation is None and block.kind in {"seat_matrix", "vacancy"}:
+        translation = original.replace("Round ", "फेरी " if index else "राउंड ")
+        translation = translation.replace(
+            "Published vacancy count", "प्रकाशित रिक्त जागा" if index else "प्रकाशित रिक्त सीटें"
+        )
+        translation = translation.replace(
+            "Published seat allocation", "प्रकाशित जागावाटप" if index else "प्रकाशित सीट आवंटन"
+        )
+        translation = translation.replace(" seats.", " जागा." if index else " सीटें।")
     if translation is None and block.kind == "admission_rule":
         rule = re.fullmatch(
             r"(.+?)\. (.+) The published marks thresholds are (\d+)% and (\d+)% for eligible Maharashtra concessions\.",
