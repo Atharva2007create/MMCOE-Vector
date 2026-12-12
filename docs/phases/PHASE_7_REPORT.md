@@ -4,6 +4,8 @@
 
 
 The subsequent [Phase 7 remediation report](PHASE_7_REMEDIATION_REPORT.md) records 287/700 on the exposed regression, 39/350 on fresh confirmation, and a final 29/48 PASS, 17 FAIL and 2 BLOCKED assessment. Phase 7 remains open.
+
+The [architecture remediation report](PHASE_7_ARCHITECTURE_REMEDIATION_REPORT.md) records 70/70 focused numeric accuracy, 15/24 production retrieval Hit@5, and the remaining quality gates. The original Phase 7 acceptance status remains 29/48 passed.
 ## Baseline and evaluation method
 
 The clean starting branch was `master` at `09e2af02e44e9e6362c6a9086b886913082baef4`, matching GitHub. All four Phase 6 CI jobs passed, and the live IPv4 browser smoke check reached the actual backend. FastAPI reported chat available, its default generation route as deterministic and PostgreSQL ready at Alembic `0004_chat_requests`. PostgreSQL reported `17.12` and pgvector `0.8.7`. The five source families, 15 domains and 47 query categories matched the source registry. Existing frontend behaviour and approved artwork were kept in place. [Baseline GitHub Actions](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/48764998341).
