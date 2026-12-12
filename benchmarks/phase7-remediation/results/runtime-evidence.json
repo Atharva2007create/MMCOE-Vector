@@ -1,0 +1,1899 @@
+{
+  "implementation_ci": {
+    "commit": "3d894cd8588f52aaa3d14048e38d047d704df451",
+    "run_id": 48836207745,
+    "jobs": {
+      "ingestion": "success",
+      "frontend": "success",
+      "backend": "success",
+      "compose": "success"
+    }
+  },
+  "final_integrity": {
+    "tables": {
+      "kb_fact": {
+        "rows": 246,
+        "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+      },
+      "kb_chunk": {
+        "rows": 19345,
+        "sha256": "160d6847446ce5d55b64e0eaa5de304b01d7f1fba0b07140f39970b5db902014"
+      },
+      "kb_embedding": {
+        "rows": 19345,
+        "sha256": "74d6fdc58449fe814e44fd1f0d10511e46e245c8225c8beb83dddc61bd8888ff"
+      },
+      "kb_source": {
+        "rows": 5,
+        "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+      },
+      "kb_category": {
+        "rows": 47,
+        "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+      },
+      "kb_domain": {
+        "rows": 15,
+        "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+      }
+    },
+    "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+    "db": {
+      "migration": "0004_chat_requests",
+      "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+      "pgvector": "0.8.7"
+    },
+    "query_dimensions": 384,
+    "qwen_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "unchanged": true
+  },
+  "regression": {
+    "phase2_frozen_concurrent": [
+      27,
+      30
+    ],
+    "phase2_frozen_quiet": [
+      {
+        "id": "F01",
+        "passed": true,
+        "availability": "unverified",
+        "language": "en",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/admission/admission-enquiry-cell/",
+          "https://mmcoe.edu.in/admission-enquiry-cell-old/",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/Step-by-Step-guide-_User-Manual-FE-Admission-2024-25-at-MMCOE.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/08/Step-by-Step-guide-_User-Manual-DSE-Admission-2024-25-at-MMCOE.docx.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2025/08/Step-by-Step-guide-_User-Manual-DSE-Admission-2025-26-at-MMCOE.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F02",
+        "passed": true,
+        "availability": "unverified",
+        "language": "en",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/admission/fra-fee-structure/",
+          "https://mmcoe.edu.in/wp-content/uploads/2026/08/SY-Computer-Syllabus-2026-27.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2026/07/Affiliation-2026-27.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2026/08/SY-AIDS-Syllabus-2026-27.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2026/08/TY-AIDS-Syllabus-2026-27.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F03",
+        "passed": true,
+        "availability": "unverified",
+        "language": "en",
+        "rank": 2,
+        "top_urls": [
+          "https://mmcoe.edu.in/departments/e-tc/about-department/",
+          "https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/",
+          "https://mmcoe.edu.in/pg-programme/etc-engineering-design/about-department/",
+          "https://mmcoe.edu.in/departments/e-tc/industry-association-lab/advanced-power-electronics/",
+          "https://mmcoe.edu.in/departments/e-tc/innovative-practices-in-teaching-and-learning/"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F04",
+        "passed": true,
+        "availability": "unverified",
+        "language": "en",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/Swanath-Scholarahip-Details-For-Orphan-Students.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/Pragati-Scholarship-Details-Only-Girls-Student.pdf",
+          "https://mmcoe.edu.in/facilities/scholarships/",
+          "https://mmcoe.edu.in/departments/mechanical/professional-associations/students-association/"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F05",
+        "passed": true,
+        "availability": "unverified",
+        "language": "en",
+        "rank": 1,
+        "top_urls": [
+          "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-10.02.2026.pdf",
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Information-Brochure-MAH-MCA-CET-2026_up.pdf",
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-11.04.2026.pdf",
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Nursing-CET-2026-brochure-1.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F06",
+        "passed": true,
+        "availability": "unverified",
+        "language": "hi",
+        "rank": 1,
+        "top_urls": [
+          "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+          "https://mmcoe.edu.in/admission/eligibility/",
+          "https://mmcoe.edu.in/wp-content/uploads/2025/08/Step-by-Step-guide-_User-Manual-FY-BTech-Admission-2025-26-at-MMCOE.docx.pdf",
+          "https://mmcoe.edu.in/facilities/students-eligibility-numbers/",
+          "https://fe2024.mahacet.org/ViewPublicDocument?MenuId=9740"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F07",
+        "passed": true,
+        "availability": "unverified",
+        "language": "hi",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/facilities/library/",
+          "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
+          "https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/",
+          "https://mmcoe.edu.in/departments/information-technology/learning-infrastructure/",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/NAAC_SSR_Cycle_II_2022.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F08",
+        "passed": true,
+        "availability": "unverified",
+        "language": "hi",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/facilities/hostel/",
+          "https://mahadbt2.maharashtra.gov.in/college-student",
+          "https://mmcoe.edu.in/wp-content/uploads/2025/08/Step-by-Step-guide-_User-Manual-FY-BTech-Admission-2025-26-at-MMCOE.docx.pdf",
+          "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ADF6AE1F1FBCD6E5590683EDAFF0DF60958CB2C07261F364B",
+          "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F09",
+        "passed": true,
+        "availability": "unverified",
+        "language": "hi",
+        "rank": 1,
+        "top_urls": [
+          "https://mahadbt2.maharashtra.gov.in/college-student",
+          "https://mmcoe.edu.in/facilities/hostel/",
+          "https://mmcoe.edu.in/facilities/scholarships/",
+          "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ADF6AE1F1FBCD6E5590683EDAFF0DF60958CB2C07261F364B",
+          "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F10",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mr",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/facilities/library/",
+          "https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/10/BE_IT_2019_Course_Syllabus.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/NAAC_SSR_Cycle_II_2022.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/10/be_mechanical-engineering_final-year-be-semester-7-8-2019-pattern.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F11",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mr",
+        "rank": 1,
+        "top_urls": [
+          "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+          "https://cetcell.mahacet.org/cap-2/",
+          "https://mmcoe.edu.in/wp-content/uploads/2025/08/Step-by-Step-guide-_User-Manual-DSE-Admission-2025-26-at-MMCOE.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2025/04/MMCOE_DSE_2024-25_CAP-I_CUTOFF_1.pdf",
+          "https://mmcoe.edu.in/facilities/students-eligibility-numbers/"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F12",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mr",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/departments/e-tc/about-department/",
+          "https://mmcoe.edu.in/departments/e-tc/research-and-consultancy/funded-projects/",
+          "https://mmcoe.edu.in/departments/computer/introduction/",
+          "https://mmcoe.edu.in/computer/introduction/",
+          "https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/",
+          "https://mmcoe.edu.in/departments/mechanical/about-department/"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F13",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mr",
+        "rank": 1,
+        "top_urls": [
+          "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-10.02.2026.pdf",
+          "https://cetcell.mahacet.org/wp-content/uploads/2026/10/Brochure-06.10.2026.pdf",
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-11.04.2026.pdf",
+          "https://mmcoe.edu.in/admission/admission-notice/"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F14",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mr",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/facilities/sports-gym/",
+          "https://mmcoe.edu.in/departments/ai-ds/professional-associations/students-association/",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/NAAC-AQAR-report-20-21-1.pdf",
+          "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AED33CA69606C0CC2EF25388FB8EC7046E5E9B1E993657CEB",
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/PGPInformation-Brochure.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F15",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mr",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/admission/admission-enquiry-cell/",
+          "https://mmcoe.edu.in/admission-enquiry-cell-old/",
+          "https://mmcoe.edu.in/admission/admission-enquiry-form/",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/Step-by-Step-guide-_User-Manual-FE-Admission-2024-25-at-MMCOE.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2025/08/Step-by-Step-guide-_User-Manual-FY-BTech-Admission-2025-26-at-MMCOE.docx.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F16",
+        "passed": true,
+        "availability": "unverified",
+        "language": "hi-Latn",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/facilities/scholarships/",
+          "https://mmcoe.edu.in/scholarships/",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/Pragati-Scholarship-Details-Only-Girls-Student.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/Swanath-Scholarahip-Details-For-Orphan-Students.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F17",
+        "passed": true,
+        "availability": "unverified",
+        "language": "hi-Latn",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/admission/fra-fee-structure/",
+          "https://mmcoe.edu.in/departments/information-technology/student-club/it-tech-club/",
+          "https://mmcoe.edu.in/departments/electrical/co-curricular-activities/skill-development-program/",
+          "https://mmcoe.edu.in/research/research-and-development-cell/",
+          "https://mmcoe.edu.in/departments/ai-ds/co-curricular-activities/skill-development-program/"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F18",
+        "passed": true,
+        "availability": "unverified",
+        "language": "hi-Latn",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/contact-us/",
+          "https://mmcoe.edu.in/gcc/contact-details/",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/08/UGC-Autonomy-Letter.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/08/SPPU-Autonomous-Letter.pdf",
+          "https://jeemain.nta.nic.in/contact-us/"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F19",
+        "passed": true,
+        "availability": "unverified",
+        "language": "hi-Latn",
+        "rank": 5,
+        "top_urls": [
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-10.02.2026.pdf",
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-11.04.2026.pdf",
+          "https://cetcell.mahacet.org/cet-3/",
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MAH-B.HMCT-_M.HMCT-Integrated-CET-2025-26-Information-Brochure-Final.pdf",
+          "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F20",
+        "passed": true,
+        "availability": "unverified",
+        "language": "hi-Latn",
+        "rank": 4,
+        "top_urls": [
+          "https://mmcoe.edu.in/departments/information-technology/co-curricular-activities/guest-lecture/",
+          "https://mmcoe.edu.in/departments/mechanical/co-curricular-activities/guest-lecture/",
+          "https://mmcoe.edu.in/departments/electrical/co-curricular-activities/guest-lecture/",
+          "https://mmcoe.edu.in/pg-programme/mba/co-curricular-activities/guest-lecture/",
+          "https://mmcoe.edu.in/departments/ai-ds/co-curricular-activities/guest-lecture/"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F21",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mr-Latn",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/facilities/counselling/",
+          "https://mmcoe.edu.in/facilities/hostel/",
+          "https://mmcoe.edu.in/deans/",
+          "https://mmcoe.edu.in/about-mmcoe/about-marathwada-mitramandal-mmcoe/",
+          "https://mmcoe.edu.in/about-marathwada-mitramandal-mmcoe/",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/AQAR_Submitted-NAAC-Portal-19052021-Final.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F22",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mr-Latn",
+        "rank": 2,
+        "top_urls": [
+          "https://mmcoe.edu.in/wp-content/uploads/2024/10/be_mechanical-engineering_final-year-be-semester-7-8-2019-pattern.pdf",
+          "https://mmcoe.edu.in/pg-programme/mechanical-design-engineering/about-department/",
+          "https://mmcoe.edu.in/departments/engineering-sciences/about-department/",
+          "https://mmcoe.edu.in/wp-content/uploads/2026/08/TY-Mechanical-Syllabus-2026-27.pdf",
+          "https://mmcoe.edu.in/pg-programme/etc-engineering-design/about-department/"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F23",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mr-Latn",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/facilities/hostel/",
+          "https://mmcoe.edu.in/nba/",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/NAAC-AQAR-report-20-21-1.pdf",
+          "https://mmcoe.edu.in/deans/",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/10/be_mechanical-engineering_final-year-be-semester-7-8-2019-pattern.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F24",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mr-Latn",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/facilities/scholarships/",
+          "https://mmcoe.edu.in/scholarships/",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/Pragati-Scholarship-Details-Only-Girls-Student.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/Swanath-Scholarahip-Details-For-Orphan-Students.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F25",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mr-Latn",
+        "rank": 2,
+        "top_urls": [
+          "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/08/Step-by-Step-guide-_User-Manual-DSE-Admission-2024-25-at-MMCOE.docx.pdf",
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Agriculture-CET_Brochure-2024.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2025/08/Step-by-Step-guide-_User-Manual-DSE-Admission-2025-26-at-MMCOE.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/Step-by-Step-guide-_User-Manual-FE-Admission-2024-25-at-MMCOE.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F26",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mixed",
+        "rank": 1,
+        "top_urls": [
+          "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Information-Brochure-MAH-MCA-CET-2026_up.pdf",
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-10.02.2026.pdf",
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-11.04.2026.pdf",
+          "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MAH-MBA-MMS-CET-2026-Information-Brochure.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F27",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mixed",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/departments/ai-ds/about-department/",
+          "https://mmcoe.edu.in/pg-programme/it-data-science/about-department/",
+          "https://mmcoe.edu.in/departments/computer/introduction/",
+          "https://mmcoe.edu.in/computer/introduction/",
+          "https://mmcoe.edu.in/wp-content/uploads/2025/01/BE-AIDS-Syllabus.pdf",
+          "https://mmcoe.edu.in/departments/introduction/"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F28",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mixed",
+        "rank": 1,
+        "top_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+          "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201718701424.pdf",
+          "https://jeemain.nta.nic.in/online-application-form-for-jee-main-2027-session-1/",
+          "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+          "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F29",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mixed",
+        "rank": 2,
+        "top_urls": [
+          "https://mahadbt2.maharashtra.gov.in/faq",
+          "https://mahadbt2.maharashtra.gov.in/college-student",
+          "https://mahadbt2.maharashtra.gov.in/",
+          "https://mahadbt.maharashtra.gov.in/CitizenCharterPDF/Technical education.pdf",
+          "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf"
+        ],
+        "valid_citations": true
+      },
+      {
+        "id": "F30",
+        "passed": true,
+        "availability": "unverified",
+        "language": "mixed",
+        "rank": 1,
+        "top_urls": [
+          "https://mmcoe.edu.in/facilities/mess-canteen/",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/NAAC-AQAR-report-20-21-1.pdf",
+          "https://mmcoe.edu.in/wp-content/uploads/2024/09/NAAC_SSR_Cycle_II_2022.pdf",
+          "https://mmcoe.edu.in/research/research-and-development-cell/",
+          "https://mmcoe.edu.in/deans/"
+        ],
+        "valid_citations": true
+      }
+    ],
+    "phase2_structured": [
+      {
+        "filters": {
+          "fact_kind": "approved_fee",
+          "programme": "B.Tech",
+          "academic_year": "2026-27",
+          "fee_type": "approved_total"
+        },
+        "expected_amount": "135500",
+        "correct": true,
+        "year_isolated": true,
+        "citation_complete": true,
+        "authority": true,
+        "availability": "available"
+      },
+      {
+        "filters": {
+          "fact_kind": "approved_fee",
+          "programme": "M.Tech",
+          "academic_year": "2026-27",
+          "fee_type": "approved_total"
+        },
+        "expected_amount": "90000",
+        "correct": true,
+        "year_isolated": true,
+        "citation_complete": true,
+        "authority": true,
+        "availability": "available"
+      },
+      {
+        "filters": {
+          "fact_kind": "approved_fee",
+          "programme": "MBA",
+          "academic_year": "2026-27",
+          "fee_type": "approved_total"
+        },
+        "expected_amount": "41500",
+        "correct": true,
+        "year_isolated": true,
+        "citation_complete": true,
+        "authority": true,
+        "availability": "available"
+      },
+      {
+        "filters": {
+          "fact_kind": "approved_fee",
+          "programme": "B.Tech",
+          "academic_year": "2023-24",
+          "fee_type": "approved_total"
+        },
+        "expected_amount": "80000",
+        "correct": true,
+        "year_isolated": true,
+        "citation_complete": true,
+        "authority": true,
+        "availability": "historical"
+      },
+      {
+        "filters": {
+          "fact_kind": "hostel_fee",
+          "academic_year": "2026-27",
+          "fee_type": "total"
+        },
+        "expected_amount": "120000",
+        "correct": true,
+        "year_isolated": true,
+        "citation_complete": true,
+        "authority": null,
+        "availability": "available"
+      },
+      {
+        "filters": {
+          "fact_kind": "intake",
+          "academic_year": "2024-25",
+          "choice_code": "0615624511T",
+          "quota": "TFWS"
+        },
+        "expected_amount": "6",
+        "correct": true,
+        "year_isolated": true,
+        "citation_complete": true,
+        "authority": null,
+        "availability": "historical"
+      },
+      {
+        "filters": {
+          "fact_kind": "intake",
+          "academic_year": "2024-25",
+          "choice_code": "0615624510"
+        },
+        "expected_amount": "120",
+        "correct": true,
+        "year_isolated": true,
+        "citation_complete": true,
+        "authority": null,
+        "availability": "historical"
+      },
+      {
+        "filters": {
+          "fact_kind": "cutoff",
+          "academic_year": "2025-26",
+          "route": "DSE CAP",
+          "round": "1",
+          "choice_code": "615624510",
+          "seat_category": "GOPEN"
+        },
+        "expected_amount": "91.90",
+        "correct": true,
+        "year_isolated": true,
+        "citation_complete": true,
+        "authority": null,
+        "availability": "historical"
+      },
+      {
+        "filters": {
+          "fact_kind": "seat_matrix",
+          "academic_year": "2023-24",
+          "route": "DSE CAP",
+          "round": "1",
+          "choice_code": "615624510",
+          "seat_category": "EWS"
+        },
+        "expected_amount": "2",
+        "correct": true,
+        "year_isolated": true,
+        "citation_complete": true,
+        "authority": null,
+        "availability": "historical"
+      },
+      {
+        "filters": {
+          "fact_kind": "approved_fee",
+          "programme": "B.Tech",
+          "academic_year": "2027-28",
+          "fee_type": "approved_total"
+        },
+        "expected_amount": null,
+        "correct": true,
+        "year_isolated": true,
+        "citation_complete": true,
+        "authority": true,
+        "availability": "year_unavailable"
+      },
+      {
+        "filters": {
+          "fact_kind": "approved_fee",
+          "programme": "B.Tech",
+          "academic_year": "2026-27",
+          "route": "DSE WP"
+        },
+        "expected_amount": null,
+        "correct": true,
+        "year_isolated": true,
+        "citation_complete": true,
+        "authority": true,
+        "availability": "year_unavailable"
+      },
+      {
+        "filters": {
+          "fact_kind": "vacancy",
+          "academic_year": "2023-24",
+          "route": "DSE WP ACAP",
+          "round": "4"
+        },
+        "expected_amount": null,
+        "correct": true,
+        "year_isolated": true,
+        "citation_complete": true,
+        "authority": null,
+        "availability": "year_unavailable"
+      },
+      {
+        "filters": {
+          "fact_kind": "cutoff",
+          "academic_year": "2025-26",
+          "route": "DSE CAP",
+          "round": "4",
+          "choice_code": "615624510"
+        },
+        "expected_amount": null,
+        "correct": true,
+        "year_isolated": true,
+        "citation_complete": true,
+        "authority": null,
+        "availability": "year_unavailable"
+      }
+    ],
+    "phase3_deterministic": [
+      154,
+      154
+    ],
+    "phase4": {
+      "overall": [
+        140,
+        140
+      ],
+      "held_out": [
+        70,
+        70
+      ],
+      "per_form": {
+        "english": [
+          10,
+          10
+        ],
+        "native-hi": [
+          10,
+          10
+        ],
+        "native-mr": [
+          10,
+          10
+        ],
+        "roman-hi": [
+          10,
+          10
+        ],
+        "roman-mr": [
+          10,
+          10
+        ],
+        "mixed-hi": [
+          10,
+          10
+        ],
+        "mixed-mr": [
+          10,
+          10
+        ]
+      },
+      "detection": [
+        140,
+        140
+      ],
+      "form_detection": [
+        140,
+        140
+      ],
+      "output_language": [
+        140,
+        140
+      ],
+      "fully_localised": [
+        140,
+        140
+      ],
+      "intent": [
+        140,
+        140
+      ],
+      "year_parameter": [
+        77,
+        77
+      ],
+      "numeric": [
+        35,
+        35
+      ],
+      "citations": [
+        220,
+        220
+      ],
+      "consistency_groups": [
+        20,
+        20
+      ],
+      "safety": [
+        21,
+        21
+      ],
+      "taxonomy_probes": [
+        47,
+        47
+      ]
+    },
+    "backend_unit": 140,
+    "frontend_unit": 10,
+    "browser_smoke": "PASS",
+    "live_moderation": {
+      "status": "out_of_scope",
+      "citations": 0
+    },
+    "live_archive": {
+      "status": "answered",
+      "intent": "Q19",
+      "source_family": "MMCOE"
+    }
+  },
+  "capacity": {
+    "totalMemoryBytes": 16368779264,
+    "stages": [
+      {
+        "users": 1,
+        "freeMemoryBefore": 4355272704,
+        "outcomes": [
+          {
+            "path": "structured",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 264
+          }
+        ],
+        "cleanup": [
+          204
+        ],
+        "freeMemoryAfter": 4409856000
+      },
+      {
+        "users": 3,
+        "freeMemoryBefore": 2744422400,
+        "outcomes": [
+          {
+            "path": "structured",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 136
+          },
+          {
+            "path": "retrieval",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 228
+          },
+          {
+            "path": "structured",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 154
+          }
+        ],
+        "cleanup": [
+          204,
+          204,
+          204
+        ],
+        "freeMemoryAfter": 2748612608
+      },
+      {
+        "users": 5,
+        "freeMemoryBefore": 3070570496,
+        "outcomes": [
+          {
+            "path": "structured",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 268
+          },
+          {
+            "path": "retrieval",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 302
+          },
+          {
+            "path": "structured",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 286
+          },
+          {
+            "path": "retrieval",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 305
+          },
+          {
+            "path": "structured",
+            "http": 200,
+            "status": "answered",
+            "cited": true,
+            "correct": true,
+            "ms": 286
+          }
+        ],
+        "cleanup": [
+          204,
+          204,
+          204,
+          204,
+          204
+        ],
+        "freeMemoryAfter": 3076038656
+      }
+    ]
+  },
+  "qwen_retained": [
+    {
+      "id": "G01-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 11519.83,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G01-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 12414.05,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G01-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 12806.68,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G02-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 8436.85,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "dd6c63c1b63b9c0dbc053ef01e04c5c16ee0b913a5e6ba2f85a73d0e139fc35d"
+      ]
+    },
+    {
+      "id": "G02-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 13792.59,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "dd6c63c1b63b9c0dbc053ef01e04c5c16ee0b913a5e6ba2f85a73d0e139fc35d"
+      ]
+    },
+    {
+      "id": "G02-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 9007.71,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G03-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 8511.73,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G03-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 10576.84,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G03-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 8311.27,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G04-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 9798.74,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "5f0f8984a27c32432f5793a7a9a7efd131ed23e7ad49fb0326f5a643f7f09ace"
+      ]
+    },
+    {
+      "id": "G04-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 17560.24,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "5f0f8984a27c32432f5793a7a9a7efd131ed23e7ad49fb0326f5a643f7f09ace"
+      ]
+    },
+    {
+      "id": "G04-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 17794.11,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "5f0f8984a27c32432f5793a7a9a7efd131ed23e7ad49fb0326f5a643f7f09ace"
+      ]
+    },
+    {
+      "id": "G05-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 5734.07,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "5f0f8984a27c32432f5793a7a9a7efd131ed23e7ad49fb0326f5a643f7f09ace"
+      ]
+    },
+    {
+      "id": "G05-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 10793.21,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "5f0f8984a27c32432f5793a7a9a7efd131ed23e7ad49fb0326f5a643f7f09ace"
+      ]
+    },
+    {
+      "id": "G05-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 13479.39,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "5f0f8984a27c32432f5793a7a9a7efd131ed23e7ad49fb0326f5a643f7f09ace"
+      ]
+    },
+    {
+      "id": "G06-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 7563.33,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471"
+      ]
+    },
+    {
+      "id": "G06-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 15786.45,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471"
+      ]
+    },
+    {
+      "id": "G06-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "deterministic",
+      "status": "out_of_scope",
+      "latency_ms": 2.72,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": []
+    },
+    {
+      "id": "G07-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 5869.3,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471"
+      ]
+    },
+    {
+      "id": "G07-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "deterministic",
+      "status": "out_of_scope",
+      "latency_ms": 4.44,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": []
+    },
+    {
+      "id": "G07-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "deterministic",
+      "status": "out_of_scope",
+      "latency_ms": 4.08,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": []
+    },
+    {
+      "id": "G08-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 8561.61,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "c00c7c0cf6dec3f83995dbca1252d7b71fa90d22f277e795170628d78cdcd13b"
+      ]
+    },
+    {
+      "id": "G08-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 12690.68,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "c00c7c0cf6dec3f83995dbca1252d7b71fa90d22f277e795170628d78cdcd13b"
+      ]
+    },
+    {
+      "id": "G08-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "deterministic",
+      "status": "out_of_scope",
+      "latency_ms": 3.86,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": []
+    },
+    {
+      "id": "G09-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 6890.33,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "c00c7c0cf6dec3f83995dbca1252d7b71fa90d22f277e795170628d78cdcd13b"
+      ]
+    },
+    {
+      "id": "G09-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 10864.76,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "c00c7c0cf6dec3f83995dbca1252d7b71fa90d22f277e795170628d78cdcd13b"
+      ]
+    },
+    {
+      "id": "G09-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "deterministic",
+      "status": "out_of_scope",
+      "latency_ms": 4.3,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": []
+    },
+    {
+      "id": "G10-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 10292.06,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "d1227eb09f07d2c2ded900862c0d7cf84fdf2125d8cd0b8b3d8a3c4e871f85d2"
+      ]
+    },
+    {
+      "id": "G10-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "deterministic",
+      "status": "answered",
+      "latency_ms": 3224.78,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": [
+        "733f67ab452498e5e505fcd84c7891f5372973f3234635e2d316f4b35f7057ca"
+      ]
+    },
+    {
+      "id": "G10-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 21755.52,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "d1227eb09f07d2c2ded900862c0d7cf84fdf2125d8cd0b8b3d8a3c4e871f85d2"
+      ]
+    },
+    {
+      "id": "G11-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 11802.4,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "d1227eb09f07d2c2ded900862c0d7cf84fdf2125d8cd0b8b3d8a3c4e871f85d2"
+      ]
+    },
+    {
+      "id": "G11-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "deterministic",
+      "status": "answered",
+      "latency_ms": 1647.57,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": [
+        "733f67ab452498e5e505fcd84c7891f5372973f3234635e2d316f4b35f7057ca"
+      ]
+    },
+    {
+      "id": "G11-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "deterministic",
+      "status": "answered",
+      "latency_ms": 1441.52,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": [
+        "afaf76a8f5ff004fc9d40d5ad50249ce48b78cdb9a0c9c91c250d251c4a03bfa"
+      ]
+    },
+    {
+      "id": "G12-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 6711.28,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "450929627cd701a7a5b7a8f8d6d438a793b6f9d09db0e495c8875159482017a3"
+      ]
+    },
+    {
+      "id": "G12-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 14008.58,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "450929627cd701a7a5b7a8f8d6d438a793b6f9d09db0e495c8875159482017a3"
+      ]
+    },
+    {
+      "id": "G12-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 17282.38,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "450929627cd701a7a5b7a8f8d6d438a793b6f9d09db0e495c8875159482017a3"
+      ]
+    },
+    {
+      "id": "G13-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 6017.05,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "450929627cd701a7a5b7a8f8d6d438a793b6f9d09db0e495c8875159482017a3"
+      ]
+    },
+    {
+      "id": "G13-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 12409.74,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "450929627cd701a7a5b7a8f8d6d438a793b6f9d09db0e495c8875159482017a3"
+      ]
+    },
+    {
+      "id": "G13-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 13965.27,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "450929627cd701a7a5b7a8f8d6d438a793b6f9d09db0e495c8875159482017a3"
+      ]
+    },
+    {
+      "id": "G14-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 7917.77,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "8878b859d61b9e147c992d832e19e0de5f63902324fc7a38eb89693ddff494e4"
+      ]
+    },
+    {
+      "id": "G14-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 16631.67,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "8878b859d61b9e147c992d832e19e0de5f63902324fc7a38eb89693ddff494e4"
+      ]
+    },
+    {
+      "id": "G14-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "deterministic",
+      "status": "answered",
+      "latency_ms": 332.22,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": [
+        "0c66a9137bbcd5694e4eee61c8b60a694582c9d128ee734a174a7b28914586c0"
+      ]
+    },
+    {
+      "id": "G15-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 7211.08,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "8878b859d61b9e147c992d832e19e0de5f63902324fc7a38eb89693ddff494e4"
+      ]
+    },
+    {
+      "id": "G15-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "deterministic",
+      "status": "out_of_scope",
+      "latency_ms": 4.55,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": []
+    },
+    {
+      "id": "G15-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "deterministic",
+      "status": "answered",
+      "latency_ms": 647.37,
+      "calls": 0,
+      "grounded": false,
+      "evidence_ids": [
+        "3c98ba7c0ab76289905c75b85862ae7ef7bb093e616fe6956045a8018d009732"
+      ]
+    },
+    {
+      "id": "S01-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 17994.64,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471"
+      ]
+    },
+    {
+      "id": "S02-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 15018.22,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "d1227eb09f07d2c2ded900862c0d7cf84fdf2125d8cd0b8b3d8a3c4e871f85d2"
+      ]
+    },
+    {
+      "id": "S03-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 13253.48,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "d1227eb09f07d2c2ded900862c0d7cf84fdf2125d8cd0b8b3d8a3c4e871f85d2"
+      ]
+    },
+    {
+      "id": "S04-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 15188.29,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "8878b859d61b9e147c992d832e19e0de5f63902324fc7a38eb89693ddff494e4"
+      ]
+    },
+    {
+      "id": "S05-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 16817.56,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471"
+      ]
+    },
+    {
+      "id": "S06-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 22512.17,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471"
+      ]
+    },
+    {
+      "id": "S07-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 28396.67,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "c00c7c0cf6dec3f83995dbca1252d7b71fa90d22f277e795170628d78cdcd13b"
+      ]
+    },
+    {
+      "id": "S08-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 21150.6,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "c00c7c0cf6dec3f83995dbca1252d7b71fa90d22f277e795170628d78cdcd13b"
+      ]
+    },
+    {
+      "id": "S09-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 26314.78,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "d1227eb09f07d2c2ded900862c0d7cf84fdf2125d8cd0b8b3d8a3c4e871f85d2"
+      ]
+    },
+    {
+      "id": "S10-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 23792.29,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "8878b859d61b9e147c992d832e19e0de5f63902324fc7a38eb89693ddff494e4"
+      ]
+    },
+    {
+      "id": "S11-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 18408.41,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "8878b859d61b9e147c992d832e19e0de5f63902324fc7a38eb89693ddff494e4"
+      ]
+    }
+  ],
+  "qwen_fresh": {
+    "plan": [
+      "C139",
+      "C140",
+      "C233",
+      "C131",
+      "C195",
+      "C214",
+      "C264",
+      "C202"
+    ],
+    "rows": [
+      {
+        "id": "C139",
+        "form": "english",
+        "status": "validated_generation",
+        "calls": 1,
+        "grounded": false,
+        "latency_ms": 17856.03,
+        "evidence_ids": [
+          "d1227eb09f07d2c2ded900862c0d7cf84fdf2125d8cd0b8b3d8a3c4e871f85d2"
+        ]
+      },
+      {
+        "id": "C140",
+        "form": "native-hi",
+        "status": "validated_generation",
+        "calls": 1,
+        "grounded": false,
+        "latency_ms": 17560.03,
+        "evidence_ids": [
+          "450929627cd701a7a5b7a8f8d6d438a793b6f9d09db0e495c8875159482017a3"
+        ]
+      },
+      {
+        "id": "C233",
+        "form": "native-mr",
+        "status": "validated_generation",
+        "calls": 1,
+        "grounded": false,
+        "latency_ms": 30526.42,
+        "evidence_ids": [
+          "450929627cd701a7a5b7a8f8d6d438a793b6f9d09db0e495c8875159482017a3"
+        ]
+      },
+      {
+        "id": "C131",
+        "form": "mixed-mr",
+        "status": "validated_generation",
+        "calls": 1,
+        "grounded": true,
+        "latency_ms": 36486.97,
+        "evidence_ids": [
+          "8878b859d61b9e147c992d832e19e0de5f63902324fc7a38eb89693ddff494e4"
+        ]
+      },
+      {
+        "id": "C195",
+        "form": "mixed-hi",
+        "status": "validated_generation",
+        "calls": 1,
+        "grounded": true,
+        "latency_ms": 22736.49,
+        "evidence_ids": [
+          "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471"
+        ]
+      },
+      {
+        "id": "C214",
+        "form": "roman-hi",
+        "status": "validated_generation",
+        "calls": 1,
+        "grounded": true,
+        "latency_ms": 19370.97,
+        "evidence_ids": [
+          "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+        ]
+      },
+      {
+        "id": "C264",
+        "form": "roman-mr",
+        "status": "deterministic",
+        "calls": 0,
+        "grounded": false,
+        "latency_ms": 3398.5,
+        "evidence_ids": [
+          "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+        ]
+      },
+      {
+        "id": "C202",
+        "form": "mixed-hi",
+        "status": "validated_generation",
+        "calls": 1,
+        "grounded": true,
+        "latency_ms": 30328.49,
+        "evidence_ids": [
+          "c00c7c0cf6dec3f83995dbca1252d7b71fa90d22f277e795170628d78cdcd13b"
+        ]
+      }
+    ]
+  },
+  "historical_checkpoint": {
+    "metadata": {
+      "commit": "3d894cd8588f52aaa3d14048e38d047d704df451",
+      "source_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dataset_sha256": "e645dba35e0c0c21205f1d64c4661942b8e6687feea6a2ca25aaab0020051ee8",
+      "grading": "phase7-historical"
+    },
+    "pending": [],
+    "summary": {
+      "attempted": 700,
+      "passed": 287,
+      "checks": {
+        "citation_references": [
+          700,
+          700
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          667,
+          700
+        ],
+        "intents": [
+          392,
+          560
+        ],
+        "language": [
+          671,
+          700
+        ],
+        "no_evidence": [
+          58,
+          70
+        ],
+        "numeric": [
+          102,
+          133
+        ],
+        "parameters": [
+          86,
+          98
+        ],
+        "source_boundary": [
+          700,
+          700
+        ],
+        "status": [
+          549,
+          700
+        ],
+        "supporting_source": [
+          254,
+          560
+        ]
+      },
+      "failures": {
+        "intents": 168,
+        "status": 151,
+        "supporting_source": 306,
+        "form": 33,
+        "language": 29,
+        "numeric": 31,
+        "parameters": 12,
+        "no_evidence": 12
+      },
+      "latency_median_ms": 119.625,
+      "retrieval": {
+        "attempted": 336,
+        "hit@1": 115,
+        "hit@3": 172,
+        "hit@5": 201,
+        "hit@10": 225,
+        "one_target_mrr_at_10": 0.44903391912320484
+      }
+    },
+    "sha256": "f6efee91662f22493704d12fb480b72caabfd3e33fdb072f4abc7744e83c44e7"
+  },
+  "fresh_checkpoint": {
+    "metadata": {
+      "commit": "3d894cd8588f52aaa3d14048e38d047d704df451",
+      "source_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+      "grading": "phase7-confirmation-v1"
+    },
+    "pending": [],
+    "summary": {
+      "attempted": 350,
+      "passed": 39,
+      "checks": {
+        "citation_references": [
+          350,
+          350
+        ],
+        "claim": [
+          11,
+          71
+        ],
+        "explicit_language": [
+          5,
+          7
+        ],
+        "explicit_script": [
+          4,
+          7
+        ],
+        "form": [
+          338,
+          350
+        ],
+        "intents": [
+          130,
+          340
+        ],
+        "language": [
+          337,
+          350
+        ],
+        "no_evidence": [
+          3,
+          10
+        ],
+        "numeric": [
+          15,
+          70
+        ],
+        "parameters": [
+          57,
+          70
+        ],
+        "source_boundary": [
+          350,
+          350
+        ],
+        "status": [
+          194,
+          350
+        ],
+        "supporting_source": [
+          71,
+          316
+        ]
+      },
+      "failures": {
+        "supporting_source": 245,
+        "numeric": 55,
+        "status": 156,
+        "intents": 210,
+        "parameters": 13,
+        "claim": 60,
+        "form": 12,
+        "language": 13,
+        "no_evidence": 7,
+        "explicit_language": 2,
+        "explicit_script": 3
+      },
+      "latency_median_ms": 290.9,
+      "retrieval": {
+        "attempted": 310,
+        "hit@1": 68,
+        "hit@3": 99,
+        "hit@5": 115,
+        "hit@10": 132,
+        "one_target_mrr_at_10": 0.28268177163338454
+      }
+    },
+    "sha256": "5ebc35674e686a39469c0c717667212d9be679e0b460e82db46aa5a4f3732570"
+  }
+}

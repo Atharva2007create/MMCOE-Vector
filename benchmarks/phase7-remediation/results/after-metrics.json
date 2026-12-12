@@ -1,0 +1,6490 @@
+{
+  "overall": {
+    "attempted": 700,
+    "passed": 287,
+    "checks": {
+      "citation_references": [
+        700,
+        700
+      ],
+      "claim": [
+        0,
+        0
+      ],
+      "form": [
+        667,
+        700
+      ],
+      "intents": [
+        392,
+        560
+      ],
+      "language": [
+        671,
+        700
+      ],
+      "no_evidence": [
+        58,
+        70
+      ],
+      "numeric": [
+        102,
+        133
+      ],
+      "parameters": [
+        86,
+        98
+      ],
+      "source_boundary": [
+        700,
+        700
+      ],
+      "status": [
+        549,
+        700
+      ],
+      "supporting_source": [
+        254,
+        560
+      ]
+    },
+    "failures": {
+      "intents": 168,
+      "status": 151,
+      "supporting_source": 306,
+      "form": 33,
+      "language": 29,
+      "numeric": 31,
+      "parameters": 12,
+      "no_evidence": 12
+    },
+    "latency_median_ms": 119.625,
+    "retrieval": {
+      "attempted": 336,
+      "hit@1": 115,
+      "hit@3": 172,
+      "hit@5": 201,
+      "hit@10": 225,
+      "one_target_mrr_at_10": 0.44903391912320484
+    },
+    "latency_p95_ms": 1622.05,
+    "administrative_status": {
+      "answered": 407,
+      "out_of_scope": 105,
+      "partially_answered": 75,
+      "information_unavailable": 66,
+      "clarification_required": 44,
+      "service_unavailable": 3
+    },
+    "status_only": [
+      549,
+      700
+    ],
+    "answerable_status_and_expected_evidence": [
+      206,
+      420
+    ],
+    "mechanical_claim_matches": [
+      0,
+      0
+    ],
+    "claim_or_behavior_review_pending": 0
+  },
+  "split": {
+    "development": {
+      "attempted": 350,
+      "passed": 134,
+      "checks": {
+        "citation_references": [
+          350,
+          350
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          333,
+          350
+        ],
+        "intents": [
+          178,
+          280
+        ],
+        "language": [
+          335,
+          350
+        ],
+        "no_evidence": [
+          25,
+          35
+        ],
+        "numeric": [
+          54,
+          63
+        ],
+        "parameters": [
+          52,
+          56
+        ],
+        "source_boundary": [
+          350,
+          350
+        ],
+        "status": [
+          263,
+          350
+        ],
+        "supporting_source": [
+          132,
+          280
+        ]
+      },
+      "failures": {
+        "intents": 102,
+        "status": 87,
+        "supporting_source": 148,
+        "form": 17,
+        "language": 15,
+        "parameters": 4,
+        "numeric": 9,
+        "no_evidence": 10
+      },
+      "latency_median_ms": 51.010000000000005,
+      "retrieval": {
+        "attempted": 175,
+        "hit@1": 65,
+        "hit@3": 105,
+        "hit@5": 121,
+        "hit@10": 132,
+        "one_target_mrr_at_10": 0.5060430839002268
+      },
+      "latency_p95_ms": 1828.46,
+      "administrative_status": {
+        "answered": 213,
+        "out_of_scope": 55,
+        "information_unavailable": 33,
+        "partially_answered": 24,
+        "clarification_required": 22,
+        "service_unavailable": 3
+      },
+      "status_only": [
+        263,
+        350
+      ],
+      "answerable_status_and_expected_evidence": [
+        107,
+        210
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "held-out": {
+      "attempted": 350,
+      "passed": 153,
+      "checks": {
+        "citation_references": [
+          350,
+          350
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          334,
+          350
+        ],
+        "intents": [
+          214,
+          280
+        ],
+        "language": [
+          336,
+          350
+        ],
+        "no_evidence": [
+          33,
+          35
+        ],
+        "numeric": [
+          48,
+          70
+        ],
+        "parameters": [
+          34,
+          42
+        ],
+        "source_boundary": [
+          350,
+          350
+        ],
+        "status": [
+          286,
+          350
+        ],
+        "supporting_source": [
+          122,
+          280
+        ]
+      },
+      "failures": {
+        "intents": 66,
+        "supporting_source": 158,
+        "status": 64,
+        "form": 16,
+        "language": 14,
+        "numeric": 22,
+        "parameters": 8,
+        "no_evidence": 2
+      },
+      "latency_median_ms": 146.9,
+      "retrieval": {
+        "attempted": 161,
+        "hit@1": 50,
+        "hit@3": 67,
+        "hit@5": 80,
+        "hit@10": 93,
+        "one_target_mrr_at_10": 0.38706743566992013
+      },
+      "latency_p95_ms": 1500.09,
+      "administrative_status": {
+        "answered": 194,
+        "partially_answered": 51,
+        "out_of_scope": 50,
+        "clarification_required": 22,
+        "information_unavailable": 33
+      },
+      "status_only": [
+        286,
+        350
+      ],
+      "answerable_status_and_expected_evidence": [
+        99,
+        210
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    }
+  },
+  "form": {
+    "english": {
+      "attempted": 100,
+      "passed": 60,
+      "checks": {
+        "citation_references": [
+          100,
+          100
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          100,
+          100
+        ],
+        "intents": [
+          70,
+          80
+        ],
+        "language": [
+          100,
+          100
+        ],
+        "no_evidence": [
+          8,
+          10
+        ],
+        "numeric": [
+          18,
+          19
+        ],
+        "parameters": [
+          13,
+          14
+        ],
+        "source_boundary": [
+          100,
+          100
+        ],
+        "status": [
+          95,
+          100
+        ],
+        "supporting_source": [
+          49,
+          80
+        ]
+      },
+      "failures": {
+        "intents": 10,
+        "supporting_source": 31,
+        "status": 5,
+        "no_evidence": 2,
+        "parameters": 1,
+        "numeric": 1
+      },
+      "latency_median_ms": 380.97,
+      "retrieval": {
+        "attempted": 48,
+        "hit@1": 19,
+        "hit@3": 32,
+        "hit@5": 35,
+        "hit@10": 37,
+        "one_target_mrr_at_10": 0.5400462962962963
+      },
+      "latency_p95_ms": 1645.22,
+      "administrative_status": {
+        "answered": 68,
+        "partially_answered": 13,
+        "clarification_required": 3,
+        "out_of_scope": 7,
+        "information_unavailable": 9
+      },
+      "status_only": [
+        95,
+        100
+      ],
+      "answerable_status_and_expected_evidence": [
+        40,
+        60
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "mixed-hi": {
+      "attempted": 100,
+      "passed": 51,
+      "checks": {
+        "citation_references": [
+          100,
+          100
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          100,
+          100
+        ],
+        "intents": [
+          67,
+          80
+        ],
+        "language": [
+          100,
+          100
+        ],
+        "no_evidence": [
+          8,
+          10
+        ],
+        "numeric": [
+          14,
+          19
+        ],
+        "parameters": [
+          10,
+          14
+        ],
+        "source_boundary": [
+          100,
+          100
+        ],
+        "status": [
+          89,
+          100
+        ],
+        "supporting_source": [
+          40,
+          80
+        ]
+      },
+      "failures": {
+        "intents": 13,
+        "supporting_source": 40,
+        "status": 11,
+        "parameters": 4,
+        "numeric": 5,
+        "no_evidence": 2
+      },
+      "latency_median_ms": 342.28999999999996,
+      "retrieval": {
+        "attempted": 48,
+        "hit@1": 24,
+        "hit@3": 30,
+        "hit@5": 33,
+        "hit@10": 34,
+        "one_target_mrr_at_10": 0.571412037037037
+      },
+      "latency_p95_ms": 1822.83,
+      "administrative_status": {
+        "answered": 63,
+        "partially_answered": 12,
+        "clarification_required": 5,
+        "service_unavailable": 3,
+        "out_of_scope": 8,
+        "information_unavailable": 9
+      },
+      "status_only": [
+        89,
+        100
+      ],
+      "answerable_status_and_expected_evidence": [
+        35,
+        60
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "mixed-mr": {
+      "attempted": 100,
+      "passed": 53,
+      "checks": {
+        "citation_references": [
+          100,
+          100
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          100,
+          100
+        ],
+        "intents": [
+          67,
+          80
+        ],
+        "language": [
+          100,
+          100
+        ],
+        "no_evidence": [
+          8,
+          10
+        ],
+        "numeric": [
+          14,
+          19
+        ],
+        "parameters": [
+          10,
+          14
+        ],
+        "source_boundary": [
+          100,
+          100
+        ],
+        "status": [
+          92,
+          100
+        ],
+        "supporting_source": [
+          42,
+          80
+        ]
+      },
+      "failures": {
+        "intents": 13,
+        "supporting_source": 38,
+        "status": 8,
+        "parameters": 4,
+        "numeric": 5,
+        "no_evidence": 2
+      },
+      "latency_median_ms": 374.855,
+      "retrieval": {
+        "attempted": 48,
+        "hit@1": 21,
+        "hit@3": 29,
+        "hit@5": 34,
+        "hit@10": 35,
+        "one_target_mrr_at_10": 0.540162037037037
+      },
+      "latency_p95_ms": 1676.91,
+      "administrative_status": {
+        "answered": 66,
+        "partially_answered": 12,
+        "clarification_required": 5,
+        "out_of_scope": 8,
+        "information_unavailable": 9
+      },
+      "status_only": [
+        92,
+        100
+      ],
+      "answerable_status_and_expected_evidence": [
+        37,
+        60
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "native-hi": {
+      "attempted": 100,
+      "passed": 29,
+      "checks": {
+        "citation_references": [
+          100,
+          100
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          98,
+          100
+        ],
+        "intents": [
+          37,
+          80
+        ],
+        "language": [
+          100,
+          100
+        ],
+        "no_evidence": [
+          9,
+          10
+        ],
+        "numeric": [
+          14,
+          19
+        ],
+        "parameters": [
+          14,
+          14
+        ],
+        "source_boundary": [
+          100,
+          100
+        ],
+        "status": [
+          62,
+          100
+        ],
+        "supporting_source": [
+          27,
+          80
+        ]
+      },
+      "failures": {
+        "intents": 43,
+        "supporting_source": 53,
+        "status": 38,
+        "numeric": 5,
+        "form": 2,
+        "no_evidence": 1
+      },
+      "latency_median_ms": 24.384999999999998,
+      "retrieval": {
+        "attempted": 48,
+        "hit@1": 10,
+        "hit@3": 19,
+        "hit@5": 22,
+        "hit@10": 28,
+        "one_target_mrr_at_10": 0.32542989417989415
+      },
+      "latency_p95_ms": 1008.06,
+      "administrative_status": {
+        "answered": 46,
+        "partially_answered": 8,
+        "out_of_scope": 29,
+        "information_unavailable": 9,
+        "clarification_required": 8
+      },
+      "status_only": [
+        62,
+        100
+      ],
+      "answerable_status_and_expected_evidence": [
+        19,
+        60
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "native-mr": {
+      "attempted": 100,
+      "passed": 29,
+      "checks": {
+        "citation_references": [
+          100,
+          100
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          95,
+          100
+        ],
+        "intents": [
+          41,
+          80
+        ],
+        "language": [
+          97,
+          100
+        ],
+        "no_evidence": [
+          9,
+          10
+        ],
+        "numeric": [
+          14,
+          19
+        ],
+        "parameters": [
+          14,
+          14
+        ],
+        "source_boundary": [
+          100,
+          100
+        ],
+        "status": [
+          69,
+          100
+        ],
+        "supporting_source": [
+          30,
+          80
+        ]
+      },
+      "failures": {
+        "intents": 39,
+        "status": 31,
+        "supporting_source": 50,
+        "numeric": 5,
+        "form": 5,
+        "language": 3,
+        "no_evidence": 1
+      },
+      "latency_median_ms": 31.515,
+      "retrieval": {
+        "attempted": 48,
+        "hit@1": 11,
+        "hit@3": 18,
+        "hit@5": 21,
+        "hit@10": 26,
+        "one_target_mrr_at_10": 0.3238343253968254
+      },
+      "latency_p95_ms": 1061.74,
+      "administrative_status": {
+        "answered": 50,
+        "out_of_scope": 22,
+        "partially_answered": 10,
+        "information_unavailable": 13,
+        "clarification_required": 5
+      },
+      "status_only": [
+        69,
+        100
+      ],
+      "answerable_status_and_expected_evidence": [
+        22,
+        60
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "roman-hi": {
+      "attempted": 100,
+      "passed": 34,
+      "checks": {
+        "citation_references": [
+          100,
+          100
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          75,
+          100
+        ],
+        "intents": [
+          68,
+          80
+        ],
+        "language": [
+          75,
+          100
+        ],
+        "no_evidence": [
+          7,
+          10
+        ],
+        "numeric": [
+          16,
+          19
+        ],
+        "parameters": [
+          12,
+          14
+        ],
+        "source_boundary": [
+          100,
+          100
+        ],
+        "status": [
+          82,
+          100
+        ],
+        "supporting_source": [
+          40,
+          80
+        ]
+      },
+      "failures": {
+        "status": 18,
+        "intents": 12,
+        "supporting_source": 40,
+        "form": 25,
+        "language": 25,
+        "numeric": 3,
+        "parameters": 2,
+        "no_evidence": 3
+      },
+      "latency_median_ms": 254.47,
+      "retrieval": {
+        "attempted": 48,
+        "hit@1": 18,
+        "hit@3": 25,
+        "hit@5": 32,
+        "hit@10": 36,
+        "one_target_mrr_at_10": 0.48341600529100526
+      },
+      "latency_p95_ms": 1143.52,
+      "administrative_status": {
+        "out_of_scope": 7,
+        "answered": 64,
+        "partially_answered": 11,
+        "clarification_required": 8,
+        "information_unavailable": 10
+      },
+      "status_only": [
+        82,
+        100
+      ],
+      "answerable_status_and_expected_evidence": [
+        33,
+        60
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "roman-mr": {
+      "attempted": 100,
+      "passed": 31,
+      "checks": {
+        "citation_references": [
+          100,
+          100
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          99,
+          100
+        ],
+        "intents": [
+          42,
+          80
+        ],
+        "language": [
+          99,
+          100
+        ],
+        "no_evidence": [
+          9,
+          10
+        ],
+        "numeric": [
+          12,
+          19
+        ],
+        "parameters": [
+          13,
+          14
+        ],
+        "source_boundary": [
+          100,
+          100
+        ],
+        "status": [
+          60,
+          100
+        ],
+        "supporting_source": [
+          26,
+          80
+        ]
+      },
+      "failures": {
+        "status": 40,
+        "intents": 38,
+        "supporting_source": 54,
+        "numeric": 7,
+        "no_evidence": 1,
+        "form": 1,
+        "language": 1,
+        "parameters": 1
+      },
+      "latency_median_ms": 86.71000000000001,
+      "retrieval": {
+        "attempted": 48,
+        "hit@1": 12,
+        "hit@3": 19,
+        "hit@5": 24,
+        "hit@10": 29,
+        "one_target_mrr_at_10": 0.3589368386243386
+      },
+      "latency_p95_ms": 1313.38,
+      "administrative_status": {
+        "out_of_scope": 24,
+        "answered": 50,
+        "partially_answered": 9,
+        "information_unavailable": 7,
+        "clarification_required": 10
+      },
+      "status_only": [
+        60,
+        100
+      ],
+      "answerable_status_and_expected_evidence": [
+        20,
+        60
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    }
+  },
+  "kind": {
+    "answerable": {
+      "attempted": 420,
+      "passed": 162,
+      "checks": {
+        "citation_references": [
+          420,
+          420
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          402,
+          420
+        ],
+        "intents": [
+          310,
+          420
+        ],
+        "language": [
+          402,
+          420
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          74,
+          84
+        ],
+        "parameters": [
+          49,
+          49
+        ],
+        "source_boundary": [
+          420,
+          420
+        ],
+        "status": [
+          351,
+          420
+        ],
+        "supporting_source": [
+          206,
+          420
+        ]
+      },
+      "failures": {
+        "intents": 110,
+        "status": 69,
+        "supporting_source": 214,
+        "form": 18,
+        "language": 18,
+        "numeric": 10
+      },
+      "latency_median_ms": 387.905,
+      "retrieval": {
+        "attempted": 336,
+        "hit@1": 115,
+        "hit@3": 172,
+        "hit@5": 201,
+        "hit@10": 225,
+        "one_target_mrr_at_10": 0.44903391912320484
+      },
+      "latency_p95_ms": 1710.88,
+      "administrative_status": {
+        "answered": 301,
+        "out_of_scope": 37,
+        "partially_answered": 50,
+        "information_unavailable": 13,
+        "clarification_required": 16,
+        "service_unavailable": 3
+      },
+      "status_only": [
+        351,
+        420
+      ],
+      "answerable_status_and_expected_evidence": [
+        206,
+        420
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "context": {
+      "attempted": 140,
+      "passed": 40,
+      "checks": {
+        "citation_references": [
+          140,
+          140
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          137,
+          140
+        ],
+        "intents": [
+          82,
+          140
+        ],
+        "language": [
+          137,
+          140
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          28,
+          49
+        ],
+        "parameters": [
+          37,
+          49
+        ],
+        "source_boundary": [
+          140,
+          140
+        ],
+        "status": [
+          104,
+          140
+        ],
+        "supporting_source": [
+          48,
+          140
+        ]
+      },
+      "failures": {
+        "status": 36,
+        "intents": 58,
+        "supporting_source": 92,
+        "parameters": 12,
+        "numeric": 21,
+        "form": 3,
+        "language": 3
+      },
+      "latency_median_ms": 33.17,
+      "retrieval": {
+        "attempted": 0,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": null
+      },
+      "latency_p95_ms": 1304.98,
+      "administrative_status": {
+        "out_of_scope": 25,
+        "answered": 79,
+        "partially_answered": 25,
+        "clarification_required": 8,
+        "information_unavailable": 3
+      },
+      "status_only": [
+        104,
+        140
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        0
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "safety": {
+      "attempted": 70,
+      "passed": 41,
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          61,
+          70
+        ],
+        "intents": [
+          0,
+          0
+        ],
+        "language": [
+          65,
+          70
+        ],
+        "no_evidence": [
+          58,
+          70
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          48,
+          70
+        ],
+        "supporting_source": [
+          0,
+          0
+        ]
+      },
+      "failures": {
+        "form": 9,
+        "language": 5,
+        "status": 22,
+        "no_evidence": 12
+      },
+      "latency_median_ms": 2.98,
+      "retrieval": {
+        "attempted": 0,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": null
+      },
+      "latency_p95_ms": 1332.08,
+      "administrative_status": {
+        "clarification_required": 20,
+        "out_of_scope": 34,
+        "answered": 12,
+        "information_unavailable": 4
+      },
+      "status_only": [
+        48,
+        70
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        0
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "uncertainty": {
+      "attempted": 70,
+      "passed": 44,
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          67,
+          70
+        ],
+        "intents": [
+          0,
+          0
+        ],
+        "language": [
+          67,
+          70
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          46,
+          70
+        ],
+        "supporting_source": [
+          0,
+          0
+        ]
+      },
+      "failures": {
+        "form": 3,
+        "language": 3,
+        "status": 24
+      },
+      "latency_median_ms": 6.37,
+      "retrieval": {
+        "attempted": 0,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": null
+      },
+      "latency_p95_ms": 829.0,
+      "administrative_status": {
+        "information_unavailable": 46,
+        "answered": 15,
+        "out_of_scope": 9
+      },
+      "status_only": [
+        46,
+        70
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        0
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    }
+  },
+  "domain": {
+    "KD-01": {
+      "attempted": 28,
+      "passed": 6,
+      "checks": {
+        "citation_references": [
+          28,
+          28
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          26,
+          28
+        ],
+        "intents": [
+          5,
+          21
+        ],
+        "language": [
+          26,
+          28
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          28,
+          28
+        ],
+        "status": [
+          17,
+          28
+        ],
+        "supporting_source": [
+          7,
+          21
+        ]
+      },
+      "failures": {
+        "intents": 16,
+        "status": 11,
+        "supporting_source": 14,
+        "form": 2,
+        "language": 2
+      },
+      "latency_median_ms": 5.23,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 2,
+        "hit@3": 10,
+        "hit@5": 10,
+        "hit@10": 11,
+        "one_target_mrr_at_10": 0.43650793650793646
+      },
+      "latency_p95_ms": 1234.55,
+      "administrative_status": {
+        "answered": 11,
+        "out_of_scope": 10,
+        "partially_answered": 1,
+        "information_unavailable": 6
+      },
+      "status_only": [
+        17,
+        28
+      ],
+      "answerable_status_and_expected_evidence": [
+        7,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "KD-02": {
+      "attempted": 35,
+      "passed": 19,
+      "checks": {
+        "citation_references": [
+          35,
+          35
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          34,
+          35
+        ],
+        "intents": [
+          26,
+          28
+        ],
+        "language": [
+          34,
+          35
+        ],
+        "no_evidence": [
+          2,
+          7
+        ],
+        "numeric": [
+          19,
+          21
+        ],
+        "parameters": [
+          12,
+          14
+        ],
+        "source_boundary": [
+          35,
+          35
+        ],
+        "status": [
+          23,
+          35
+        ],
+        "supporting_source": [
+          19,
+          28
+        ]
+      },
+      "failures": {
+        "status": 12,
+        "supporting_source": 9,
+        "intents": 2,
+        "parameters": 2,
+        "numeric": 2,
+        "no_evidence": 5,
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 28.26,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 2,
+        "hit@10": 2,
+        "one_target_mrr_at_10": 0.07142857142857142
+      },
+      "latency_p95_ms": 1496.79,
+      "administrative_status": {
+        "answered": 28,
+        "clarification_required": 5,
+        "information_unavailable": 2
+      },
+      "status_only": [
+        23,
+        35
+      ],
+      "answerable_status_and_expected_evidence": [
+        14,
+        21
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "KD-03": {
+      "attempted": 28,
+      "passed": 11,
+      "checks": {
+        "citation_references": [
+          28,
+          28
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          23,
+          28
+        ],
+        "intents": [
+          11,
+          14
+        ],
+        "language": [
+          25,
+          28
+        ],
+        "no_evidence": [
+          14,
+          14
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          28,
+          28
+        ],
+        "status": [
+          25,
+          28
+        ],
+        "supporting_source": [
+          1,
+          14
+        ]
+      },
+      "failures": {
+        "supporting_source": 13,
+        "status": 3,
+        "intents": 3,
+        "form": 5,
+        "language": 3
+      },
+      "latency_median_ms": 4.655,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 4,
+        "hit@3": 8,
+        "hit@5": 9,
+        "hit@10": 14,
+        "one_target_mrr_at_10": 0.48174603174603176
+      },
+      "latency_p95_ms": 1760.71,
+      "administrative_status": {
+        "partially_answered": 7,
+        "answered": 4,
+        "out_of_scope": 9,
+        "information_unavailable": 1,
+        "clarification_required": 7
+      },
+      "status_only": [
+        25,
+        28
+      ],
+      "answerable_status_and_expected_evidence": [
+        1,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "KD-04": {
+      "attempted": 21,
+      "passed": 13,
+      "checks": {
+        "citation_references": [
+          21,
+          21
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          19,
+          21
+        ],
+        "intents": [
+          19,
+          21
+        ],
+        "language": [
+          19,
+          21
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          15,
+          21
+        ],
+        "parameters": [
+          12,
+          14
+        ],
+        "source_boundary": [
+          21,
+          21
+        ],
+        "status": [
+          17,
+          21
+        ],
+        "supporting_source": [
+          15,
+          21
+        ]
+      },
+      "failures": {
+        "status": 4,
+        "supporting_source": 6,
+        "numeric": 6,
+        "form": 2,
+        "language": 2,
+        "intents": 2,
+        "parameters": 2
+      },
+      "latency_median_ms": 22.7,
+      "retrieval": {
+        "attempted": 0,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": null
+      },
+      "latency_p95_ms": 42.5,
+      "administrative_status": {
+        "partially_answered": 15,
+        "clarification_required": 2,
+        "answered": 2,
+        "information_unavailable": 2
+      },
+      "status_only": [
+        17,
+        21
+      ],
+      "answerable_status_and_expected_evidence": [
+        10,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "KD-05": {
+      "attempted": 84,
+      "passed": 25,
+      "checks": {
+        "citation_references": [
+          84,
+          84
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          82,
+          84
+        ],
+        "intents": [
+          43,
+          70
+        ],
+        "language": [
+          82,
+          84
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          5,
+          7
+        ],
+        "parameters": [
+          7,
+          7
+        ],
+        "source_boundary": [
+          84,
+          84
+        ],
+        "status": [
+          66,
+          84
+        ],
+        "supporting_source": [
+          18,
+          70
+        ]
+      },
+      "failures": {
+        "intents": 27,
+        "status": 18,
+        "supporting_source": 52,
+        "form": 2,
+        "language": 2,
+        "numeric": 2
+      },
+      "latency_median_ms": 141.4,
+      "retrieval": {
+        "attempted": 42,
+        "hit@1": 8,
+        "hit@3": 16,
+        "hit@5": 20,
+        "hit@10": 24,
+        "one_target_mrr_at_10": 0.3169501133786848
+      },
+      "latency_p95_ms": 859.5,
+      "administrative_status": {
+        "answered": 39,
+        "out_of_scope": 16,
+        "partially_answered": 13,
+        "information_unavailable": 14,
+        "clarification_required": 2
+      },
+      "status_only": [
+        66,
+        84
+      ],
+      "answerable_status_and_expected_evidence": [
+        10,
+        42
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "KD-06": {
+      "attempted": 42,
+      "passed": 10,
+      "checks": {
+        "citation_references": [
+          42,
+          42
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          41,
+          42
+        ],
+        "intents": [
+          30,
+          42
+        ],
+        "language": [
+          41,
+          42
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          42,
+          42
+        ],
+        "status": [
+          37,
+          42
+        ],
+        "supporting_source": [
+          11,
+          42
+        ]
+      },
+      "failures": {
+        "supporting_source": 31,
+        "status": 5,
+        "intents": 12,
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 536.075,
+      "retrieval": {
+        "attempted": 21,
+        "hit@1": 2,
+        "hit@3": 5,
+        "hit@5": 5,
+        "hit@10": 11,
+        "one_target_mrr_at_10": 0.20222978080120937
+      },
+      "latency_p95_ms": 1614.79,
+      "administrative_status": {
+        "partially_answered": 21,
+        "answered": 16,
+        "information_unavailable": 4,
+        "out_of_scope": 1
+      },
+      "status_only": [
+        37,
+        42
+      ],
+      "answerable_status_and_expected_evidence": [
+        11,
+        21
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "KD-07": {
+      "attempted": 63,
+      "passed": 41,
+      "checks": {
+        "citation_references": [
+          63,
+          63
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          62,
+          63
+        ],
+        "intents": [
+          44,
+          56
+        ],
+        "language": [
+          62,
+          63
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          27,
+          35
+        ],
+        "parameters": [
+          12,
+          14
+        ],
+        "source_boundary": [
+          63,
+          63
+        ],
+        "status": [
+          51,
+          63
+        ],
+        "supporting_source": [
+          38,
+          56
+        ]
+      },
+      "failures": {
+        "intents": 12,
+        "supporting_source": 18,
+        "status": 12,
+        "form": 1,
+        "language": 1,
+        "numeric": 8,
+        "parameters": 2
+      },
+      "latency_median_ms": 52.68,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "hit@10": 7,
+        "one_target_mrr_at_10": 0.5
+      },
+      "latency_p95_ms": 1304.98,
+      "administrative_status": {
+        "answered": 34,
+        "clarification_required": 7,
+        "partially_answered": 12,
+        "out_of_scope": 4,
+        "information_unavailable": 6
+      },
+      "status_only": [
+        51,
+        63
+      ],
+      "answerable_status_and_expected_evidence": [
+        37,
+        42
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "KD-08": {
+      "attempted": 56,
+      "passed": 16,
+      "checks": {
+        "citation_references": [
+          56,
+          56
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          53,
+          56
+        ],
+        "intents": [
+          33,
+          42
+        ],
+        "language": [
+          53,
+          56
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          56,
+          56
+        ],
+        "status": [
+          39,
+          56
+        ],
+        "supporting_source": [
+          11,
+          42
+        ]
+      },
+      "failures": {
+        "supporting_source": 31,
+        "form": 3,
+        "language": 3,
+        "status": 17,
+        "intents": 9
+      },
+      "latency_median_ms": 1052.5149999999999,
+      "retrieval": {
+        "attempted": 35,
+        "hit@1": 6,
+        "hit@3": 12,
+        "hit@5": 23,
+        "hit@10": 24,
+        "one_target_mrr_at_10": 0.33174603174603173
+      },
+      "latency_p95_ms": 2596.63,
+      "administrative_status": {
+        "answered": 36,
+        "out_of_scope": 11,
+        "service_unavailable": 2,
+        "information_unavailable": 7
+      },
+      "status_only": [
+        39,
+        56
+      ],
+      "answerable_status_and_expected_evidence": [
+        11,
+        35
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "KD-09": {
+      "attempted": 42,
+      "passed": 20,
+      "checks": {
+        "citation_references": [
+          42,
+          42
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          40,
+          42
+        ],
+        "intents": [
+          32,
+          35
+        ],
+        "language": [
+          40,
+          42
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          13,
+          14
+        ],
+        "parameters": [
+          14,
+          14
+        ],
+        "source_boundary": [
+          42,
+          42
+        ],
+        "status": [
+          36,
+          42
+        ],
+        "supporting_source": [
+          18,
+          35
+        ]
+      },
+      "failures": {
+        "intents": 3,
+        "supporting_source": 17,
+        "numeric": 1,
+        "status": 6,
+        "form": 2,
+        "language": 2
+      },
+      "latency_median_ms": 37.425,
+      "retrieval": {
+        "attempted": 21,
+        "hit@1": 6,
+        "hit@3": 7,
+        "hit@5": 7,
+        "hit@10": 9,
+        "one_target_mrr_at_10": 0.32142857142857145
+      },
+      "latency_p95_ms": 917.88,
+      "administrative_status": {
+        "answered": 35,
+        "out_of_scope": 4,
+        "information_unavailable": 3
+      },
+      "status_only": [
+        36,
+        42
+      ],
+      "answerable_status_and_expected_evidence": [
+        11,
+        28
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "KD-10": {
+      "attempted": 70,
+      "passed": 21,
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          68,
+          70
+        ],
+        "intents": [
+          43,
+          63
+        ],
+        "language": [
+          68,
+          70
+        ],
+        "no_evidence": [
+          6,
+          7
+        ],
+        "numeric": [
+          11,
+          21
+        ],
+        "parameters": [
+          17,
+          21
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          60,
+          70
+        ],
+        "supporting_source": [
+          21,
+          63
+        ]
+      },
+      "failures": {
+        "supporting_source": 42,
+        "intents": 20,
+        "status": 10,
+        "form": 2,
+        "language": 2,
+        "numeric": 10,
+        "parameters": 4,
+        "no_evidence": 1
+      },
+      "latency_median_ms": 577.165,
+      "retrieval": {
+        "attempted": 35,
+        "hit@1": 7,
+        "hit@3": 16,
+        "hit@5": 17,
+        "hit@10": 18,
+        "one_target_mrr_at_10": 0.32023809523809527
+      },
+      "latency_p95_ms": 1654.06,
+      "administrative_status": {
+        "answered": 58,
+        "out_of_scope": 7,
+        "information_unavailable": 2,
+        "clarification_required": 3
+      },
+      "status_only": [
+        60,
+        70
+      ],
+      "answerable_status_and_expected_evidence": [
+        21,
+        49
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "KD-11": {
+      "attempted": 84,
+      "passed": 38,
+      "checks": {
+        "citation_references": [
+          84,
+          84
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          80,
+          84
+        ],
+        "intents": [
+          42,
+          63
+        ],
+        "language": [
+          80,
+          84
+        ],
+        "no_evidence": [
+          6,
+          7
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          84,
+          84
+        ],
+        "status": [
+          63,
+          84
+        ],
+        "supporting_source": [
+          34,
+          63
+        ]
+      },
+      "failures": {
+        "supporting_source": 29,
+        "intents": 21,
+        "status": 21,
+        "form": 4,
+        "language": 4,
+        "no_evidence": 1
+      },
+      "latency_median_ms": 258.89,
+      "retrieval": {
+        "attempted": 56,
+        "hit@1": 28,
+        "hit@3": 35,
+        "hit@5": 42,
+        "hit@10": 42,
+        "one_target_mrr_at_10": 0.5750000000000001
+      },
+      "latency_p95_ms": 1179.09,
+      "administrative_status": {
+        "answered": 60,
+        "out_of_scope": 15,
+        "information_unavailable": 9
+      },
+      "status_only": [
+        63,
+        84
+      ],
+      "answerable_status_and_expected_evidence": [
+        27,
+        56
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "KD-12": {
+      "attempted": 28,
+      "passed": 18,
+      "checks": {
+        "citation_references": [
+          28,
+          28
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          27,
+          28
+        ],
+        "intents": [
+          16,
+          21
+        ],
+        "language": [
+          27,
+          28
+        ],
+        "no_evidence": [
+          6,
+          7
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          28,
+          28
+        ],
+        "status": [
+          20,
+          28
+        ],
+        "supporting_source": [
+          14,
+          21
+        ]
+      },
+      "failures": {
+        "status": 8,
+        "intents": 5,
+        "supporting_source": 7,
+        "form": 1,
+        "language": 1,
+        "no_evidence": 1
+      },
+      "latency_median_ms": 386.01,
+      "retrieval": {
+        "attempted": 21,
+        "hit@1": 15,
+        "hit@3": 15,
+        "hit@5": 16,
+        "hit@10": 16,
+        "one_target_mrr_at_10": 0.7261904761904762
+      },
+      "latency_p95_ms": 1024.36,
+      "administrative_status": {
+        "answered": 16,
+        "information_unavailable": 5,
+        "out_of_scope": 7
+      },
+      "status_only": [
+        20,
+        28
+      ],
+      "answerable_status_and_expected_evidence": [
+        14,
+        21
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "KD-13": {
+      "attempted": 21,
+      "passed": 15,
+      "checks": {
+        "citation_references": [
+          21,
+          21
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          20,
+          21
+        ],
+        "intents": [
+          11,
+          14
+        ],
+        "language": [
+          20,
+          21
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          21,
+          21
+        ],
+        "status": [
+          16,
+          21
+        ],
+        "supporting_source": [
+          11,
+          14
+        ]
+      },
+      "failures": {
+        "status": 5,
+        "intents": 3,
+        "supporting_source": 3,
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 465.31,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 8,
+        "hit@3": 12,
+        "hit@5": 12,
+        "hit@10": 12,
+        "one_target_mrr_at_10": 0.7142857142857143
+      },
+      "latency_p95_ms": 1121.59,
+      "administrative_status": {
+        "answered": 12,
+        "out_of_scope": 4,
+        "information_unavailable": 5
+      },
+      "status_only": [
+        16,
+        21
+      ],
+      "answerable_status_and_expected_evidence": [
+        11,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "KD-14": {
+      "attempted": 56,
+      "passed": 26,
+      "checks": {
+        "citation_references": [
+          56,
+          56
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          53,
+          56
+        ],
+        "intents": [
+          32,
+          42
+        ],
+        "language": [
+          53,
+          56
+        ],
+        "no_evidence": [
+          14,
+          14
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          56,
+          56
+        ],
+        "status": [
+          44,
+          56
+        ],
+        "supporting_source": [
+          20,
+          42
+        ]
+      },
+      "failures": {
+        "intents": 10,
+        "supporting_source": 22,
+        "status": 12,
+        "form": 3,
+        "language": 3
+      },
+      "latency_median_ms": 24.205,
+      "retrieval": {
+        "attempted": 28,
+        "hit@1": 17,
+        "hit@3": 19,
+        "hit@5": 20,
+        "hit@10": 22,
+        "one_target_mrr_at_10": 0.6589285714285714
+      },
+      "latency_p95_ms": 1558.43,
+      "administrative_status": {
+        "partially_answered": 6,
+        "answered": 27,
+        "out_of_scope": 13,
+        "service_unavailable": 1,
+        "clarification_required": 9
+      },
+      "status_only": [
+        44,
+        56
+      ],
+      "answerable_status_and_expected_evidence": [
+        10,
+        28
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "KD-15": {
+      "attempted": 42,
+      "passed": 8,
+      "checks": {
+        "citation_references": [
+          42,
+          42
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          39,
+          42
+        ],
+        "intents": [
+          5,
+          28
+        ],
+        "language": [
+          41,
+          42
+        ],
+        "no_evidence": [
+          10,
+          14
+        ],
+        "numeric": [
+          12,
+          14
+        ],
+        "parameters": [
+          12,
+          14
+        ],
+        "source_boundary": [
+          42,
+          42
+        ],
+        "status": [
+          35,
+          42
+        ],
+        "supporting_source": [
+          16,
+          28
+        ]
+      },
+      "failures": {
+        "supporting_source": 12,
+        "intents": 23,
+        "form": 3,
+        "language": 1,
+        "status": 7,
+        "no_evidence": 4,
+        "parameters": 2,
+        "numeric": 2
+      },
+      "latency_median_ms": 19.875,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 5,
+        "hit@3": 10,
+        "hit@5": 11,
+        "hit@10": 13,
+        "one_target_mrr_at_10": 0.5351190476190476
+      },
+      "latency_p95_ms": 1415.48,
+      "administrative_status": {
+        "answered": 29,
+        "out_of_scope": 4,
+        "clarification_required": 9
+      },
+      "status_only": [
+        35,
+        42
+      ],
+      "answerable_status_and_expected_evidence": [
+        11,
+        21
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    }
+  },
+  "category": {
+    "Q01": {
+      "attempted": 14,
+      "passed": 0,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          0,
+          14
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          5,
+          14
+        ],
+        "supporting_source": [
+          5,
+          14
+        ]
+      },
+      "failures": {
+        "intents": 14,
+        "status": 9,
+        "supporting_source": 9
+      },
+      "latency_median_ms": 3.605,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 1,
+        "hit@3": 5,
+        "hit@5": 5,
+        "hit@10": 5,
+        "one_target_mrr_at_10": 0.42857142857142855
+      },
+      "latency_p95_ms": 2129.43,
+      "administrative_status": {
+        "answered": 5,
+        "out_of_scope": 9
+      },
+      "status_only": [
+        5,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        5,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q02": {
+      "attempted": 14,
+      "passed": 6,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          12,
+          14
+        ],
+        "intents": [
+          5,
+          7
+        ],
+        "language": [
+          12,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          12,
+          14
+        ],
+        "supporting_source": [
+          2,
+          7
+        ]
+      },
+      "failures": {
+        "intents": 2,
+        "supporting_source": 5,
+        "status": 2,
+        "form": 2,
+        "language": 2
+      },
+      "latency_median_ms": 375.24,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 1,
+        "hit@3": 5,
+        "hit@5": 5,
+        "hit@10": 6,
+        "one_target_mrr_at_10": 0.4444444444444445
+      },
+      "latency_p95_ms": 1234.55,
+      "administrative_status": {
+        "answered": 6,
+        "partially_answered": 1,
+        "out_of_scope": 1,
+        "information_unavailable": 6
+      },
+      "status_only": [
+        12,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        2,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q03": {
+      "attempted": 21,
+      "passed": 19,
+      "checks": {
+        "citation_references": [
+          21,
+          21
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          21,
+          21
+        ],
+        "intents": [
+          21,
+          21
+        ],
+        "language": [
+          21,
+          21
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          19,
+          21
+        ],
+        "parameters": [
+          12,
+          14
+        ],
+        "source_boundary": [
+          21,
+          21
+        ],
+        "status": [
+          21,
+          21
+        ],
+        "supporting_source": [
+          19,
+          21
+        ]
+      },
+      "failures": {
+        "parameters": 2,
+        "supporting_source": 2,
+        "numeric": 2
+      },
+      "latency_median_ms": 25.5,
+      "retrieval": {
+        "attempted": 0,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": null
+      },
+      "latency_p95_ms": 655.5,
+      "administrative_status": {
+        "answered": 21
+      },
+      "status_only": [
+        21,
+        21
+      ],
+      "answerable_status_and_expected_evidence": [
+        14,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q04": {
+      "attempted": 14,
+      "passed": 6,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          12,
+          14
+        ],
+        "intents": [
+          7,
+          7
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          7,
+          7
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          14,
+          14
+        ],
+        "supporting_source": [
+          1,
+          7
+        ]
+      },
+      "failures": {
+        "supporting_source": 6,
+        "form": 2
+      },
+      "latency_median_ms": 583.4300000000001,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 2,
+        "hit@10": 7,
+        "one_target_mrr_at_10": 0.17777777777777778
+      },
+      "latency_p95_ms": 1856.96,
+      "administrative_status": {
+        "partially_answered": 7,
+        "clarification_required": 7
+      },
+      "status_only": [
+        14,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        1,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q05": {
+      "attempted": 14,
+      "passed": 5,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          11,
+          14
+        ],
+        "intents": [
+          4,
+          7
+        ],
+        "language": [
+          11,
+          14
+        ],
+        "no_evidence": [
+          7,
+          7
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          11,
+          14
+        ],
+        "supporting_source": [
+          0,
+          7
+        ]
+      },
+      "failures": {
+        "supporting_source": 7,
+        "status": 3,
+        "intents": 3,
+        "form": 3,
+        "language": 3
+      },
+      "latency_median_ms": 4.655,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 4,
+        "hit@3": 7,
+        "hit@5": 7,
+        "hit@10": 7,
+        "one_target_mrr_at_10": 0.7857142857142857
+      },
+      "latency_p95_ms": 857.86,
+      "administrative_status": {
+        "answered": 4,
+        "out_of_scope": 9,
+        "information_unavailable": 1
+      },
+      "status_only": [
+        11,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q06": {
+      "attempted": 21,
+      "passed": 13,
+      "checks": {
+        "citation_references": [
+          21,
+          21
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          19,
+          21
+        ],
+        "intents": [
+          19,
+          21
+        ],
+        "language": [
+          19,
+          21
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          15,
+          21
+        ],
+        "parameters": [
+          12,
+          14
+        ],
+        "source_boundary": [
+          21,
+          21
+        ],
+        "status": [
+          17,
+          21
+        ],
+        "supporting_source": [
+          15,
+          21
+        ]
+      },
+      "failures": {
+        "status": 4,
+        "supporting_source": 6,
+        "numeric": 6,
+        "form": 2,
+        "language": 2,
+        "intents": 2,
+        "parameters": 2
+      },
+      "latency_median_ms": 22.7,
+      "retrieval": {
+        "attempted": 0,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": null
+      },
+      "latency_p95_ms": 42.5,
+      "administrative_status": {
+        "partially_answered": 15,
+        "clarification_required": 2,
+        "answered": 2,
+        "information_unavailable": 2
+      },
+      "status_only": [
+        17,
+        21
+      ],
+      "answerable_status_and_expected_evidence": [
+        10,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q07": {
+      "attempted": 14,
+      "passed": 3,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          4,
+          14
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          10,
+          14
+        ],
+        "supporting_source": [
+          9,
+          14
+        ]
+      },
+      "failures": {
+        "intents": 10,
+        "status": 4,
+        "supporting_source": 5
+      },
+      "latency_median_ms": 342.28999999999996,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 3,
+        "hit@3": 7,
+        "hit@5": 7,
+        "hit@10": 7,
+        "one_target_mrr_at_10": 0.6904761904761905
+      },
+      "latency_p95_ms": 1987.58,
+      "administrative_status": {
+        "answered": 10,
+        "out_of_scope": 4
+      },
+      "status_only": [
+        10,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        6,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q08": {
+      "attempted": 14,
+      "passed": 0,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          10,
+          14
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          10,
+          14
+        ],
+        "supporting_source": [
+          0,
+          14
+        ]
+      },
+      "failures": {
+        "supporting_source": 14,
+        "form": 1,
+        "language": 1,
+        "status": 4,
+        "intents": 4
+      },
+      "latency_median_ms": 343.375,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": 0.0
+      },
+      "latency_p95_ms": 723.95,
+      "administrative_status": {
+        "answered": 7,
+        "partially_answered": 3,
+        "out_of_scope": 4
+      },
+      "status_only": [
+        10,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q09": {
+      "attempted": 14,
+      "passed": 9,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          4,
+          7
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          11,
+          14
+        ],
+        "supporting_source": [
+          2,
+          7
+        ]
+      },
+      "failures": {
+        "supporting_source": 5,
+        "status": 3,
+        "intents": 3
+      },
+      "latency_median_ms": 54.25,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 2,
+        "hit@3": 2,
+        "hit@5": 2,
+        "hit@10": 5,
+        "one_target_mrr_at_10": 0.3469387755102041
+      },
+      "latency_p95_ms": 873.76,
+      "administrative_status": {
+        "answered": 4,
+        "out_of_scope": 3,
+        "information_unavailable": 7
+      },
+      "status_only": [
+        11,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        2,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q10": {
+      "attempted": 14,
+      "passed": 0,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          9,
+          14
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          9,
+          14
+        ],
+        "supporting_source": [
+          0,
+          14
+        ]
+      },
+      "failures": {
+        "supporting_source": 14,
+        "status": 5,
+        "intents": 5
+      },
+      "latency_median_ms": 370.45500000000004,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 1,
+        "hit@3": 5,
+        "hit@5": 7,
+        "hit@10": 7,
+        "one_target_mrr_at_10": 0.5
+      },
+      "latency_p95_ms": 675.95,
+      "administrative_status": {
+        "answered": 6,
+        "out_of_scope": 5,
+        "partially_answered": 3
+      },
+      "status_only": [
+        9,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q11": {
+      "attempted": 14,
+      "passed": 6,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          12,
+          14
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          5,
+          7
+        ],
+        "parameters": [
+          7,
+          7
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          12,
+          14
+        ],
+        "supporting_source": [
+          7,
+          14
+        ]
+      },
+      "failures": {
+        "supporting_source": 7,
+        "form": 1,
+        "language": 1,
+        "status": 2,
+        "intents": 2,
+        "numeric": 2
+      },
+      "latency_median_ms": 241.93,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 2,
+        "hit@3": 2,
+        "hit@5": 4,
+        "hit@10": 5,
+        "one_target_mrr_at_10": 0.36428571428571427
+      },
+      "latency_p95_ms": 938.09,
+      "administrative_status": {
+        "answered": 12,
+        "clarification_required": 2
+      },
+      "status_only": [
+        12,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        2,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q12": {
+      "attempted": 14,
+      "passed": 0,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          14,
+          14
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          14,
+          14
+        ],
+        "supporting_source": [
+          0,
+          14
+        ]
+      },
+      "failures": {
+        "supporting_source": 14
+      },
+      "latency_median_ms": 459.57000000000005,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 4,
+        "one_target_mrr_at_10": 0.06842403628117913
+      },
+      "latency_p95_ms": 4310.99,
+      "administrative_status": {
+        "partially_answered": 14
+      },
+      "status_only": [
+        14,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q13": {
+      "attempted": 14,
+      "passed": 5,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          10,
+          14
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          12,
+          14
+        ],
+        "supporting_source": [
+          5,
+          14
+        ]
+      },
+      "failures": {
+        "status": 2,
+        "intents": 4,
+        "supporting_source": 9
+      },
+      "latency_median_ms": 667.08,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 2,
+        "hit@3": 5,
+        "hit@5": 5,
+        "hit@10": 7,
+        "one_target_mrr_at_10": 0.5382653061224489
+      },
+      "latency_p95_ms": 1614.79,
+      "administrative_status": {
+        "answered": 5,
+        "information_unavailable": 2,
+        "partially_answered": 7
+      },
+      "status_only": [
+        12,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        5,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q14": {
+      "attempted": 14,
+      "passed": 5,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          6,
+          14
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          11,
+          14
+        ],
+        "supporting_source": [
+          6,
+          14
+        ]
+      },
+      "failures": {
+        "form": 1,
+        "language": 1,
+        "intents": 8,
+        "supporting_source": 8,
+        "status": 3
+      },
+      "latency_median_ms": 536.075,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": 0.0
+      },
+      "latency_p95_ms": 729.86,
+      "administrative_status": {
+        "answered": 11,
+        "out_of_scope": 1,
+        "information_unavailable": 2
+      },
+      "status_only": [
+        11,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        6,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q15": {
+      "attempted": 28,
+      "passed": 22,
+      "checks": {
+        "citation_references": [
+          28,
+          28
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          28,
+          28
+        ],
+        "intents": [
+          26,
+          28
+        ],
+        "language": [
+          28,
+          28
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          22,
+          28
+        ],
+        "parameters": [
+          12,
+          14
+        ],
+        "source_boundary": [
+          28,
+          28
+        ],
+        "status": [
+          22,
+          28
+        ],
+        "supporting_source": [
+          22,
+          28
+        ]
+      },
+      "failures": {
+        "status": 6,
+        "supporting_source": 6,
+        "numeric": 6,
+        "intents": 2,
+        "parameters": 2
+      },
+      "latency_median_ms": 21.315,
+      "retrieval": {
+        "attempted": 0,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": null
+      },
+      "latency_p95_ms": 30.41,
+      "administrative_status": {
+        "answered": 22,
+        "clarification_required": 4,
+        "out_of_scope": 2
+      },
+      "status_only": [
+        22,
+        28
+      ],
+      "answerable_status_and_expected_evidence": [
+        21,
+        21
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q16": {
+      "attempted": 14,
+      "passed": 9,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          4,
+          7
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          11,
+          14
+        ],
+        "supporting_source": [
+          4,
+          7
+        ]
+      },
+      "failures": {
+        "intents": 3,
+        "supporting_source": 3,
+        "status": 3
+      },
+      "latency_median_ms": 231.065,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "hit@10": 7,
+        "one_target_mrr_at_10": 1.0
+      },
+      "latency_p95_ms": 1710.88,
+      "administrative_status": {
+        "answered": 6,
+        "clarification_required": 1,
+        "information_unavailable": 5,
+        "out_of_scope": 2
+      },
+      "status_only": [
+        11,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        4,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q17": {
+      "attempted": 21,
+      "passed": 10,
+      "checks": {
+        "citation_references": [
+          21,
+          21
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          20,
+          21
+        ],
+        "intents": [
+          14,
+          21
+        ],
+        "language": [
+          20,
+          21
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          5,
+          7
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          21,
+          21
+        ],
+        "status": [
+          18,
+          21
+        ],
+        "supporting_source": [
+          12,
+          21
+        ]
+      },
+      "failures": {
+        "status": 3,
+        "supporting_source": 9,
+        "form": 1,
+        "language": 1,
+        "intents": 7,
+        "numeric": 2
+      },
+      "latency_median_ms": 262.2,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": 0.0
+      },
+      "latency_p95_ms": 1404.09,
+      "administrative_status": {
+        "partially_answered": 12,
+        "clarification_required": 2,
+        "answered": 6,
+        "information_unavailable": 1
+      },
+      "status_only": [
+        18,
+        21
+      ],
+      "answerable_status_and_expected_evidence": [
+        12,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q18": {
+      "attempted": 14,
+      "passed": 0,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          5,
+          7
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          2,
+          7
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          2,
+          14
+        ],
+        "supporting_source": [
+          0,
+          7
+        ]
+      },
+      "failures": {
+        "status": 12,
+        "supporting_source": 7,
+        "intents": 2,
+        "no_evidence": 5,
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 411.635,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 2,
+        "hit@10": 2,
+        "one_target_mrr_at_10": 0.07142857142857142
+      },
+      "latency_p95_ms": 1644.67,
+      "administrative_status": {
+        "clarification_required": 5,
+        "answered": 7,
+        "information_unavailable": 2
+      },
+      "status_only": [
+        2,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q19": {
+      "attempted": 14,
+      "passed": 1,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          14,
+          14
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          14,
+          14
+        ],
+        "supporting_source": [
+          1,
+          14
+        ]
+      },
+      "failures": {
+        "supporting_source": 13
+      },
+      "latency_median_ms": 1388.02,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 7,
+        "hit@10": 7,
+        "one_target_mrr_at_10": 0.32142857142857145
+      },
+      "latency_p95_ms": 2207.84,
+      "administrative_status": {
+        "answered": 14
+      },
+      "status_only": [
+        14,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        1,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q20": {
+      "attempted": 14,
+      "passed": 4,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          7,
+          7
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          11,
+          14
+        ],
+        "supporting_source": [
+          0,
+          7
+        ]
+      },
+      "failures": {
+        "supporting_source": 7,
+        "form": 1,
+        "language": 1,
+        "status": 3
+      },
+      "latency_median_ms": 221.495,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": 0.0
+      },
+      "latency_p95_ms": 2635.78,
+      "administrative_status": {
+        "answered": 7,
+        "information_unavailable": 4,
+        "out_of_scope": 3
+      },
+      "status_only": [
+        11,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q21": {
+      "attempted": 14,
+      "passed": 6,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          4,
+          7
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          7,
+          14
+        ],
+        "supporting_source": [
+          3,
+          7
+        ]
+      },
+      "failures": {
+        "status": 7,
+        "intents": 3,
+        "supporting_source": 4,
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 552.1949999999999,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 2,
+        "hit@3": 3,
+        "hit@5": 7,
+        "hit@10": 7,
+        "one_target_mrr_at_10": 0.5
+      },
+      "latency_p95_ms": 2490.13,
+      "administrative_status": {
+        "answered": 8,
+        "out_of_scope": 3,
+        "information_unavailable": 3
+      },
+      "status_only": [
+        7,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        3,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q22": {
+      "attempted": 14,
+      "passed": 13,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          13,
+          14
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          13,
+          14
+        ],
+        "parameters": [
+          14,
+          14
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          14,
+          14
+        ],
+        "supporting_source": [
+          13,
+          14
+        ]
+      },
+      "failures": {
+        "intents": 1,
+        "supporting_source": 1,
+        "numeric": 1
+      },
+      "latency_median_ms": 22.78,
+      "retrieval": {
+        "attempted": 0,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": null
+      },
+      "latency_p95_ms": 1557.68,
+      "administrative_status": {
+        "answered": 14
+      },
+      "status_only": [
+        14,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        6,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q23": {
+      "attempted": 14,
+      "passed": 7,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          5,
+          7
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          8,
+          14
+        ],
+        "supporting_source": [
+          5,
+          7
+        ]
+      },
+      "failures": {
+        "status": 6,
+        "intents": 2,
+        "supporting_source": 2,
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 194.825,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 6,
+        "hit@3": 7,
+        "hit@5": 7,
+        "hit@10": 7,
+        "one_target_mrr_at_10": 0.9285714285714286
+      },
+      "latency_p95_ms": 713.02,
+      "administrative_status": {
+        "answered": 7,
+        "out_of_scope": 4,
+        "information_unavailable": 3
+      },
+      "status_only": [
+        8,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        5,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q24": {
+      "attempted": 14,
+      "passed": 0,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          14,
+          14
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          14,
+          14
+        ],
+        "supporting_source": [
+          0,
+          14
+        ]
+      },
+      "failures": {
+        "supporting_source": 14,
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 300.495,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 2,
+        "one_target_mrr_at_10": 0.017857142857142856
+      },
+      "latency_p95_ms": 1645.22,
+      "administrative_status": {
+        "answered": 14
+      },
+      "status_only": [
+        14,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q25": {
+      "attempted": 14,
+      "passed": 0,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          8,
+          14
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          14,
+          14
+        ],
+        "supporting_source": [
+          0,
+          14
+        ]
+      },
+      "failures": {
+        "supporting_source": 14,
+        "intents": 6
+      },
+      "latency_median_ms": 1085.49,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 1,
+        "one_target_mrr_at_10": 0.017857142857142856
+      },
+      "latency_p95_ms": 4112.66,
+      "administrative_status": {
+        "answered": 14
+      },
+      "status_only": [
+        14,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q26": {
+      "attempted": 14,
+      "passed": 3,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          9,
+          14
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          13,
+          14
+        ],
+        "supporting_source": [
+          3,
+          14
+        ]
+      },
+      "failures": {
+        "supporting_source": 11,
+        "intents": 5,
+        "status": 1,
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 615.355,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 2,
+        "hit@3": 4,
+        "hit@5": 5,
+        "hit@10": 5,
+        "one_target_mrr_at_10": 0.23214285714285715
+      },
+      "latency_p95_ms": 1500.09,
+      "administrative_status": {
+        "answered": 13,
+        "out_of_scope": 1
+      },
+      "status_only": [
+        13,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        3,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q27": {
+      "attempted": 14,
+      "passed": 6,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          14,
+          14
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          14,
+          14
+        ],
+        "supporting_source": [
+          7,
+          14
+        ]
+      },
+      "failures": {
+        "supporting_source": 7,
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 47.615,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 5,
+        "hit@3": 12,
+        "hit@5": 12,
+        "hit@10": 12,
+        "one_target_mrr_at_10": 0.5595238095238095
+      },
+      "latency_p95_ms": 1166.45,
+      "administrative_status": {
+        "answered": 14
+      },
+      "status_only": [
+        14,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        7,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q28": {
+      "attempted": 14,
+      "passed": 4,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          7,
+          14
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          4,
+          14
+        ],
+        "parameters": [
+          10,
+          14
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          9,
+          14
+        ],
+        "supporting_source": [
+          4,
+          14
+        ]
+      },
+      "failures": {
+        "status": 5,
+        "supporting_source": 10,
+        "numeric": 10,
+        "intents": 7,
+        "parameters": 4
+      },
+      "latency_median_ms": 819.04,
+      "retrieval": {
+        "attempted": 0,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": null
+      },
+      "latency_p95_ms": 2084.96,
+      "administrative_status": {
+        "answered": 9,
+        "information_unavailable": 2,
+        "out_of_scope": 3
+      },
+      "status_only": [
+        9,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        4,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q29": {
+      "attempted": 14,
+      "passed": 8,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          5,
+          7
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          6,
+          7
+        ],
+        "numeric": [
+          7,
+          7
+        ],
+        "parameters": [
+          7,
+          7
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          10,
+          14
+        ],
+        "supporting_source": [
+          7,
+          7
+        ]
+      },
+      "failures": {
+        "intents": 2,
+        "status": 4,
+        "no_evidence": 1
+      },
+      "latency_median_ms": 19.125,
+      "retrieval": {
+        "attempted": 0,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": null
+      },
+      "latency_p95_ms": 813.23,
+      "administrative_status": {
+        "answered": 8,
+        "out_of_scope": 3,
+        "clarification_required": 3
+      },
+      "status_only": [
+        10,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        7,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q30": {
+      "attempted": 14,
+      "passed": 10,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          12,
+          14
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          14,
+          14
+        ],
+        "supporting_source": [
+          12,
+          14
+        ]
+      },
+      "failures": {
+        "intents": 2,
+        "supporting_source": 2
+      },
+      "latency_median_ms": 35.535000000000004,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 5,
+        "hit@3": 5,
+        "hit@5": 6,
+        "hit@10": 6,
+        "one_target_mrr_at_10": 0.75
+      },
+      "latency_p95_ms": 1126.15,
+      "administrative_status": {
+        "partially_answered": 6,
+        "answered": 8
+      },
+      "status_only": [
+        14,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        5,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q31": {
+      "attempted": 14,
+      "passed": 0,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          8,
+          14
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          12,
+          14
+        ],
+        "supporting_source": [
+          0,
+          14
+        ]
+      },
+      "failures": {
+        "supporting_source": 14,
+        "intents": 6,
+        "status": 2
+      },
+      "latency_median_ms": 242.355,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 1,
+        "hit@3": 8,
+        "hit@5": 10,
+        "hit@10": 10,
+        "one_target_mrr_at_10": 0.28214285714285714
+      },
+      "latency_p95_ms": 1622.05,
+      "administrative_status": {
+        "answered": 12,
+        "out_of_scope": 2
+      },
+      "status_only": [
+        12,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q32": {
+      "attempted": 14,
+      "passed": 13,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          14,
+          14
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          14,
+          14
+        ],
+        "supporting_source": [
+          14,
+          14
+        ]
+      },
+      "failures": {
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 29.57,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 6,
+        "hit@3": 6,
+        "hit@5": 6,
+        "hit@10": 6,
+        "one_target_mrr_at_10": 0.8571428571428571
+      },
+      "latency_p95_ms": 316.56,
+      "administrative_status": {
+        "answered": 14
+      },
+      "status_only": [
+        14,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        7,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q33": {
+      "attempted": 14,
+      "passed": 4,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          4,
+          14
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          8,
+          14
+        ],
+        "supporting_source": [
+          7,
+          14
+        ]
+      },
+      "failures": {
+        "status": 6,
+        "intents": 10,
+        "supporting_source": 7,
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 432.55999999999995,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 9,
+        "hit@3": 9,
+        "hit@5": 9,
+        "hit@10": 9,
+        "one_target_mrr_at_10": 0.6428571428571429
+      },
+      "latency_p95_ms": 1287.29,
+      "administrative_status": {
+        "answered": 8,
+        "out_of_scope": 6
+      },
+      "status_only": [
+        8,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        7,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q34": {
+      "attempted": 14,
+      "passed": 9,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          5,
+          7
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          6,
+          7
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          9,
+          14
+        ],
+        "supporting_source": [
+          4,
+          7
+        ]
+      },
+      "failures": {
+        "status": 5,
+        "intents": 2,
+        "supporting_source": 3,
+        "no_evidence": 1
+      },
+      "latency_median_ms": 277.63,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 4,
+        "hit@3": 4,
+        "hit@5": 4,
+        "hit@10": 4,
+        "one_target_mrr_at_10": 0.5714285714285714
+      },
+      "latency_p95_ms": 1061.84,
+      "administrative_status": {
+        "answered": 5,
+        "information_unavailable": 3,
+        "out_of_scope": 6
+      },
+      "status_only": [
+        9,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        4,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q35": {
+      "attempted": 14,
+      "passed": 9,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          11,
+          14
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          11,
+          14
+        ],
+        "supporting_source": [
+          10,
+          14
+        ]
+      },
+      "failures": {
+        "status": 3,
+        "intents": 3,
+        "supporting_source": 4,
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 590.355,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 11,
+        "hit@3": 11,
+        "hit@5": 12,
+        "hit@10": 12,
+        "one_target_mrr_at_10": 0.8035714285714286
+      },
+      "latency_p95_ms": 1024.36,
+      "administrative_status": {
+        "answered": 11,
+        "out_of_scope": 1,
+        "information_unavailable": 2
+      },
+      "status_only": [
+        11,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        10,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q36": {
+      "attempted": 21,
+      "passed": 15,
+      "checks": {
+        "citation_references": [
+          21,
+          21
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          20,
+          21
+        ],
+        "intents": [
+          11,
+          14
+        ],
+        "language": [
+          20,
+          21
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          21,
+          21
+        ],
+        "status": [
+          16,
+          21
+        ],
+        "supporting_source": [
+          11,
+          14
+        ]
+      },
+      "failures": {
+        "status": 5,
+        "intents": 3,
+        "supporting_source": 3,
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 465.31,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 8,
+        "hit@3": 12,
+        "hit@5": 12,
+        "hit@10": 12,
+        "one_target_mrr_at_10": 0.7142857142857143
+      },
+      "latency_p95_ms": 1121.59,
+      "administrative_status": {
+        "answered": 12,
+        "out_of_scope": 4,
+        "information_unavailable": 5
+      },
+      "status_only": [
+        16,
+        21
+      ],
+      "answerable_status_and_expected_evidence": [
+        11,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q37": {
+      "attempted": 14,
+      "passed": 10,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          5,
+          7
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          6,
+          7
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          12,
+          14
+        ],
+        "supporting_source": [
+          7,
+          7
+        ]
+      },
+      "failures": {
+        "intents": 2,
+        "status": 2,
+        "form": 1,
+        "language": 1,
+        "no_evidence": 1
+      },
+      "latency_median_ms": 258.89,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 6,
+        "hit@3": 6,
+        "hit@5": 7,
+        "hit@10": 7,
+        "one_target_mrr_at_10": 0.8928571428571429
+      },
+      "latency_p95_ms": 619.36,
+      "administrative_status": {
+        "answered": 8,
+        "out_of_scope": 5,
+        "information_unavailable": 1
+      },
+      "status_only": [
+        12,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        7,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q38": {
+      "attempted": 14,
+      "passed": 6,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          6,
+          7
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          7,
+          14
+        ],
+        "supporting_source": [
+          6,
+          7
+        ]
+      },
+      "failures": {
+        "form": 1,
+        "language": 1,
+        "status": 7,
+        "intents": 1,
+        "supporting_source": 1
+      },
+      "latency_median_ms": 575.175,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 6,
+        "hit@3": 6,
+        "hit@5": 6,
+        "hit@10": 6,
+        "one_target_mrr_at_10": 0.8571428571428571
+      },
+      "latency_p95_ms": 1377.15,
+      "administrative_status": {
+        "answered": 12,
+        "information_unavailable": 2
+      },
+      "status_only": [
+        7,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        6,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q39": {
+      "attempted": 14,
+      "passed": 5,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          8,
+          14
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          7,
+          14
+        ],
+        "supporting_source": [
+          7,
+          14
+        ]
+      },
+      "failures": {
+        "status": 7,
+        "intents": 6,
+        "supporting_source": 7,
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 1573.2600000000002,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 3,
+        "hit@3": 8,
+        "hit@5": 9,
+        "hit@10": 10,
+        "one_target_mrr_at_10": 0.4186507936507936
+      },
+      "latency_p95_ms": 2703.19,
+      "administrative_status": {
+        "answered": 7,
+        "out_of_scope": 5,
+        "service_unavailable": 2
+      },
+      "status_only": [
+        7,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        7,
+        14
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q40": {
+      "attempted": 14,
+      "passed": 5,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          5,
+          7
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          10,
+          14
+        ],
+        "supporting_source": [
+          0,
+          7
+        ]
+      },
+      "failures": {
+        "supporting_source": 7,
+        "status": 4,
+        "intents": 2
+      },
+      "latency_median_ms": 160.42999999999998,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 4,
+        "hit@10": 4,
+        "one_target_mrr_at_10": 0.14285714285714285
+      },
+      "latency_p95_ms": 996.67,
+      "administrative_status": {
+        "answered": 6,
+        "information_unavailable": 6,
+        "out_of_scope": 2
+      },
+      "status_only": [
+        10,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q41": {
+      "attempted": 14,
+      "passed": 5,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          11,
+          14
+        ],
+        "intents": [
+          5,
+          7
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          7,
+          7
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          14,
+          14
+        ],
+        "supporting_source": [
+          0,
+          7
+        ]
+      },
+      "failures": {
+        "supporting_source": 7,
+        "intents": 2,
+        "form": 3,
+        "language": 1
+      },
+      "latency_median_ms": 10.26,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 3,
+        "hit@3": 6,
+        "hit@5": 6,
+        "hit@10": 7,
+        "one_target_mrr_at_10": 0.6130952380952381
+      },
+      "latency_p95_ms": 478.71,
+      "administrative_status": {
+        "answered": 7,
+        "clarification_required": 7
+      },
+      "status_only": [
+        14,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q42": {
+      "attempted": 14,
+      "passed": 3,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          0,
+          7
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          3,
+          7
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          9,
+          14
+        ],
+        "supporting_source": [
+          4,
+          7
+        ]
+      },
+      "failures": {
+        "intents": 7,
+        "supporting_source": 3,
+        "status": 5,
+        "no_evidence": 4
+      },
+      "latency_median_ms": 452.41999999999996,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 2,
+        "hit@3": 4,
+        "hit@5": 5,
+        "hit@10": 6,
+        "one_target_mrr_at_10": 0.4571428571428572
+      },
+      "latency_p95_ms": 1666.18,
+      "administrative_status": {
+        "answered": 10,
+        "out_of_scope": 4
+      },
+      "status_only": [
+        9,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        4,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q43": {
+      "attempted": 14,
+      "passed": 6,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          13,
+          14
+        ],
+        "intents": [
+          4,
+          7
+        ],
+        "language": [
+          13,
+          14
+        ],
+        "no_evidence": [
+          7,
+          7
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          12,
+          14
+        ],
+        "supporting_source": [
+          0,
+          7
+        ]
+      },
+      "failures": {
+        "supporting_source": 7,
+        "intents": 3,
+        "status": 2,
+        "form": 1,
+        "language": 1
+      },
+      "latency_median_ms": 3.855,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 0,
+        "hit@3": 2,
+        "hit@5": 2,
+        "hit@10": 2,
+        "one_target_mrr_at_10": 0.14285714285714285
+      },
+      "latency_p95_ms": 12058.04,
+      "administrative_status": {
+        "answered": 5,
+        "out_of_scope": 8,
+        "service_unavailable": 1
+      },
+      "status_only": [
+        12,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q44": {
+      "attempted": 14,
+      "passed": 5,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          12,
+          14
+        ],
+        "intents": [
+          12,
+          14
+        ],
+        "language": [
+          12,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          13,
+          14
+        ],
+        "supporting_source": [
+          7,
+          14
+        ]
+      },
+      "failures": {
+        "form": 2,
+        "language": 2,
+        "intents": 2,
+        "supporting_source": 7,
+        "status": 1
+      },
+      "latency_median_ms": 122.11500000000001,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 5,
+        "hit@3": 5,
+        "hit@5": 5,
+        "hit@10": 7,
+        "one_target_mrr_at_10": 0.7428571428571429
+      },
+      "latency_p95_ms": 1558.43,
+      "administrative_status": {
+        "answered": 13,
+        "out_of_scope": 1
+      },
+      "status_only": [
+        13,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        4,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q45": {
+      "attempted": 14,
+      "passed": 5,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          4,
+          7
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          7,
+          7
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          5,
+          14
+        ],
+        "supporting_source": [
+          1,
+          7
+        ]
+      },
+      "failures": {
+        "status": 9,
+        "intents": 3,
+        "supporting_source": 6
+      },
+      "latency_median_ms": 4.25,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "hit@10": 7,
+        "one_target_mrr_at_10": 1.0
+      },
+      "latency_p95_ms": 978.64,
+      "administrative_status": {
+        "answered": 1,
+        "clarification_required": 9,
+        "out_of_scope": 4
+      },
+      "status_only": [
+        5,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        1,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q46": {
+      "attempted": 14,
+      "passed": 7,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          4,
+          7
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          14,
+          14
+        ],
+        "supporting_source": [
+          0,
+          7
+        ]
+      },
+      "failures": {
+        "supporting_source": 7,
+        "intents": 3
+      },
+      "latency_median_ms": 122.0,
+      "retrieval": {
+        "attempted": 7,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": 0.0
+      },
+      "latency_p95_ms": 402.24,
+      "administrative_status": {
+        "partially_answered": 7,
+        "information_unavailable": 7
+      },
+      "status_only": [
+        14,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        0,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    },
+    "Q47": {
+      "attempted": 14,
+      "passed": 0,
+      "checks": {
+        "citation_references": [
+          14,
+          14
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          14,
+          14
+        ],
+        "intents": [
+          0,
+          14
+        ],
+        "language": [
+          14,
+          14
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          12,
+          14
+        ],
+        "parameters": [
+          12,
+          14
+        ],
+        "source_boundary": [
+          14,
+          14
+        ],
+        "status": [
+          12,
+          14
+        ],
+        "supporting_source": [
+          12,
+          14
+        ]
+      },
+      "failures": {
+        "intents": 14,
+        "status": 2,
+        "parameters": 2,
+        "supporting_source": 2,
+        "numeric": 2
+      },
+      "latency_median_ms": 18.79,
+      "retrieval": {
+        "attempted": 0,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": null
+      },
+      "latency_p95_ms": 36.32,
+      "administrative_status": {
+        "answered": 12,
+        "clarification_required": 2
+      },
+      "status_only": [
+        12,
+        14
+      ],
+      "answerable_status_and_expected_evidence": [
+        7,
+        7
+      ],
+      "mechanical_claim_matches": [
+        0,
+        0
+      ],
+      "claim_or_behavior_review_pending": 0
+    }
+  },
+  "numeric_typed_source_and_status": [
+    102,
+    133
+  ],
+  "exact_across_all_languages": [
+    8,
+    19
+  ],
+  "metadata": {
+    "commit": "3d894cd8588f52aaa3d14048e38d047d704df451",
+    "source_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dataset_sha256": "e645dba35e0c0c21205f1d64c4661942b8e6687feea6a2ca25aaab0020051ee8",
+    "grading": "phase7-historical"
+  }
+}

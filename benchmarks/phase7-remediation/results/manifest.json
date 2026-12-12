@@ -1,0 +1,12 @@
+{
+  "after-metrics.json": "5d4897d2f771b02cac4c964650394aa3a469553daf747a3867b2daba0288d42a",
+  "audit-signals.json": "dc3b722eba9cda96c3202faff0e49e704c1df934a2e68f1fa3988316632269da",
+  "before-metrics.json": "d91a03da9b5d841433bf2583bffa359ec2483c59ac0c8d76dff19e793e9b27ed",
+  "case-results.csv": "1136a385fe95384418e1c95389d1783d7c7a311828bb8b870b1086b3e853ad23",
+  "confirmation-metrics.json": "0b28d4408f6bfa6d827881b184641cd4a710c4547078b39c0621d7ced75faeca",
+  "after-adjudication.json": "450f59f72112733a734247a9b20661a4cbd4d6793d27c8230217f60270f73a09",
+  "before-adjudication.json": "9b78f78837bfdddc69b3c75ef29bd6076ba143e890f192b05f5fdac29640ae08",
+  "confirmation-adjudication.json": "099b5a9aa963b307581d68a543929930812fb115da8c10d20aebee5335adfa63",
+  "acceptance.json": "86db137c229f6df02892ba7bbe95daed7ecb10d450616a0cfd14001c37ea871e",
+  "runtime-evidence.json": "cd7e59ead70c7f1c65fa36eb759c7bffdbdc4fcd5028792572b3b0cfa23f35c1"
+}

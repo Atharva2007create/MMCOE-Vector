@@ -1,0 +1,3622 @@
+{
+  "summary": {
+    "cases": 700,
+    "historical_failures": 483,
+    "primary_signals": {
+      "intent_or_contract": 46,
+      "output_behavior": 128,
+      "answer_evidence_selection": 102,
+      "expected_document_below_cutoff": 17,
+      "language_form": 45,
+      "missing_numeric_field": 18,
+      "expected_document_absent_top_ten": 62,
+      "context": 55,
+      "parameter_extraction": 10
+    },
+    "assertion_failures": {
+      "intents": 235,
+      "status": 183,
+      "supporting_source": 344,
+      "form": 89,
+      "language": 85,
+      "numeric": 58,
+      "parameters": 19,
+      "no_evidence": 11
+    },
+    "answerable_with_explicit_claim_label": 0,
+    "unresolved_archive_anchors": []
+  },
+  "failures": [
+    {
+      "id": "A-Q01-english",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q01-native-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q01-native-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q01-roman-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q01-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q01-mixed-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q01-mixed-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q02-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q02-native-hi",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q02-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q02-roman-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q02-roman-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q02-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q02-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q03-native-mr",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q03-roman-mr",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q04-english",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q04-native-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q04-native-mr",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q04-roman-hi",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q04-roman-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q04-mixed-hi",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q04-mixed-mr",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q05-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q05-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q05-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q05-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q05-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q05-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q05-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q06-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q07-english",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q07-native-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q07-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q07-roman-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q07-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q07-mixed-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q07-mixed-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q08-english",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q08-native-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q08-native-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q08-roman-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q08-roman-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q08-mixed-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q08-mixed-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q09-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_below_cutoff",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q09-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_below_cutoff",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q09-roman-hi",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q09-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q10-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q10-native-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q10-native-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q10-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q10-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q10-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q10-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q11-native-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q11-native-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q11-roman-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q11-roman-mr",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q11-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q11-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q12-english",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q12-native-hi",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q12-native-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q12-roman-hi",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q12-roman-mr",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q12-mixed-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q12-mixed-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q13-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_below_cutoff",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q13-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_below_cutoff",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q14-roman-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q14-roman-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q16-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q16-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q16-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q17-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q17-roman-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q18-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q18-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q18-native-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q18-roman-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q18-roman-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q18-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q18-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q19-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q19-native-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q19-native-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q19-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q19-roman-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q19-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q19-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q20-english",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q20-native-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q20-native-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q20-roman-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q20-roman-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q20-mixed-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q20-mixed-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q21-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q21-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q21-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q21-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q21-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q21-mixed-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q21-mixed-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q22-native-hi",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q22-native-mr",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q22-roman-mr",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q23-english",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q23-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q23-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q23-roman-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q23-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q23-mixed-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q23-mixed-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q24-english",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q24-native-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q24-native-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q24-roman-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q24-roman-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q24-mixed-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q24-mixed-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q25-english",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q25-native-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q25-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q25-roman-hi",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q25-roman-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q25-mixed-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q25-mixed-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q26-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q26-native-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q26-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q26-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q26-roman-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q26-mixed-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q26-mixed-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q27-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q27-native-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q27-native-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q27-roman-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q27-roman-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q27-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q27-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q28-english",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q28-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q28-native-mr",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q28-roman-hi",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q28-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q28-mixed-hi",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q28-mixed-mr",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q29-native-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q29-native-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q30-english",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q30-native-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q30-native-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q30-roman-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q30-roman-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q30-mixed-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q30-mixed-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q31-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q31-native-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q31-native-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q31-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q31-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q31-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q31-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q32-roman-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q32-roman-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q33-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q33-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q33-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q34-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q34-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q34-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q35-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q35-roman-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q35-roman-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q36-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q37-native-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q37-native-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q38-roman-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q38-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q39-english",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q39-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q39-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q39-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_below_cutoff",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q39-mixed-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q39-mixed-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q40-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q40-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q40-native-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q40-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q40-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q40-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q40-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q41-native-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q41-native-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q41-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q41-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_below_cutoff",
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q42-english",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q42-native-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q42-native-mr",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q42-roman-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q42-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q42-mixed-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q42-mixed-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q43-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q43-native-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q43-native-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q43-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q43-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q43-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q43-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q44-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q44-roman-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q44-roman-mr",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q44-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q44-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q45-english",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q45-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q45-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q45-roman-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q45-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q45-mixed-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q45-mixed-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q46-english",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q46-native-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q46-native-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q46-roman-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q46-roman-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q46-mixed-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q46-mixed-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q47-english",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q47-native-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q47-native-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q47-roman-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q47-roman-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q47-mixed-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "A-Q47-mixed-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q01-english",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q01-native-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q01-native-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q01-roman-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q01-roman-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q01-mixed-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q01-mixed-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q02-roman-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q02-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q02-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q03-english",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q03-native-hi",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q03-native-mr",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q03-roman-hi",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q03-roman-mr",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q03-mixed-hi",
+      "primary_signal": "parameter_extraction",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q03-mixed-mr",
+      "primary_signal": "parameter_extraction",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q04-native-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q04-native-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q05-english",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q05-native-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q05-roman-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q05-roman-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q05-mixed-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q05-mixed-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q06-english",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q06-native-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q06-native-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q06-roman-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q06-roman-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q06-mixed-hi",
+      "primary_signal": "parameter_extraction",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q06-mixed-mr",
+      "primary_signal": "parameter_extraction",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q07-english",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q07-native-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q07-native-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q07-roman-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q07-roman-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q07-mixed-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q07-mixed-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q08-english",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q08-native-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q08-native-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q08-roman-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q08-roman-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q08-mixed-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q08-mixed-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q09-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q10-english",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q10-native-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q10-native-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q10-roman-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q10-roman-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q10-mixed-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q10-mixed-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q11-english",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q11-native-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q11-native-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q11-roman-hi",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q11-roman-mr",
+      "primary_signal": "intent_or_contract",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q11-mixed-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q11-mixed-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q12-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q12-native-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q12-native-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q12-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q12-roman-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q12-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q12-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q13-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q13-native-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q13-native-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q13-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q13-roman-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q13-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q13-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q14-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q14-native-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q14-native-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q14-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q14-roman-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q14-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q14-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q15-native-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q15-native-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q15-roman-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q15-roman-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q15-mixed-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "parameter_extraction",
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q15-mixed-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "parameter_extraction",
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q16-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q16-native-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q16-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q17-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q17-native-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q17-native-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q17-roman-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q17-roman-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q17-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q17-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q18-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q18-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q18-roman-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q18-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q18-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q19-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q19-native-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q19-native-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q19-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q19-roman-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q19-mixed-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q19-mixed-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q20-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q20-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q20-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q20-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q21-english",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q21-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q21-roman-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q21-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q21-mixed-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q21-mixed-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q22-mixed-hi",
+      "primary_signal": "parameter_extraction",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q22-mixed-mr",
+      "primary_signal": "parameter_extraction",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q23-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q23-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q23-roman-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q23-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q23-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q24-english",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q24-native-hi",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q24-native-mr",
+      "primary_signal": "expected_document_below_cutoff",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q24-roman-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q24-roman-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q24-mixed-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q24-mixed-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q25-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q25-native-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q25-native-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q25-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q25-roman-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q25-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q25-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q26-english",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q26-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q26-native-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q26-roman-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q26-roman-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q26-mixed-hi",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q26-mixed-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q27-roman-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q27-roman-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q28-english",
+      "primary_signal": "parameter_extraction",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q28-native-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q28-native-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q28-roman-hi",
+      "primary_signal": "parameter_extraction",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q28-roman-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q28-mixed-hi",
+      "primary_signal": "parameter_extraction",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q28-mixed-mr",
+      "primary_signal": "parameter_extraction",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q29-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q29-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q29-roman-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q29-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q29-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q30-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q31-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q31-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q31-native-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q31-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q31-roman-mr",
+      "primary_signal": "expected_document_absent_top_ten",
+      "secondary_signals": [
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q31-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q31-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q32-roman-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q32-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q33-english",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q33-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q33-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q33-roman-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q33-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q33-mixed-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q33-mixed-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q34-english",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q34-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q34-roman-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q34-mixed-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q34-mixed-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q35-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q35-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q35-roman-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q36-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q36-native-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q36-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q36-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q37-roman-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q37-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q38-english",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q38-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q38-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q38-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q38-mixed-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q38-mixed-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q39-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q39-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q39-roman-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q39-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "B-Q40-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q40-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q41-native-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q41-native-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q41-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q42-native-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q42-roman-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q42-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q43-roman-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q44-english",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q44-roman-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q44-roman-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "answer_evidence_selection",
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q44-mixed-hi",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q44-mixed-mr",
+      "primary_signal": "answer_evidence_selection",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q45-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q45-roman-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q45-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q45-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q46-native-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q46-roman-mr",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q47-english",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "parameter_extraction",
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q47-native-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "parameter_extraction",
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q47-native-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "parameter_extraction",
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q47-roman-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "parameter_extraction",
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q47-roman-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "parameter_extraction",
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q47-mixed-hi",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "parameter_extraction",
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract",
+        "language_form"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "B-Q47-mixed-mr",
+      "primary_signal": "context",
+      "secondary_signals": [
+        "parameter_extraction",
+        "missing_numeric_field",
+        "answer_evidence_selection",
+        "intent_or_contract"
+      ],
+      "answerability": "review_expected_behavior"
+    },
+    {
+      "id": "N-01-native-mr",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "N-01-roman-mr",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "N-01-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "N-02-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "N-02-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "N-02-roman-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "N-03-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "N-04-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "missing_numeric_field",
+        "answer_evidence_selection"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "N-04-native-mr",
+      "primary_signal": "missing_numeric_field",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "N-04-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "N-05-native-hi",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "N-05-native-mr",
+      "primary_signal": "output_behavior",
+      "secondary_signals": [
+        "expected_document_absent_top_ten",
+        "intent_or_contract"
+      ],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    },
+    {
+      "id": "N-06-mixed-hi",
+      "primary_signal": "language_form",
+      "secondary_signals": [],
+      "answerability": "archive_anchor_resolves_review_claim_and_applicability"
+    }
+  ]
+}

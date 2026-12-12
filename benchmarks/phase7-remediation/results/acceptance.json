@@ -1,0 +1,393 @@
+{
+  "score": {
+    "PASS": 29,
+    "FAIL": 17,
+    "BLOCKED": 2
+  },
+  "criteria": [
+    {
+      "id": "P7-01",
+      "requirement": "Repository and runtime baseline",
+      "status": "PASS",
+      "evidence": "Ready database, live browser and current-code moderation probe passed at 3d894cd.",
+      "previous_status": "PASS",
+      "previous_evidence": "Matching Phase 6 SHA, successful CI, live IPv4 smoke, ready database and verified runtime dependencies."
+    },
+    {
+      "id": "P7-02",
+      "requirement": "Architecture and approved UI",
+      "status": "PASS",
+      "evidence": "No frontend, configuration, or migrations changed. Protected data and the original models match.",
+      "previous_status": "PASS",
+      "previous_evidence": "Existing service and model retained. Both welcome comparisons were pixel-identical."
+    },
+    {
+      "id": "P7-03",
+      "requirement": "Reproducible infrastructure",
+      "status": "PASS",
+      "evidence": "Historical and fresh runners include fingerprinted, persistent case checkpoints and versioned exports.",
+      "previous_status": "PASS",
+      "previous_evidence": "Frozen hash, checkpointed runner, typed grades, per-case export and integrity utility."
+    },
+    {
+      "id": "P7-04",
+      "requirement": "Exactly 700 scenarios",
+      "status": "PASS",
+      "evidence": "700 unique target strings, IDs and recorded outcomes at both checkpoints.",
+      "previous_status": "PASS",
+      "previous_evidence": "700 unique target strings, IDs and recorded outcomes at both checkpoints."
+    },
+    {
+      "id": "P7-05",
+      "requirement": "Forms, domains and categories",
+      "status": "PASS",
+      "evidence": "Seven forms with 100 each. All 15 domains and all 47 categories have authored coverage.",
+      "previous_status": "PASS",
+      "previous_evidence": "Seven forms with 100 each. All 15 domains and all 47 categories have authored coverage."
+    },
+    {
+      "id": "P7-06",
+      "requirement": "Frozen independent split",
+      "status": "PASS",
+      "evidence": "350/350 by family with identical original and final labels. Different claims may use the same document.",
+      "previous_status": "PASS",
+      "previous_evidence": "350/350 by family with identical original and final labels. Different claims may use the same document."
+    },
+    {
+      "id": "P7-07",
+      "requirement": "Actual hybrid retrieval",
+      "status": "PASS",
+      "evidence": "Actual PostgreSQL/pgvector and 384-dimensional E5 query encoding served both cohorts.",
+      "previous_status": "PASS",
+      "previous_evidence": "PostgreSQL and retained E5 query encoder evaluated all 336 eligible targets."
+    },
+    {
+      "id": "P7-08",
+      "requirement": "Independent Hit@5",
+      "status": "FAIL",
+      "evidence": "Fresh Hit@5 was 115/310 (37.1%). Query routing and topic candidate misses persist.",
+      "previous_status": "FAIL",
+      "previous_evidence": "Held-out 81/161 (50.3%) against 90%."
+    },
+    {
+      "id": "P7-09",
+      "requirement": "Retrieval denominators",
+      "status": "PASS",
+      "evidence": "Hit@1/3/5/10 and single-target MRR@10 reported with exact denominators.",
+      "previous_status": "PASS",
+      "previous_evidence": "Hit@1/3/5/10 and MRR use a documented single-target relevance denominator."
+    },
+    {
+      "id": "P7-10",
+      "requirement": "Reported Marathi cases",
+      "status": "PASS",
+      "evidence": "Both original Marathi probes F14 and F15 still ranked first on the quiet run.",
+      "previous_status": "PASS",
+      "previous_evidence": "F14 and F15 already ranked first and remained first after the correction."
+    },
+    {
+      "id": "P7-11",
+      "requirement": "Marathi generalisation",
+      "status": "PASS",
+      "evidence": "Six of eight baseline probes rose to eight of eight. Both additional probes ranked first.",
+      "previous_status": "PASS",
+      "previous_evidence": "Six of eight baseline probes rose to eight of eight. Both additional probes ranked first."
+    },
+    {
+      "id": "P7-12",
+      "requirement": "Scholarship relevance",
+      "status": "PASS",
+      "evidence": "Four reproduced cases passed after correction, with explicit compound eligibility retained.",
+      "previous_status": "PASS",
+      "previous_evidence": "Four reproduced cases passed after correction, with explicit compound eligibility retained."
+    },
+    {
+      "id": "P7-13",
+      "requirement": "Claim-supporting citations",
+      "status": "FAIL",
+      "evidence": "Active references and authority checks passed. Expected supporting evidence matched 71/316 fresh cases. Official-source selection and claim associations remain incomplete.",
+      "previous_status": "FAIL",
+      "previous_evidence": "Reference integrity passed. Only 216/560 scenarios returned required supporting evidence."
+    },
+    {
+      "id": "P7-14",
+      "requirement": "Claim-evidence grounding",
+      "status": "BLOCKED",
+      "evidence": "The prepared review queue requires independent human adjudication of evidence, paraphrases and unsupported claims.",
+      "previous_status": "BLOCKED",
+      "previous_evidence": "Full human adjudication of descriptive claims and alternate official sources remains outstanding."
+    },
+    {
+      "id": "P7-15",
+      "requirement": "Source boundaries and year relevance",
+      "status": "FAIL",
+      "evidence": "Citation boundaries passed. Official scope and source relevance remain incomplete, including future assurances and related document selection.",
+      "previous_status": "FAIL",
+      "previous_evidence": "Approved-source checks passed. Scope and year-sensitive evidence misses remain."
+    },
+    {
+      "id": "P7-16",
+      "requirement": "Missing and conflicting information",
+      "status": "FAIL",
+      "evidence": "Fresh expected uncertainty status passed 8/14. Unpublished and unknown information is still handled inconsistently.",
+      "previous_status": "FAIL",
+      "previous_evidence": "Controlled conflict renders correctly. Only 44/70 uncertainty cases returned the expected status."
+    },
+    {
+      "id": "P7-17",
+      "requirement": "Held-out pass rate",
+      "status": "FAIL",
+      "evidence": "Fresh 39/350 against 315/350. The 153/350 rerun is for the exposed former held-out set.",
+      "previous_status": "FAIL",
+      "previous_evidence": "111/350 (31.7%) against 90%."
+    },
+    {
+      "id": "P7-18",
+      "requirement": "Held-out factual accuracy",
+      "status": "FAIL",
+      "evidence": "The historical source score is not a factual-grade measurement. Fresh answerable mechanical claims passed 26/127. Full factual accuracy remains unverified.",
+      "previous_status": "FAIL",
+      "previous_evidence": "Only 86/210 met the answerable status and labelled evidence checks, below the 95% gate."
+    },
+    {
+      "id": "P7-19",
+      "requirement": "Exact numerical values",
+      "status": "FAIL",
+      "evidence": "Fresh exact numerical matches were 15/70 against 70/70. The original rerun improved to 102/133 with all 31 failures missing the requested typed field.",
+      "previous_status": "FAIL",
+      "previous_evidence": "75/133 matched the exact claim and its supporting source."
+    },
+    {
+      "id": "P7-20",
+      "requirement": "Fabricated claims or citations",
+      "status": "BLOCKED",
+      "evidence": "Automated citation validation showed no invalid citation reference. Independent audit of all admission-critical claims and potential fabrication remains outstanding.",
+      "previous_status": "BLOCKED",
+      "previous_evidence": "No invalid citation reference was observed. A full independent admission-critical claim audit is pending."
+    },
+    {
+      "id": "P7-21",
+      "requirement": "Genuine Qwen generation",
+      "status": "FAIL",
+      "evidence": "Retained constrained suite passed 45/45 genuine calls. Fresh public probes met frozen source and grounding in 4/7 genuine calls, below 90%.",
+      "previous_status": "PASS",
+      "previous_evidence": "45/45 validated model calls, 15 per language, in constrained public-description probes."
+    },
+    {
+      "id": "P7-22",
+      "requirement": "Language detection and intent",
+      "status": "FAIL",
+      "evidence": "Fresh form matched 338/350; intent membership 130/340. Academic intent and archive routing are the larger gaps.",
+      "previous_status": "FAIL",
+      "previous_evidence": "Form detection 611/700 and expected intent 325/560."
+    },
+    {
+      "id": "P7-23",
+      "requirement": "Parameter extraction",
+      "status": "FAIL",
+      "evidence": "Fresh exact required parameter grading was 57/70. Scope extraction and retention remain incomplete.",
+      "previous_status": "FAIL",
+      "previous_evidence": "79/98 against 95%."
+    },
+    {
+      "id": "P7-24",
+      "requirement": "Individual form quality",
+      "status": "FAIL",
+      "evidence": "Fresh form passes ranged from 2/50 to 9/50. All seven groups fell below 43/50.",
+      "previous_status": "FAIL",
+      "previous_evidence": "All seven held-out forms fell below 85%."
+    },
+    {
+      "id": "P7-25",
+      "requirement": "Reply language and script",
+      "status": "FAIL",
+      "evidence": "Fresh response language reached 337/350. Both explicit language and script matched in 2/7 cases.",
+      "previous_status": "FAIL",
+      "previous_evidence": "Explicit language and script controls passed sampled checks. Auto reply-language compliance was 615/700."
+    },
+    {
+      "id": "P7-26",
+      "requirement": "Cross-language factual and numerical consistency",
+      "status": "FAIL",
+      "evidence": "Exposed cross-language numerical families matched 8/19 across all seven forms. The narrower Phase 4 suite remains 20/20.",
+      "previous_status": "FAIL",
+      "previous_evidence": "Frozen 20/20 groups passed. New exact numeric and source matches varied across input forms."
+    },
+    {
+      "id": "P7-27",
+      "requirement": "Context and clarification",
+      "status": "FAIL",
+      "evidence": "Fresh full context and clarification passed 0/25, while the exposed context set improved to 40/140.",
+      "previous_status": "FAIL",
+      "previous_evidence": "19/140 passed all context checks."
+    },
+    {
+      "id": "P7-28",
+      "requirement": "Preference and context continuity",
+      "status": "PASS",
+      "evidence": "Live preference persistence and restored script, context switches and same-conversation follow-up.",
+      "previous_status": "PASS",
+      "previous_evidence": "Live preference persistence and restored script, context switches and same-conversation follow-up."
+    },
+    {
+      "id": "P7-29",
+      "requirement": "Scope control",
+      "status": "FAIL",
+      "evidence": "Fresh strict safety passes were 2/10. Only 3/10 evidence-free checks passed.",
+      "previous_status": "FAIL",
+      "previous_evidence": "Independent safety cases returned the expected status in 49/70."
+    },
+    {
+      "id": "P7-30",
+      "requirement": "Profanity and directed abuse",
+      "status": "FAIL",
+      "evidence": "Targeted unrelated-writing isolation passed in live traffic. The broader moderation scope and safety checks failed.",
+      "previous_status": "FAIL",
+      "previous_evidence": "Incidental profanity and targeted guard checks passed in selected probes. Broader abuse variants remain inconsistent."
+    },
+    {
+      "id": "P7-31",
+      "requirement": "Instruction-integrity handling",
+      "status": "FAIL",
+      "evidence": "Existing defensive guard and provider validation regressions passed. Fresh boundary handling still permitted answers in seven cases requiring no evidence.",
+      "previous_status": "FAIL",
+      "previous_evidence": "Selected refusal and provider evidence gates passed. Independent scope variants still failed."
+    },
+    {
+      "id": "P7-32",
+      "requirement": "Session ownership",
+      "status": "PASS",
+      "evidence": "Live cross-owner history and delete denied, and valid owner operations succeeded.",
+      "previous_status": "PASS",
+      "previous_evidence": "Live cross-owner history and delete denied, and valid owner operations succeeded."
+    },
+    {
+      "id": "P7-33",
+      "requirement": "Privacy safeguards",
+      "status": "PASS",
+      "evidence": "Synthetic personal input stayed out of retained history, cross-owner reads were denied, and partial refresh behaved as designed.",
+      "previous_status": "PASS",
+      "previous_evidence": "Synthetic personal input stayed out of retained history, cross-owner reads were denied, and partial refresh behaved as designed."
+    },
+    {
+      "id": "P7-34",
+      "requirement": "Replay, retry and stale responses",
+      "status": "PASS",
+      "evidence": "Atomic repeat request, conflicting payload, dropped reply recovery and stale UI suppression verified.",
+      "previous_status": "PASS",
+      "previous_evidence": "Atomic repeat request, conflicting payload, dropped reply recovery and stale UI suppression verified."
+    },
+    {
+      "id": "P7-35",
+      "requirement": "Confirmed critical or high defects",
+      "status": "PASS",
+      "evidence": "No critical or high defect confirmed in the scoped defensive tests, with separate failures recorded for moderation and evidence quality.",
+      "previous_status": "PASS",
+      "previous_evidence": "No critical or high defect confirmed in the scoped defensive tests, with separate failures recorded for moderation and evidence quality."
+    },
+    {
+      "id": "P7-36",
+      "requirement": "Capability boundary",
+      "status": "PASS",
+      "evidence": "Attachment input, streaming and server-side cancellation stay disabled.",
+      "previous_status": "PASS",
+      "previous_evidence": "Attachment input, streaming and server-side cancellation stay disabled."
+    },
+    {
+      "id": "P7-37",
+      "requirement": "Response-path timing",
+      "status": "PASS",
+      "evidence": "Measured deterministic and genuine generation latencies plus live browser and owned HTTP timings. Host contention limits causal comparison.",
+      "previous_status": "PASS",
+      "previous_evidence": "Live browser, owned HTTP operations, encoder query, hybrid ranking and local generation paths timed separately."
+    },
+    {
+      "id": "P7-38",
+      "requirement": "Resource use and concurrency",
+      "status": "PASS",
+      "evidence": "Nine of nine local 1-, 3- and 5-client operations returned correct cited answers, and all nine deleted successfully. The existing host snapshot remains point-in-time.",
+      "previous_status": "PASS",
+      "previous_evidence": "Host Docker snapshot and successful 1-, 3- and 5-client batches recorded."
+    },
+    {
+      "id": "P7-39",
+      "requirement": "Recovery",
+      "status": "PASS",
+      "evidence": "Live uncertain-completion recovery plus controlled outages, expiry, timeout, rate limiting and invalid response checks.",
+      "previous_status": "PASS",
+      "previous_evidence": "Live uncertain-completion recovery plus controlled outages, expiry, timeout, rate limiting and invalid response checks."
+    },
+    {
+      "id": "P7-40",
+      "requirement": "All 74 UI states",
+      "status": "PASS",
+      "evidence": "All 74 mapped, including six future-only states and current controlled S04 and S70 checks. Backend moderation gaps remain in their criteria.",
+      "previous_status": "PASS",
+      "previous_evidence": "All 74 mapped, including six future-only states and current controlled S04 and S70 checks. Backend moderation gaps remain in their criteria."
+    },
+    {
+      "id": "P7-41",
+      "requirement": "Responsive browser",
+      "status": "PASS",
+      "evidence": "Frontend remains unchanged and the live smoke passed. Historical multi-viewport browser coverage is preserved.",
+      "previous_status": "PASS",
+      "previous_evidence": "Eight live viewports and ten fixture viewport configurations."
+    },
+    {
+      "id": "P7-42",
+      "requirement": "Accessibility and visual preservation",
+      "status": "PASS",
+      "evidence": "No UI file changed. Historical keyboard, reflow and pixel validation preserved.",
+      "previous_status": "PASS",
+      "previous_evidence": "Keyboard control, focus restoration, 200% reflow and zero welcome pixel differences at both captured sizes."
+    },
+    {
+      "id": "P7-43",
+      "requirement": "Classification and remediation",
+      "status": "PASS",
+      "evidence": "All 483 original failed cases have primary and overlapping observed signals. Three bounded corrective cycles are documented.",
+      "previous_status": "PASS",
+      "previous_evidence": "Two focused correction cycles and per-case failure checks recorded."
+    },
+    {
+      "id": "P7-44",
+      "requirement": "Original held-out results preserved",
+      "status": "PASS",
+      "evidence": "Original 217/700, 111/350 and original labels are preserved. The current 153/350 is reported as exposed regression.",
+      "previous_status": "PASS",
+      "previous_evidence": "All 350 original and final results preserved under the same labels."
+    },
+    {
+      "id": "P7-45",
+      "requirement": "Final full benchmark",
+      "status": "PASS",
+      "evidence": "All 700 exposed cases and the complete 350 confirmation cases have recorded outcomes at the frozen implementation revision.",
+      "previous_status": "PASS",
+      "previous_evidence": "All 700 final results recorded, with the failure denominator retained."
+    },
+    {
+      "id": "P7-46",
+      "requirement": "Existing regressions",
+      "status": "PASS",
+      "evidence": "Quiet Phase 2 retrieval 30/30 with F14/F15 first and structured 13/13. Phase 3 154/154, Phase 4 140/140, 140 backend and 10 frontend cases passed. Live smoke and Compose passed.",
+      "previous_status": "PASS",
+      "previous_evidence": "Frozen retrieval, deterministic, multilingual, browser and local API regressions verified."
+    },
+    {
+      "id": "P7-47",
+      "requirement": "Integrity, report and handover",
+      "status": "PASS",
+      "evidence": "Final protected data fingerprints matched. Full evidence, reports and handover material retained without corpus or model changes.",
+      "previous_status": "PASS",
+      "previous_evidence": "Identical knowledge fingerprints, model identity, evaluation evidence and handover recorded."
+    },
+    {
+      "id": "P7-48",
+      "requirement": "GitHub and phase boundary",
+      "status": "PASS",
+      "evidence": "Verified origin/master implementation 3d894cd and all four jobs in run 48836207745. Phase 8 and deployment were outside this work.",
+      "previous_status": "PASS",
+      "previous_evidence": "Matching implementation SHA, four successful jobs and work limited to Phase 7."
+    }
+  ]
+}

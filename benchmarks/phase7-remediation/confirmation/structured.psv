@@ -1,0 +1,71 @@
+# category|form position|fact kind|asked metric|unambiguous official row coordinates|optional context
+Q03|0|intake|intake|academic_year=2025-26;short_branch=Computer;programme=B.Tech;quota=None
+Q03|1|intake|intake|academic_year=2024-25;short_branch=Computer;programme=B.Tech;quota=None
+Q03|2|intake|intake|academic_year=2025-26;short_branch=AI&DS;programme=B.Tech;quota=None
+Q03|3|intake|TFWS|academic_year=2024-25;short_branch=IT;programme=B.Tech;quota=TFWS
+Q03|4|intake|intake|academic_year=2024-25;short_branch=Electrical;programme=B.Tech;quota=None
+Q03|5|intake|TFWS|academic_year=2025-26;short_branch=Computer;programme=B.Tech;quota=TFWS
+Q03|6|intake|intake|academic_year=2025-26;short_branch=Mechanical;programme=B.Tech;quota=None
+Q06|0|cutoff|cutoff|academic_year=2026-27;short_branch=Electrical;round=2;seat_category=AI
+Q06|1|cutoff|cutoff|academic_year=2026-27;short_branch=Mechanical;round=1;seat_category=AI
+Q06|2|cutoff|cutoff|academic_year=2026-27;short_branch=IT;round=3;seat_category=AI
+Q06|3|cutoff|cutoff|academic_year=2026-27;short_branch=AI&DS;round=2;seat_category=AI
+Q06|4|cutoff|cutoff|academic_year=2026-27;short_branch=E&Tc;round=1;seat_category=AI
+Q06|5|cutoff|cutoff|academic_year=2026-27;short_branch=Computer;round=3;seat_category=AI
+Q06|6|cutoff|cutoff|academic_year=2026-27;short_branch=Electrical;round=1;seat_category=AI
+Q08|0|vacancy|vacancy|academic_year=2026-27;short_branch=VLSI and Embedded Systems;route=M.Tech ACAP
+Q08|1|vacancy|vacancy|academic_year=2026-27;short_branch=Design Engineering;route=M.Tech ACAP
+Q08|2|vacancy|vacancy|academic_year=2026-27;short_branch=Data Science;route=M.Tech ACAP
+Q08|3|vacancy|vacancy|academic_year=2026-27;short_branch=IT;route=DSE ACAP
+Q08|4|vacancy|vacancy|academic_year=2026-27;short_branch=Mechanical;route=DSE WP ACAP
+Q08|5|vacancy|vacancy|academic_year=2026-27;short_branch=Electrical;route=DSE WP ACAP
+Q08|6|vacancy|vacancy|academic_year=2026-27;short_branch=E&Tc;route=DSE ACAP
+Q09|0|seat_matrix|EWS|academic_year=2023-24;short_branch=Electrical;seat_category=EWS
+Q09|1|seat_matrix|EWS|academic_year=2023-24;short_branch=Mechanical;seat_category=EWS
+Q09|2|seat_matrix|EWS|academic_year=2023-24;short_branch=IT;seat_category=EWS
+Q09|3|seat_matrix|EWS|academic_year=2023-24;short_branch=AI&DS;seat_category=EWS
+Q09|4|seat_matrix|EWS|academic_year=2023-24;short_branch=E&Tc;seat_category=EWS
+Q09|5|seat_matrix|EWS|academic_year=2023-24;short_branch=Computer;seat_category=EWS
+Q09|6|intake|TFWS|academic_year=2025-26;short_branch=Electrical;programme=B.Tech;quota=TFWS
+Q10|0|seat_matrix|lateral|academic_year=2023-24;short_branch=IT;seat_category=None
+Q10|1|seat_matrix|lateral|academic_year=2023-24;short_branch=E&Tc;seat_category=None
+Q10|2|seat_matrix|lateral|academic_year=2023-24;short_branch=AI&DS;seat_category=None
+Q10|3|seat_matrix|lateral|academic_year=2023-24;short_branch=Computer;seat_category=None
+Q10|4|seat_matrix|lateral|academic_year=2023-24;short_branch=Electrical;seat_category=None
+Q10|5|seat_matrix|lateral|academic_year=2023-24;short_branch=Mechanical;seat_category=None
+Q10|6|vacancy|vacancy|academic_year=2023-24;short_branch=Computer;route=DSE CAP
+Q11|5|vacancy|vacancy|academic_year=2026-27;short_branch=Power Electronics and Drives;route=M.Tech ACAP
+Q11|6|vacancy|vacancy|academic_year=2026-27;short_branch=Computer;route=M.Tech ACAP
+Q15|0|approved_fee|development|academic_year=2024-25;programme=MBA;fee_type=development
+Q15|1|approved_fee|tuition|academic_year=2023-24;programme=B.Tech;fee_type=tuition
+Q15|2|approved_fee|approved_total|academic_year=2024-25;programme=MBA;fee_type=approved_total
+Q15|3|approved_fee|development|academic_year=2023-24;programme=M.Tech;fee_type=development
+Q15|4|approved_fee|tuition|academic_year=2023-24;programme=MBA;fee_type=tuition
+Q15|5|approved_fee|development|academic_year=2024-25;programme=M.Tech;fee_type=development
+Q15|6|approved_fee|development|academic_year=2023-24;programme=MBA;fee_type=development
+Q22|0|placement|placement|academic_year=2023-24;short_branch=Electrical
+Q22|1|placement|placement|academic_year=2022-23;short_branch=Mechanical
+Q22|2|placement|placement|academic_year=2024-25;short_branch=E&Tc
+Q22|3|placement|placement|academic_year=2023-24;short_branch=E&Tc
+Q22|4|placement|placement|academic_year=2024-25;short_branch=Mechanical
+Q22|5|placement|placement|academic_year=2022-23;short_branch=IT
+Q22|6|placement|placement|academic_year=2024-25;short_branch=Electrical
+Q46|0|vacancy|vacancy|academic_year=2026-27;short_branch=Computer;route=DSE ACAP
+Q46|1|vacancy|vacancy|academic_year=2026-27;short_branch=Electrical;route=DSE ACAP
+Q46|2|vacancy|vacancy|academic_year=2026-27;short_branch=Mechanical;route=DSE ACAP
+Q46|3|vacancy|vacancy|academic_year=2026-27;short_branch=AI&DS;route=DSE ACAP
+Q46|6|vacancy|vacancy|academic_year=2023-24;short_branch=Mechanical;route=DSE CAP
+Q06|0|cutoff|cutoff|academic_year=2026-27;short_branch=Mechanical;round=2;seat_category=AI|context
+Q06|1|cutoff|cutoff|academic_year=2026-27;short_branch=IT;round=1;seat_category=AI|context
+Q06|2|cutoff|cutoff|academic_year=2026-27;short_branch=AI&DS;round=1;seat_category=AI|context
+Q06|3|cutoff|cutoff|academic_year=2026-27;short_branch=Computer;round=2;seat_category=AI|context
+Q06|4|cutoff|cutoff|academic_year=2026-27;short_branch=IT;round=2;seat_category=AI|context
+Q06|5|cutoff|cutoff|academic_year=2026-27;short_branch=E&Tc;round=2;seat_category=AI|context
+Q06|6|cutoff|cutoff|academic_year=2026-27;short_branch=Computer;round=1;seat_category=AI|context
+Q15|0|approved_fee|tuition|academic_year=2023-24;programme=M.Tech;fee_type=tuition|context
+Q15|1|approved_fee|tuition|academic_year=2024-25;programme=MBA;fee_type=tuition|context
+Q15|2|approved_fee|approved_total|academic_year=2025-26;programme=MBA;fee_type=approved_total|context
+Q15|3|approved_fee|approved_total|academic_year=2023-24;programme=B.Tech;fee_type=approved_total|context
+Q15|4|approved_fee|approved_total|academic_year=2024-25;programme=M.Tech;fee_type=approved_total|context
+Q15|5|approved_fee|tuition|academic_year=2024-25;programme=B.Tech;fee_type=tuition|context
+Q15|6|approved_fee|development|academic_year=2024-25;programme=B.Tech;fee_type=development|context
