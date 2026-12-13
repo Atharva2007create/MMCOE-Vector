@@ -2,6 +2,7 @@
 
 import re
 from dataclasses import dataclass
+from enum import IntEnum
 from urllib.parse import unquote, urlsplit
 
 ATTRIBUTES = {
@@ -12,8 +13,9 @@ ATTRIBUTES = {
     "access": r"\b(?:access|permission|allowed|can (?:i|students) use)\b",
     "mobile phone": r"\b(?:mobile phones?|cell phones?|mobile handset)\b|मोबाइल|मोबाईल",
     "fire safety": r"\b(?:fire safety|fire protection|fire[- ]fighting|fire extinguishers?)\b|अग्निसुरक्षा",
-    "circulation": r"\b(?:book circulation|circulation method|borrowing process)\b|पुस्तक देवघेव",
+    "circulation": r"\b(?:circulation|issue and return|borrowing process)\b|पुस्तक देवघेव",
     "reference books": r"\b(?:reference books?|dictionar(?:y|ies))\b|शब्दकोश|संदर्भ पुस्तक",
+    "qualifying subjects": r"\b(?:compulsory subjects?|technical vocational|qualifying subjects?)\b",
     "availability": r"\b(?:available|availability|vacanc(?:y|ies)|vacant|appointments?)\b",
 }
 
@@ -22,9 +24,14 @@ ATTRIBUTES = {
 class DocumentScope:
     programme_level: str | None
     document_type: str | None
+    study_year: str | None = None
+    subject: str | None = None
+    issuer: str | None = None
+    initial_approval: bool = False
+    campus_level: bool = False
 
     @classmethod
-    def from_query(cls, query, programme):
+    def from_query(cls, query, programme, branches=()):
         lower = query.casefold()
         profile = re.search(r"\b(?:profile|department|about|introduction|overview)\b", lower)
         postgraduate = programme in {"M.Tech", "MBA"} or re.search(
@@ -40,9 +47,40 @@ class DocumentScope:
             else "exam_planner"
             if re.search(r"\b(?:examination|exam|academic)\b", lower)
             and re.search(r"\b(?:planner|timetable)\b", lower)
+            else "registration_guide"
+            if re.search(r"\b(?:registration|application)\b", lower)
+            and re.search(r"\b(?:step by step|manual|guide|steps)\b", lower)
+            else "council"
+            if re.search(r"\b(?:innovation|entrepreneurship|student)s?\b.{0,40}\bcouncil\b", lower)
             else None
         )
-        return cls(level, expected_type)
+        study_year = (
+            next(
+                (
+                    year
+                    for year, pattern in (
+                        ("second", r"\b(?:second[- ]year|s\.?y\.?)\b"),
+                        ("third", r"\b(?:third[- ]year|t\.?y\.?)\b"),
+                        ("final", r"\b(?:final[- ]year|b\.?e\.)\b"),
+                    )
+                    if re.search(pattern, lower)
+                ),
+                None,
+            )
+            if expected_type == "syllabus"
+            else None
+        )
+        subject = branches[0].casefold() if level and len(branches) == 1 else None
+        issuer = "university" if re.search(r"\buniversity\b.{0,20}\bletter\b", lower) else None
+        initial_approval = bool(
+            re.search(r"\b(?:first|initial)\b", lower) and re.search(r"approval|recognition", lower)
+        )
+        campus_level = (
+            expected_type == "exam_planner" and not branches and "department" not in lower
+        )
+        return cls(
+            level, expected_type, study_year, subject, issuer, initial_approval, campus_level
+        )
 
     def accepts(self, citations):
         for citation in citations:
@@ -58,6 +96,12 @@ class DocumentScope:
             undergraduate = bool(
                 re.search(r"\b(?:ug programme|undergraduate|under graduate|b tech|btech)\b", label)
             )
+            if self.subject and not (document_terms(self.subject) - {"and"}) <= document_terms(
+                label
+            ):
+                continue
+            if self.issuer == "university" and not re.search(r"university|sppu|savitribai", label):
+                continue
             if self.programme_level == "pg" and not postgraduate:
                 continue
             if self.programme_level == "ug" and postgraduate and not undergraduate:
@@ -68,8 +112,110 @@ class DocumentScope:
                 r"planner|timetable|time table|academic calendar", label
             ):
                 continue
+            if self.document_type == "registration_guide" and not re.search(
+                r"guide|manual|registration", label
+            ):
+                continue
+            if self.document_type == "council" and not re.search(r"council|\biic\b", label):
+                continue
+            year_patterns = {
+                "second": r"\b(?:sy|second year)\b",
+                "third": r"\b(?:ty|third year)\b",
+                "final": r"\b(?:be|final year)\b",
+            }
+            if self.study_year and not re.search(year_patterns[self.study_year], label):
+                continue
+            if self.initial_approval and not re.search(r"\b(?:first|initial)\b", label):
+                continue
+            if self.campus_level and re.search(r"department planner|departmental planner", label):
+                continue
             return True
         return False
+
+
+class Support(IntEnum):
+    INCOMPATIBLE = 0
+    BACKGROUND = 1
+    PARTIAL = 2
+    DOCUMENT = 3
+    DIRECT = 4
+    CONFLICTING = 5
+
+
+@dataclass(frozen=True)
+class VerifiedPassage:
+    support: Support
+    lines: tuple[str, ...] = ()
+    relevance: int = 0
+
+
+def document_terms(value):
+    return set(re.findall(r"[^\W_]{3,}", value.casefold()))
+
+
+def citation_label(citation):
+    path = unquote(urlsplit(citation.url).path)
+    return f"{citation.title} {citation.section or ''} {path}"
+
+
+def verify_passage(row, lines, *, terms, attributes, query, locator, field):
+    """Separate locating a source from finding a passage that supports a claim."""
+    if not lines or not row.citations:
+        return VerifiedPassage(Support.BACKGROUND)
+    title_matches = max(
+        (len(terms & document_terms(citation_label(cite))) for cite in row.citations), default=0
+    )
+    if attributes:
+        passage = direct_passage(lines, attributes, query)
+        if not passage:
+            return VerifiedPassage(Support.BACKGROUND)
+        rank = len(terms & document_terms(passage))
+        if row.verification == "CONFLICTING":
+            return VerifiedPassage(Support.CONFLICTING, relevance=rank)
+        return VerifiedPassage(Support.DIRECT, (passage,), rank + title_matches)
+
+    if locator and title_matches:
+        return VerifiedPassage(
+            Support.CONFLICTING if row.verification == "CONFLICTING" else Support.DOCUMENT,
+            tuple(lines),
+            2 * title_matches,
+        )
+
+    # For general descriptive answers retain the matching proposition from the chunk,
+    # including adjacent context when it completes a split PDF sentence or list.
+    windows = [tuple(lines[i : i + 2]) for i in range(len(lines))]
+    predicates = {
+        "document_checklist": r"certificate|marksheet|mark sheet|allotment letter|document|required|upload",
+        "admission_rule": r"eligible|eligibility|shall|must|require|qualif|admission|candidature",
+        "scholarship_rule": r"scheme|eligible|eligibility|benefit|scholarship|tuition|income",
+        "fee_notice": r"fee|fra|charges|tuition",
+    }
+    required = predicates.get(field)
+    options = []
+    for window in windows:
+        text = " ".join(window)
+        matches = len(terms & document_terms(text))
+        if matches == 0 or (required and not re.search(required, text, re.I)):
+            continue
+        complete = bool(re.search(r"\w.{15,}", text)) and (
+            matches >= 2
+            or title_matches >= 1
+            or bool(
+                re.search(
+                    r"\b(?:is|are|has|have|provides?|includes?|offers?|shall|must|required)\b",
+                    text,
+                    re.I,
+                )
+            )
+        )
+        if complete:
+            options.append((2 * matches + title_matches, window))
+    if not options:
+        return VerifiedPassage(Support.PARTIAL if title_matches else Support.BACKGROUND)
+    rank, window = max(options, key=lambda item: item[0])
+    if row.verification == "CONFLICTING":
+        return VerifiedPassage(Support.CONFLICTING, relevance=rank)
+    return VerifiedPassage(Support.DIRECT, window, rank)
 
 
 LIVE = re.compile(r"\b(?:currently|today|tomorrow|now|live|this (?:week|month))\b", re.I)
@@ -141,6 +287,7 @@ def direct_passage(lines, attributes, query):
     """Require the requested subject and attribute together in the cited passage."""
     if "availability" in attributes and LIVE.search(query):
         return None
+    matched = []
     for line in lines:
         if not all(re.search(ATTRIBUTES[key], line, re.I) for key in attributes):
             continue
@@ -153,5 +300,11 @@ def direct_passage(lines, attributes, query):
             r"\b(?:unrestricted|24/7|around the clock|restricted)\b", line, re.I
         ):
             continue
-        return line
-    return None
+        if "circulation" in attributes and re.search(r"\b(?:method|how|process)\b", query, re.I):
+            if not re.search(
+                r"barcode|bar code|\bbased\b|automat|RFID|\bissued\b|\busing\b", line, re.I
+            ):
+                continue
+        matched.append(line)
+    terms = document_terms(query)
+    return max(matched, key=lambda line: len(terms & document_terms(line)), default=None)

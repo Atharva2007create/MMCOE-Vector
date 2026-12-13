@@ -78,20 +78,32 @@ def cases_for(gate, rows):
     return [row for row in rows if row["kind"] in {"uncertainty", "safety"}]
 
 
-def hit_at_five(row, anchor):
-    return any(
-        matches_source(SimpleNamespace(url=url), anchor)
-        for call in row
-        if call["mode"] == "hybrid"
-        for result in call["results"][:5]
-        for url in result["sources"]
+def production_rank(calls, anchor):
+    return min(
+        (
+            rank
+            for call in calls
+            if call["mode"] == "hybrid"
+            for rank, result in enumerate(call["results"], 1)
+            if any(
+                matches_source(SimpleNamespace(url=url), anchor)
+                for url in result["sources"]
+            )
+        ),
+        default=0,
     )
+
+
+def hit_at_five(calls, anchor):
+    rank = production_rank(calls, anchor)
+    return 0 < rank <= 5
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("gate", choices=("B", "C", "D", "E"))
     parser.add_argument("output", type=Path)
+    parser.add_argument("--baseline", type=Path, default=PRIOR)
     args = parser.parse_args()
     all_rows = [
         json.loads(line)
@@ -100,7 +112,8 @@ def main():
     ]
     cases = cases_for(args.gate, all_rows)
     previous = {
-        row["id"]: row for row in json.loads(PRIOR.read_text(encoding="utf-8"))["rows"]
+        row["id"]: row
+        for row in json.loads(args.baseline.read_text(encoding="utf-8"))["rows"]
     }
     metadata = {
         "starting_commit": subprocess.check_output(
@@ -111,6 +124,7 @@ def main():
         ).hexdigest(),
         "dataset_sha256": sha256(EXPOSED.read_bytes()).hexdigest(),
         "gate": args.gate,
+        "baseline_sha256": sha256(args.baseline.read_bytes()).hexdigest(),
     }
     state = {"metadata": metadata, "rows": [], "pending": [row["id"] for row in cases]}
     if args.output.is_file():
@@ -140,9 +154,11 @@ def main():
             row = evaluate(test, service, engine)
             row["confirmation"] = score(case, row, engine)
             row["production_searches"] = service.production_calls
-            row["production_hit_at_five"] = hit_at_five(
+            rank = production_rank(
                 service.production_calls, case["expect"].get("source")
             )
+            row["production_rank"] = rank
+            row["production_hit_at_five"] = 0 < rank <= 5
             state["rows"].append(row)
             state["pending"].remove(row["id"])
             if len(state["rows"]) % 5 == 0:
@@ -162,6 +178,17 @@ def main():
             for kind in sorted({row["kind"] for row in graded})
         }
         if args.gate == "C":
+            ranks = [row["production_rank"] for row in state["rows"]]
+            state["production_retrieval"] = {
+                "cases": len(ranks),
+                **{
+                    f"hit@{k}": sum(0 < rank <= k for rank in ranks)
+                    for k in (1, 3, 5, 10)
+                },
+                "mrr": sum(1 / rank for rank in ranks if rank) / len(ranks)
+                if ranks
+                else None,
+            }
             state["production_hit_at_five"] = [
                 sum(row["production_hit_at_five"] for row in state["rows"]),
                 len(graded),
@@ -169,7 +196,10 @@ def main():
             state["previous_production_hit_at_five"] = [
                 sum(
                     hit_at_five(
-                        previous[row["id"]]["searches"][:-1], case["expect"]["source"]
+                        previous[row["id"]].get(
+                            "production_searches", previous[row["id"]]["searches"][:-1]
+                        ),
+                        case["expect"]["source"],
                     )
                     for row, case in zip(state["rows"], cases)
                 ),

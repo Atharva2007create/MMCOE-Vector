@@ -1,0 +1,169 @@
+{
+  "integrity": {
+    "tables": {
+      "kb_fact": {
+        "rows": 246,
+        "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+      },
+      "kb_chunk": {
+        "rows": 19345,
+        "sha256": "160d6847446ce5d55b64e0eaa5de304b01d7f1fba0b07140f39970b5db902014"
+      },
+      "kb_embedding": {
+        "rows": 19345,
+        "sha256": "74d6fdc58449fe814e44fd1f0d10511e46e245c8225c8beb83dddc61bd8888ff"
+      },
+      "kb_source": {
+        "rows": 5,
+        "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+      },
+      "kb_category": {
+        "rows": 47,
+        "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+      },
+      "kb_domain": {
+        "rows": 15,
+        "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+      }
+    },
+    "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+    "db": {
+      "migration": "0004_chat_requests",
+      "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+      "pgvector": "0.8.7"
+    },
+    "query_dimensions": 384,
+    "qwen_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "unchanged": true
+  },
+  "qwen": [
+    {
+      "id": "G01-en",
+      "language": "en",
+      "output_language": "en",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 12261.64,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G01-hi",
+      "language": "hi",
+      "output_language": "hi",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 11348.39,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    },
+    {
+      "id": "G01-mr",
+      "language": "mr",
+      "output_language": "mr",
+      "provider_status": "validated_generation",
+      "status": "answered",
+      "latency_ms": 9880.77,
+      "calls": 1,
+      "grounded": true,
+      "evidence_ids": [
+        "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+      ]
+    }
+  ],
+  "live": [
+    {
+      "status": "answered",
+      "intents": [
+        "Q11",
+        "Q03"
+      ],
+      "language": "en",
+      "script": "native",
+      "citations": [
+        "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/"
+      ],
+      "values": [
+        {}
+      ],
+      "ms": 8576
+    },
+    {
+      "status": "clarification_required",
+      "intents": [
+        "Q15",
+        "Q11"
+      ],
+      "language": "en",
+      "script": "native",
+      "citations": [],
+      "values": [],
+      "ms": 52
+    },
+    {
+      "status": "answered",
+      "intents": [
+        "Q15",
+        "Q11"
+      ],
+      "language": "en",
+      "script": "native",
+      "citations": [
+        "https://ay23-24.mahafraportal.org/ssi_prp_22/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=ME&type=HT"
+      ],
+      "values": [
+        {
+          "INR": "47598",
+          "fee_component": "tuition",
+          "academic_year": "2023-24",
+          "programme": "M.Tech"
+        }
+      ],
+      "ms": 56
+    },
+    {
+      "status": "information_unavailable",
+      "intents": [
+        "Q08",
+        "Q11",
+        "Q46"
+      ],
+      "language": "mr",
+      "script": "roman",
+      "citations": [],
+      "values": [],
+      "ms": 35
+    }
+  ],
+  "regression": {
+    "backend_unit": 212,
+    "frontend_unit": 10,
+    "browser": "PASS",
+    "phase2_frozen": [
+      30,
+      30
+    ],
+    "phase2_structured": [
+      13,
+      13
+    ],
+    "phase3": [
+      154,
+      154
+    ],
+    "phase4": [
+      140,
+      140
+    ],
+    "canonical_intent": [
+      47,
+      47
+    ]
+  }
+}

@@ -12,7 +12,13 @@ from app.knowledge.retrieval import SearchFilters, SearchRequest, lexical_query
 from app.knowledge.terminology import requires_confirmation
 
 from .contracts import Answer, Block, Citation, Context
-from .document_support import DocumentScope, direct_passage, public_topic, requested_attributes
+from .document_support import (
+    DocumentScope,
+    Support,
+    public_topic,
+    requested_attributes,
+    verify_passage,
+)
 from .generation import order_evidence
 from .language import (
     UNSAFE_REQUEST,
@@ -41,10 +47,12 @@ from .query import (
     SOURCE_LOCATION,
     UNRELATED_WRITING,
     QueryPlan,
+    guidance_clarification,
     plan_query,
     private_upload_request,
     safe_context,
     taxonomy,
+    unresolved_scope,
     unsupported_record_action,
 )
 from .reasoning import comparison, fee_total, hsc_threshold_excerpt
@@ -561,7 +569,7 @@ class ChatService:
 
     def documents(self, e, query, topic, p, kind, *, anchor=None):
         fields = {"topic": topic}
-        scope = DocumentScope.from_query(query, p.programme)
+        scope = DocumentScope.from_query(query, p.programme, p.branches)
         if p.year and topic in {"admission", "regulated_fee", "scholarship"}:
             fields["academic_year"] = p.year
         if p.exam_year and topic == "jee":
@@ -582,7 +590,11 @@ class ChatService:
             if qualified_hsc and not p.year
             else query
         )
-        attributes = requested_attributes(query) if topic == "institution" else set()
+        attributes = (
+            requested_attributes(query)
+            if topic == "institution"
+            else (requested_attributes(query) & {"qualifying subjects"})
+        )
         if anchor == "canteen" and re.search(r"\bwhere\b", query, re.I):
             attributes.discard("access")
         if attributes and p.year:
@@ -645,19 +657,40 @@ class ChatService:
         }
         terms -= generic
         locate = SOURCE_LOCATION.search(query)
-        if scope.programme_level and not any(scope.accepts(row.citations) for row in rows):
-            level = "postgraduate M.Tech" if scope.programme_level == "pg" else "undergraduate"
-            scoped_reference = f"{level} {query}"
-            rows.extend(self.lookup(e, "hybrid", fields, scoped_reference))
+        if not any(scope.accepts(row.citations) for row in rows):
+            cues = (
+                "postgraduate programme"
+                if scope.programme_level == "pg"
+                else scope.programme_level,
+                "SY second year" if scope.study_year == "second" else scope.study_year,
+                "SPPU university" if scope.issuer == "university" else None,
+                "user manual registration" if scope.document_type == "registration_guide" else None,
+                "first approval" if scope.initial_approval else None,
+                "academic examination planner" if scope.campus_level else None,
+            )
+            if any(cues):
+                scoped_reference = " ".join([*(cue for cue in cues if cue), query])
+                rows.extend(self.lookup(e, "hybrid", fields, scoped_reference))
         if locate and not (qualified_hsc or anchor or attributes):
             if e.original_query and e.original_query != reference:
                 variants = self.lookup(e, "hybrid", fields, e.original_query)
                 seen = {row.id for row in rows}
                 rows.extend(row for row in variants if row.id not in seen)
             rows = sorted(rows, key=lambda row: -document_label_matches(row, terms))
+        verified = []
         for row in rows:
             content = row.content or ""
-            compatible = [cite for cite in row.citations if scope.accepts([cite])]
+            compatible = [
+                cite
+                for cite in row.citations
+                if scope.accepts([cite])
+                and not (
+                    p.year
+                    and scope.document_type
+                    and cite.academic_year
+                    and cite.academic_year != p.year
+                )
+            ]
             if not content or INJECTION.search(content) or not compatible:
                 continue
             row = row.model_copy(update={"citations": compatible})
@@ -674,14 +707,6 @@ class ChatService:
                 )
             ):
                 continue
-            title = " ".join(c.title + " " + (c.section or "") for c in row.citations)
-            candidates = set(re.findall(r"[^\W_]{3,}", (title + " " + content).casefold()))
-            if not terms & candidates:
-                if not (locate and document_label_matches(row, terms) > 0):
-                    continue
-            if not locate and not any(len(word) >= 4 for word in terms & candidates):
-                continue
-            # Published excerpts remain quotations. Never execute or interpret their instructions.
             safe_lines = [
                 line.strip()
                 for line in content.splitlines()
@@ -690,19 +715,26 @@ class ChatService:
                 and not INJECTION.search(line)
                 and "://" not in line
             ]
-            if not safe_lines:
-                continue
-            if attributes:
-                supporting_line = direct_passage(safe_lines, attributes, query)
-                if not supporting_line:
-                    continue
-                if row.verification == "CONFLICTING":
-                    e.conflict = True
-                    e.limits.append(
-                        "Applicable passages are marked conflicting. Confirm the current information with the institution."
-                    )
-                    return
-                safe_lines = [supporting_line]
+            passage = verify_passage(
+                row,
+                safe_lines,
+                terms=terms,
+                attributes=attributes,
+                query=query,
+                locator=bool(locate),
+                field=kind,
+            )
+            if passage.support >= Support.DOCUMENT:
+                verified.append((passage, row, content))
+        verified.sort(key=lambda item: item[0].relevance, reverse=True)
+        for passage, row, content in verified:
+            if passage.support == Support.CONFLICTING:
+                e.conflict = True
+                e.limits.append(
+                    "Applicable passages are marked conflicting. Confirm the current information with the institution."
+                )
+                return
+            safe_lines = passage.lines
             excerpt = (
                 " ".join(safe_lines)[:720].rsplit(" ", 1)[0]
                 if len(" ".join(safe_lines)) > 720
@@ -860,9 +892,13 @@ class ChatService:
                     )
                 )
             p, intents = context.parameters, set(context.intents)
-            if (plan and plan.route == "live_information") or (
-                requires_confirmation(query)
-                and not ({"Q06", "Q47"} & intents and p.merit is not None)
+            if (
+                (plan and plan.route == "live_information")
+                or unresolved_scope(query, intents)
+                or (
+                    requires_confirmation(query)
+                    and not ({"Q06", "Q47"} & intents and p.merit is not None)
+                )
             ):
                 status, message = (
                     "information_unavailable",
@@ -873,6 +909,9 @@ class ChatService:
                     "out_of_scope",
                     "Ask about MMCOE, its courses, Maharashtra admissions, entrance exams or scholarships.",
                 )
+            elif need := guidance_clarification(plan, query):
+                clarification = [need.question]
+                context = context.model_copy(update={"pending_parameters": need.parameters})
             else:
                 clarification = self.orchestrate(e, p, intents, query, plan=plan)
                 if unrelated and e.blocks:

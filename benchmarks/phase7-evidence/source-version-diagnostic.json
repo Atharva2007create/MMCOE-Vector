@@ -1,0 +1,90 @@
+{
+  "case": "C092",
+  "original_label": {
+    "academic_year": null,
+    "claim": "Official document or page identification",
+    "page": null,
+    "record_id": null,
+    "row": null,
+    "section": null,
+    "table": null,
+    "title": "About Department – MMCOE",
+    "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+    "version_id": "d0273b25162ccd4a30ff7a7b6f66aaad78073c3bcdec88b8ee91581f0118d286"
+  },
+  "registered_version": {
+    "id": "d0273b25162ccd4a30ff7a7b6f66aaad78073c3bcdec88b8ee91581f0118d286",
+    "url": "https://mmcoe.edu.in/academic/computer-engineering/",
+    "artifact_id": "914506734b976c3902aa784d5eb8119ffdf06dbca8ed8d80c83ee21fbd63b98b",
+    "review_status": "UNVERIFIED",
+    "chunks": [
+      "3ea1b62e74b5bf6c0f2acb82a358e27af022c372921af8c8f7557b6ce1bbbf72",
+      "43bccc80c5abdbc578ea8e4e9fefaa4e6340b3c40ffb082f9b4f33a2812795ba",
+      "519b2a1137d7066a45ce5cf0cc8877b30ec6089ed1d1374f87b3f0c6ab3cb9b7",
+      "651b614ed06ccbbfa3aa9be7d44f0568bb0fb2a863b4c0c86c2bdfb21a302f6a",
+      "732fb2f65b4be48d59b6c2e9c115b98373925395822797ad97dbc21ee70059ad",
+      "84d122a9cad1a722cebe5ec96ab4e25dc1067f8de018a13452485c41da75932a",
+      "8fdb94a7522e8982f7afe661c04822de6849c3a8c5b7842f52737458cfdf024c",
+      "b147e5682ebbb228764b30340e4a74e714949aad6dd26da792b0db59f76cbd49",
+      "b73d51d019c660b531801af30a9200f764e62c011d78816b2fc3bea5d0421234"
+    ]
+  },
+  "registered_expected_url": {
+    "id": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+    "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+    "artifact_id": "e5aa8b364fac382c1ab62d2fd8eefb5be06a70d695bc73e09ca47f8a9ed5e7e5",
+    "review_status": "UNVERIFIED",
+    "chunks": [
+      "3ea1b62e74b5bf6c0f2acb82a358e27af022c372921af8c8f7557b6ce1bbbf72",
+      "43bccc80c5abdbc578ea8e4e9fefaa4e6340b3c40ffb082f9b4f33a2812795ba",
+      "519b2a1137d7066a45ce5cf0cc8877b30ec6089ed1d1374f87b3f0c6ab3cb9b7",
+      "651b614ed06ccbbfa3aa9be7d44f0568bb0fb2a863b4c0c86c2bdfb21a302f6a",
+      "732fb2f65b4be48d59b6c2e9c115b98373925395822797ad97dbc21ee70059ad",
+      "84d122a9cad1a722cebe5ec96ab4e25dc1067f8de018a13452485c41da75932a",
+      "8fdb94a7522e8982f7afe661c04822de6849c3a8c5b7842f52737458cfdf024c",
+      "b147e5682ebbb228764b30340e4a74e714949aad6dd26da792b0db59f76cbd49",
+      "b73d51d019c660b531801af30a9200f764e62c011d78816b2fc3bea5d0421234"
+    ]
+  },
+  "strict": {
+    "checks": {
+      "status": true,
+      "intents": true,
+      "parameters": null,
+      "form": true,
+      "language": true,
+      "citation_references": true,
+      "source_boundary": true,
+      "supporting_source": false,
+      "claim": null,
+      "numeric": null,
+      "no_evidence": null
+    },
+    "failure_checks": [
+      "supporting_source"
+    ],
+    "passed": false,
+    "mechanical_claim_match": null,
+    "review_pending": false
+  },
+  "one_case_corrected_metadata_diagnostic": {
+    "checks": {
+      "status": true,
+      "intents": true,
+      "parameters": null,
+      "form": true,
+      "language": true,
+      "citation_references": true,
+      "source_boundary": true,
+      "supporting_source": true,
+      "claim": null,
+      "numeric": null,
+      "no_evidence": null
+    },
+    "failure_checks": [],
+    "passed": true,
+    "mechanical_claim_match": null,
+    "review_pending": false
+  },
+  "policy": "Frozen dataset and published strict results unchanged. The diagnostic pairs the expected official URL with its actual active version."
+}

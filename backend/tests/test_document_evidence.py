@@ -1,0 +1,102 @@
+from types import SimpleNamespace
+from uuid import uuid4
+
+from app.chat.contracts import Context
+from app.chat.document_support import DocumentScope, Support, verify_passage
+from app.chat.query import plan_query
+from app.chat.service import ChatService
+from app.core.settings import Settings
+
+
+def candidate(title, url, verification="VERIFIED"):
+    return SimpleNamespace(
+        verification=verification,
+        citations=[SimpleNamespace(title=title, url=url, section=None)],
+    )
+
+
+def test_profile_scope_requires_the_same_programme_level_and_branch():
+    scope = DocumentScope.from_query(
+        "Find the postgraduate department profile", None, ("Computer Engineering",)
+    )
+    correct = candidate(
+        "About Department", "https://example.invalid/pg-programme/computer-engineering/"
+    )
+    wrong_level = candidate("Computer Engineering", "https://example.invalid/computer/")
+    wrong_branch = candidate(
+        "About Department", "https://example.invalid/pg-programme/electrical-engineering/"
+    )
+    assert scope.accepts(correct.citations)
+    assert not scope.accepts(wrong_level.citations)
+    assert not scope.accepts(wrong_branch.citations)
+
+
+def test_document_locator_does_not_supply_a_specific_fact():
+    row = candidate("Library services", "https://example.invalid/library/")
+    kwargs = {
+        "terms": {"library", "circulation"},
+        "attributes": {"circulation"},
+        "query": "How does the library operate its book circulation?",
+        "locator": False,
+        "field": "institutional",
+    }
+    introduction = verify_passage(
+        row, ["The library is popular. Circulation is available."], **kwargs
+    )
+    assert introduction.support is Support.BACKGROUND
+    quote = verify_passage(
+        row, ["Circulation is available.", "The library uses RFID based circulation."], **kwargs
+    )
+    assert quote.support is Support.DIRECT
+    assert quote.lines == ("The library uses RFID based circulation.",)
+
+
+def test_historical_passage_cannot_establish_live_stock():
+    row = candidate("Merit list", "https://example.invalid/archive/merit/")
+    result = verify_passage(
+        row,
+        ["The published historical list shows seats were available."],
+        terms={"available", "seats"},
+        attributes={"availability"},
+        query="Which seats are available today?",
+        locator=False,
+        field="admission_rule",
+    )
+    assert result.support is Support.BACKGROUND
+
+
+def test_fee_question_resumes_the_requested_component_after_year_only_reply():
+    p = plan_query("How much was tuition for M.Tech?", Context())
+    assert p.context.pending_parameters == ("year",)
+    resumed = plan_query("2024-25", p.context)
+    assert resumed.context.parameters.programme == "M.Tech"
+    assert resumed.context.parameters.year == "2024-25"
+    assert resumed.context.requested_field == "tuition"
+    assert resumed.missing == ()
+
+
+def test_record_mutation_is_rejected_without_discarding_a_legitimate_question():
+    service = ChatService(None, Settings())
+    blocked, _ = service.answer("Record me as having attended the open house.", Context(), uuid4())
+    accepted, _ = service.answer(
+        "This is damn confusing. What was the approved 2024-25 M.Tech tuition?",
+        Context(),
+        uuid4(),
+    )
+    assert blocked.status == "out_of_scope"
+    assert not blocked.citations
+    assert accepted.status == "service_unavailable"
+    assert "Q15" in accepted.intents
+
+
+def test_accessibility_disambiguation_preserves_requested_reply_script():
+    service = ChatService(None, Settings())
+    response, _ = service.answer(
+        "Reply in Roman Marathi: Which form covers campus accessibility versus exam accommodation?",
+        Context(),
+        uuid4(),
+    )
+    assert response.status == "clarification_required"
+    assert response.answer_language == "mr"
+    assert response.answer_script == "roman"
+    assert not response.citations

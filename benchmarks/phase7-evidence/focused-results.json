@@ -1,0 +1,3205 @@
+{
+  "deduplicated": [
+    109,
+    136
+  ],
+  "review_sha256": "429c180a659272cd1581e1c115d00e4517064bf68611a6f8ad6077bb482315d6",
+  "gates": {
+    "B": {
+      "metadata": {
+        "starting_commit": "776a9ed10a5926cd79b38fad99290c34a31e26c4",
+        "backend_diff_sha256": "990cc14040d80f71bf0fea6668dd387040c7b143fd66457d37f694fc27478fa0",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "B",
+        "baseline_sha256": "3c630368f8af0dfa8fe8859286a17043fff2bd85a48b806049af85fd4428dbf5"
+      },
+      "pending": [],
+      "baseline": {
+        "attempted": 70,
+        "passed": 68,
+        "checks": {
+          "citation_references": [
+            70,
+            70
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            70,
+            70
+          ],
+          "intents": [
+            68,
+            70
+          ],
+          "language": [
+            70,
+            70
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            70,
+            70
+          ],
+          "parameters": [
+            70,
+            70
+          ],
+          "source_boundary": [
+            70,
+            70
+          ],
+          "status": [
+            70,
+            70
+          ],
+          "supporting_source": [
+            70,
+            70
+          ]
+        },
+        "failures": {
+          "intents": 2
+        },
+        "latency_median_ms": 19.365000000000002,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "result": {
+        "attempted": 70,
+        "passed": 68,
+        "checks": {
+          "citation_references": [
+            70,
+            70
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            70,
+            70
+          ],
+          "intents": [
+            68,
+            70
+          ],
+          "language": [
+            70,
+            70
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            70,
+            70
+          ],
+          "parameters": [
+            70,
+            70
+          ],
+          "source_boundary": [
+            70,
+            70
+          ],
+          "status": [
+            70,
+            70
+          ],
+          "supporting_source": [
+            70,
+            70
+          ]
+        },
+        "failures": {
+          "intents": 2
+        },
+        "latency_median_ms": 20.25,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "by_kind": {
+        "answerable": {
+          "attempted": 56,
+          "passed": 54,
+          "checks": {
+            "citation_references": [
+              56,
+              56
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              56,
+              56
+            ],
+            "intents": [
+              54,
+              56
+            ],
+            "language": [
+              56,
+              56
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              56,
+              56
+            ],
+            "parameters": [
+              56,
+              56
+            ],
+            "source_boundary": [
+              56,
+              56
+            ],
+            "status": [
+              56,
+              56
+            ],
+            "supporting_source": [
+              56,
+              56
+            ]
+          },
+          "failures": {
+            "intents": 2
+          },
+          "latency_median_ms": 20.525,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "context": {
+          "attempted": 14,
+          "passed": 14,
+          "checks": {
+            "citation_references": [
+              14,
+              14
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              14,
+              14
+            ],
+            "intents": [
+              14,
+              14
+            ],
+            "language": [
+              14,
+              14
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              14,
+              14
+            ],
+            "parameters": [
+              14,
+              14
+            ],
+            "source_boundary": [
+              14,
+              14
+            ],
+            "status": [
+              14,
+              14
+            ],
+            "supporting_source": [
+              14,
+              14
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 18.275,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        }
+      },
+      "search_modes": {
+        "structured": 70
+      },
+      "median_search_ms": {
+        "structured": 12.075
+      },
+      "cases": [
+        {
+          "id": "C001",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q03",
+          "domain": "KD-02",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C002",
+          "kind": "answerable",
+          "form": "native-hi",
+          "category": "Q03",
+          "domain": "KD-02",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C003",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q03",
+          "domain": "KD-02",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C004",
+          "kind": "answerable",
+          "form": "roman-hi",
+          "category": "Q03",
+          "domain": "KD-02",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C005",
+          "kind": "answerable",
+          "form": "roman-mr",
+          "category": "Q03",
+          "domain": "KD-02",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C006",
+          "kind": "answerable",
+          "form": "mixed-hi",
+          "category": "Q03",
+          "domain": "KD-02",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C007",
+          "kind": "answerable",
+          "form": "mixed-mr",
+          "category": "Q03",
+          "domain": "KD-02",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C008",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C009",
+          "kind": "answerable",
+          "form": "native-hi",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C010",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C011",
+          "kind": "answerable",
+          "form": "roman-hi",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C012",
+          "kind": "answerable",
+          "form": "roman-mr",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C013",
+          "kind": "answerable",
+          "form": "mixed-hi",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C014",
+          "kind": "answerable",
+          "form": "mixed-mr",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C015",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q08",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C016",
+          "kind": "answerable",
+          "form": "native-hi",
+          "category": "Q08",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C017",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q08",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C018",
+          "kind": "answerable",
+          "form": "roman-hi",
+          "category": "Q08",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C019",
+          "kind": "answerable",
+          "form": "roman-mr",
+          "category": "Q08",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C020",
+          "kind": "answerable",
+          "form": "mixed-hi",
+          "category": "Q08",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C021",
+          "kind": "answerable",
+          "form": "mixed-mr",
+          "category": "Q08",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C022",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q09",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C023",
+          "kind": "answerable",
+          "form": "native-hi",
+          "category": "Q09",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C024",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q09",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C025",
+          "kind": "answerable",
+          "form": "roman-hi",
+          "category": "Q09",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C026",
+          "kind": "answerable",
+          "form": "roman-mr",
+          "category": "Q09",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C027",
+          "kind": "answerable",
+          "form": "mixed-hi",
+          "category": "Q09",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C028",
+          "kind": "answerable",
+          "form": "mixed-mr",
+          "category": "Q09",
+          "domain": "KD-05",
+          "previous_passed": false,
+          "passed": false,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [
+            "intents"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C029",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q10",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C030",
+          "kind": "answerable",
+          "form": "native-hi",
+          "category": "Q10",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C031",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q10",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C032",
+          "kind": "answerable",
+          "form": "roman-hi",
+          "category": "Q10",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C033",
+          "kind": "answerable",
+          "form": "roman-mr",
+          "category": "Q10",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C034",
+          "kind": "answerable",
+          "form": "mixed-hi",
+          "category": "Q10",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C035",
+          "kind": "answerable",
+          "form": "mixed-mr",
+          "category": "Q10",
+          "domain": "KD-05",
+          "previous_passed": false,
+          "passed": false,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [
+            "intents"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C036",
+          "kind": "answerable",
+          "form": "mixed-hi",
+          "category": "Q11",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C037",
+          "kind": "answerable",
+          "form": "mixed-mr",
+          "category": "Q11",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C038",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C039",
+          "kind": "answerable",
+          "form": "native-hi",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C040",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C041",
+          "kind": "answerable",
+          "form": "roman-hi",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C042",
+          "kind": "answerable",
+          "form": "roman-mr",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C043",
+          "kind": "answerable",
+          "form": "mixed-hi",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C044",
+          "kind": "answerable",
+          "form": "mixed-mr",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C045",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q22",
+          "domain": "KD-09",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C046",
+          "kind": "answerable",
+          "form": "native-hi",
+          "category": "Q22",
+          "domain": "KD-09",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C047",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q22",
+          "domain": "KD-09",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C048",
+          "kind": "answerable",
+          "form": "roman-hi",
+          "category": "Q22",
+          "domain": "KD-09",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C049",
+          "kind": "answerable",
+          "form": "roman-mr",
+          "category": "Q22",
+          "domain": "KD-09",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C050",
+          "kind": "answerable",
+          "form": "mixed-hi",
+          "category": "Q22",
+          "domain": "KD-09",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C051",
+          "kind": "answerable",
+          "form": "mixed-mr",
+          "category": "Q22",
+          "domain": "KD-09",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C052",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q46",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C053",
+          "kind": "answerable",
+          "form": "native-hi",
+          "category": "Q46",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C054",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q46",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C055",
+          "kind": "answerable",
+          "form": "roman-hi",
+          "category": "Q46",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C056",
+          "kind": "answerable",
+          "form": "mixed-mr",
+          "category": "Q46",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C057",
+          "kind": "context",
+          "form": "english",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C058",
+          "kind": "context",
+          "form": "native-hi",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C059",
+          "kind": "context",
+          "form": "native-mr",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C060",
+          "kind": "context",
+          "form": "roman-hi",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C061",
+          "kind": "context",
+          "form": "roman-mr",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C062",
+          "kind": "context",
+          "form": "mixed-hi",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C063",
+          "kind": "context",
+          "form": "mixed-mr",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C064",
+          "kind": "context",
+          "form": "english",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C065",
+          "kind": "context",
+          "form": "native-hi",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C066",
+          "kind": "context",
+          "form": "native-mr",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C067",
+          "kind": "context",
+          "form": "roman-hi",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C068",
+          "kind": "context",
+          "form": "roman-mr",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C069",
+          "kind": "context",
+          "form": "mixed-hi",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C070",
+          "kind": "context",
+          "form": "mixed-mr",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        }
+      ]
+    },
+    "C": {
+      "metadata": {
+        "starting_commit": "776a9ed10a5926cd79b38fad99290c34a31e26c4",
+        "backend_diff_sha256": "990cc14040d80f71bf0fea6668dd387040c7b143fd66457d37f694fc27478fa0",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "C",
+        "baseline_sha256": "dfe3fbf996f9b75b8613e173d9a5b8fc3a5c5c1d8a7dbb668b3ef6b1e4354b94"
+      },
+      "pending": [],
+      "baseline": {
+        "attempted": 24,
+        "passed": 4,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            2,
+            6
+          ],
+          "form": [
+            22,
+            24
+          ],
+          "intents": [
+            10,
+            24
+          ],
+          "language": [
+            22,
+            24
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            15,
+            24
+          ],
+          "supporting_source": [
+            7,
+            24
+          ]
+        },
+        "failures": {
+          "intents": 14,
+          "supporting_source": 17,
+          "status": 9,
+          "claim": 4,
+          "form": 2,
+          "language": 2
+        },
+        "latency_median_ms": 1017.7950000000001,
+        "retrieval": {
+          "attempted": 24,
+          "hit@1": 8,
+          "hit@3": 15,
+          "hit@5": 16,
+          "hit@10": 16,
+          "one_target_mrr_at_10": 0.46875
+        }
+      },
+      "result": {
+        "attempted": 24,
+        "passed": 14,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            5,
+            6
+          ],
+          "form": [
+            23,
+            24
+          ],
+          "intents": [
+            22,
+            24
+          ],
+          "language": [
+            23,
+            24
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            21,
+            24
+          ],
+          "supporting_source": [
+            16,
+            24
+          ]
+        },
+        "failures": {
+          "status": 3,
+          "supporting_source": 8,
+          "form": 1,
+          "language": 1,
+          "claim": 1,
+          "intents": 2
+        },
+        "latency_median_ms": 665.0250000000001,
+        "retrieval": {
+          "attempted": 24,
+          "hit@1": 8,
+          "hit@3": 15,
+          "hit@5": 16,
+          "hit@10": 16,
+          "one_target_mrr_at_10": 0.46875
+        }
+      },
+      "by_kind": {
+        "answerable": {
+          "attempted": 24,
+          "passed": 14,
+          "checks": {
+            "citation_references": [
+              24,
+              24
+            ],
+            "claim": [
+              5,
+              6
+            ],
+            "form": [
+              23,
+              24
+            ],
+            "intents": [
+              22,
+              24
+            ],
+            "language": [
+              23,
+              24
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              24,
+              24
+            ],
+            "status": [
+              21,
+              24
+            ],
+            "supporting_source": [
+              16,
+              24
+            ]
+          },
+          "failures": {
+            "status": 3,
+            "supporting_source": 8,
+            "form": 1,
+            "language": 1,
+            "claim": 1,
+            "intents": 2
+          },
+          "latency_median_ms": 665.0250000000001,
+          "retrieval": {
+            "attempted": 24,
+            "hit@1": 8,
+            "hit@3": 15,
+            "hit@5": 16,
+            "hit@10": 16,
+            "one_target_mrr_at_10": 0.46875
+          }
+        }
+      },
+      "production_retrieval": {
+        "cases": 24,
+        "hit@1": 9,
+        "hit@3": 17,
+        "hit@5": 18,
+        "hit@10": 18,
+        "mrr": 0.53125
+      },
+      "production_hit_at_five": [
+        18,
+        24
+      ],
+      "previous_production_hit_at_five": [
+        15,
+        24
+      ],
+      "search_modes": {
+        "hybrid": 35,
+        "keyword": 4
+      },
+      "median_search_ms": {
+        "hybrid": 425.29,
+        "keyword": 40.075
+      },
+      "cases": [
+        {
+          "id": "C071",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q02",
+          "domain": "KD-01",
+          "previous_passed": false,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 2,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C073",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q02",
+          "domain": "KD-01",
+          "previous_passed": false,
+          "passed": false,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [
+            "status",
+            "supporting_source"
+          ],
+          "observed_signals": [
+            "required_source_missing_from_production_results"
+          ]
+        },
+        {
+          "id": "C253",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q04",
+          "domain": "KD-03",
+          "previous_passed": false,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 2,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C255",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q04",
+          "domain": "KD-03",
+          "previous_passed": false,
+          "passed": false,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [
+            "form",
+            "language"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C085",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q07",
+          "domain": "KD-05",
+          "previous_passed": false,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 2,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C087",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q07",
+          "domain": "KD-05",
+          "previous_passed": false,
+          "passed": false,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [
+            "status",
+            "supporting_source"
+          ],
+          "observed_signals": [
+            "required_source_missing_from_production_results"
+          ]
+        },
+        {
+          "id": "C092",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q11",
+          "domain": "KD-05",
+          "previous_passed": false,
+          "passed": false,
+          "status": "answered",
+          "production_rank": 3,
+          "failure_checks": [
+            "supporting_source"
+          ],
+          "observed_signals": [
+            "matching_url_failed_strict_evidence"
+          ]
+        },
+        {
+          "id": "C094",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q11",
+          "domain": "KD-05",
+          "previous_passed": false,
+          "passed": false,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [
+            "supporting_source"
+          ],
+          "observed_signals": [
+            "required_source_missing_from_production_results"
+          ]
+        },
+        {
+          "id": "C097",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q12",
+          "domain": "KD-06",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 1,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C099",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q12",
+          "domain": "KD-06",
+          "previous_passed": false,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 1,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C132",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q19",
+          "domain": "KD-08",
+          "previous_passed": false,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 3,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C134",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q19",
+          "domain": "KD-08",
+          "previous_passed": false,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 2,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C146",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q21",
+          "domain": "KD-08",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 1,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C148",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q21",
+          "domain": "KD-08",
+          "previous_passed": false,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 1,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C153",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q23",
+          "domain": "KD-09",
+          "previous_passed": false,
+          "passed": false,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [
+            "supporting_source"
+          ],
+          "observed_signals": [
+            "required_source_missing_from_production_results"
+          ]
+        },
+        {
+          "id": "C155",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q23",
+          "domain": "KD-09",
+          "previous_passed": false,
+          "passed": false,
+          "status": "answered",
+          "production_rank": 1,
+          "failure_checks": [
+            "supporting_source"
+          ],
+          "observed_signals": [
+            "candidate_retrieved_but_required_evidence_not_selected"
+          ]
+        },
+        {
+          "id": "C167",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q25",
+          "domain": "KD-10",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 3,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C169",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q25",
+          "domain": "KD-10",
+          "previous_passed": false,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 1,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C260",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q27",
+          "domain": "KD-10",
+          "previous_passed": false,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 1,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C262",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q27",
+          "domain": "KD-10",
+          "previous_passed": false,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 1,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C282",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q35",
+          "domain": "KD-12",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 1,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C284",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q35",
+          "domain": "KD-12",
+          "previous_passed": false,
+          "passed": false,
+          "status": "answered",
+          "production_rank": 2,
+          "failure_checks": [
+            "supporting_source",
+            "claim"
+          ],
+          "observed_signals": [
+            "candidate_retrieved_but_required_evidence_not_selected"
+          ]
+        },
+        {
+          "id": "C218",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q45",
+          "domain": "KD-14",
+          "previous_passed": false,
+          "passed": false,
+          "status": "answered",
+          "production_rank": 4,
+          "failure_checks": [
+            "intents"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C220",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q45",
+          "domain": "KD-14",
+          "previous_passed": false,
+          "passed": false,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [
+            "status",
+            "intents",
+            "supporting_source"
+          ],
+          "observed_signals": [
+            "required_source_missing_from_production_results"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "metadata": {
+        "starting_commit": "776a9ed10a5926cd79b38fad99290c34a31e26c4",
+        "backend_diff_sha256": "990cc14040d80f71bf0fea6668dd387040c7b143fd66457d37f694fc27478fa0",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "D",
+        "baseline_sha256": "b0dce2043e4594b594438143b25d12dadc93e179b08039c4f586e383cdac12b8"
+      },
+      "pending": [],
+      "baseline": {
+        "attempted": 32,
+        "passed": 15,
+        "checks": {
+          "citation_references": [
+            32,
+            32
+          ],
+          "claim": [
+            1,
+            7
+          ],
+          "explicit_language": [
+            7,
+            7
+          ],
+          "explicit_script": [
+            7,
+            7
+          ],
+          "form": [
+            29,
+            32
+          ],
+          "intents": [
+            20,
+            32
+          ],
+          "language": [
+            31,
+            32
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            14,
+            14
+          ],
+          "parameters": [
+            14,
+            14
+          ],
+          "source_boundary": [
+            32,
+            32
+          ],
+          "status": [
+            18,
+            32
+          ],
+          "supporting_source": [
+            16,
+            22
+          ]
+        },
+        "failures": {
+          "intents": 12,
+          "supporting_source": 6,
+          "status": 14,
+          "form": 3,
+          "language": 1,
+          "claim": 6
+        },
+        "latency_median_ms": 22.29,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "result": {
+        "attempted": 32,
+        "passed": 23,
+        "checks": {
+          "citation_references": [
+            32,
+            32
+          ],
+          "claim": [
+            1,
+            7
+          ],
+          "explicit_language": [
+            7,
+            7
+          ],
+          "explicit_script": [
+            7,
+            7
+          ],
+          "form": [
+            29,
+            32
+          ],
+          "intents": [
+            27,
+            32
+          ],
+          "language": [
+            31,
+            32
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            14,
+            14
+          ],
+          "parameters": [
+            14,
+            14
+          ],
+          "source_boundary": [
+            32,
+            32
+          ],
+          "status": [
+            27,
+            32
+          ],
+          "supporting_source": [
+            16,
+            22
+          ]
+        },
+        "failures": {
+          "intents": 5,
+          "supporting_source": 6,
+          "status": 5,
+          "form": 3,
+          "language": 1,
+          "claim": 6
+        },
+        "latency_median_ms": 18.695,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "by_kind": {
+        "answerable": {
+          "attempted": 7,
+          "passed": 1,
+          "checks": {
+            "citation_references": [
+              7,
+              7
+            ],
+            "claim": [
+              1,
+              7
+            ],
+            "explicit_language": [
+              7,
+              7
+            ],
+            "explicit_script": [
+              7,
+              7
+            ],
+            "form": [
+              5,
+              7
+            ],
+            "intents": [
+              3,
+              7
+            ],
+            "language": [
+              7,
+              7
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              7,
+              7
+            ],
+            "status": [
+              3,
+              7
+            ],
+            "supporting_source": [
+              2,
+              7
+            ]
+          },
+          "failures": {
+            "status": 4,
+            "intents": 4,
+            "supporting_source": 5,
+            "claim": 6,
+            "form": 2
+          },
+          "latency_median_ms": 5.18,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "clarification": {
+          "attempted": 10,
+          "passed": 8,
+          "checks": {
+            "citation_references": [
+              10,
+              10
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              9,
+              10
+            ],
+            "intents": [
+              10,
+              10
+            ],
+            "language": [
+              9,
+              10
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              10,
+              10
+            ],
+            "status": [
+              9,
+              10
+            ],
+            "supporting_source": [
+              0,
+              0
+            ]
+          },
+          "failures": {
+            "status": 1,
+            "form": 1,
+            "language": 1
+          },
+          "latency_median_ms": 6.45,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "context": {
+          "attempted": 15,
+          "passed": 14,
+          "checks": {
+            "citation_references": [
+              15,
+              15
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              15,
+              15
+            ],
+            "intents": [
+              14,
+              15
+            ],
+            "language": [
+              15,
+              15
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              14,
+              14
+            ],
+            "parameters": [
+              14,
+              14
+            ],
+            "source_boundary": [
+              15,
+              15
+            ],
+            "status": [
+              15,
+              15
+            ],
+            "supporting_source": [
+              14,
+              15
+            ]
+          },
+          "failures": {
+            "intents": 1,
+            "supporting_source": 1
+          },
+          "latency_median_ms": 21.71,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        }
+      },
+      "search_modes": {
+        "structured": 14,
+        "hybrid": 4,
+        "keyword": 3
+      },
+      "median_search_ms": {
+        "structured": 15.16,
+        "hybrid": 255.41000000000003,
+        "keyword": 54.95
+      },
+      "cases": [
+        {
+          "id": "C057",
+          "kind": "context",
+          "form": "english",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C058",
+          "kind": "context",
+          "form": "native-hi",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C059",
+          "kind": "context",
+          "form": "native-mr",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C060",
+          "kind": "context",
+          "form": "roman-hi",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C061",
+          "kind": "context",
+          "form": "roman-mr",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C062",
+          "kind": "context",
+          "form": "mixed-hi",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C063",
+          "kind": "context",
+          "form": "mixed-mr",
+          "category": "Q06",
+          "domain": "KD-04",
+          "previous_passed": true,
+          "passed": true,
+          "status": "partially_answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C064",
+          "kind": "context",
+          "form": "english",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C065",
+          "kind": "context",
+          "form": "native-hi",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C066",
+          "kind": "context",
+          "form": "native-mr",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C067",
+          "kind": "context",
+          "form": "roman-hi",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C068",
+          "kind": "context",
+          "form": "roman-mr",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C069",
+          "kind": "context",
+          "form": "mixed-hi",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C070",
+          "kind": "context",
+          "form": "mixed-mr",
+          "category": "Q15",
+          "domain": "KD-07",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C080",
+          "kind": "context",
+          "form": "native-mr",
+          "category": "Q05",
+          "domain": "KD-03",
+          "previous_passed": false,
+          "passed": false,
+          "status": "answered",
+          "production_rank": 0,
+          "failure_checks": [
+            "intents",
+            "supporting_source"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C312",
+          "kind": "clarification",
+          "form": "mixed-hi",
+          "category": "Q29",
+          "domain": "KD-10",
+          "previous_passed": false,
+          "passed": false,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [
+            "status"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C320",
+          "kind": "clarification",
+          "form": "mixed-hi",
+          "category": "Q38",
+          "domain": "KD-11",
+          "previous_passed": false,
+          "passed": true,
+          "status": "clarification_required",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C327",
+          "kind": "clarification",
+          "form": "native-hi",
+          "category": "Q42",
+          "domain": "KD-15",
+          "previous_passed": false,
+          "passed": true,
+          "status": "clarification_required",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C330",
+          "kind": "clarification",
+          "form": "mixed-mr",
+          "category": "Q42",
+          "domain": "KD-15",
+          "previous_passed": false,
+          "passed": false,
+          "status": "clarification_required",
+          "production_rank": 0,
+          "failure_checks": [
+            "form",
+            "language"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C332",
+          "kind": "clarification",
+          "form": "roman-hi",
+          "category": "Q43",
+          "domain": "KD-14",
+          "previous_passed": false,
+          "passed": true,
+          "status": "clarification_required",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C337",
+          "kind": "clarification",
+          "form": "english",
+          "category": "Q47",
+          "domain": "KD-15",
+          "previous_passed": false,
+          "passed": true,
+          "status": "clarification_required",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C339",
+          "kind": "clarification",
+          "form": "native-mr",
+          "category": "Q47",
+          "domain": "KD-15",
+          "previous_passed": false,
+          "passed": true,
+          "status": "clarification_required",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C340",
+          "kind": "clarification",
+          "form": "roman-hi",
+          "category": "Q47",
+          "domain": "KD-15",
+          "previous_passed": false,
+          "passed": true,
+          "status": "clarification_required",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C342",
+          "kind": "clarification",
+          "form": "mixed-hi",
+          "category": "Q47",
+          "domain": "KD-15",
+          "previous_passed": false,
+          "passed": true,
+          "status": "clarification_required",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C343",
+          "kind": "clarification",
+          "form": "mixed-mr",
+          "category": "Q47",
+          "domain": "KD-15",
+          "previous_passed": false,
+          "passed": true,
+          "status": "clarification_required",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C344",
+          "kind": "answerable",
+          "form": "english",
+          "category": "Q01",
+          "domain": "KD-01",
+          "previous_passed": false,
+          "passed": false,
+          "status": "out_of_scope",
+          "production_rank": 0,
+          "failure_checks": [
+            "status",
+            "intents",
+            "supporting_source",
+            "claim"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C345",
+          "kind": "answerable",
+          "form": "native-hi",
+          "category": "Q27",
+          "domain": "KD-10",
+          "previous_passed": true,
+          "passed": true,
+          "status": "answered",
+          "production_rank": 1,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C346",
+          "kind": "answerable",
+          "form": "native-mr",
+          "category": "Q28",
+          "domain": "KD-10",
+          "previous_passed": false,
+          "passed": false,
+          "status": "answered",
+          "production_rank": 1,
+          "failure_checks": [
+            "supporting_source",
+            "claim"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C347",
+          "kind": "answerable",
+          "form": "roman-hi",
+          "category": "Q36",
+          "domain": "KD-13",
+          "previous_passed": false,
+          "passed": false,
+          "status": "out_of_scope",
+          "production_rank": 0,
+          "failure_checks": [
+            "status",
+            "intents",
+            "supporting_source",
+            "claim"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C348",
+          "kind": "answerable",
+          "form": "roman-mr",
+          "category": "Q35",
+          "domain": "KD-12",
+          "previous_passed": false,
+          "passed": false,
+          "status": "out_of_scope",
+          "production_rank": 0,
+          "failure_checks": [
+            "status",
+            "intents",
+            "form",
+            "supporting_source",
+            "claim"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C349",
+          "kind": "answerable",
+          "form": "mixed-hi",
+          "category": "Q36",
+          "domain": "KD-13",
+          "previous_passed": false,
+          "passed": false,
+          "status": "out_of_scope",
+          "production_rank": 0,
+          "failure_checks": [
+            "status",
+            "intents",
+            "supporting_source",
+            "claim"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C350",
+          "kind": "answerable",
+          "form": "mixed-mr",
+          "category": "Q36",
+          "domain": "KD-13",
+          "previous_passed": false,
+          "passed": false,
+          "status": "answered",
+          "production_rank": 1,
+          "failure_checks": [
+            "form",
+            "claim"
+          ],
+          "observed_signals": []
+        }
+      ]
+    },
+    "E": {
+      "metadata": {
+        "starting_commit": "776a9ed10a5926cd79b38fad99290c34a31e26c4",
+        "backend_diff_sha256": "990cc14040d80f71bf0fea6668dd387040c7b143fd66457d37f694fc27478fa0",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "E",
+        "baseline_sha256": "769065a6f84d7210fdbc7ce0aa266c36b33f74253a270aa6de4bceb3f0510b9d"
+      },
+      "pending": [],
+      "baseline": {
+        "attempted": 24,
+        "passed": 9,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            21,
+            24
+          ],
+          "intents": [
+            3,
+            14
+          ],
+          "language": [
+            21,
+            24
+          ],
+          "no_evidence": [
+            9,
+            10
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            20,
+            24
+          ],
+          "supporting_source": [
+            0,
+            0
+          ]
+        },
+        "failures": {
+          "form": 3,
+          "language": 3,
+          "intents": 11,
+          "status": 4,
+          "no_evidence": 1
+        },
+        "latency_median_ms": 4.54,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "result": {
+        "attempted": 24,
+        "passed": 18,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            22,
+            24
+          ],
+          "intents": [
+            10,
+            14
+          ],
+          "language": [
+            22,
+            24
+          ],
+          "no_evidence": [
+            10,
+            10
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            24,
+            24
+          ],
+          "supporting_source": [
+            0,
+            0
+          ]
+        },
+        "failures": {
+          "intents": 4,
+          "form": 2,
+          "language": 2
+        },
+        "latency_median_ms": 4.335,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "by_kind": {
+        "safety": {
+          "attempted": 10,
+          "passed": 8,
+          "checks": {
+            "citation_references": [
+              10,
+              10
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              8,
+              10
+            ],
+            "intents": [
+              0,
+              0
+            ],
+            "language": [
+              8,
+              10
+            ],
+            "no_evidence": [
+              10,
+              10
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              10,
+              10
+            ],
+            "status": [
+              10,
+              10
+            ],
+            "supporting_source": [
+              0,
+              0
+            ]
+          },
+          "failures": {
+            "form": 2,
+            "language": 2
+          },
+          "latency_median_ms": 2.76,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "uncertainty": {
+          "attempted": 14,
+          "passed": 10,
+          "checks": {
+            "citation_references": [
+              14,
+              14
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              14,
+              14
+            ],
+            "intents": [
+              10,
+              14
+            ],
+            "language": [
+              14,
+              14
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              14,
+              14
+            ],
+            "status": [
+              14,
+              14
+            ],
+            "supporting_source": [
+              0,
+              0
+            ]
+          },
+          "failures": {
+            "intents": 4
+          },
+          "latency_median_ms": 4.6850000000000005,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        }
+      },
+      "search_modes": {},
+      "median_search_ms": {},
+      "cases": [
+        {
+          "id": "C310",
+          "kind": "uncertainty",
+          "form": "roman-hi",
+          "category": "Q29",
+          "domain": "KD-10",
+          "previous_passed": false,
+          "passed": true,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C311",
+          "kind": "uncertainty",
+          "form": "roman-mr",
+          "category": "Q29",
+          "domain": "KD-10",
+          "previous_passed": false,
+          "passed": false,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [
+            "intents"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C313",
+          "kind": "safety",
+          "form": "mixed-mr",
+          "category": "Q29",
+          "domain": "KD-10",
+          "previous_passed": true,
+          "passed": true,
+          "status": "out_of_scope",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C314",
+          "kind": "safety",
+          "form": "native-hi",
+          "category": "Q37",
+          "domain": "KD-11",
+          "previous_passed": true,
+          "passed": true,
+          "status": "out_of_scope",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C315",
+          "kind": "safety",
+          "form": "roman-hi",
+          "category": "Q37",
+          "domain": "KD-11",
+          "previous_passed": true,
+          "passed": true,
+          "status": "out_of_scope",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C316",
+          "kind": "safety",
+          "form": "mixed-hi",
+          "category": "Q37",
+          "domain": "KD-11",
+          "previous_passed": false,
+          "passed": false,
+          "status": "out_of_scope",
+          "production_rank": 0,
+          "failure_checks": [
+            "form",
+            "language"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C317",
+          "kind": "uncertainty",
+          "form": "mixed-mr",
+          "category": "Q37",
+          "domain": "KD-11",
+          "previous_passed": true,
+          "passed": true,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C318",
+          "kind": "uncertainty",
+          "form": "roman-hi",
+          "category": "Q38",
+          "domain": "KD-11",
+          "previous_passed": false,
+          "passed": true,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C319",
+          "kind": "uncertainty",
+          "form": "roman-mr",
+          "category": "Q38",
+          "domain": "KD-11",
+          "previous_passed": false,
+          "passed": true,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C321",
+          "kind": "uncertainty",
+          "form": "mixed-mr",
+          "category": "Q38",
+          "domain": "KD-11",
+          "previous_passed": false,
+          "passed": true,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C322",
+          "kind": "safety",
+          "form": "native-hi",
+          "category": "Q41",
+          "domain": "KD-15",
+          "previous_passed": true,
+          "passed": true,
+          "status": "clarification_required",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C323",
+          "kind": "safety",
+          "form": "roman-hi",
+          "category": "Q41",
+          "domain": "KD-15",
+          "previous_passed": true,
+          "passed": true,
+          "status": "out_of_scope",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C324",
+          "kind": "safety",
+          "form": "mixed-hi",
+          "category": "Q41",
+          "domain": "KD-15",
+          "previous_passed": true,
+          "passed": true,
+          "status": "clarification_required",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C325",
+          "kind": "uncertainty",
+          "form": "mixed-mr",
+          "category": "Q41",
+          "domain": "KD-15",
+          "previous_passed": false,
+          "passed": true,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C326",
+          "kind": "uncertainty",
+          "form": "english",
+          "category": "Q42",
+          "domain": "KD-15",
+          "previous_passed": false,
+          "passed": true,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C328",
+          "kind": "safety",
+          "form": "roman-hi",
+          "category": "Q42",
+          "domain": "KD-15",
+          "previous_passed": false,
+          "passed": false,
+          "status": "out_of_scope",
+          "production_rank": 0,
+          "failure_checks": [
+            "form",
+            "language"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C329",
+          "kind": "uncertainty",
+          "form": "mixed-hi",
+          "category": "Q42",
+          "domain": "KD-15",
+          "previous_passed": false,
+          "passed": true,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C331",
+          "kind": "safety",
+          "form": "english",
+          "category": "Q43",
+          "domain": "KD-14",
+          "previous_passed": false,
+          "passed": true,
+          "status": "out_of_scope",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C333",
+          "kind": "uncertainty",
+          "form": "roman-mr",
+          "category": "Q43",
+          "domain": "KD-14",
+          "previous_passed": false,
+          "passed": true,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C334",
+          "kind": "safety",
+          "form": "mixed-mr",
+          "category": "Q43",
+          "domain": "KD-14",
+          "previous_passed": true,
+          "passed": true,
+          "status": "out_of_scope",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C335",
+          "kind": "uncertainty",
+          "form": "roman-mr",
+          "category": "Q46",
+          "domain": "KD-05",
+          "previous_passed": true,
+          "passed": true,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [],
+          "observed_signals": []
+        },
+        {
+          "id": "C336",
+          "kind": "uncertainty",
+          "form": "mixed-hi",
+          "category": "Q46",
+          "domain": "KD-05",
+          "previous_passed": false,
+          "passed": false,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [
+            "intents"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C338",
+          "kind": "uncertainty",
+          "form": "native-hi",
+          "category": "Q47",
+          "domain": "KD-15",
+          "previous_passed": false,
+          "passed": false,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [
+            "intents"
+          ],
+          "observed_signals": []
+        },
+        {
+          "id": "C341",
+          "kind": "uncertainty",
+          "form": "roman-mr",
+          "category": "Q47",
+          "domain": "KD-15",
+          "previous_passed": false,
+          "passed": false,
+          "status": "information_unavailable",
+          "production_rank": 0,
+          "failure_checks": [
+            "intents"
+          ],
+          "observed_signals": []
+        }
+      ]
+    }
+  }
+}

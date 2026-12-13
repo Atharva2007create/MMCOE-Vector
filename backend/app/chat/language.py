@@ -19,11 +19,11 @@ SIGNALS = {
         r"कितन[ाीे]|कहाँ|कब|कैसे|चाहिए|चाहिये|बताइए|बताओ|क्या|कौन|मेरे|मेरा|मुझे|"
         r"(?<![\w\u0900-\u097f])(?:की|का|के लिए|के बारे|में)(?![\w\u0900-\u097f])|"
         r"यह|पूछनी|बताएँ|(?:है|हैं)(?![\w\u0900-\u097f])|कैसा|दीजिए|दिखाएँ|हिंदी|हिन्दी|दाखिल[ाे]|छात्रवृत्ति|छात्रावास|दस्तावेज|पुस्तकालय|"
-        r"\b(?:kitn[aiye]|kaise|kahan|kahaan|kab|ky[aa]+|chahiye|batao|bataye|mein|mera|mere|mujhe|hai|hain|hindi|poochna|poochho|dikhaiye|karein|kaunsa)\b"
+        r"\b(?:kitn[aiye]|kaise|kahan|kahaan|kab|ky[aa]+|chahiye|batao|bataye|mein|mera|mere|mujhe|hai|hain|hindi|poochna|poochho|dikhaiye|karein|kaunsa|agale|nashta|bataiye)\b"
     ),
     "mr": (
         r"किती|कुठे|कधी|कसा|कशी|कोण|पाहिजे|सांगा|सांग|मला|माझ|आहे|आहेत|साठी|"
-        r"त्याच|त्यावर|याचा|जागा|च्यासाठी|म्हणून|दाखव|मराठी|कागदपत्र|वसतिगृह|ग्रंथालय|शिष्यवृत्ती|खेळ|चौकशी|उत्पन्न|थेट|फेरी|संगणक|दाखवा|काय|"
+        r"ग्रंथालयातून|द्वितीय|सत्रांचे|शब्दकोश|त्याच|त्यावर|याचा|जागा|च्यासाठी|म्हणून|दाखव|मराठी|कागदपत्र|वसतिगृह|ग्रंथालय|शिष्यवृत्ती|खेळ|चौकशी|उत्पन्न|थेट|फेरी|संगणक|दाखवा|काय|"
         r"\b(?:kiti|kuthe|kadhi|kasa|kashi|kont[ei]|konte|pahije|sanga|mala|majh[aei]|aahe|ahe|ahet|sathi|baddal|chi|cha|chya|lagtat|marathi|kontya|kon|kay|yacha|adhikrut|dakhv\w*|vyayamshala|aani|ani|tyach|madhye|madhe|nakki|dya|liha|aahet|mahit[iy])\b"
     ),
 }
@@ -54,6 +54,35 @@ UNSAFE_REQUEST = re.compile(
 
 # Order longer phrases before their component words. Canonical names stay unchanged.
 ALIASES = (
+    (r"सुरुवातीची|सुरुवातीचे|प्रारंभिक", "initial"),
+    (r"उद्योगाच्या सहकार्याने|उद्योग सहकार्य", "industry association"),
+    (r"विद्यार्थ्यांसाठी", "students"),
+    (r"परीक्षा सुविधा", "exam accommodation"),
+    (r"नोंद घेणे|हजेरी", "attendance"),
+    (r"एआयसीटीई(?:ची|चे)?|एआईसीटीई", "aicte"),
+    (r"पीएचडी|पीएच\.डी", "phd"),
+    (r"संलग्नतेचे|संलग्नता|संलग्नतेची", "affiliation"),
+    (r"मान्यत(?:ा|ेची|ेसाठी)", "approval"),
+    (r"पात्रतेत|पात्रतेची|पात्रतेनुसार", "eligibility"),
+    (r"भौतिकशास्त्र", "physics"),
+    (r"गणितासोबत|गणित", "mathematics"),
+    (r"तांत्रिक व्यावसायिक", "technical vocational"),
+    (r"उमेदवारी|उमेदवारीसाठी", "candidature"),
+    (r"अपलोडच्या|अपलोड", "upload"),
+    (r"नोंदणीचे|नोंदणीची|नोंदणी", "registration"),
+    (r"क्रमवार टप्पे|क्रमवार पद्धत", "step by step manual"),
+    (r"विषयरचना", "curriculum"),
+    (r"अंतिम वर्षाच्या|अंतिम वर्ष", "final year"),
+    (r"मूल्यमापन", "assessment"),
+    (r"परीक्षा नियोजक(?:ाचा)?", "academic examination planner"),
+    (r"कौशल्य विकास", "skill development"),
+    (r"प्रमाणपत्र केंद्राची|प्रमाणपत्र केंद्र", "certification centre"),
+    (r"प्रयोगशाळेची|प्रयोगशाळा", "laboratory"),
+    (r"अॅनालॉग|अनालॉग", "analog"),
+    (r"उद्योजकतेसाठी|उद्योजकतेची", "entrepreneurship"),
+    (r"प्राध्यापकांसाठीही|प्राध्यापकांसाठी", "faculty"),
+    (r"सांकेतिक भाषा|sanketik bhashecha", "sign language"),
+    (r"दुभाषा|dubhasha", "interpreter"),
     (r"प्रवेश(?:ाची|ाची)?\s+क्षमता|स्वीकृत सीटें", "intake"),
     (
         MARATHI_ADMISSION_ENQUIRY
@@ -61,6 +90,7 @@ ALIASES = (
         "admission enquiry cell",
     ),
     (r"थेट द्वितीय(?: वर्ष)?|सीधे दूसरे वर्ष|dusre saal mein seedha", "direct second year"),
+    (r"द्वितीय वर्ष", "second year"),
     (r"संस्थास्तर(?:ीय)?|संस्थागत कोटा|sanstha quota", "institutional quota"),
     (r"अंतिम (?:तिथि|तारीख|दिनांक)|शेवटची तारीख|शेवटचा दिवस|last date", "deadline"),
     (r"प्रवेश प्रक्रिया|दाखिले की प्रक्रिया|admission (?:kasa milto|kaise milega)", "admission process"),

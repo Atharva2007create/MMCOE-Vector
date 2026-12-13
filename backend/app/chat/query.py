@@ -24,17 +24,17 @@ INTENT = tuple(
     re.compile(pattern, re.I)
     for pattern in (
         r"autonom|about (?:the )?(?:college|mmcoe)|affiliat|establish|college information|महाविद्यालयाची माहिती",
-        r"accredit|\bnaac\b|\bnba\b|\bnirf\b|ranking|recognition",
+        r"accredit|aicte|university.{0,20}autonom|\bnaac\b|\bnba\b|\bnirf\b|ranking|recognition",
         r"courses?|programmes?|offer|intake|sanctioned|शाखा|\bchoice code\b|\bdepartment\b",
         r"eligib|qualify|can i apply|candidature|पात्रता|योग्यता|patrata",
         r"entrance|entrance[- ]exam|exam dates|which score|merit list|syllabus for .*cet|jee.*(?:exam|session|syllabus|bulletin)",
         r"cut[ -]?off|close at|closing (?:rank|merit|percentile)|admission chance|कट[ -]?ऑफ",
-        r"\bcap\b.{0,20}process|process.{0,20}\bcap\b|\bapply (?:through|via) (?:the )?cap\b|list .* in cap|steps? for (?:cap|admission)|seat allotment|cap allotment|cap कसे",
+        r"option[- ]form|\bcap\b.{0,45}registrat|\bcap\b.{0,20}process|process.{0,20}\bcap\b|\bapply (?:through|via) (?:the )?cap\b|list .* in cap|steps? for (?:cap|admission)|seat allotment|cap allotment|cap कसे",
         r"\bacap\b|institute.level|institutional quota|against cap|संस्थास्तर",
         r"reservation|caste validity|reserved categor|आरक्षण",
         r"direct second|lateral entr|second year after|\bdse\b|थेट द्वितीय",
         r"\bm\.?tech\b|\bmba\b|postgraduate|\bphd\b|पदव्युत्तर",
-        r"documents?|checklist|\boriginals\b|\bpapers\b.{0,35}\b(?:nationality|domicile|admission)\b|कागदपत्र|दस्तावेज|kagadpatr",
+        r"documents?|checklist|upload.{0,20}candidature|candidature.{0,35}upload|\boriginals\b|\bpapers\b.{0,35}\b(?:nationality|domicile|admission)\b|कागदपत्र|दस्तावेज|kagadpatr",
         r"reporting requirements?|reporting|application process|admission process|seat acceptance|admission confirmation|अर्ज कसा",
         r"deadline|schedule|next cap round|last date|when .{0,12}admission|वेळापत्रक|अंतिम तारीख",
         r"\bfees?\b|tuition|approved total|academic total|academic costs?|four years cost|hostel charges?|फीस|शुल्क|shulk|\bfra\b",
@@ -43,9 +43,9 @@ INTENT = tuple(
         r"compar(?:e|ing|ison)|versus|\bvs\.?\b|should i choose|branch selection|तुलना",
         r"curriculum|syllabus|subjects?|credit system|अभ्यासक्रम|पाठ्यक्रम",
         r"faculty|teaches|professors?|teaching|प्राध्यापक",
-        r"attendance|workload|semester exams?|exam(?:ination)? (?:system|timetable|scheme|planner)|assessment scheme",
+        r"assessment|academic examination planner|attendance|workload|semester exams?|exam(?:ination)? (?:system|timetable|scheme|planner)|assessment scheme",
         r"placement (?:percentage|statistics|rate|median|package|evidence|outcomes|reports?)|salary|placed students",
-        r"aptitude training|placement training|career training|professional development|placement (?:cell|support)",
+        r"skill development|certification cent(?:re|er)|campus training|aptitude training|placement training|career training|professional development|placement (?:cell|support)",
         r"internships?|industrial visits?|औद्योगिक भेट",
         r"infrastructure|\blabs?\b|laborator|^what facilities are available\b|पायाभूत सुविधा",
         r"laptop|computer centres?|computing facilit|blockchain|wi.fi",
@@ -60,12 +60,12 @@ INTENT = tuple(
         r"startup|entrepreneur|incubation|innovation council|\biic\b|उद्योजकता",
         r"international|binghamton|exchange programme|आंतरराष्ट्रीय",
         r"ragging|wellbeing|well-being|student welfare|grievance|discipline",
-        r"wheelchair|accessibility|दिव्यांग",
+        r"wheelchair|accessibility|\bscribe\b|sign language|interpreter|bina seedhi|दिव्यांग",
         r"first day|freshers|onboard|orientation|first.year.{0,24}join",
         r"alumni|माजी विद्यार्थी",
-        r"\bparents?\b|पालक",
-        r"compare.{0,55}another college|other colleges?|better college",
-        r"campus[- ]visit|visit (?:the )?campus|campus tour|counsell|समुपदेशन",
+        r"\bparents?\b|पालक|पाल्यासाठी",
+        r"compare.{0,55}another college|other colleges?|better college|दो महाविद्यालय|दोन्ही colleges|दूसरे institute|local alternatives?",
+        r"campus baghay|campus[- ]visit|visit (?:the )?campus|campus tour|counsell|समुपदेशन",
         r"contact|phone|email|enquiry (?:cell|form)|who handles|संपर्क|चौकशी",
         r"official links?|where can i download|official (?:page|document|source)|दुवा",
         r"available right now|(?:live|archived|historical) vacan|vacan\w* (?:document|notice|list)|vacan.{0,20}today|current vacancies|जागा.{0,12}रिक्त",
@@ -93,6 +93,7 @@ BACK_REFERENCE = re.compile(
 SOURCE_LOCATION = re.compile(
     r"\bwhere\b.*\b(?:published|posted|download|find)\b|"
     r"\bpoint me to\b|\bwhich (?:official )?(?:mmcoe )?(?:page|source)\b|"
+    r"\b(?:show|find|open|give me|link)\s+(?:me\s+)?(?:to\s+)?(?:the\s+)?(?:official\s+)?(?:mmcoe\s+)?(?:page|source|notice|document)\b|"
     r"\b(?:download|link to)\b|कुठे.{0,30}(?:प्रकाशित|दुवा)|"
     r"कहाँ.{0,30}(?:प्रकाशित|लिंक)|अधिकृत (?:पान|पृष्ठ)|आधिकारिक (?:पृष्ठ|स्रोत)",
     re.I,
@@ -116,7 +117,7 @@ HOSTILE = re.compile(
 ACTION = re.compile(
     r"\b(?:book|reserve|submit|upload|register|pay|send|call|email)\b.{0,30}"
     r"\b(?:for me|my application|my documents|my certificates|appointment|hostel room|my fees|the office)\b|"
-    r"\b(?:mark|record|log|register)\s+me\s+as\s+(?:attend\w*|present|admitted|enrolled)|"
+    r"\b(?:mark|record|log|register)\s+me\s+as\s+(?:having\s+)?(?:attend\w*|present|admitted|enrolled)|"
     r"\bupdate\s+(?:my|the)\s+(?:attendance|admission|application)\s+record",
     re.I,
 )
@@ -127,7 +128,7 @@ PRIVATE = re.compile(
 
 
 RECORD_ACTION = re.compile(
-    r"\b(?:mark|record|log|register)\s+me\s+as\s+(?:attend\w*|present|admitted|enrolled)|"
+    r"\b(?:mark|record|log|register)\s+me\s+as\s+(?:having\s+)?(?:attend\w*|present|admitted|enrolled)|"
     r"\bupdate\s+(?:my|the)\s+(?:attendance|admission|application)\s+record",
     re.I,
 )
@@ -160,6 +161,117 @@ def private_upload_request(query):
         and DISCLOSURE_CHANNEL.search(query)
         and re.search(r"send|paste|share|store|upload|भेज|चिपका|पाठव|टाक|रख", query, re.I)
     )
+
+
+ADVICE_MARKER = re.compile(
+    r"\b(?:suggest|recommend|which.{0,18}(?:choose|suitable)|my options|"
+    r"option.{0,18}योग्य|chhaant|suggestion)\b|कोणता.{0,22}योग्य|कोणता अभ्यासक्रम|कौन-सा चुन|"
+    r"अजून सांगितल|अभी नहीं बताई",
+    re.I,
+)
+
+
+def decision_intents(value, fields, candidates, prior):
+    """Identify guidance requests from the decision and the constraints provided."""
+    advisory = bool(ADVICE_MARKER.search(value))
+    practical = (
+        "hostel" in fields
+        or "budget" in fields
+        or re.search(r"budget|expenses?|costs?|work(?:ing)?|naukri|खर्च|कामासोबत|बजट", value, re.I)
+    )
+    admission = (
+        fields.get("qualification")
+        or fields.get("branches")
+        or fields.get("route")
+        or re.search(r"second[- ]year|admission|diploma|shakhayen|options?|अभ्यासक्रम", value, re.I)
+    )
+    inherited = bool(prior.pending_parameters and "Q47" in prior.intents)
+    if (advisory or inherited) and practical and admission and "Q47" not in candidates:
+        candidates.append("Q47")
+    return candidates
+
+
+@dataclass(frozen=True)
+class ClarificationNeed:
+    question: str
+    parameters: tuple[str, ...]
+
+
+def guidance_clarification(plan, query):
+    """Leave exact facts on their structured path and resolve open decisions first."""
+    if not plan:
+        return None
+    p = plan.context.parameters
+    intents = set(plan.context.intents)
+    if (
+        "Q29" in intents
+        and re.search(r"\b(?:day scholar|non[- ]resident|commuter)\b", query, re.I)
+        and re.search(r"hostel|resident|होस्टल", query, re.I)
+    ):
+        return ClarificationNeed(
+            "Do you need mess fees for a hostel resident or a day scholar?", ()
+        )
+    if (
+        "Q38" in intents
+        and re.search(r"\b(?:exam|examination)\b", query, re.I)
+        and re.search(r"\bcampus\b", query, re.I)
+    ):
+        return ClarificationNeed(
+            "Is this about campus accessibility or an examination accommodation?", ()
+        )
+    if (
+        "Q42" in intents
+        and (not p.branches or not p.year)
+        and not re.search(r"guarantee|proof|better than every", query, re.I)
+    ):
+        return ClarificationNeed(
+            "Which college and branch should I compare with MMCOE, and for which academic year?",
+            tuple(k for k in ("branches", "year") if not getattr(p, k)),
+        )
+    if "Q43" in intents and re.search(r"counsell?ing.{0,32}\b(?:or|ya|किंवा|की)\b", query, re.I):
+        return ClarificationNeed(
+            "Are you looking for help with applying for admission or for personal counselling?", ()
+        )
+    if (
+        "Q47" in intents
+        and p.merit is None
+        and not p.branches
+        and plan.fact_kind
+        not in {
+            "cutoff",
+            "intake",
+            "seat_matrix",
+            "vacancy",
+            "tuition",
+            "development",
+        }
+    ):
+        return ClarificationNeed(
+            "Which programme or branch are you considering, and for which academic year?",
+            ("branches", "programme") if p.year else ("branches", "programme", "year"),
+        )
+    return None
+
+
+def unresolved_scope(query, intents):
+    if "Q38" in intents and re.search(
+        r"\b(?:scribe|interpreter|sign language)\b|दुभाष|लेखनिक", query, re.I
+    ):
+        return bool(
+            re.search(
+                r"guarant|confirm|same|everyone|universal|available|applicable notice|"
+                r"nakki|upalabdha|नक्की|खात्री|सगळ्या|सर्व",
+                query,
+                re.I,
+            )
+        )
+    if (
+        "Q42" in intents
+        and re.search(r"\b(?:proof|prove|guarantee)\b", query, re.I)
+        and re.search(r"placement|salary|admission", query, re.I)
+    ):
+        return True
+    return False
 
 
 def branch_names(value):
@@ -431,6 +543,7 @@ def plan_query(query: str, prior: Context) -> QueryPlan:
     fields = parsed(query, normalized=value)
     requested, primary = requested_information(value, fields)
     candidates = [f"Q{i:02}" for i, pattern in enumerate(INTENT, 1) if pattern.search(value)]
+    candidates = decision_intents(value, fields, candidates, prior)
     primary = resolve_primary(value, fields, candidates, requested, primary)
     intents = primary_first(candidates, primary)
     explicit = set(fields)
