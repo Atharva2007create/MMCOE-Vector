@@ -82,7 +82,7 @@ class DocumentScope:
             level, expected_type, study_year, subject, issuer, initial_approval, campus_level
         )
 
-    def accepts(self, citations):
+    def accepts(self, citations, *, linked_issuer_record=False):
         for citation in citations:
             path = unquote(urlsplit(citation.url).path).lower()
             title = citation.title.lower()
@@ -100,7 +100,9 @@ class DocumentScope:
                 label
             ):
                 continue
-            if self.issuer == "university" and not re.search(r"university|sppu|savitribai", label):
+            if self.issuer == "university" and not (
+                linked_issuer_record or re.search(r"university|sppu|savitribai", label)
+            ):
                 continue
             if self.programme_level == "pg" and not postgraduate:
                 continue
@@ -156,6 +158,107 @@ def document_terms(value):
 def citation_label(citation):
     path = unquote(urlsplit(citation.url).path)
     return f"{citation.title} {citation.section or ''} {path}"
+
+
+def cap_archive_matches(citation, round_number, query):
+    label = citation_label(citation)
+    if not re.search(r"cut[ -]?off", label, re.I) or not re.search(r"\bcap", label, re.I):
+        return False
+    if round_number:
+        roman = {"1": "i", "2": "ii", "3": "iii", "4": "iv"}[str(round_number)]
+        if not re.search(rf"(?:\bround|cap)[ -]*(?:{round_number}|{roman})(?![\di])", label, re.I):
+            return False
+    if re.search(r"\ball india\b", query, re.I):
+        return bool(re.search(r"all india|(?:cap|round)[- _]*[1-4][- _]*ai", label, re.I))
+    return True
+
+
+@dataclass(frozen=True)
+class EvidenceRequirement:
+    """Constrain entity and material claim terms before ranking an excerpt."""
+
+    identity: str
+    search_terms: str
+    claim: tuple[str, ...] = ()
+    linked_issuer_record: bool = False
+
+    def accepts(self, citation):
+        label = re.sub(r"[-_/]+", " ", citation_label(citation))
+        return bool(re.search(self.identity, label, re.I))
+
+    def supported(self, lines):
+        if not self.claim:
+            return None
+        for i, line in enumerate(lines):
+            for window in ((line,), tuple(lines[max(0, i - 1) : i + 2])):
+                combined = " ".join(window)
+                if len(combined) <= 720 and all(re.search(p, combined, re.I) for p in self.claim):
+                    return VerifiedPassage(Support.DIRECT, window, 10 + len(self.claim))
+        return None
+
+
+def institutional_requirement(query):
+    def has(pattern):
+        return bool(re.search(pattern, query, re.I))
+
+    if has(r"\bhostel\b") and has(ATTRIBUTES["fire safety"]):
+        return EvidenceRequirement(
+            r"\bhostel\b", "hostel amenities fire protection system", (ATTRIBUTES["fire safety"],)
+        )
+    if has(r"\b(?:certification|skill development) cent(?:re|er)\b|\bcsdc\b"):
+        return EvidenceRequirement(
+            r"\bcsdc\b|\b(?:certification|skill development) cent(?:re|er)\b",
+            "skill development certification centre CSDC",
+        )
+    if has(r"affiliation") and has(r"research|phd") and has(r"letter"):
+        return EvidenceRequirement(
+            r"affiliat",
+            "approvals affiliations recognitions PhD research centre",
+            (r"(?:phd|doctoral|research).{0,38}affiliation.{0,20}letter",),
+            linked_issuer_record=True,
+        )
+    if has(r"\bcampus training\b") and has(r"\bannouncement\b"):
+        return EvidenceRequirement(r"\bcampus training\b", "campus training announcement")
+    if has(r"\b(?:founding|founded|inception|established)\b") and has(
+        r"\b(?:college|institutional profile|mmcoe)\b"
+    ):
+        return EvidenceRequirement(
+            r"about mmcoe|institutional profile",
+            "about MMCOE inception established founding institutional profile",
+            (r"(?:inception|founded|established).{0,45}\b(?:19|20)\d{2}\b",),
+        )
+    if has(r"entrepreneur|startup|\bnisp\b") and has(r"students?") and has(r"faculty"):
+        return EvidenceRequirement(
+            r"\bnisp\b|startup.{0,20}(?:policy|entrepreneurship)",
+            "national innovation startup policy student faculty entrepreneurs",
+            (
+                r"\b(?:students?\s*(?:,|and|&)\s*faculty|faculty\s*(?:,|and|&)\s*students?)\b.{0,35}\bentrepreneur\w*\b",
+            ),
+        )
+    if has(r"international relations|\birc\b|study abroad"):
+        entity = r"international relations cell|\birc\b"
+        for pattern, keywords, claim in (
+            (
+                r"masterclass",
+                "international academic engagement masterclasses",
+                r"\bmaster\s*classes?\b",
+            ),
+            (
+                r"industry projects?",
+                "industry innovation industry projects",
+                r"\bindustry projects?\b",
+            ),
+            (
+                r"profile (?:building|improvement)|student profile",
+                "student readiness profile building",
+                r"\bprofile building\b",
+            ),
+        ):
+            if has(pattern):
+                return EvidenceRequirement(
+                    entity, f"international relations cell {keywords}", (claim,)
+                )
+    return None
 
 
 def compatible_academic_year(citation, year):

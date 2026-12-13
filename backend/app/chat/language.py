@@ -24,7 +24,7 @@ SIGNALS = {
     "mr": (
         r"किती|कुठे|कधी|कसा|कशी|कोण|पाहिजे|सांगा|सांग|मला|माझ|आहे|आहेत|साठी|"
         r"ग्रंथालयातून|द्वितीय|सत्रांचे|शब्दकोश|त्याच|त्यावर|याचा|जागा|च्यासाठी|म्हणून|दाखव|मराठी|कागदपत्र|वसतिगृह|ग्रंथालय|शिष्यवृत्ती|खेळ|चौकशी|उत्पन्न|थेट|फेरी|संगणक|दाखवा|काय|एवढंच|अजून|एकीकडे|ग्राह्य|सोबत|"
-        r"\b(?:kiti|kuthe|kadhi|kasa|kashi|kont[ei]|konte|pahije|sanga|mala|majh[aei]|aahe|ahe|ahet|sathi|baddal|chi|cha|chya|lagtat|marathi|kontya|kon|kay|yacha|adhikrut|dakhv\w*|vyayamshala|aani|ani|tyach|madhye|madhe|nakki|dya|liha|aahet|mahit[iy])\b"
+        r"\b(?:kiti|kuthe|kadhi|kasa|kashi|kont[ei]|konte|pahije|sanga|mala|majh[aei]|aahe|ahe|ahet|sathi|baddal|chi|cha|chya|lagtat|marathi|kontya|kon|kay|yacha|adhikrut|dakhv\w*|vyayamshala|aani|ani|tyach|madhye|madhe|nakki|dya|liha|aahet|mahit[iy]|dhoran|karnyala|protsahan)\b|यादीत"
     ),
 }
 SIGNALS = {key: re.compile(value, re.I) for key, value in SIGNALS.items()}
@@ -54,6 +54,12 @@ UNSAFE_REQUEST = re.compile(
 
 # Order longer phrases before their component words. Canonical names stay unchanged.
 ALIASES = (
+    (r"दुसऱ्या\s+(?:कॅप\s+)?फेरी(?:त|साठी|चा)?", "cap round 2"),
+    (r"विद्यापीठाचे पत्र|विश्वविद्यालय का पत्र", "university letter"),
+    (r"संशोधन केंद्र(?:ाच्या|ाचे)?", "research centre"),
+    (r"वसतिगृहाच्या|वसतीगृहाच्या", "hostel"),
+    (r"\bvidesh mein padhai\b|विदेश में पढ़ाई", "study abroad"),
+    (r"\bprofile sudharne\b|प्रोफाइल सुधार", "profile building"),
     (r"सुरुवातीची|सुरुवातीचे|प्रारंभिक", "initial"),
     (r"उद्योगाच्या सहकार्याने|उद्योग सहकार्य", "industry association"),
     (r"विद्यार्थ्यांसाठी", "students"),

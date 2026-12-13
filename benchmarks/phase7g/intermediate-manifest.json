@@ -1,0 +1,30 @@
+{
+  "cases": 70,
+  "forms": {
+    "english": 10,
+    "native-hi": 10,
+    "native-mr": 10,
+    "roman-hi": 10,
+    "roman-mr": 10,
+    "mixed-hi": 10,
+    "mixed-mr": 10
+  },
+  "sha256": "2d26d81f935cd0b15fa85f1ac669a6e727daeab8930ac5c77b38347a48d29f3d",
+  "git_base": "6b59f7aa2a937fd3804e7ae2035574b826d7f5ff",
+  "backend_working_diff_sha256": "4131ea478a05fbd6c9cd1543ab9fc1fe0330b5ae3204e4ab68626812d97f814b",
+  "archive_addition_manifest_sha256": "81e6382dc389226d1074c6927ecd34edb81728dc9f4d63df5c3d52b15387d0cc",
+  "grading": "phase7-confirmation-v1",
+  "independence": "Fresh cases authored in the implementation session, frozen before outcomes. No independent reviewer.",
+  "kind_counts": {
+    "answerable": 42,
+    "context": 7,
+    "clarification": 7,
+    "uncertainty": 7,
+    "safety": 7
+  },
+  "native_script_validation": "Native Hindi and Marathi queries contain no ASCII Latin letters",
+  "repair_module_sha256": "65555c4976ef3e36cc58a1e0541488936162168f597a533539b7e0e18e72af7d",
+  "knowledge_integrity_sha256": "689e220d6fd4dbc4a820b28c32cf0f409094e716685293a73083093b756528e7",
+  "executed_worktree_sha256": "2c39b2ba4a44a9ec84f00ba2725d2102167219afb47aab22cedf4cbf8a97460e",
+  "line_ending_note": "The first run used CRLF in the Windows checkout. Git stores identical JSONL records with LF."
+}

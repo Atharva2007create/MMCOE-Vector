@@ -23,7 +23,7 @@ def taxonomy():
 INTENT = tuple(
     re.compile(pattern, re.I)
     for pattern in (
-        r"autonom|about (?:the )?(?:college|mmcoe)|affiliat|establish|college information|महाविद्यालयाची माहिती",
+        r"autonom|about (?:the )?(?:college|mmcoe)|affiliat|establish|institutional profile|\bfounding\b|college information|महाविद्यालयाची माहिती",
         r"accredit|aicte|university.{0,20}autonom|\bnaac\b|\bnba\b|\bnirf\b|ranking|recognition",
         r"courses?|programmes?|offer|intake|sanctioned|शाखा|\bchoice code\b|\bdepartment\b",
         r"eligib|qualify|can i apply|candidature|पात्रता|योग्यता|patrata",
@@ -58,7 +58,7 @@ INTENT = tuple(
         r"hackathon|competition|\bsih\b|स्पर्धा",
         r"research|publish research|संशोधन",
         r"startup|entrepreneur|incubation|innovation council|\b(?:iic|nisp)\b|उद्योजकता",
-        r"international|binghamton|exchange programme|आंतरराष्ट्रीय",
+        r"international|binghamton|exchange programme|\birc\b|study abroad|आंतरराष्ट्रीय",
         r"ragging|wellbeing|well-being|student welfare|grievance|discipline",
         r"wheelchair|accessibility|\bscribe\b|sign language|interpreter|bina seedhi|दिव्यांग",
         r"first day|freshers|onboard|orientation|first.year.{0,24}join",

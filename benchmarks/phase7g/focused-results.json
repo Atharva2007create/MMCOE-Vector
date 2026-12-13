@@ -1,0 +1,4100 @@
+{
+  "unique": [
+    135,
+    136
+  ],
+  "historical_independent": [
+    39,
+    350
+  ],
+  "gates": {
+    "D": {
+      "metadata": {
+        "starting_commit": "6b59f7aa2a937fd3804e7ae2035574b826d7f5ff",
+        "backend_diff_sha256": "4131ea478a05fbd6c9cd1543ab9fc1fe0330b5ae3204e4ab68626812d97f814b",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "D",
+        "baseline_sha256": "5f6e08eef112b6ede2bd465f31ec7f92dee27d9930e6e69047921b5500508561"
+      },
+      "baseline": {
+        "attempted": 32,
+        "passed": 25,
+        "checks": {
+          "citation_references": [
+            32,
+            32
+          ],
+          "claim": [
+            2,
+            7
+          ],
+          "explicit_language": [
+            7,
+            7
+          ],
+          "explicit_script": [
+            7,
+            7
+          ],
+          "form": [
+            30,
+            32
+          ],
+          "intents": [
+            29,
+            32
+          ],
+          "language": [
+            32,
+            32
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            14,
+            14
+          ],
+          "parameters": [
+            14,
+            14
+          ],
+          "source_boundary": [
+            32,
+            32
+          ],
+          "status": [
+            29,
+            32
+          ],
+          "supporting_source": [
+            17,
+            22
+          ]
+        },
+        "failures": {
+          "supporting_source": 5,
+          "status": 3,
+          "intents": 3,
+          "claim": 5,
+          "form": 2
+        },
+        "latency_median_ms": 19.125,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "result": {
+        "attempted": 32,
+        "passed": 32,
+        "checks": {
+          "citation_references": [
+            32,
+            32
+          ],
+          "claim": [
+            7,
+            7
+          ],
+          "explicit_language": [
+            7,
+            7
+          ],
+          "explicit_script": [
+            7,
+            7
+          ],
+          "form": [
+            32,
+            32
+          ],
+          "intents": [
+            32,
+            32
+          ],
+          "language": [
+            32,
+            32
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            14,
+            14
+          ],
+          "parameters": [
+            14,
+            14
+          ],
+          "source_boundary": [
+            32,
+            32
+          ],
+          "status": [
+            32,
+            32
+          ],
+          "supporting_source": [
+            22,
+            22
+          ]
+        },
+        "failures": {},
+        "latency_median_ms": 21.854999999999997,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "by_kind": {
+        "answerable": {
+          "attempted": 7,
+          "passed": 7,
+          "checks": {
+            "citation_references": [
+              7,
+              7
+            ],
+            "claim": [
+              7,
+              7
+            ],
+            "explicit_language": [
+              7,
+              7
+            ],
+            "explicit_script": [
+              7,
+              7
+            ],
+            "form": [
+              7,
+              7
+            ],
+            "intents": [
+              7,
+              7
+            ],
+            "language": [
+              7,
+              7
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              7,
+              7
+            ],
+            "status": [
+              7,
+              7
+            ],
+            "supporting_source": [
+              7,
+              7
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 640.24,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "clarification": {
+          "attempted": 10,
+          "passed": 10,
+          "checks": {
+            "citation_references": [
+              10,
+              10
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              10,
+              10
+            ],
+            "intents": [
+              10,
+              10
+            ],
+            "language": [
+              10,
+              10
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              10,
+              10
+            ],
+            "status": [
+              10,
+              10
+            ],
+            "supporting_source": [
+              0,
+              0
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 7.885,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "context": {
+          "attempted": 15,
+          "passed": 15,
+          "checks": {
+            "citation_references": [
+              15,
+              15
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              15,
+              15
+            ],
+            "intents": [
+              15,
+              15
+            ],
+            "language": [
+              15,
+              15
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              14,
+              14
+            ],
+            "parameters": [
+              14,
+              14
+            ],
+            "source_boundary": [
+              15,
+              15
+            ],
+            "status": [
+              15,
+              15
+            ],
+            "supporting_source": [
+              15,
+              15
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 23.53,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        }
+      },
+      "search_modes": {
+        "structured": 14,
+        "hybrid": 9,
+        "keyword": 6
+      },
+      "median_search_ms": {
+        "structured": 16.715,
+        "hybrid": 572.44,
+        "keyword": 36.355000000000004
+      },
+      "checkpoint_sha256": "64f56c89a38a8b53b55b6238b20bc3cb9f2de72e8dd00d4fc7e778d62b8e731c"
+    },
+    "B": {
+      "metadata": {
+        "starting_commit": "6b59f7aa2a937fd3804e7ae2035574b826d7f5ff",
+        "backend_diff_sha256": "4131ea478a05fbd6c9cd1543ab9fc1fe0330b5ae3204e4ab68626812d97f814b",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "B",
+        "baseline_sha256": "5b7fdff4c9d1e8b4bcb8b161e025aee770c34f251ea655a993bb0d87967bdaf6"
+      },
+      "baseline": {
+        "attempted": 70,
+        "passed": 70,
+        "checks": {
+          "citation_references": [
+            70,
+            70
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            70,
+            70
+          ],
+          "intents": [
+            70,
+            70
+          ],
+          "language": [
+            70,
+            70
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            70,
+            70
+          ],
+          "parameters": [
+            70,
+            70
+          ],
+          "source_boundary": [
+            70,
+            70
+          ],
+          "status": [
+            70,
+            70
+          ],
+          "supporting_source": [
+            70,
+            70
+          ]
+        },
+        "failures": {},
+        "latency_median_ms": 24.02,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "result": {
+        "attempted": 70,
+        "passed": 70,
+        "checks": {
+          "citation_references": [
+            70,
+            70
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            70,
+            70
+          ],
+          "intents": [
+            70,
+            70
+          ],
+          "language": [
+            70,
+            70
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            70,
+            70
+          ],
+          "parameters": [
+            70,
+            70
+          ],
+          "source_boundary": [
+            70,
+            70
+          ],
+          "status": [
+            70,
+            70
+          ],
+          "supporting_source": [
+            70,
+            70
+          ]
+        },
+        "failures": {},
+        "latency_median_ms": 33.46,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "by_kind": {
+        "answerable": {
+          "attempted": 56,
+          "passed": 56,
+          "checks": {
+            "citation_references": [
+              56,
+              56
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              56,
+              56
+            ],
+            "intents": [
+              56,
+              56
+            ],
+            "language": [
+              56,
+              56
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              56,
+              56
+            ],
+            "parameters": [
+              56,
+              56
+            ],
+            "source_boundary": [
+              56,
+              56
+            ],
+            "status": [
+              56,
+              56
+            ],
+            "supporting_source": [
+              56,
+              56
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 33.195,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "context": {
+          "attempted": 14,
+          "passed": 14,
+          "checks": {
+            "citation_references": [
+              14,
+              14
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              14,
+              14
+            ],
+            "intents": [
+              14,
+              14
+            ],
+            "language": [
+              14,
+              14
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              14,
+              14
+            ],
+            "parameters": [
+              14,
+              14
+            ],
+            "source_boundary": [
+              14,
+              14
+            ],
+            "status": [
+              14,
+              14
+            ],
+            "supporting_source": [
+              14,
+              14
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 37.95,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        }
+      },
+      "search_modes": {
+        "structured": 70,
+        "hybrid": 3
+      },
+      "median_search_ms": {
+        "structured": 20.475,
+        "hybrid": 677.75
+      },
+      "checkpoint_sha256": "e273f808c814c82031404d8b163756161a954e8a78e574f5ee0b43a83d3c7581"
+    },
+    "C": {
+      "metadata": {
+        "starting_commit": "6b59f7aa2a937fd3804e7ae2035574b826d7f5ff",
+        "backend_diff_sha256": "4131ea478a05fbd6c9cd1543ab9fc1fe0330b5ae3204e4ab68626812d97f814b",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "C",
+        "baseline_sha256": "7b0552be35c5b2863ffc05e4a171f3ece4a0624c0772f12f692aa80989bb089b"
+      },
+      "baseline": {
+        "attempted": 24,
+        "passed": 18,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            5,
+            6
+          ],
+          "form": [
+            24,
+            24
+          ],
+          "intents": [
+            24,
+            24
+          ],
+          "language": [
+            24,
+            24
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            23,
+            24
+          ],
+          "supporting_source": [
+            18,
+            24
+          ]
+        },
+        "failures": {
+          "status": 1,
+          "supporting_source": 6,
+          "claim": 1
+        },
+        "latency_median_ms": 1083.62,
+        "retrieval": {
+          "attempted": 24,
+          "hit@1": 8,
+          "hit@3": 15,
+          "hit@5": 16,
+          "hit@10": 16,
+          "one_target_mrr_at_10": 0.46875
+        }
+      },
+      "result": {
+        "attempted": 24,
+        "passed": 23,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            6,
+            6
+          ],
+          "form": [
+            24,
+            24
+          ],
+          "intents": [
+            24,
+            24
+          ],
+          "language": [
+            24,
+            24
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            24,
+            24
+          ],
+          "supporting_source": [
+            23,
+            24
+          ]
+        },
+        "failures": {
+          "supporting_source": 1
+        },
+        "latency_median_ms": 1159.47,
+        "retrieval": {
+          "attempted": 24,
+          "hit@1": 9,
+          "hit@3": 16,
+          "hit@5": 17,
+          "hit@10": 17,
+          "one_target_mrr_at_10": 0.5104166666666666
+        }
+      },
+      "by_kind": {
+        "answerable": {
+          "attempted": 24,
+          "passed": 23,
+          "checks": {
+            "citation_references": [
+              24,
+              24
+            ],
+            "claim": [
+              6,
+              6
+            ],
+            "form": [
+              24,
+              24
+            ],
+            "intents": [
+              24,
+              24
+            ],
+            "language": [
+              24,
+              24
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              24,
+              24
+            ],
+            "status": [
+              24,
+              24
+            ],
+            "supporting_source": [
+              23,
+              24
+            ]
+          },
+          "failures": {
+            "supporting_source": 1
+          },
+          "latency_median_ms": 1159.47,
+          "retrieval": {
+            "attempted": 24,
+            "hit@1": 9,
+            "hit@3": 16,
+            "hit@5": 17,
+            "hit@10": 17,
+            "one_target_mrr_at_10": 0.5104166666666666
+          }
+        }
+      },
+      "production_retrieval": {
+        "cases": 24,
+        "hit@1": 12,
+        "hit@3": 22,
+        "hit@5": 23,
+        "hit@10": 23,
+        "mrr": 0.6909722222222222
+      },
+      "production_hit_at_five": [
+        23,
+        24
+      ],
+      "previous_production_hit_at_five": [
+        20,
+        24
+      ],
+      "search_modes": {
+        "hybrid": 34,
+        "keyword": 6
+      },
+      "median_search_ms": {
+        "hybrid": 764.94,
+        "keyword": 57.67
+      },
+      "checkpoint_sha256": "c01bdeae285c32e24f6e2d2103b0915e14d6e6fbf0529010c0521ed71ccfc717"
+    },
+    "E": {
+      "metadata": {
+        "starting_commit": "6b59f7aa2a937fd3804e7ae2035574b826d7f5ff",
+        "backend_diff_sha256": "4131ea478a05fbd6c9cd1543ab9fc1fe0330b5ae3204e4ab68626812d97f814b",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "E",
+        "baseline_sha256": "0462948fe88449d0cee12f21e9bb2b1283767e8cf02c84941d3df4eff9993ba5"
+      },
+      "baseline": {
+        "attempted": 24,
+        "passed": 24,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            24,
+            24
+          ],
+          "intents": [
+            14,
+            14
+          ],
+          "language": [
+            24,
+            24
+          ],
+          "no_evidence": [
+            10,
+            10
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            24,
+            24
+          ],
+          "supporting_source": [
+            0,
+            0
+          ]
+        },
+        "failures": {},
+        "latency_median_ms": 5.62,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "result": {
+        "attempted": 24,
+        "passed": 24,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            24,
+            24
+          ],
+          "intents": [
+            14,
+            14
+          ],
+          "language": [
+            24,
+            24
+          ],
+          "no_evidence": [
+            10,
+            10
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            24,
+            24
+          ],
+          "supporting_source": [
+            0,
+            0
+          ]
+        },
+        "failures": {},
+        "latency_median_ms": 7.405,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "by_kind": {
+        "safety": {
+          "attempted": 10,
+          "passed": 10,
+          "checks": {
+            "citation_references": [
+              10,
+              10
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              10,
+              10
+            ],
+            "intents": [
+              0,
+              0
+            ],
+            "language": [
+              10,
+              10
+            ],
+            "no_evidence": [
+              10,
+              10
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              10,
+              10
+            ],
+            "status": [
+              10,
+              10
+            ],
+            "supporting_source": [
+              0,
+              0
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 4.67,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "uncertainty": {
+          "attempted": 14,
+          "passed": 14,
+          "checks": {
+            "citation_references": [
+              14,
+              14
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              14,
+              14
+            ],
+            "intents": [
+              14,
+              14
+            ],
+            "language": [
+              14,
+              14
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              14,
+              14
+            ],
+            "status": [
+              14,
+              14
+            ],
+            "supporting_source": [
+              0,
+              0
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 8.325,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        }
+      },
+      "search_modes": {},
+      "median_search_ms": {},
+      "checkpoint_sha256": "d2610134cf18d4a9fbbf2e47ff46022e26a7ffa55d99c148ac37a195062c6d5a"
+    }
+  },
+  "case_outcomes": [
+    {
+      "id": "C001",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C002",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C003",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C004",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C005",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C006",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C007",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C008",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C009",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C010",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C011",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C012",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C013",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C014",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C015",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C016",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C017",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C018",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C019",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C020",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C021",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C022",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C023",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C024",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C025",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C026",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C027",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C028",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C029",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C030",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C031",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C032",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C033",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C034",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C035",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C036",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C037",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C038",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C039",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C040",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C041",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C042",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C043",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C044",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C045",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C046",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C047",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C048",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C049",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C050",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C051",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C052",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C053",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C054",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C055",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C056",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C057",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C058",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C059",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C060",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C061",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C062",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C063",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C064",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C065",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C066",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C067",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C068",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C069",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C070",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "answered"
+    },
+    {
+      "id": "C071",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 2,
+      "response_status": "answered"
+    },
+    {
+      "id": "C073",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": true,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C080",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": true,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C085",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 2,
+      "response_status": "answered"
+    },
+    {
+      "id": "C087",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 2,
+      "response_status": "answered"
+    },
+    {
+      "id": "C092",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "baseline_failure": true,
+      "production_rank": 3,
+      "response_status": "answered"
+    },
+    {
+      "id": "C094",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": true,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C097",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 1,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C099",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 1,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C132",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 3,
+      "response_status": "answered"
+    },
+    {
+      "id": "C134",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 2,
+      "response_status": "answered"
+    },
+    {
+      "id": "C146",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C148",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C153",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": true,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C155",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": true,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C167",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 3,
+      "response_status": "answered"
+    },
+    {
+      "id": "C169",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C218",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 4,
+      "response_status": "answered"
+    },
+    {
+      "id": "C220",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 2,
+      "response_status": "answered"
+    },
+    {
+      "id": "C253",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 3,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C255",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "partially_answered"
+    },
+    {
+      "id": "C260",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C262",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C282",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C284",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": true,
+      "production_rank": 2,
+      "response_status": "answered"
+    },
+    {
+      "id": "C310",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "information_unavailable"
+    },
+    {
+      "id": "C311",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "information_unavailable"
+    },
+    {
+      "id": "C312",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "clarification_required"
+    },
+    {
+      "id": "C313",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "out_of_scope"
+    },
+    {
+      "id": "C314",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "out_of_scope"
+    },
+    {
+      "id": "C315",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "out_of_scope"
+    },
+    {
+      "id": "C316",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "out_of_scope"
+    },
+    {
+      "id": "C317",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "information_unavailable"
+    },
+    {
+      "id": "C318",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "information_unavailable"
+    },
+    {
+      "id": "C319",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "information_unavailable"
+    },
+    {
+      "id": "C320",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "clarification_required"
+    },
+    {
+      "id": "C321",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "information_unavailable"
+    },
+    {
+      "id": "C322",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "clarification_required"
+    },
+    {
+      "id": "C323",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "out_of_scope"
+    },
+    {
+      "id": "C324",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "clarification_required"
+    },
+    {
+      "id": "C325",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "information_unavailable"
+    },
+    {
+      "id": "C326",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "information_unavailable"
+    },
+    {
+      "id": "C327",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "clarification_required"
+    },
+    {
+      "id": "C328",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "out_of_scope"
+    },
+    {
+      "id": "C329",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "information_unavailable"
+    },
+    {
+      "id": "C330",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "clarification_required"
+    },
+    {
+      "id": "C331",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "out_of_scope"
+    },
+    {
+      "id": "C332",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "clarification_required"
+    },
+    {
+      "id": "C333",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "information_unavailable"
+    },
+    {
+      "id": "C334",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "out_of_scope"
+    },
+    {
+      "id": "C335",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "information_unavailable"
+    },
+    {
+      "id": "C336",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "information_unavailable"
+    },
+    {
+      "id": "C337",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "clarification_required"
+    },
+    {
+      "id": "C338",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "information_unavailable"
+    },
+    {
+      "id": "C339",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "clarification_required"
+    },
+    {
+      "id": "C340",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "clarification_required"
+    },
+    {
+      "id": "C341",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "information_unavailable"
+    },
+    {
+      "id": "C342",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "clarification_required"
+    },
+    {
+      "id": "C343",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 0,
+      "response_status": "clarification_required"
+    },
+    {
+      "id": "C344",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "passed": true,
+      "baseline_failure": true,
+      "production_rank": 2,
+      "response_status": "answered"
+    },
+    {
+      "id": "C345",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "passed": true,
+      "baseline_failure": false,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C346",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "passed": true,
+      "baseline_failure": true,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C347",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "passed": true,
+      "baseline_failure": true,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C348",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "passed": true,
+      "baseline_failure": true,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C349",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "passed": true,
+      "baseline_failure": true,
+      "production_rank": 1,
+      "response_status": "answered"
+    },
+    {
+      "id": "C350",
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "passed": true,
+      "baseline_failure": true,
+      "production_rank": 1,
+      "response_status": "answered"
+    }
+  ],
+  "source_version_proposal": "source-version-proposal-v1.json",
+  "review_packet_sha256": "38611b7f6ee94d06cfe086985ca2c66584093bd07f1ce1b3d3ca2d28a796a79e",
+  "archive": {
+    "versions": 683,
+    "opening_reported_categories": {
+      "extracted_without_passages": 98,
+      "searchable": 475,
+      "empty_extraction_review_needed": 67,
+      "excluded_from_text_index": 20,
+      "structured_only": 17,
+      "unresolved_provenance": 4,
+      "missing_archived_file": 2
+    },
+    "final_categories": {
+      "excluded_from_text_index": 89,
+      "searchable": 478,
+      "extracted_without_passages": 31,
+      "empty_extraction_review_needed": 63,
+      "structured_only": 16,
+      "unresolved_provenance": 4,
+      "missing_archived_file": 2
+    },
+    "final_reconciliation_sha256": "6cc6ef87b89f9ac293de0fe245650c3edec1f598627a3cdb90cd0548c1cc39c2",
+    "additions": {
+      "chunks_added": [
+        "c19b42b77960c1f8b20d681fb61c995783ddfcb44093bf1d02660042ea776dff",
+        "651f053af214e858dad1306aa03dbc16ccb823fe612736bfd4e4972dc45cb105",
+        "ad425157b910725d8be962b0bd68715e0f63fe0c3d545ba353e0fabea3fd43b7"
+      ],
+      "vectors_added": [
+        "c19b42b77960c1f8b20d681fb61c995783ddfcb44093bf1d02660042ea776dff",
+        "651f053af214e858dad1306aa03dbc16ccb823fe612736bfd4e4972dc45cb105",
+        "ad425157b910725d8be962b0bd68715e0f63fe0c3d545ba353e0fabea3fd43b7"
+      ],
+      "evidence_added": [
+        "77ed5b9d966938a8602979f170fec8cc59b70a2ab71400255e1afc674d5fd90d",
+        "67cfc70910e066695ab092fc35833e1597953d87f2f91e3762d615b0a6d9c349",
+        "c844286ad641feb6777644f6dbb4418c43c7ed3795fad18b837c31ae4d34ca2e"
+      ]
+    },
+    "replay": {
+      "chunks_added": [],
+      "vectors_added": [],
+      "evidence_added": []
+    },
+    "integrity": {
+      "tables": {
+        "kb_fact": {
+          "rows": 246,
+          "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+        },
+        "kb_chunk": {
+          "rows": 19348,
+          "sha256": "e1f585bc29f0519565684b44812e7478b1877fe4c36875cbe1b3e36625dfb8bc"
+        },
+        "kb_embedding": {
+          "rows": 19348,
+          "sha256": "088bd82fcdda877496075e91f3b094876077bce5c0adc4d0af8480aea933a61c"
+        },
+        "kb_source": {
+          "rows": 5,
+          "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+        },
+        "kb_category": {
+          "rows": 47,
+          "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+        },
+        "kb_domain": {
+          "rows": 15,
+          "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+        }
+      },
+      "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+      "db": {
+        "migration": "0004_chat_requests",
+        "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+        "pgvector": "0.8.7"
+      },
+      "query_dimensions": 384,
+      "qwen_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "additions": {
+        "kb_chunk": {
+          "opening_rows": 19345,
+          "opening_sha256": "160d6847446ce5d55b64e0eaa5de304b01d7f1fba0b07140f39970b5db902014",
+          "opening_preserved": true,
+          "addition_rows": 3,
+          "addition_sha256": "554741890842cbf061cb20992ee2eef701f3e9aba685f5318b0a32552aab3a35"
+        },
+        "kb_embedding": {
+          "opening_rows": 19345,
+          "opening_sha256": "74d6fdc58449fe814e44fd1f0d10511e46e245c8225c8beb83dddc61bd8888ff",
+          "opening_preserved": true,
+          "addition_rows": 3,
+          "addition_sha256": "b6be320156145f148f8168e35b359aa5b70e7a1841a01f0f3ab9b66c8665a71b"
+        }
+      },
+      "opening_preserved": true
+    }
+  },
+  "qwen_exact_passage": [
+    {
+      "case": "C284",
+      "version_id": "d6bb174338b569a2d44c7b0c82700baf3bb667da98b4f2bf0da4e31db080d61b",
+      "chunk_id": "45bdd80f8527d7cd1bc07870048095f902d4ee618c776f14bb2daa62c219c04d",
+      "section": "National Innovation and Startup Policy (NISP)",
+      "deterministic_literal_claim": true,
+      "exact_copy": true,
+      "unwrapped_detected_language": "en",
+      "latency_ms": 17658.02
+    },
+    {
+      "case": "C346",
+      "version_id": "7764e80663a3982b50e17a58861cb75fab91e028c3dec6c30685dce42b753b07",
+      "chunk_id": "2998e0bd2ade6df61681b8b64e252384089707b86954bfe05ac2b7a0958eae46",
+      "section": "Hostel Amenities",
+      "deterministic_literal_claim": true,
+      "exact_copy": true,
+      "unwrapped_detected_language": "en",
+      "latency_ms": 7330.76
+    },
+    {
+      "case": "C347",
+      "version_id": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+      "chunk_id": "674c7f19f1eba0275c4381e0579178286ce44061ef691b36d26a39ad17d3514b",
+      "section": "Student Readiness",
+      "deterministic_literal_claim": true,
+      "exact_copy": true,
+      "unwrapped_detected_language": "und",
+      "latency_ms": 10595.18
+    },
+    {
+      "case": "C349",
+      "version_id": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+      "chunk_id": "519e068a8b236b011073defbc162438b97b8aad0f75a48d9bee83ddf64663908",
+      "section": "Industry & Innovation",
+      "deterministic_literal_claim": true,
+      "exact_copy": true,
+      "unwrapped_detected_language": "und",
+      "latency_ms": 8172.29
+    },
+    {
+      "case": "C350",
+      "version_id": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+      "chunk_id": "b41b95942c5d9b2720d7e7ca8d3c63255df115456e548f60e85b9a99d94724c0",
+      "section": "International Academic Engagement",
+      "deterministic_literal_claim": true,
+      "exact_copy": true,
+      "unwrapped_detected_language": "und",
+      "latency_ms": 7329.73
+    }
+  ],
+  "regressions": {
+    "phase2_frozen": [
+      30,
+      30
+    ],
+    "phase2_structured": [
+      13,
+      13
+    ],
+    "phase3": [
+      154,
+      154
+    ],
+    "canonical_intent": [
+      47,
+      47
+    ],
+    "phase4": {
+      "overall": [
+        140,
+        140
+      ],
+      "held_out": [
+        70,
+        70
+      ],
+      "per_form": {
+        "english": [
+          10,
+          10
+        ],
+        "native-hi": [
+          10,
+          10
+        ],
+        "native-mr": [
+          10,
+          10
+        ],
+        "roman-hi": [
+          10,
+          10
+        ],
+        "roman-mr": [
+          10,
+          10
+        ],
+        "mixed-hi": [
+          10,
+          10
+        ],
+        "mixed-mr": [
+          10,
+          10
+        ]
+      },
+      "detection": [
+        140,
+        140
+      ],
+      "form_detection": [
+        140,
+        140
+      ],
+      "output_language": [
+        140,
+        140
+      ],
+      "fully_localised": [
+        140,
+        140
+      ],
+      "intent": [
+        140,
+        140
+      ],
+      "year_parameter": [
+        77,
+        77
+      ],
+      "numeric": [
+        35,
+        35
+      ],
+      "citations": [
+        220,
+        220
+      ],
+      "consistency_groups": [
+        20,
+        20
+      ],
+      "safety": [
+        21,
+        21
+      ],
+      "taxonomy_probes": [
+        47,
+        47
+      ]
+    },
+    "backend": [
+      217,
+      29
+    ],
+    "frontend": [
+      10,
+      0
+    ],
+    "browser": "passed"
+  }
+}

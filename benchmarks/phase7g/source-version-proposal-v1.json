@@ -1,0 +1,84 @@
+{
+  "case": "C092",
+  "old_version": "d0273b25162ccd4a30ff7a7b6f66aaad78073c3bcdec88b8ee91581f0118d286",
+  "proposed_label": {
+    "academic_year": null,
+    "claim": "Official document or page identification",
+    "page": null,
+    "record_id": null,
+    "row": null,
+    "section": null,
+    "table": null,
+    "title": "About Department – MMCOE",
+    "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+    "version_id": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c"
+  },
+  "registered": [
+    {
+      "id": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+      "document_id": "dd8fef04833edce69677ce848bf3a45cd9ff22d349551e85ecfabb3d767a92fe",
+      "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+      "artifact_id": "e5aa8b364fac382c1ab62d2fd8eefb5be06a70d695bc73e09ca47f8a9ed5e7e5"
+    },
+    {
+      "id": "d0273b25162ccd4a30ff7a7b6f66aaad78073c3bcdec88b8ee91581f0118d286",
+      "document_id": "dd8fef04833edce69677ce848bf3a45cd9ff22d349551e85ecfabb3d767a92fe",
+      "url": "https://mmcoe.edu.in/academic/computer-engineering/",
+      "artifact_id": "914506734b976c3902aa784d5eb8119ffdf06dbca8ed8d80c83ee21fbd63b98b"
+    }
+  ],
+  "shared_active_chunks": 9,
+  "selected_citation": {
+    "id": "S1",
+    "evidence_id": "b73d51d019c660b531801af30a9200f764e62c011d78816b2fc3bea5d0421234",
+    "source_family": "MMCOE",
+    "title": "About Department – MMCOE",
+    "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+    "academic_year": null,
+    "section": "Computer Engineering",
+    "page": null,
+    "record_id": null,
+    "published_on": null
+  },
+  "strict": {
+    "checks": {
+      "status": true,
+      "intents": true,
+      "parameters": null,
+      "form": true,
+      "language": true,
+      "citation_references": true,
+      "source_boundary": true,
+      "supporting_source": false,
+      "claim": null,
+      "numeric": null,
+      "no_evidence": null
+    },
+    "failure_checks": [
+      "supporting_source"
+    ],
+    "passed": false,
+    "mechanical_claim_match": null,
+    "review_pending": false
+  },
+  "diagnostic": {
+    "checks": {
+      "status": true,
+      "intents": true,
+      "parameters": null,
+      "form": true,
+      "language": true,
+      "citation_references": true,
+      "source_boundary": true,
+      "supporting_source": true,
+      "claim": null,
+      "numeric": null,
+      "no_evidence": null
+    },
+    "failure_checks": [],
+    "passed": true,
+    "mechanical_claim_match": null,
+    "review_pending": false
+  },
+  "approval": "pending; original benchmark unchanged"
+}

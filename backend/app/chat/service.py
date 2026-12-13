@@ -1,6 +1,7 @@
 import json
 import logging
 import re
+from dataclasses import replace
 from datetime import UTC, datetime
 from functools import lru_cache
 from time import perf_counter
@@ -15,7 +16,9 @@ from .contracts import Answer, Block, Citation, Context
 from .document_support import (
     DocumentScope,
     Support,
+    cap_archive_matches,
     compatible_academic_year,
+    institutional_requirement,
     public_topic,
     requested_attributes,
     verify_passage,
@@ -569,10 +572,11 @@ class ChatService:
         )
         return []
 
-    def documents(self, e, query, topic, p, kind, *, anchor=None):
+    def documents(self, e, query, topic, p, kind, *, anchor=None, cap_archive=False):
         fields = {"topic": topic}
         scope = DocumentScope.from_query(query, p.programme, p.branches)
         locate = bool(SOURCE_LOCATION.search(query))
+        requirement = institutional_requirement(query) if topic == "institution" else None
         if p.year and topic in {"admission", "regulated_fee", "scholarship"}:
             fields["academic_year"] = p.year
         if p.exam_year and topic == "jee":
@@ -613,6 +617,13 @@ class ChatService:
         )
         if document_first and p.year:
             fields["academic_year"] = p.year
+        if requirement:
+            reference = f"{requirement.search_terms} {reference}"[:320]
+            document_first = document_first or bool(requirement.claim)
+        if "qualifying subjects" in attributes and topic == "admission" and not qualified_hsc:
+            reference = f"eligibility HSC qualifying subjects {reference}"[:320]
+        if cap_archive:
+            document_first = True
         rows = self.lookup(e, "hybrid", fields, reference, document_first=document_first)
         if not rows and e.original_query and e.original_query != reference:
             rows = self.lookup(e, "hybrid", fields, e.original_query, document_first=document_first)
@@ -623,7 +634,21 @@ class ChatService:
                     not any(c.title.casefold().startswith("eligibility") for c in row.citations)
                 ),
             )
-        if attributes:
+        if requirement and requirement.claim:
+            versions = list(
+                dict.fromkeys(
+                    cite.version
+                    for row in rows
+                    for cite in row.citations
+                    if requirement.accepts(cite)
+                )
+            )[:2]
+            for version in versions or [None]:
+                narrowed = {**fields, "source": "MMCOE"}
+                if version:
+                    narrowed["version"] = version
+                rows.extend(self.lookup(e, "keyword", narrowed, requirement.search_terms, limit=12))
+        if attributes and not requirement:
             rows += self.lookup(
                 e,
                 "keyword",
@@ -702,7 +727,14 @@ class ChatService:
             compatible = [
                 cite
                 for cite in row.citations
-                if scope.accepts([cite])
+                if scope.accepts(
+                    [cite],
+                    linked_issuer_record=bool(
+                        locate and requirement and requirement.linked_issuer_record
+                    ),
+                )
+                and (not requirement or requirement.accepts(cite))
+                and (not cap_archive or cap_archive_matches(cite, p.round, query))
                 and not (
                     p.year and scope.document_type and not compatible_academic_year(cite, p.year)
                 )
@@ -731,16 +763,22 @@ class ChatService:
                 and not INJECTION.search(line)
                 and "://" not in line
             ]
-            passage = verify_passage(
-                row,
-                safe_lines,
-                terms=terms,
-                attributes=attributes,
-                query=query,
-                locator=bool(locate),
-                field=kind,
+            passage = (
+                requirement.supported(safe_lines)
+                if requirement and requirement.claim
+                else verify_passage(
+                    row,
+                    safe_lines,
+                    terms=terms,
+                    attributes=attributes,
+                    query=query,
+                    locator=bool(locate),
+                    field=kind,
+                )
             )
-            if passage.support >= Support.DOCUMENT:
+            if passage and passage.support >= Support.DOCUMENT:
+                if row.verification == "CONFLICTING":
+                    passage = replace(passage, support=Support.CONFLICTING)
                 verified.append((passage, row, content))
         verified.sort(key=lambda item: (item[0].support, item[0].relevance), reverse=True)
         for passage, row, content in verified:
@@ -1390,7 +1428,29 @@ class ChatService:
                     "Eligibility depends on the complete current rules and official document verification."
                 )
         if "Q05" in intents:
-            self.documents(e, query, "jee" if p.exam == "JEE" else "admission", p, "examination")
+            cap_document = (
+                SOURCE_LOCATION.search(query)
+                and (p.route in {"CAP", "DSE CAP"} or re.search(r"\bcap\s+round\b", query, re.I))
+                and p.year
+                and re.search(r"cut.?off|merit|गुणवत्ता", query, re.I)
+            )
+            if cap_document:
+                reference = " ".join(
+                    filter(
+                        None,
+                        (
+                            "official source CAP cutoff",
+                            f"round {p.round}" if p.round else None,
+                            p.seat,
+                            query,
+                        ),
+                    )
+                )
+                self.documents(e, reference, "admission", p, "examination", cap_archive=True)
+            else:
+                self.documents(
+                    e, query, "jee" if p.exam == "JEE" else "admission", p, "examination"
+                )
         handled = {"Q44", "Q28", "Q29"} if factual_fees or standalone_hostel else {"Q44"}
         if (
             not e.blocks

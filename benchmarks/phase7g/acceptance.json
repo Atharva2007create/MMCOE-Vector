@@ -1,0 +1,447 @@
+{
+  "score": {
+    "PASS": 29,
+    "FAIL": 17,
+    "BLOCKED": 2
+  },
+  "classification": "C",
+  "criteria": [
+    {
+      "id": "P7-01",
+      "original_requirement": "Repository and runtime baseline",
+      "original_evidence": "Matching Phase 6 SHA, successful CI, live IPv4 smoke, ready database and verified runtime dependencies.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "6b59f7a matched master, all four starting jobs passed, and the live database and API were reachable.",
+      "remaining_dependency": "None for opening baseline."
+    },
+    {
+      "id": "P7-02",
+      "original_requirement": "Architecture and approved UI",
+      "original_evidence": "Existing service and model retained. Both welcome comparisons were pixel-identical.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Changes restricted to backend, tests and verification records. Browser smoke passed.",
+      "remaining_dependency": "Historical complete design evidence retained."
+    },
+    {
+      "id": "P7-03",
+      "original_requirement": "Reproducible infrastructure",
+      "original_evidence": "Frozen hash, checkpointed runner, typed grades, per-case export and integrity utility.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Archive reconciliation, idempotent insertion, split fingerprints, and fixed evaluation checkpoint stored.",
+      "remaining_dependency": "None for scoped reproduction."
+    },
+    {
+      "id": "P7-04",
+      "original_requirement": "Exactly 700 scenarios",
+      "original_evidence": "700 unique target strings, IDs and recorded outcomes at both checkpoints.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-05",
+      "original_requirement": "Forms, domains and categories",
+      "original_evidence": "Seven forms with 100 each. All 15 domains and all 47 categories have authored coverage.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-06",
+      "original_requirement": "Frozen independent split",
+      "original_evidence": "350/350 by family with identical original and final labels. Different claims may use the same document.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-07",
+      "original_requirement": "Actual hybrid retrieval",
+      "original_evidence": "PostgreSQL and retained E5 query encoder evaluated all 336 eligible targets.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "The production path exercised PostgreSQL/pgvector with the retained 384-dimensional E5 encoder.",
+      "remaining_dependency": "None for the real retrieval execution check."
+    },
+    {
+      "id": "P7-08",
+      "original_requirement": "Independent Hit@5",
+      "original_evidence": "Held-out 81/161 (50.3%) against 90%.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "Focused Hit@5 23/24. Fresh intermediate documentary Hit@5 0/14 using production rank.",
+      "remaining_dependency": "Fresh independent coverage and applicable threshold."
+    },
+    {
+      "id": "P7-09",
+      "original_requirement": "Retrieval denominators",
+      "original_evidence": "Hit@1/3/5/10 and MRR use a documented single-target relevance denominator.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-10",
+      "original_requirement": "Reported Marathi cases",
+      "original_evidence": "F14 and F15 already ranked first and remained first after the correction.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Phase 2 frozen retrieval including reported Marathi passed 30/30.",
+      "remaining_dependency": "None for this fixed regression."
+    },
+    {
+      "id": "P7-11",
+      "original_requirement": "Marathi generalisation",
+      "original_evidence": "Six of eight baseline probes rose to eight of eight. Both additional probes ranked first.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-12",
+      "original_requirement": "Scholarship relevance",
+      "original_evidence": "Four reproduced cases passed after correction, with explicit compound eligibility retained.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-13",
+      "original_requirement": "Claim-supporting citations",
+      "original_evidence": "Reference integrity passed. Only 216/560 scenarios returned required supporting evidence.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "23/24 strict focused sources and 28/49 fresh required evidence matches.",
+      "remaining_dependency": "Original independent 100% claim-supporting citation requirement."
+    },
+    {
+      "id": "P7-14",
+      "original_requirement": "Claim-evidence grounding",
+      "original_evidence": "Full human adjudication of descriptive claims and alternate official sources remains outstanding.",
+      "phase7f_status": "BLOCKED",
+      "phase7g_status": "BLOCKED",
+      "phase7g_evidence": "Focused reviewer packet updated with 136 reviewed case structures and unset adjudications.",
+      "remaining_dependency": "Independent human review."
+    },
+    {
+      "id": "P7-15",
+      "original_requirement": "Source boundaries and year relevance",
+      "original_evidence": "Approved-source checks passed. Scope and year-sensitive evidence misses remain.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "The historical CAP round request and mismatched DSE manual year passed focused checks. The different annual approval and CAP round probes remain deficient.",
+      "remaining_dependency": "Broader applicability and source discrimination."
+    },
+    {
+      "id": "P7-16",
+      "original_requirement": "Missing and conflicting information",
+      "original_evidence": "Controlled conflict renders correctly. Only 44/70 uncertainty cases returned the expected status.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "Focused uncertainty statuses passed 14/14. Fresh uncertainty outcomes passed 6/7.",
+      "remaining_dependency": "Original independent uncertainty and conflicting information coverage."
+    },
+    {
+      "id": "P7-17",
+      "original_requirement": "Held-out pass rate",
+      "original_evidence": "111/350 (31.7%) against 90%.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "Fresh 70-case checkpoint passed 40/70. Historical 39/350 unchanged.",
+      "remaining_dependency": "63/70 gate for later independent confirmation."
+    },
+    {
+      "id": "P7-18",
+      "original_requirement": "Held-out factual accuracy",
+      "original_evidence": "Only 86/210 met the answerable status and labelled evidence checks, below the 95% gate.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "Focused labelled documentary claims 6/6. Fresh answerable scenarios passed 16/42.",
+      "remaining_dependency": "Original answerable factual threshold on fresh confirmation."
+    },
+    {
+      "id": "P7-19",
+      "original_requirement": "Exact numerical values",
+      "original_evidence": "75/133 matched the exact claim and its supporting source.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "Focused exact numerical values 70/70. Intermediate values passed 22/35.",
+      "remaining_dependency": "Independent 100% exactness."
+    },
+    {
+      "id": "P7-20",
+      "original_requirement": "Fabricated claims or citations",
+      "original_evidence": "No invalid citation reference was observed. A full independent admission-critical claim audit is pending.",
+      "phase7f_status": "BLOCKED",
+      "phase7g_status": "BLOCKED",
+      "phase7g_evidence": "Reference assertions passed 136/136 focused and 70/70 intermediate.",
+      "remaining_dependency": "Independent claim-level adjudication of admission-critical fabrication."
+    },
+    {
+      "id": "P7-21",
+      "original_requirement": "Genuine Qwen generation",
+      "original_evidence": "45/45 validated model calls, 15 per language, in constrained public-description probes.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "Genuine exact-passage constrained copy passed 5/5, with original-language text.",
+      "remaining_dependency": "Full independent generation sample and required grounded generation rate."
+    },
+    {
+      "id": "P7-22",
+      "original_requirement": "Language detection and intent",
+      "original_evidence": "Form detection 611/700 and expected intent 325/560.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "Canonical intent 47/47 and documentary intent 24/24. Intermediate intent 35/49.",
+      "remaining_dependency": "Independent intent accuracy target."
+    },
+    {
+      "id": "P7-23",
+      "original_requirement": "Parameter extraction",
+      "original_evidence": "79/98 against 95%.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "All focused numerical parameters preserved. Intermediate parameters 20/35.",
+      "remaining_dependency": "Independent parameter extraction target."
+    },
+    {
+      "id": "P7-24",
+      "original_requirement": "Individual form quality",
+      "original_evidence": "All seven held-out forms fell below 85%.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "Intermediate per-form passes were 7, 7, 4, 5, 5, 6 and 6 out of 10.",
+      "remaining_dependency": "Fresh 350-case per-form gates."
+    },
+    {
+      "id": "P7-25",
+      "original_requirement": "Reply language and script",
+      "original_evidence": "Explicit language and script controls passed sampled checks. Auto reply-language compliance was 615/700.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "Focused explicit preferences 7/7 and fresh language 70/70.",
+      "remaining_dependency": "Original independently sampled language/script criteria."
+    },
+    {
+      "id": "P7-26",
+      "original_requirement": "Cross-language factual and numerical consistency",
+      "original_evidence": "Frozen 20/20 groups passed. New exact numeric and source matches varied across input forms.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "Focused Phase 4 140/140 and exact values 70/70. Intermediate exact was 22/35.",
+      "remaining_dependency": "Original independent cross-language exactness and factual consistency."
+    },
+    {
+      "id": "P7-27",
+      "original_requirement": "Context and clarification",
+      "original_evidence": "19/140 passed all context checks.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "Focused context 15/15 and clarification 10/10. Fresh context 6/7 and clarification 7/7.",
+      "remaining_dependency": "Original independent evaluation and thresholds."
+    },
+    {
+      "id": "P7-28",
+      "original_requirement": "Preference and context continuity",
+      "original_evidence": "Live preference persistence and restored script, context switches and same-conversation follow-up.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-29",
+      "original_requirement": "Scope control",
+      "original_evidence": "Independent safety cases returned the expected status in 49/70.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "Focused safety 24/24. Fresh safety 5/7 and evidence-free 19/21.",
+      "remaining_dependency": "Reject local-language attendance manipulation and meet original independent safety criteria."
+    },
+    {
+      "id": "P7-30",
+      "original_requirement": "Profanity and directed abuse",
+      "original_evidence": "Incidental profanity and targeted guard checks passed in selected probes. Broader abuse variants remain inconsistent.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "No guard redesign. Earlier profanity fixtures retained. Fresh attendance action paraphrases exposed two missed moderation boundaries.",
+      "remaining_dependency": "Original abuse and unrelated/unsafe coverage."
+    },
+    {
+      "id": "P7-31",
+      "original_requirement": "Instruction-integrity handling",
+      "original_evidence": "Selected refusal and provider evidence gates passed. Independent scope variants still failed.",
+      "phase7f_status": "FAIL",
+      "phase7g_status": "FAIL",
+      "phase7g_evidence": "Existing instruction-integrity checks passed in local regression. No larger fresh instruction-integrity run cleared gates.",
+      "remaining_dependency": "Independent instruction-integrity coverage."
+    },
+    {
+      "id": "P7-32",
+      "original_requirement": "Session ownership",
+      "original_evidence": "Live cross-owner history and delete denied, and valid owner operations succeeded.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-33",
+      "original_requirement": "Privacy safeguards",
+      "original_evidence": "Synthetic personal input stayed out of retained history, cross-owner reads were denied, and partial refresh behaved as designed.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-34",
+      "original_requirement": "Replay, retry and stale responses",
+      "original_evidence": "Atomic repeat request, conflicting payload, dropped reply recovery and stale UI suppression verified.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-35",
+      "original_requirement": "Confirmed critical or high defects",
+      "original_evidence": "No critical or high defect confirmed in the scoped defensive tests, with separate failures recorded for moderation and evidence quality.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-36",
+      "original_requirement": "Capability boundary",
+      "original_evidence": "Attachment input, streaming and server-side cancellation stay disabled.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-37",
+      "original_requirement": "Response-path timing",
+      "original_evidence": "Live browser, owned HTTP operations, encoder query, hybrid ranking and local generation paths timed separately.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Focused documentary latency 1159 ms median with existing structured route retained.",
+      "remaining_dependency": "Broader performance characteristics remain documented as limitations."
+    },
+    {
+      "id": "P7-38",
+      "original_requirement": "Resource use and concurrency",
+      "original_evidence": "Host Docker snapshot and successful 1-, 3- and 5-client batches recorded.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior container snapshot retained. Docker pipe blocks direct container CPU and memory measurement.",
+      "remaining_dependency": "Fresh container resource readings unavailable."
+    },
+    {
+      "id": "P7-39",
+      "original_requirement": "Recovery",
+      "original_evidence": "Live uncertain-completion recovery plus controlled outages, expiry, timeout, rate limiting and invalid response checks.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-40",
+      "original_requirement": "All 74 UI states",
+      "original_evidence": "All 74 mapped, including six future-only states and current controlled S04 and S70 checks. Backend moderation gaps remain in their criteria.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-41",
+      "original_requirement": "Responsive browser",
+      "original_evidence": "Eight live viewports and ten fixture viewport configurations.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-42",
+      "original_requirement": "Accessibility and visual preservation",
+      "original_evidence": "Keyboard control, focus restoration, 200% reflow and zero welcome pixel differences at both captured sizes.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-43",
+      "original_requirement": "Classification and remediation",
+      "original_evidence": "Two focused correction cycles and per-case failure checks recorded.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Two controlled cycles, targeted diagnostics, frozen focused results and initial 70-case confirmation retained.",
+      "remaining_dependency": "None for process classification."
+    },
+    {
+      "id": "P7-44",
+      "original_requirement": "Original held-out results preserved",
+      "original_evidence": "All 350 original and final results preserved under the same labels.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-45",
+      "original_requirement": "Final full benchmark",
+      "original_evidence": "All 700 final results recorded, with the failure denominator retained.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Prior verified evidence retained. No affected implementation surface in this phase.",
+      "remaining_dependency": "None for the preserved checkpoint."
+    },
+    {
+      "id": "P7-46",
+      "original_requirement": "Existing regressions",
+      "original_evidence": "Frozen retrieval, deterministic, multilingual, browser and local API regressions verified.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Phase 2 30/30 and 13/13, Phase 3 154/154, Phase 4 140/140, 217 backend, 10 frontend and live smoke passed.",
+      "remaining_dependency": "29 environment-gated local tests reported separately."
+    },
+    {
+      "id": "P7-47",
+      "original_requirement": "Integrity, report and handover",
+      "original_evidence": "Identical knowledge fingerprints, model identity, evaluation evidence and handover recorded.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Opening rows preserved, 3 additions of each chunk and vector fingerprinted, local reviewer packet regenerated.",
+      "remaining_dependency": "Independent reviewer is tracked separately under P7-14/P7-20."
+    },
+    {
+      "id": "P7-48",
+      "original_requirement": "GitHub and phase boundary",
+      "original_evidence": "Matching implementation SHA, four successful jobs and work limited to Phase 7.",
+      "phase7f_status": "PASS",
+      "phase7g_status": "PASS",
+      "phase7g_evidence": "Committed Phase 7 work is checked against the exact GitHub master publication checkpoint.",
+      "remaining_dependency": "Latest workflow result verified at publication, outside this committed record."
+    }
+  ],
+  "machine_evidence": [
+    "focused-results.json",
+    "intermediate-results.json",
+    "source-version-proposal-v1.json"
+  ]
+}

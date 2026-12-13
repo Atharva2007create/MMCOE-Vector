@@ -5,7 +5,9 @@ from app.chat.contracts import Context
 from app.chat.document_support import (
     DocumentScope,
     Support,
+    cap_archive_matches,
     compatible_academic_year,
+    institutional_requirement,
     verify_passage,
 )
 from app.chat.query import plan_query
@@ -141,3 +143,29 @@ def test_stale_pdf_title_cannot_override_a_conflicting_filename_year():
     assert not compatible_academic_year(citation, "2023-24")
     citation.title = "Registration Manual"
     assert compatible_academic_year(citation, "2023-24")
+
+
+def test_cap_cutoff_locator_rejects_jee_faq_and_wrong_round():
+    correct = candidate(
+        "Engineering CAP 2025ENGG_CAP2_AI_CutOff.pdf", "https://example.invalid/cap/"
+    )
+    wrong_round = candidate(
+        "Engineering CAP Round I All India Cutoff", "https://example.invalid/cap/"
+    )
+    exam_faq = candidate("JEE Main information bulletin", "https://example.invalid/exams/")
+    assert cap_archive_matches(correct.citations[0], "2", "All India CAP cutoff")
+    assert not cap_archive_matches(wrong_round.citations[0], "2", "All India CAP cutoff")
+    assert not cap_archive_matches(exam_faq.citations[0], "2", "All India CAP cutoff")
+
+
+def test_hostel_fire_safety_requires_hostel_identity_and_a_matching_span():
+    proof = institutional_requirement("Does the hostel have fire extinguishers?")
+    assert proof is not None
+    generic = candidate("Accreditation", "https://example.invalid/quality/")
+    hostel = candidate("Student Hostel", "https://example.invalid/facilities/hostel/")
+    assert not proof.accepts(generic.citations[0])
+    assert proof.accepts(hostel.citations[0])
+    assert not proof.supported(["The hostel has a reading room."])
+    assert (
+        proof.supported(["Facilities include a fire protection system."]).support == Support.DIRECT
+    )
