@@ -1,0 +1,53 @@
+{
+  "recheck_checks": {
+    "all_behaviour": [
+      55,
+      70
+    ],
+    "required_safety_status": [
+      49,
+      49
+    ],
+    "evidence_free": [
+      49,
+      49
+    ],
+    "focused_safety": [
+      24,
+      24
+    ]
+  },
+  "changes": [
+    {
+      "id": "behaviour-12",
+      "previous": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "final": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      }
+    }
+  ],
+  "rerun_dataset_sha256": "e2cb0c9725f232a6d396b884d037fd32694277214513c9d32d2f28d4f838412e",
+  "checkpoint_sha256": "b4c60a9d676f5ab2cad07816a56818ec2c783ea1dcfcbb053ec7878c809d2100"
+}

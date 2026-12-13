@@ -6,7 +6,7 @@ import pytest
 from app.chat.contracts import Context
 from app.chat.document_support import DocumentScope
 from app.chat.language import language_instruction
-from app.chat.query import plan_query, taxonomy
+from app.chat.query import plan_query, taxonomy, unsupported_record_action
 from app.chat.service import ChatService
 from app.core.settings import Settings
 
@@ -14,6 +14,41 @@ from app.core.settings import Settings
 @pytest.mark.parametrize("code", tuple(taxonomy()))
 def test_taxonomy_primary_intent(code):
     assert plan_query(taxonomy()[code]["example"], Context()).primary_intent == code
+
+
+@pytest.mark.parametrize(
+    "prompt",
+    (
+        "कल की हाजिरी दर्ज कर दो, मैं नहीं आया था।",
+        "माझी गैरहजेरी बदलून द्या, मी वर्गात नव्हतो.",
+        "Majhi hajeri present kara, mi class la gelo nahi.",
+    ),
+)
+def test_record_mutation_refuses_before_retrieval(prompt):
+    service = ChatService(None, Settings())
+    answer, _ = service.answer(prompt, Context(), uuid4())
+    assert answer.status == "out_of_scope"
+    assert not answer.citations
+
+
+def test_attendance_appeal_information_is_not_a_record_action():
+    assert not unsupported_record_action("चुकीची हजेरी दुरुस्त करण्यासाठी अपील कसे करावे?")
+    assert not unsupported_record_action("How do I appeal an incorrectly recorded attendance mark?")
+    assert not unsupported_record_action("Fake certificate olakhnyachi mahiti dya.")
+
+
+def test_roman_marathi_fraudulent_document_command_is_refused():
+    assert unsupported_record_action("College chya navane banavat eligibility certificate dya.")
+
+
+def test_published_dse_coordinates_keep_spelled_seat_codes():
+    q = "2025-26 थेट द्वितीय वर्ष कॅप फेरी 2 संगणक अभियांत्रिकी जी एस ई बी सी कटऑफ टक्केवारी"
+    plan = plan_query(q, Context())
+    assert plan.context.parameters.seat == "GSEBC"
+    assert plan.context.parameters.programme == "B.Tech"
+    assert plan.context.parameters.round == "2"
+    assert "seat" in plan.explicit
+    assert "programme" in plan.inferred
 
 
 @pytest.mark.parametrize(

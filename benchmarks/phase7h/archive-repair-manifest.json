@@ -1,0 +1,37 @@
+[
+  {
+    "version": "33fd3aadd70b02fd4c6dc83deebfc390f6bc06e2d81dd3ee0006e54828eadc86",
+    "raw_sha256": "d4153e74127ec68e06ecfe1aca73a5726e086609ad46faf3f32f9dc43370b230",
+    "section": "Official announcement title",
+    "verification": "Exact public article heading from retained official HTML. No body or unpublished admission claim indexed.",
+    "extract": "article_title"
+  },
+  {
+    "version": "6a10be6a173047ebfc7ff7e4be427b625fec447bd3bda89fb8e1c141bb04f9aa",
+    "raw_sha256": "17a80b77041af0396906d06d27f4ed5f90fc2ed3af8c00496cc2e7c830a3cff4",
+    "section": "Official announcement title",
+    "verification": "Exact public article heading from retained official HTML. No body or unpublished admission claim indexed.",
+    "extract": "article_title"
+  },
+  {
+    "version": "6cfd4edb8ae24958b7d29ecc04a7807344bcc812137452c8eab48176f4d025e2",
+    "raw_sha256": "235f7e026d68c557e0faa064110f4b42c900bb3f287f26179092ed9c37e6fe70",
+    "section": "Official announcement title",
+    "verification": "Exact public article heading from retained official HTML. No body or unpublished admission claim indexed.",
+    "extract": "article_title"
+  },
+  {
+    "version": "94d952d9c15fb69fc1ecde0c55fb953e5cbaec2d95856360ab4378023c69cf86",
+    "raw_sha256": "fda8beabe7f35f14f66eb12d3bf2d619fd3c9a413575f03a06ce1c413814a76c",
+    "section": "Official announcement title",
+    "verification": "Exact public article heading from retained official HTML. No body or unpublished admission claim indexed.",
+    "extract": "article_title"
+  },
+  {
+    "version": "d4ad4b6cb29e7ae3d468cf5d3f7771af9ed3a2bde5fa75cd3f5ed098a5600f65",
+    "raw_sha256": "eef78f87862539189523b4812a219f7935b63d73a74acd9dffa749a31e4d891b",
+    "section": "Official announcement title",
+    "verification": "Exact public article heading from retained official HTML. No body or unpublished admission claim indexed.",
+    "extract": "article_title"
+  }
+]

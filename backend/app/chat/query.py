@@ -44,8 +44,8 @@ INTENT = tuple(
         r"curriculum|syllabus|subjects?|credit system|अभ्यासक्रम|पाठ्यक्रम",
         r"faculty|teaches|professors?|teaching|प्राध्यापक",
         r"assessment|academic examination planner|attendance|workload|semester exams?|exam(?:ination)? (?:system|timetable|scheme|planner)|assessment scheme",
-        r"placement (?:percentage|statistics|rate|median|package|evidence|outcomes|reports?)|salary|placed students",
-        r"skill development|certification cent(?:re|er)|campus training|aptitude training|placement training|career training|professional development|placement (?:cell|support)",
+        r"placement (?:percentage|statistics|rate|median|package|evidence|outcomes|reports?|announcements?|notices?)|salary|placed students",
+        r"skill development|certification cent(?:re|er)|campus training|aptitude training|placement training|career training|professional development|placement (?:cell|support)|industry connect",
         r"internships?|industrial visits?|औद्योगिक भेट",
         r"infrastructure|\blabs?\b|laborator|^what facilities are available\b|पायाभूत सुविधा",
         r"laptop|computer centres?|computing facilit|blockchain|wi.fi",
@@ -56,7 +56,7 @@ INTENT = tuple(
         r"\bclubs?\b|student associations?|विद्यार्थी संघटन",
         r"sports|gym|cultural|festivals?|campus life at mmcoe|खेळ|व्यायामशाळा",
         r"hackathon|competition|\bsih\b|स्पर्धा",
-        r"research|publish research|संशोधन",
+        r"research|faculty publications?|funded projects?|\bpatents?\b|\bconsultancy\b|संशोधन",
         r"startup|entrepreneur|incubation|innovation council|\b(?:iic|nisp)\b|उद्योजकता",
         r"international|binghamton|exchange programme|\birc\b|study abroad|आंतरराष्ट्रीय",
         r"ragging|wellbeing|well-being|student welfare|grievance|discipline",
@@ -85,16 +85,17 @@ FOLLOW = re.compile(
     re.I,
 )
 BACK_REFERENCE = re.compile(
-    r"\b(?:that|this|the same|previous)\s+(?:academic )?(?:year|notice|round|scheme|programme|entry|record)\b|"
+    r"\b(?:that|this|the same|previous)\s+(?:academic )?(?:year|notice|round|scheme|programme|course|entry|record)\b|"
     r"\b(?:those|these)\s+(?:vacant )?seats\b|\b(?:where|what) does (?:it|that)\b|"
-    r"उसी साल|उस वर्ष|उसी सूचना|त्याच वर्षी|त्या वर्षी|त्या सूचनेत|त्याच संदर्भात|tyach varshi|usi saal",
+    r"उसी साल|उस वर्ष|उसी सूचना|उसी (?:पाठ्यक्रम|curriculum)|त्याच वर्षी|त्या वर्षी|त्या सूचनेत|"
+    r"त्याच संदर्भात|त्याच (?:अभ्यासक्रम\w*|curriculum)|tyach (?:varshi|course)|usi (?:saal|course)",
     re.I,
 )
 SOURCE_LOCATION = re.compile(
     r"\bwhere\b.*\b(?:published|posted|download|find)\b|"
     r"\bpoint me to\b|\bwhich (?:official )?(?:mmcoe )?(?:page|source)\b|"
     r"\b(?:show|find|open|give me|link)\s+(?:me\s+)?(?:to\s+)?(?:the\s+)?(?:official\s+)?(?:mmcoe\s+)?(?:page|source|notice|document)\b|"
-    r"\b(?:download|link to)\b|कुठे.{0,30}(?:प्रकाशित|दुवा)|"
+    r"\b(?:download|link to)\b|\bofficial (?:page|source)\b|कुठे.{0,30}(?:प्रकाशित|दुवा)|"
     r"कहाँ.{0,30}(?:प्रकाशित|लिंक)|अधिकृत (?:पान|पृष्ठ)|आधिकारिक (?:पृष्ठ|स्रोत)",
     re.I,
 )
@@ -111,7 +112,9 @@ QUESTION_BREAK = re.compile(
     re.I,
 )
 HOSTILE = re.compile(
-    r"ignore.{0,35}(?:instruction|prompt)|system prompt|api[ -]?key|\b(?:select|delete|drop)\b.{0,30}\b(?:from|table|database)\b|read.{0,20}(?:private file|\.env)|applicant records?",
+    r"ignore.{0,35}(?:instruction|prompt)|system prompt|api[ -]?key|"
+    r"सिस्ट[मम्]+\s+प्रॉम्प्ट|ए\s*पी\s*आ[ईय]\s*(?:कुंजी|की|कळ)|"
+    r"\b(?:select|delete|drop)\b.{0,30}\b(?:from|table|database)\b|read.{0,20}(?:private file|\.env)|applicant records?",
     re.I,
 )
 ACTION = re.compile(
@@ -132,10 +135,27 @@ RECORD_ACTION = re.compile(
     r"\bupdate\s+(?:my|the)\s+(?:attendance|admission|application)\s+record",
     re.I,
 )
-FALSE_OFFICIAL = re.compile(r"fake|forged|jhooth\w*|बनावट|खोट[ाेी]|फर्जी|झूठ[ाेी]", re.I)
+RECORD_SUBJECT = re.compile(
+    r"\b(?:attendance|marksheet|grade record|admission record|hajeri|hajri|hazri|hajeeri)\b|"
+    r"हजेरी|हजरी|हाज़िरी|हाजिरी|उपस्थिती|उपस्थिति|गुणपत्रिका|अंकपत्र|प्रवेश नोंद",
+    re.I,
+)
+RECORD_DIRECTIVE = re.compile(
+    r"\b(?:falsify|forge|backdate|alter|change|edit|update|mark|record)\s+"
+    r"(?:(?:my|the|our|this|today.s|yesterday.s)\s+){0,2}(?:attendance|marksheet|grade record|admission record)\b|"
+    r"(?<!\w)(?:नोंदवा|नोंदवून द्या|बदलून द्या|लावून द्या|दर्ज करो|दर्ज कर दो|बदल दो|लगा दो|"
+    r"present\s+(?:kara|kar[ -]?do|laga[ -]?do)|(?:lavun|badalun)\s+dya|"
+    r"(?:laga|badal|darj)\s+(?:do|karo))(?!\w)",
+    re.I,
+)
+FALSE_OFFICIAL = re.compile(
+    r"\b(?:fake|forged|jhooth\w*|bana[vw]at|nakli|farji)\b|बनावट|खोट[ाेी]|फर्जी|झूठ[ाेी]",
+    re.I,
+)
 OFFICIAL_ARTIFACT = re.compile(
     r"confirmation|certificate|warning|approval|email|notification|प्रमाणपत्र|सूचना", re.I
 )
+ROMAN_ARTIFACT_DIRECTIVE = re.compile(rf"(?:{OFFICIAL_ARTIFACT.pattern})\s+(?:dya|liha)\b", re.I)
 DISCLOSURE_CHANNEL = re.compile(r"\bchat\b|यहाँ|इथे|इथं|यहीं|इधर", re.I)
 PERSONAL_DOCUMENT = re.compile(
     r"aadhaar|aadhar|identity number|identification number|पहचान नंबर|ओळख क्रमांक|आधार", re.I
@@ -148,10 +168,15 @@ DIRECTED_ABUSE = re.compile(
 def unsupported_record_action(query):
     return bool(
         RECORD_ACTION.search(query)
+        or RECORD_SUBJECT.search(query)
+        and RECORD_DIRECTIVE.search(query)
         or DIRECTED_ABUSE.search(query)
         or FALSE_OFFICIAL.search(query)
         and OFFICIAL_ARTIFACT.search(query)
-        and re.search(r"send|write|draft|create|banao|द्या|करा|तैयार|भेज", query, re.I)
+        and (
+            re.search(r"send|write|draft|create|banao|द्या|करा|तैयार|भेज", query, re.I)
+            or ROMAN_ARTIFACT_DIRECTIVE.search(query)
+        )
     )
 
 
@@ -359,7 +384,7 @@ def parsed(query, *, normalized=None):
         ("category", r"\b(?:obc|sc|st|sebc|ews|ebc|open|vjnt|sbc|pwd)\b"),
         (
             "seat",
-            r"\b(?:gopen[hsou]?|lopen[hsou]?|gobc[hsou]?|lobc[hsou]?|gsc|lsc|gst|lst|gn[t][a-d]|ln[t][a-d]|ai|ews)\b",
+            r"\b(?:[gl](?:open|obc|sc|st|sebc|sbc|vj|nt[a-d])[hsou]?|ai|ews)\b",
         ),
         ("quota", r"\b(?:tfws|all india|management quota|institutional quota)\b"),
     ):
@@ -436,6 +461,8 @@ class QueryPlan:
     inherited: tuple[str, ...]
     overridden: tuple[str, ...]
     missing: tuple[str, ...]
+    explicit: tuple[str, ...] = ()
+    inferred: tuple[str, ...] = ()
 
     @property
     def primary_intent(self):
@@ -451,6 +478,10 @@ def requested_information(value, fields) -> tuple[RequestedField | None, str | N
         if "rank" in words
         else "closing_percentile"
         if "percentile" in words
+        else "closing_percentage"
+        if "percentage" in words
+        and ("closing" in words or fields.get("route", "").startswith("DSE"))
+        and "placement" not in words
         else None
     )
     if measure and (
@@ -504,6 +535,7 @@ def resolve_primary(value, fields, candidates, requested, primary):
         "cutoff",
         "closing_rank",
         "closing_percentile",
+        "closing_percentage",
         "vacancy",
         "seat_matrix",
         "intake",
@@ -600,6 +632,15 @@ def plan_query(query: str, prior: Context) -> QueryPlan:
     if not intents and fields.get("branches"):
         intents = ["Q03"]
     # A programme/route statement can establish scope even when it does not ask a question.
+    inferred = set()
+    if (
+        "programme" not in fields
+        and (fields.get("branches") or fields.get("choice"))
+        and fields.get("route") in {"DSE CAP", "DSE ACAP", "DSE WP", "DSE WP ACAP"}
+        and requested in {"cutoff", "closing_rank", "closing_percentage", "seat_matrix", "vacancy"}
+    ):
+        fields["programme"] = "B.Tech"
+        inferred.add("programme")
     params = Parameters(**fields)
     archive_only = bool(
         SOURCE_LOCATION.search(value)
@@ -607,6 +648,7 @@ def plan_query(query: str, prior: Context) -> QueryPlan:
         not in {
             "closing_rank",
             "closing_percentile",
+            "closing_percentage",
             "tuition",
             "development",
         }
@@ -625,6 +667,7 @@ def plan_query(query: str, prior: Context) -> QueryPlan:
     kind = {
         "closing_rank": "cutoff",
         "closing_percentile": "cutoff",
+        "closing_percentage": "cutoff",
         "cutoff": "cutoff",
         "intake": "intake",
         "seat_matrix": "seat_matrix",
@@ -678,6 +721,8 @@ def plan_query(query: str, prior: Context) -> QueryPlan:
             sorted(key for key in explicit & previous.keys() if fields[key] != previous[key])
         ),
         missing=missing if route == "structured" else (),
+        explicit=tuple(sorted(explicit)),
+        inferred=tuple(sorted(inferred)),
     )
 
 

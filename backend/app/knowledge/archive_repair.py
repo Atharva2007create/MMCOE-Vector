@@ -7,6 +7,7 @@ from functools import lru_cache
 from hashlib import file_digest
 from pathlib import Path
 
+from bs4 import BeautifulSoup
 from sqlalchemy import text
 
 from app.ingestion.__main__ import DATA, save
@@ -131,7 +132,18 @@ def apply_passages(engine, reviewed, encoder=None):
                 or not excerpt["verification"].strip()
             ):
                 raise ValueError(f"Unverified archive provenance for {version['id']}")
-            body = excerpt["text"].strip()
+            if excerpt.get("extract") == "article_title":
+                raw = archive_file(version["raw_path"], "raw")
+                if version["kind"] != "html" or raw is None:
+                    raise ValueError("Article-title recovery requires archived HTML")
+                article = BeautifulSoup(raw.read_bytes(), "html.parser").select_one(
+                    "article .entry-title"
+                )
+                if article is None:
+                    raise ValueError("Reviewed article title is absent")
+                body = " ".join(article.get_text(" ", strip=True).split())
+            else:
+                body = excerpt["text"].strip()
             if not 35 <= len(body) <= 1600 or any(
                 guard.search(body) for guard in (CANDIDATES, RISK, PERSON_COLUMNS)
             ):

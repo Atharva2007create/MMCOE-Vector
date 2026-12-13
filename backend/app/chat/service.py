@@ -14,6 +14,7 @@ from app.knowledge.terminology import requires_confirmation
 
 from .contracts import Answer, Block, Citation, Context
 from .document_support import (
+    ArchiveIdentity,
     DocumentScope,
     Support,
     cap_archive_matches,
@@ -282,7 +283,9 @@ class ChatService:
         self.settings = settings
         self.provider = provider
 
-    def lookup(self, evidence, mode, fields, query="", *, limit=None, document_first=False):
+    def lookup(
+        self, evidence, mode, fields, query="", *, limit=None, document_first=False, identity=None
+    ):
         if evidence.calls >= 8:
             evidence.limits.append(
                 "This request spans more topics than can be checked in one reply."
@@ -298,6 +301,8 @@ class ChatService:
                 query=query[:320],
                 limit=limit or (9 if mode == "structured" else 5),
                 document_first=document_first,
+                document_kind=identity.kind if identity else None,
+                document_department=identity.department if identity else None,
                 filters=SearchFilters(**fields),
             )
         )
@@ -511,6 +516,10 @@ class ChatService:
                 ):
                     e.limits.append("The archived cutoff lacks the requested merit measure.")
                     continue
+                if requested == "closing_percentage" and row.record.get("unit") != "PERCENT":
+                    e.limits.append(
+                        "This is the published merit cutoff in the record's displayed unit. A marks percentage requires separate official evidence."
+                    )
                 record_format = (
                     f"{amount} percentile"
                     if row.record.get("unit") == "PERCENTILE"
@@ -577,6 +586,11 @@ class ChatService:
         scope = DocumentScope.from_query(query, p.programme, p.branches)
         locate = bool(SOURCE_LOCATION.search(query))
         requirement = institutional_requirement(query) if topic == "institution" else None
+        identity = (
+            ArchiveIdentity.from_query(query, p.branches)
+            if locate and topic == "institution"
+            else None
+        )
         if p.year and topic in {"admission", "regulated_fee", "scholarship"}:
             fields["academic_year"] = p.year
         if p.exam_year and topic == "jee":
@@ -620,13 +634,27 @@ class ChatService:
         if requirement:
             reference = f"{requirement.search_terms} {reference}"[:320]
             document_first = document_first or bool(requirement.claim)
+        if identity:
+            reference = " ".join(filter(None, (identity.department, identity.kind, reference)))[
+                :320
+            ]
+            document_first = True
         if "qualifying subjects" in attributes and topic == "admission" and not qualified_hsc:
             reference = f"eligibility HSC qualifying subjects {reference}"[:320]
         if cap_archive:
             document_first = True
-        rows = self.lookup(e, "hybrid", fields, reference, document_first=document_first)
+        rows = self.lookup(
+            e, "hybrid", fields, reference, document_first=document_first, identity=identity
+        )
         if not rows and e.original_query and e.original_query != reference:
-            rows = self.lookup(e, "hybrid", fields, e.original_query, document_first=document_first)
+            rows = self.lookup(
+                e,
+                "hybrid",
+                fields,
+                e.original_query,
+                document_first=document_first,
+                identity=identity,
+            )
         if qualified_hsc:
             rows = sorted(
                 rows,
@@ -716,7 +744,12 @@ class ChatService:
         if locate and not (qualified_hsc or anchor or attributes):
             if e.original_query and e.original_query != reference:
                 variants = self.lookup(
-                    e, "hybrid", fields, e.original_query, document_first=document_first
+                    e,
+                    "hybrid",
+                    fields,
+                    e.original_query,
+                    document_first=document_first,
+                    identity=identity,
                 )
                 seen = {row.id for row in rows}
                 rows.extend(row for row in variants if row.id not in seen)
@@ -734,6 +767,7 @@ class ChatService:
                     ),
                 )
                 and (not requirement or requirement.accepts(cite))
+                and (not identity or identity.accepts(cite))
                 and (not cap_archive or cap_archive_matches(cite, p.round, query))
                 and not (
                     p.year and scope.document_type and not compatible_academic_year(cite, p.year)
@@ -1467,19 +1501,26 @@ class ChatService:
                 if "Q43" in intents and re.search(r"counsell|समुपदेशन", query, re.I)
                 else None
             )
-            if not intents & {
-                "Q04",
-                "Q06",
-                "Q09",
-                "Q10",
-                "Q12",
-                "Q13",
-                "Q14",
-                "Q15",
-                "Q16",
-                "Q17",
-                "Q44",
-            } and self.public_description(e, query, p):
+            if (
+                not (
+                    SOURCE_LOCATION.search(query) and ArchiveIdentity.from_query(query, p.branches)
+                )
+                and not intents
+                & {
+                    "Q04",
+                    "Q06",
+                    "Q09",
+                    "Q10",
+                    "Q12",
+                    "Q13",
+                    "Q14",
+                    "Q15",
+                    "Q16",
+                    "Q17",
+                    "Q44",
+                }
+                and self.public_description(e, query, p)
+            ):
                 return clarification
             self.documents(e, query, "institution", p, "institutional", anchor=anchor)
         if "Q46" in intents and not e.blocks:

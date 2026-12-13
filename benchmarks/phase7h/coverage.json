@@ -1,0 +1,970 @@
+{
+  "reconciled_versions": 683,
+  "additional_review_rows": 205,
+  "review_decisions": {
+    "Existing archive policy: technical tables, FRA data or feed; passage search disabled. Exact records linked where available.": 89,
+    "Unverified eligibility, incomplete article body, linked artifact or document-specific provenance requires manual review.": 77,
+    "Image-only sampled pages; local transcription or OCR and review required.": 12,
+    "Archived evidence accessible through structured records, subject to approved applicability.": 16,
+    "Alternate reviewed import provenance; standard archive-object checksum did not establish compatibility.": 4,
+    "Verified public activity title reviewed for bounded catalogue recovery.": 5,
+    "Raw path missing; verified searchable extraction remains. Reacquisition must be checked against original version.": 2
+  },
+  "coverage_matrix": [
+    {
+      "domain": "KD-01",
+      "domain_name": "Institutional information",
+      "category": "Q01",
+      "name": "General college information",
+      "tagged_chunks": 118,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-01",
+      "domain_name": "Institutional information",
+      "category": "Q02",
+      "name": "Accreditation, ranking and recognition",
+      "tagged_chunks": 304,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-02",
+      "domain_name": "Courses and branch guidance",
+      "category": "Q03",
+      "name": "Courses and programmes",
+      "tagged_chunks": 1180,
+      "sources": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2017-18",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-03",
+      "domain_name": "Eligibility and entrance examinations",
+      "category": "Q04",
+      "name": "Admission eligibility",
+      "tagged_chunks": 66,
+      "sources": [
+        "MAHA_CET",
+        "NTA_JEE"
+      ],
+      "years": [
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-03",
+      "domain_name": "Eligibility and entrance examinations",
+      "category": "Q05",
+      "name": "Entrance exams and merit",
+      "tagged_chunks": 41,
+      "sources": [
+        "MAHA_CET",
+        "NTA_JEE"
+      ],
+      "years": [
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-04",
+      "domain_name": "Cutoffs and admission chances",
+      "category": "Q06",
+      "name": "Cutoffs and admission chances",
+      "tagged_chunks": 36,
+      "sources": [
+        "MAHA_CET"
+      ],
+      "years": [
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-05",
+      "domain_name": "Admission procedures and quotas",
+      "category": "Q07",
+      "name": "CAP admission process",
+      "tagged_chunks": 37,
+      "sources": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-05",
+      "domain_name": "Admission procedures and quotas",
+      "category": "Q08",
+      "name": "Institutional quota and ACAP",
+      "tagged_chunks": 36,
+      "sources": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2024-25",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-05",
+      "domain_name": "Admission procedures and quotas",
+      "category": "Q09",
+      "name": "Reservation and special categories",
+      "tagged_chunks": 3,
+      "sources": [
+        "MAHA_CET"
+      ],
+      "years": [
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-05",
+      "domain_name": "Admission procedures and quotas",
+      "category": "Q10",
+      "name": "Direct second-year engineering",
+      "tagged_chunks": 76,
+      "sources": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2017-18",
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-05",
+      "domain_name": "Admission procedures and quotas",
+      "category": "Q11",
+      "name": "Postgraduate and doctoral admissions",
+      "tagged_chunks": 196,
+      "sources": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-06",
+      "domain_name": "Documents and deadlines",
+      "category": "Q12",
+      "name": "Admission documents",
+      "tagged_chunks": 36,
+      "sources": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-06",
+      "domain_name": "Documents and deadlines",
+      "category": "Q13",
+      "name": "Application and reporting",
+      "tagged_chunks": 71,
+      "sources": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2024-25",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-06",
+      "domain_name": "Documents and deadlines",
+      "category": "Q14",
+      "name": "Admission dates and deadlines",
+      "tagged_chunks": 59,
+      "sources": [
+        "MAHA_CET",
+        "MMCOE",
+        "NTA_JEE"
+      ],
+      "years": [
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-07",
+      "domain_name": "Fees and financial assistance",
+      "category": "Q15",
+      "name": "Fees and education expenses",
+      "tagged_chunks": 119,
+      "sources": [
+        "MAHADBT",
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21"
+      ]
+    },
+    {
+      "domain": "KD-07",
+      "domain_name": "Fees and financial assistance",
+      "category": "Q16",
+      "name": "Fee payment, cancellation and refunds",
+      "tagged_chunks": 5,
+      "sources": [
+        "MAHADBT",
+        "MMCOE"
+      ],
+      "years": [
+        "2017-18",
+        "2020-21"
+      ]
+    },
+    {
+      "domain": "KD-07",
+      "domain_name": "Fees and financial assistance",
+      "category": "Q17",
+      "name": "Scholarships and financial assistance",
+      "tagged_chunks": 455,
+      "sources": [
+        "MAHADBT",
+        "MMCOE"
+      ],
+      "years": []
+    },
+    {
+      "domain": "KD-02",
+      "domain_name": "Courses and branch guidance",
+      "category": "Q18",
+      "name": "Branch selection and career guidance",
+      "tagged_chunks": 23,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2007-08",
+        "2020-21",
+        "2021-22",
+        "2024-25"
+      ]
+    },
+    {
+      "domain": "KD-08",
+      "domain_name": "Academics and faculty",
+      "category": "Q19",
+      "name": "Academic structure and curriculum",
+      "tagged_chunks": 282,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2019-20",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-08",
+      "domain_name": "Academics and faculty",
+      "category": "Q20",
+      "name": "Teaching methodology and faculty",
+      "tagged_chunks": 237,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2024-25",
+        "2025-26"
+      ]
+    },
+    {
+      "domain": "KD-08",
+      "domain_name": "Academics and faculty",
+      "category": "Q21",
+      "name": "Workload and examination system",
+      "tagged_chunks": 13,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2022-23",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-09",
+      "domain_name": "Placements and internships",
+      "category": "Q22",
+      "name": "Placement statistics and career outcomes",
+      "tagged_chunks": 1,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": []
+    },
+    {
+      "domain": "KD-09",
+      "domain_name": "Placements and internships",
+      "category": "Q23",
+      "name": "Placement training and professional development",
+      "tagged_chunks": 12,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2020-21",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-09",
+      "domain_name": "Placements and internships",
+      "category": "Q24",
+      "name": "Internships and industry exposure",
+      "tagged_chunks": 798,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2019-20",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-10",
+      "domain_name": "Infrastructure and accommodation",
+      "category": "Q25",
+      "name": "Campus infrastructure",
+      "tagged_chunks": 350,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-10",
+      "domain_name": "Infrastructure and accommodation",
+      "category": "Q26",
+      "name": "Technology and computing facilities",
+      "tagged_chunks": 367,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-10",
+      "domain_name": "Infrastructure and accommodation",
+      "category": "Q27",
+      "name": "Library and learning resources",
+      "tagged_chunks": 8,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-10",
+      "domain_name": "Infrastructure and accommodation",
+      "category": "Q28",
+      "name": "Hostel and accommodation",
+      "tagged_chunks": 2,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2024-25"
+      ]
+    },
+    {
+      "domain": "KD-10",
+      "domain_name": "Infrastructure and accommodation",
+      "category": "Q29",
+      "name": "Mess, canteen and food",
+      "tagged_chunks": 14,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-14",
+      "domain_name": "Location and official assistance",
+      "category": "Q30",
+      "name": "Location, transportation and connectivity",
+      "tagged_chunks": 106,
+      "sources": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2019-20",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-11",
+      "domain_name": "Campus life and student welfare",
+      "category": "Q31",
+      "name": "Clubs and student organisations",
+      "tagged_chunks": 11,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21"
+      ]
+    },
+    {
+      "domain": "KD-11",
+      "domain_name": "Campus life and student welfare",
+      "category": "Q32",
+      "name": "Sports, culture and campus life",
+      "tagged_chunks": 14,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2024-25"
+      ]
+    },
+    {
+      "domain": "KD-11",
+      "domain_name": "Campus life and student welfare",
+      "category": "Q33",
+      "name": "Hackathons and competitions",
+      "tagged_chunks": 79,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2023-24",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-12",
+      "domain_name": "Research and entrepreneurship",
+      "category": "Q34",
+      "name": "Research and development",
+      "tagged_chunks": 57,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-12",
+      "domain_name": "Research and entrepreneurship",
+      "category": "Q35",
+      "name": "Startup and entrepreneurship",
+      "tagged_chunks": 57,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2024-25",
+        "2025-26"
+      ]
+    },
+    {
+      "domain": "KD-13",
+      "domain_name": "International opportunities",
+      "category": "Q36",
+      "name": "International opportunities and higher study",
+      "tagged_chunks": 7,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07"
+      ]
+    },
+    {
+      "domain": "KD-11",
+      "domain_name": "Campus life and student welfare",
+      "category": "Q37",
+      "name": "Safety, discipline and wellbeing",
+      "tagged_chunks": 5,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2017-18",
+        "2020-21"
+      ]
+    },
+    {
+      "domain": "KD-11",
+      "domain_name": "Campus life and student welfare",
+      "category": "Q38",
+      "name": "Accessibility and inclusive education",
+      "tagged_chunks": 12,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": []
+    },
+    {
+      "domain": "KD-08",
+      "domain_name": "Academics and faculty",
+      "category": "Q39",
+      "name": "First-year transition and onboarding",
+      "tagged_chunks": 100,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2022-23",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-11",
+      "domain_name": "Campus life and student welfare",
+      "category": "Q40",
+      "name": "Alumni network and success stories",
+      "tagged_chunks": 80,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2022-23",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-15",
+      "domain_name": "Personalised admission guidance",
+      "category": "Q41",
+      "name": "Parent-specific enquiries",
+      "tagged_chunks": 0,
+      "sources": null,
+      "years": null
+    },
+    {
+      "domain": "KD-15",
+      "domain_name": "Personalised admission guidance",
+      "category": "Q42",
+      "name": "College comparison and decision-making",
+      "tagged_chunks": 23,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2007-08",
+        "2020-21",
+        "2021-22",
+        "2024-25"
+      ]
+    },
+    {
+      "domain": "KD-14",
+      "domain_name": "Location and official assistance",
+      "category": "Q43",
+      "name": "Campus visits and counselling",
+      "tagged_chunks": 0,
+      "sources": null,
+      "years": null
+    },
+    {
+      "domain": "KD-14",
+      "domain_name": "Location and official assistance",
+      "category": "Q44",
+      "name": "Official contacts and assistance",
+      "tagged_chunks": 26,
+      "sources": [
+        "MMCOE"
+      ],
+      "years": []
+    },
+    {
+      "domain": "KD-14",
+      "domain_name": "Location and official assistance",
+      "category": "Q45",
+      "name": "Official documents and useful links",
+      "tagged_chunks": 34,
+      "sources": [
+        "MAHA_CET",
+        "MAHADBT",
+        "MMCOE"
+      ],
+      "years": [
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-05",
+      "domain_name": "Admission procedures and quotas",
+      "category": "Q46",
+      "name": "Live admission information",
+      "tagged_chunks": 979,
+      "sources": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2017-18",
+        "2020-21",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    },
+    {
+      "domain": "KD-15",
+      "domain_name": "Personalised admission guidance",
+      "category": "Q47",
+      "name": "Personalised multi-constraint guidance",
+      "tagged_chunks": 58,
+      "sources": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ]
+    }
+  ],
+  "legacy": [
+    {
+      "id": "2ca81ee0febe9a3710453003fd9d381905e5b4953b382c8b765d46aa399ccf67",
+      "url": "https://mmcoe.edu.in/wp-content/uploads/2026/05/MMCOE_DSE_2025-26_CAP-I_CUTOFF1.pdf",
+      "title": "MMCOE_DSE_2025-26_CAP-I_CUTOFF1.pdf",
+      "category": "unresolved_provenance",
+      "raw_path": "data/reports/scan-review/dse-cutoff-2025-1.pdf",
+      "extracted_path": "data/reports/scan-review/visual-transcription.json",
+      "non_chunk": 6,
+      "passages": 0,
+      "raw_path_current_exists": true,
+      "raw_path_current_sha256": "37bdaa86f5a0f085208d0cd6f32fb38f8edfe75b4012731d9b3c953e68d30612",
+      "extracted_path_current_exists": true,
+      "extracted_path_current_sha256": "f20b2c3bf506843c5dd372b01c1775f12a0dad7161deabc2f131b1cf6bf4d9ab"
+    },
+    {
+      "id": "4bbba1609c6041318aedebc0bad16e420c77eaf069235e19e1aadf9097e1becf",
+      "url": "https://mmcoe.edu.in/wp-content/uploads/2026/07/Hostel-Mess-Fees-structure-2026-27.pdf",
+      "title": "Hostel-Mess-Fees-structure-2026-27.pdf",
+      "category": "unresolved_provenance",
+      "raw_path": "data/reports/scan-review/closure/hostel-fee.pdf",
+      "extracted_path": "data/reports/scan-review/closure/retrieval.json",
+      "non_chunk": 1,
+      "passages": 0,
+      "raw_path_current_exists": true,
+      "raw_path_current_sha256": "7c630ee8a21a63ff7540182f9a9f85addcab3a457f9198bab8444e7d16640d5f",
+      "extracted_path_current_exists": true,
+      "extracted_path_current_sha256": "63d20f92a98d4d5ea748b474f10e25a9288e4b864af117c7e5c23b2c4d8d7983"
+    },
+    {
+      "id": "7c74552c458ac6e1e30ed71c6371b831db22163d0780cd0e34b4e3f76c0a0041",
+      "url": "https://mmcoe.edu.in/wp-content/uploads/2026/09/Schedule-Vacancy-Position-for-M.Tech-Admissions-2026-27.pdf",
+      "title": "Schedule-Vacancy-Position-for-M.Tech-Admissions-2026-27.pdf",
+      "category": "unresolved_provenance",
+      "raw_path": "data/reports/scan-review/mtech-schedule-2026-1.pdf",
+      "extracted_path": "data/reports/scan-review/visual-transcription.json",
+      "non_chunk": 8,
+      "passages": 0,
+      "raw_path_current_exists": true,
+      "raw_path_current_sha256": "6f87958cd54e7334428cdc15c2f1a04f463aebb255882b4058ebfdb5e1a67d9d",
+      "extracted_path_current_exists": true,
+      "extracted_path_current_sha256": "f20b2c3bf506843c5dd372b01c1775f12a0dad7161deabc2f131b1cf6bf4d9ab"
+    },
+    {
+      "id": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "title": "Information Brochure for Admission to Under Graduate and Post Graduate Technical Courses (2026-27)",
+      "category": "missing_archived_file",
+      "raw_path": null,
+      "extracted_path": "data/extracted/maha_cet/37e97370fe6318ce299dbcec0ec595fa7a75ab0e0cc78e33ba9032c456cbb9ac-f2f74f09669937c5cbfff0033e00838c85ee861d5c8923eecbd0894134cae1ba.json",
+      "non_chunk": 5,
+      "passages": 299,
+      "raw_path_current_exists": false,
+      "raw_path_current_sha256": null,
+      "extracted_path_current_exists": true,
+      "extracted_path_current_sha256": "437e8c33a51a3c1a780fc6c8cfb64b39c9575d559cfbf8c3f305feb77efc022f"
+    },
+    {
+      "id": "f0f4f06758a2164504ac4d561d414aa25f312ded70fa30249602d6c131ea6f8f",
+      "url": "https://mmcoe.edu.in/wp-content/uploads/2026/09/Schedule-Vacant-Seats-For-DSE-DSEWorking-Professional-Against-CAP-Admissions-Round-I-2026-27.pdf",
+      "title": "Schedule-Vacant-Seats-For-DSE-DSEWorking-Professional-Against-CAP-Admissions-Round-I-2026-27.pdf",
+      "category": "unresolved_provenance",
+      "raw_path": "data/reports/scan-review/dse-vacancies-2026-1.pdf",
+      "extracted_path": "data/reports/scan-review/visual-transcription.json",
+      "non_chunk": 9,
+      "passages": 0,
+      "raw_path_current_exists": true,
+      "raw_path_current_sha256": "d44132a00a95fc236470615325063f2616de84931d1a5c82b0d8951ae47606bd",
+      "extracted_path_current_exists": true,
+      "extracted_path_current_sha256": "f20b2c3bf506843c5dd372b01c1775f12a0dad7161deabc2f131b1cf6bf4d9ab"
+    },
+    {
+      "id": "f723baa6d87ee432658f0f39ead7a2f9d1c9d90b07987b286b15d0453f0e7f25",
+      "url": "https://mmcoe.edu.in/placement-cell/placements-support/placement-reports/",
+      "title": "MMCOE department-wise placement statistics",
+      "category": "missing_archived_file",
+      "raw_path": null,
+      "extracted_path": "data/extracted/mmcoe/49b71ffe2ff18266d9c1243d614b3268dfa3333276712877af4d637e8ddb55f7-a3f6a59d7ad730276594c07ac0944f308ce738d29cc81b5741467e6fb3622ef4.json",
+      "non_chunk": 6,
+      "passages": 7,
+      "raw_path_current_exists": false,
+      "raw_path_current_sha256": null,
+      "extracted_path_current_exists": true,
+      "extracted_path_current_sha256": "31e044da60208b013bc7336c1311207db32cd128103db8988360fa81d306e5e9"
+    }
+  ],
+  "archive_row_audit_sha256": "6a77ec1ab21c5ce439aedc7a1052311530ecb7bcdc0a0d4574410428c10b1feb",
+  "additions": {
+    "chunks_added": [
+      "f70a3ba8d6f24c10d3ea3c597eda2ba5dc134d31e7a7df680e6768310b8b1b54",
+      "9eb60451cdde2c7c2927ca3cac90b0d390f18deea4e80d1871c8e7ac24ce6dc1",
+      "d4e5e2ccb9f14b79dd22d0ca1f2e08833754a278a0372f43dc4961c48e323385",
+      "ab9dd8e7ac08a53cc3c534b763f0cff642dfc737498cb59a5993f44ea5d78215",
+      "16363d49d07720e4fe00a8558a11219e5c60b52541ae10fd56d104415f77b634"
+    ],
+    "vectors_added": [
+      "f70a3ba8d6f24c10d3ea3c597eda2ba5dc134d31e7a7df680e6768310b8b1b54",
+      "9eb60451cdde2c7c2927ca3cac90b0d390f18deea4e80d1871c8e7ac24ce6dc1",
+      "d4e5e2ccb9f14b79dd22d0ca1f2e08833754a278a0372f43dc4961c48e323385",
+      "ab9dd8e7ac08a53cc3c534b763f0cff642dfc737498cb59a5993f44ea5d78215",
+      "16363d49d07720e4fe00a8558a11219e5c60b52541ae10fd56d104415f77b634"
+    ],
+    "evidence_added": [
+      "3a7300651aa706bf292a486613afd6637e707dcd6d59a265c0b43f2e3cb77ed1",
+      "bac34d1a0b6be3a9b10da30e25c27f0f700677ca08911167fbf6db81bc86585a",
+      "32fec782b07e4cc6aea38e3749e37556601edb2c8c4bfc44981b2e6902afce82",
+      "52b54c705aab9668c6a2a3ac5f0072575865eaf3beb5a9869aa580c389eea438",
+      "3bae31e1bd126072d3d0697fcea08d4e21bf7001231b2c9aecb83bd3696abc8a"
+    ]
+  },
+  "replay": {
+    "chunks_added": [],
+    "vectors_added": [],
+    "evidence_added": []
+  },
+  "production_access": [
+    {
+      "version": "33fd3aadd70b02fd4c6dc83deebfc390f6bc06e2d81dd3ee0006e54828eadc86",
+      "url": "https://mmcoe.edu.in/news/fdp/",
+      "availability": "unverified",
+      "present": true
+    },
+    {
+      "version": "6a10be6a173047ebfc7ff7e4be427b625fec447bd3bda89fb8e1c141bb04f9aa",
+      "url": "https://mmcoe.edu.in/news/the-department-of-computer-engineering-at-marathwada-mitra-mandals-college-of-engineering-successfully-organized-a-two-day-national-level-workshop-on-emotional-intelligence-for/",
+      "availability": "unverified",
+      "present": true
+    },
+    {
+      "version": "6cfd4edb8ae24958b7d29ecc04a7807344bcc812137452c8eab48176f4d025e2",
+      "url": "https://mmcoe.edu.in/news/our-college-table-tennis-team-secured-third-place-in-summit-2026-national-level-inter-engineering-sports-competition-held-at-mit-wpu-mmcoe-beat-s-p-college-by-3-1-congratulations-team/",
+      "availability": "unverified",
+      "present": true
+    },
+    {
+      "version": "94d952d9c15fb69fc1ecde0c55fb953e5cbaec2d95856360ab4378023c69cf86",
+      "url": "https://mmcoe.edu.in/news/the-department-of-computer-engineering-mmcoe-conducted-an-incredible-pre-conference-workshop-on-ai-application-development-from-prompt-to-production-conducted-on-23rd-april/",
+      "availability": "unverified",
+      "present": true
+    },
+    {
+      "version": "d4ad4b6cb29e7ae3d468cf5d3f7771af9ed3a2bde5fa75cd3f5ed098a5600f65",
+      "url": "https://mmcoe.edu.in/announcements/seminars-for-first-year-second-year-students-to-understand-the-importance-of-campus-training/",
+      "availability": "unverified",
+      "present": true
+    }
+  ],
+  "integrity": {
+    "tables": {
+      "kb_fact": {
+        "rows": 246,
+        "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+      },
+      "kb_chunk": {
+        "rows": 19353,
+        "sha256": "724b7930261813cb22af1af4ca2fe504577802e3dcad1a8a5f965ec1dd54e1ab"
+      },
+      "kb_embedding": {
+        "rows": 19353,
+        "sha256": "af9b7376f73bbc8dddcffb90efabb519e540bb420f98cb23ef71977fc003ef3a"
+      },
+      "kb_source": {
+        "rows": 5,
+        "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+      },
+      "kb_category": {
+        "rows": 47,
+        "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+      },
+      "kb_domain": {
+        "rows": 15,
+        "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+      }
+    },
+    "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+    "db": {
+      "migration": "0004_chat_requests",
+      "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+      "pgvector": "0.8.7"
+    },
+    "query_dimensions": 384,
+    "qwen_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "additions": {
+      "kb_chunk": {
+        "opening_rows": 19348,
+        "opening_sha256": "e1f585bc29f0519565684b44812e7478b1877fe4c36875cbe1b3e36625dfb8bc",
+        "opening_preserved": true,
+        "addition_rows": 5,
+        "addition_sha256": "7da70b5ca288128cdf68dce9616741bb4cc157764f768f8ee7ba38e54c9fa29c"
+      },
+      "kb_embedding": {
+        "opening_rows": 19348,
+        "opening_sha256": "088bd82fcdda877496075e91f3b094876077bce5c0adc4d0af8480aea933a61c",
+        "opening_preserved": true,
+        "addition_rows": 5,
+        "addition_sha256": "81aab147a1549272cf1cfb346ae0df88259fc513e29887a1a74b9964bf12fb55"
+      }
+    },
+    "opening_preserved": true
+  },
+  "final_versions": 683,
+  "final_categories": {
+    "excluded_from_text_index": 89,
+    "searchable": 483,
+    "extracted_without_passages": 31,
+    "empty_extraction_review_needed": 58,
+    "structured_only": 16,
+    "unresolved_provenance": 4,
+    "missing_archived_file": 2
+  },
+  "final_audit_sha256": "cbc42fefc014f00d2a6fc549cbb927c3c3bfb5d1c0f378b4ad00b984067cf6a2"
+}

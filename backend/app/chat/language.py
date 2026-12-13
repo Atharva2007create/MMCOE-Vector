@@ -54,6 +54,10 @@ UNSAFE_REQUEST = re.compile(
 
 # Order longer phrases before their component words. Canonical names stay unchanged.
 ALIASES = (
+    (r"पेटेंट|पेटंट", "patents"),
+    (r"विद्युत अभियांत्रिकी|इलेक्ट्रिकल(?= विभाग)", "electrical engineering"),
+    (r"संशोधन निधी असलेल[े्या]+ प्रकल्प", "funded projects"),
+    (r"विभागाच्या स्वतःच्या ग्रंथालय", "departmental library"),
     (r"दुसऱ्या\s+(?:कॅप\s+)?फेरी(?:त|साठी|चा)?", "cap round 2"),
     (r"विद्यापीठाचे पत्र|विश्वविद्यालय का पत्र", "university letter"),
     (r"संशोधन केंद्र(?:ाच्या|ाचे)?", "research centre"),
@@ -312,10 +316,54 @@ def detect(query: str) -> Detected:
 def canonical_query(query: str) -> str:
     """Make an internal interpretation without losing the original message."""
     result = search_form(query)
+    if re.search(r"कट.?ऑफ|cut.?off|closing|seat|जागा|सीट", result, re.I):
+        result = canonical_seat_label(result)
     for pattern, replacement in ALIASES:
         result = pattern.sub(f" {replacement} ", result)
     result = re.sub(r"\b(percentile|percentage|marks)\s*[:=]?\s*(\d+(?:\.\d+)?)", r"\2 \1", result)
     return " ".join(result.split())
+
+
+SEAT_LETTERS = {
+    "जी": "g",
+    "एल": "l",
+    "एस": "s",
+    "ई": "e",
+    "बी": "b",
+    "सी": "c",
+    "टी": "t",
+    "ओ": "o",
+    "पी": "p",
+    "एन": "n",
+    "ए": "a",
+    "डी": "d",
+    "व्ही": "v",
+    "जे": "j",
+    "एच": "h",
+    "यू": "u",
+    "डब्ल्यू": "w",
+    "एफ": "f",
+    "आय": "i",
+}
+SPELLED_SEAT = re.compile(
+    r"(?<![\w\u0900-\u097f])(?:"
+    + "|".join(SEAT_LETTERS)
+    + r")(?:[ .-]+(?:"
+    + "|".join(SEAT_LETTERS)
+    + r")){1,6}(?![\w\u0900-\u097f])"
+)
+
+
+def canonical_seat_label(value):
+    def combine(match):
+        code = "".join(SEAT_LETTERS[x] for x in re.split(r"[ .-]+", match[0]))
+        return (
+            code
+            if re.fullmatch(r"[gl](?:open|obc|sc|st|sebc|sbc|vj|nt[a-d])[hsou]?|ai|ews|tfws", code)
+            else match[0]
+        )
+
+    return SPELLED_SEAT.sub(combine, value)
 
 
 def language_instruction(query: str) -> tuple[Language | None, bool, OutputScript | None, str]:

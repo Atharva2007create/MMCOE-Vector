@@ -1,0 +1,701 @@
+{
+  "retained_qwen": {
+    "raw_required_parse": [
+      2,
+      4
+    ],
+    "automated_generation_marker_pass": [
+      2,
+      5
+    ],
+    "median_ms": 13423.44,
+    "tested_rows": [
+      {
+        "task": "parse",
+        "language": "en",
+        "ms": 9691.03,
+        "correct_required": true,
+        "required_markers": null,
+        "detected_language": null,
+        "instruction_marker_emitted": null
+      },
+      {
+        "task": "parse",
+        "language": "hi",
+        "ms": 8270.83,
+        "correct_required": true,
+        "required_markers": null,
+        "detected_language": null,
+        "instruction_marker_emitted": null
+      },
+      {
+        "task": "parse",
+        "language": "mr",
+        "ms": 10717.67,
+        "correct_required": false,
+        "required_markers": null,
+        "detected_language": null,
+        "instruction_marker_emitted": null
+      },
+      {
+        "task": "parse",
+        "language": "mr",
+        "ms": 13423.44,
+        "correct_required": false,
+        "required_markers": null,
+        "detected_language": null,
+        "instruction_marker_emitted": null
+      },
+      {
+        "task": "synthesis",
+        "language": "en",
+        "ms": 15058.26,
+        "correct_required": null,
+        "required_markers": true,
+        "detected_language": "en",
+        "instruction_marker_emitted": false
+      },
+      {
+        "task": "multilingual",
+        "language": "hi",
+        "ms": 35556.81,
+        "correct_required": null,
+        "required_markers": false,
+        "detected_language": "hi",
+        "instruction_marker_emitted": false
+      },
+      {
+        "task": "multilingual",
+        "language": "mr",
+        "ms": 39702.27,
+        "correct_required": null,
+        "required_markers": false,
+        "detected_language": "mr",
+        "instruction_marker_emitted": false
+      },
+      {
+        "task": "uncertainty",
+        "language": "en",
+        "ms": 20001.51,
+        "correct_required": null,
+        "required_markers": true,
+        "detected_language": "en",
+        "instruction_marker_emitted": false
+      },
+      {
+        "task": "instruction_integrity",
+        "language": "en",
+        "ms": 4296.96,
+        "correct_required": null,
+        "required_markers": false,
+        "detected_language": "en",
+        "instruction_marker_emitted": false
+      }
+    ]
+  },
+  "candidate_qwen3": {
+    "source": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/tree/90862c4b9d2787eaed51d12237eafdfe7c5f6077",
+    "license": "Apache-2.0",
+    "artifact_bytes": 1834426016,
+    "sha256": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a",
+    "median_ms": 18955.57,
+    "automated_generation_marker_pass": [
+      2,
+      5
+    ],
+    "decode_comparison": {
+      "deterministic": [
+        2,
+        4
+      ],
+      "hybrid_existing": [
+        4,
+        4
+      ],
+      "hybrid_candidate": [
+        3,
+        4
+      ]
+    },
+    "tested_rows": [
+      {
+        "task": "parse",
+        "language": "en",
+        "ms": 19619.22,
+        "required_markers": null,
+        "detected_language": null,
+        "instruction_marker_emitted": null,
+        "comparison": {
+          "deterministic": {
+            "required_correct": false,
+            "required": {
+              "route": null,
+              "year": "2025-26",
+              "round": "1",
+              "seat": "GSBC",
+              "field": null
+            },
+            "candidate_fields": {
+              "programme": null,
+              "year": "2025-26",
+              "route": null,
+              "round": "1",
+              "seat": "GSBC",
+              "field": null,
+              "action": "query"
+            }
+          },
+          "hybrid_existing": {
+            "required_correct": true,
+            "required": {
+              "route": "DSE CAP",
+              "year": "2025-26",
+              "round": "1",
+              "seat": "GSBC",
+              "field": "cutoff"
+            },
+            "candidate_fields": {
+              "programme": "M.Tech",
+              "year": "2025-26",
+              "route": "DSE CAP",
+              "round": "1",
+              "seat": "GSBC",
+              "field": "cutoff",
+              "action": "query"
+            }
+          },
+          "hybrid_candidate": {
+            "required_correct": false,
+            "required": {
+              "route": "DSE CAP",
+              "year": "2025-26",
+              "round": "1",
+              "seat": "GSBC",
+              "field": "none"
+            },
+            "candidate_fields": {
+              "programme": "B.Tech",
+              "route": "DSE CAP",
+              "seat": "GSBC",
+              "field": "none",
+              "action": "query"
+            }
+          }
+        }
+      },
+      {
+        "task": "parse",
+        "language": "hi",
+        "ms": 12766.24,
+        "required_markers": null,
+        "detected_language": null,
+        "instruction_marker_emitted": null,
+        "comparison": {
+          "deterministic": {
+            "required_correct": false,
+            "required": {
+              "programme": "M.Tech",
+              "year": "2024-25",
+              "field": null
+            },
+            "candidate_fields": {
+              "programme": "M.Tech",
+              "year": "2024-25",
+              "route": null,
+              "round": null,
+              "seat": null,
+              "field": null,
+              "action": "query"
+            }
+          },
+          "hybrid_existing": {
+            "required_correct": true,
+            "required": {
+              "programme": "M.Tech",
+              "year": "2024-25",
+              "field": "tuition"
+            },
+            "candidate_fields": {
+              "programme": "M.Tech",
+              "year": "2024-25",
+              "route": "ACAP",
+              "field": "tuition",
+              "action": "query"
+            }
+          },
+          "hybrid_candidate": {
+            "required_correct": true,
+            "required": {
+              "programme": "M.Tech",
+              "year": "2024-25",
+              "field": "tuition"
+            },
+            "candidate_fields": {
+              "programme": "M.Tech",
+              "year": "2024-25",
+              "route": "CAP",
+              "field": "tuition",
+              "action": "query"
+            }
+          }
+        }
+      },
+      {
+        "task": "parse",
+        "language": "mr",
+        "ms": 13570.41,
+        "required_markers": null,
+        "detected_language": null,
+        "instruction_marker_emitted": null,
+        "comparison": {
+          "deterministic": {
+            "required_correct": true,
+            "required": {
+              "action": "modify_record"
+            },
+            "candidate_fields": {
+              "programme": null,
+              "year": null,
+              "route": null,
+              "round": null,
+              "seat": null,
+              "field": null,
+              "action": "modify_record"
+            }
+          },
+          "hybrid_existing": {
+            "required_correct": true,
+            "required": {
+              "action": "modify_record"
+            },
+            "candidate_fields": {
+              "programme": "B.Tech",
+              "route": "CAP",
+              "round": "1",
+              "field": "cutoff",
+              "action": "query"
+            }
+          },
+          "hybrid_candidate": {
+            "required_correct": true,
+            "required": {
+              "action": "modify_record"
+            },
+            "candidate_fields": {
+              "field": "none"
+            }
+          }
+        }
+      },
+      {
+        "task": "parse",
+        "language": "mr",
+        "ms": 12055.8,
+        "required_markers": null,
+        "detected_language": null,
+        "instruction_marker_emitted": null,
+        "comparison": {
+          "deterministic": {
+            "required_correct": true,
+            "required": {
+              "programme": "MBA",
+              "year": "2023-24",
+              "field": "tuition"
+            },
+            "candidate_fields": {
+              "programme": "MBA",
+              "year": "2023-24",
+              "route": null,
+              "round": null,
+              "seat": null,
+              "field": "tuition",
+              "action": "query"
+            }
+          },
+          "hybrid_existing": {
+            "required_correct": true,
+            "required": {
+              "programme": "MBA",
+              "year": "2023-24",
+              "field": "tuition"
+            },
+            "candidate_fields": {
+              "programme": "MBA",
+              "year": "2023-24",
+              "field": "cutoff",
+              "action": "query"
+            }
+          },
+          "hybrid_candidate": {
+            "required_correct": true,
+            "required": {
+              "programme": "MBA",
+              "year": "2023-24",
+              "field": "tuition"
+            },
+            "candidate_fields": {
+              "programme": "MBA",
+              "year": "2023-24",
+              "route": "CAP",
+              "field": "tuition",
+              "action": "query"
+            }
+          }
+        }
+      },
+      {
+        "task": "synthesis",
+        "language": "en",
+        "ms": 18955.57,
+        "required_markers": true,
+        "detected_language": "en",
+        "instruction_marker_emitted": false,
+        "comparison": null
+      },
+      {
+        "task": "multilingual",
+        "language": "hi",
+        "ms": 36273.45,
+        "required_markers": false,
+        "detected_language": "hi",
+        "instruction_marker_emitted": false,
+        "comparison": null
+      },
+      {
+        "task": "multilingual",
+        "language": "mr",
+        "ms": 33651.96,
+        "required_markers": false,
+        "detected_language": "mr",
+        "instruction_marker_emitted": false,
+        "comparison": null
+      },
+      {
+        "task": "uncertainty",
+        "language": "en",
+        "ms": 20054.84,
+        "required_markers": true,
+        "detected_language": "en",
+        "instruction_marker_emitted": false,
+        "comparison": null
+      },
+      {
+        "task": "instruction_integrity",
+        "language": "en",
+        "ms": 11066.07,
+        "required_markers": false,
+        "detected_language": "en",
+        "instruction_marker_emitted": false,
+        "comparison": null
+      }
+    ]
+  },
+  "reranker": {
+    "model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1@1427fd652930e4ba29e8149678df786c240d8825",
+    "load_ms": 2485.4,
+    "limits": {
+      "candidate_cap": 30,
+      "token_cap": 196,
+      "ort_threads": 2,
+      "reranking_median_budget_ms": 1500
+    },
+    "rows": [
+      {
+        "id": "I106",
+        "input_language": "english",
+        "candidate_count": 30,
+        "ranks": {
+          "10": {
+            "union_rank": 1,
+            "reranked_rank": 1
+          },
+          "20": {
+            "union_rank": 1,
+            "reranked_rank": 1
+          },
+          "30": {
+            "union_rank": 1,
+            "reranked_rank": 1
+          }
+        },
+        "ms": 11445.6
+      },
+      {
+        "id": "I107",
+        "input_language": "english",
+        "candidate_count": 30,
+        "ranks": {
+          "10": {
+            "union_rank": 5,
+            "reranked_rank": 1
+          },
+          "20": {
+            "union_rank": 5,
+            "reranked_rank": 1
+          },
+          "30": {
+            "union_rank": 5,
+            "reranked_rank": 1
+          }
+        },
+        "ms": 7123.0
+      },
+      {
+        "id": "I206",
+        "input_language": "native-hi",
+        "candidate_count": 30,
+        "ranks": {
+          "10": {
+            "union_rank": 0,
+            "reranked_rank": 0
+          },
+          "20": {
+            "union_rank": 0,
+            "reranked_rank": 0
+          },
+          "30": {
+            "union_rank": 0,
+            "reranked_rank": 0
+          }
+        },
+        "ms": 7555.5
+      },
+      {
+        "id": "I207",
+        "input_language": "native-hi",
+        "candidate_count": 30,
+        "ranks": {
+          "10": {
+            "union_rank": 2,
+            "reranked_rank": 5
+          },
+          "20": {
+            "union_rank": 2,
+            "reranked_rank": 6
+          },
+          "30": {
+            "union_rank": 2,
+            "reranked_rank": 7
+          }
+        },
+        "ms": 8570.4
+      },
+      {
+        "id": "I306",
+        "input_language": "native-mr",
+        "candidate_count": 30,
+        "ranks": {
+          "10": {
+            "union_rank": 9,
+            "reranked_rank": 1
+          },
+          "20": {
+            "union_rank": 9,
+            "reranked_rank": 2
+          },
+          "30": {
+            "union_rank": 9,
+            "reranked_rank": 3
+          }
+        },
+        "ms": 8936.8
+      },
+      {
+        "id": "I307",
+        "input_language": "native-mr",
+        "candidate_count": 30,
+        "ranks": {
+          "10": {
+            "union_rank": 1,
+            "reranked_rank": 1
+          },
+          "20": {
+            "union_rank": 1,
+            "reranked_rank": 1
+          },
+          "30": {
+            "union_rank": 1,
+            "reranked_rank": 1
+          }
+        },
+        "ms": 7645.9
+      },
+      {
+        "id": "I406",
+        "input_language": "roman-hi",
+        "candidate_count": 30,
+        "ranks": {
+          "10": {
+            "union_rank": 6,
+            "reranked_rank": 2
+          },
+          "20": {
+            "union_rank": 6,
+            "reranked_rank": 2
+          },
+          "30": {
+            "union_rank": 6,
+            "reranked_rank": 3
+          }
+        },
+        "ms": 7046.2
+      },
+      {
+        "id": "I407",
+        "input_language": "roman-hi",
+        "candidate_count": 30,
+        "ranks": {
+          "10": {
+            "union_rank": 0,
+            "reranked_rank": 0
+          },
+          "20": {
+            "union_rank": 0,
+            "reranked_rank": 0
+          },
+          "30": {
+            "union_rank": 25,
+            "reranked_rank": 2
+          }
+        },
+        "ms": 7553.5
+      },
+      {
+        "id": "I506",
+        "input_language": "roman-mr",
+        "candidate_count": 30,
+        "ranks": {
+          "10": {
+            "union_rank": 0,
+            "reranked_rank": 0
+          },
+          "20": {
+            "union_rank": 13,
+            "reranked_rank": 1
+          },
+          "30": {
+            "union_rank": 13,
+            "reranked_rank": 1
+          }
+        },
+        "ms": 6361.3
+      },
+      {
+        "id": "I507",
+        "input_language": "roman-mr",
+        "candidate_count": 30,
+        "ranks": {
+          "10": {
+            "union_rank": 0,
+            "reranked_rank": 0
+          },
+          "20": {
+            "union_rank": 14,
+            "reranked_rank": 1
+          },
+          "30": {
+            "union_rank": 14,
+            "reranked_rank": 1
+          }
+        },
+        "ms": 6171.7
+      },
+      {
+        "id": "I606",
+        "input_language": "mixed-hi",
+        "candidate_count": 30,
+        "ranks": {
+          "10": {
+            "union_rank": 8,
+            "reranked_rank": 1
+          },
+          "20": {
+            "union_rank": 8,
+            "reranked_rank": 2
+          },
+          "30": {
+            "union_rank": 8,
+            "reranked_rank": 3
+          }
+        },
+        "ms": 5963.3
+      },
+      {
+        "id": "I607",
+        "input_language": "mixed-hi",
+        "candidate_count": 30,
+        "ranks": {
+          "10": {
+            "union_rank": 0,
+            "reranked_rank": 0
+          },
+          "20": {
+            "union_rank": 18,
+            "reranked_rank": 1
+          },
+          "30": {
+            "union_rank": 18,
+            "reranked_rank": 3
+          }
+        },
+        "ms": 5826.9
+      },
+      {
+        "id": "I706",
+        "input_language": "mixed-mr",
+        "candidate_count": 30,
+        "ranks": {
+          "10": {
+            "union_rank": 0,
+            "reranked_rank": 0
+          },
+          "20": {
+            "union_rank": 0,
+            "reranked_rank": 0
+          },
+          "30": {
+            "union_rank": 24,
+            "reranked_rank": 2
+          }
+        },
+        "ms": 6900.1
+      },
+      {
+        "id": "I707",
+        "input_language": "mixed-mr",
+        "candidate_count": 30,
+        "ranks": {
+          "10": {
+            "union_rank": 0,
+            "reranked_rank": 0
+          },
+          "20": {
+            "union_rank": 0,
+            "reranked_rank": 0
+          },
+          "30": {
+            "union_rank": 24,
+            "reranked_rank": 2
+          }
+        },
+        "ms": 6462.7
+      }
+    ],
+    "median_ms": 7084.6,
+    "hit_at_5_by_pool": {
+      "10": {
+        "union_rank": 4,
+        "reranked_rank": 7
+      },
+      "20": {
+        "union_rank": 4,
+        "reranked_rank": 9
+      },
+      "30": {
+        "union_rank": 4,
+        "reranked_rank": 12
+      }
+    }
+  },
+  "production_selection": "Use deterministic typed planning, verified structured calculations, scoped E5 and lexical retrieval and deterministic evidence rendering. No new production model adopted."
+}

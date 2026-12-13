@@ -61,6 +61,7 @@ class Parameters(Contract):
 
 RequestedField = Literal[
     "closing_percentile",
+    "closing_percentage",
     "closing_rank",
     "cutoff",
     "intake",

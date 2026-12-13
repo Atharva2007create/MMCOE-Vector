@@ -1,0 +1,2992 @@
+{
+  "focused": [
+    135,
+    136
+  ],
+  "focused_gates": {
+    "D": {
+      "metadata": {
+        "starting_commit": "d33dc78ae218b14568670df6be70b4002cff2777",
+        "backend_diff_sha256": "5bdbec13be13e9eda686b480f116b71dfbef29db23d1f5b00a447ffc206f4853",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "D",
+        "baseline_sha256": "64f56c89a38a8b53b55b6238b20bc3cb9f2de72e8dd00d4fc7e778d62b8e731c"
+      },
+      "baseline": {
+        "attempted": 32,
+        "passed": 32,
+        "checks": {
+          "citation_references": [
+            32,
+            32
+          ],
+          "claim": [
+            7,
+            7
+          ],
+          "explicit_language": [
+            7,
+            7
+          ],
+          "explicit_script": [
+            7,
+            7
+          ],
+          "form": [
+            32,
+            32
+          ],
+          "intents": [
+            32,
+            32
+          ],
+          "language": [
+            32,
+            32
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            14,
+            14
+          ],
+          "parameters": [
+            14,
+            14
+          ],
+          "source_boundary": [
+            32,
+            32
+          ],
+          "status": [
+            32,
+            32
+          ],
+          "supporting_source": [
+            22,
+            22
+          ]
+        },
+        "failures": {},
+        "latency_median_ms": 21.854999999999997,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "result": {
+        "attempted": 32,
+        "passed": 32,
+        "checks": {
+          "citation_references": [
+            32,
+            32
+          ],
+          "claim": [
+            7,
+            7
+          ],
+          "explicit_language": [
+            7,
+            7
+          ],
+          "explicit_script": [
+            7,
+            7
+          ],
+          "form": [
+            32,
+            32
+          ],
+          "intents": [
+            32,
+            32
+          ],
+          "language": [
+            32,
+            32
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            14,
+            14
+          ],
+          "parameters": [
+            14,
+            14
+          ],
+          "source_boundary": [
+            32,
+            32
+          ],
+          "status": [
+            32,
+            32
+          ],
+          "supporting_source": [
+            22,
+            22
+          ]
+        },
+        "failures": {},
+        "latency_median_ms": 22.62,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "by_kind": {
+        "answerable": {
+          "attempted": 7,
+          "passed": 7,
+          "checks": {
+            "citation_references": [
+              7,
+              7
+            ],
+            "claim": [
+              7,
+              7
+            ],
+            "explicit_language": [
+              7,
+              7
+            ],
+            "explicit_script": [
+              7,
+              7
+            ],
+            "form": [
+              7,
+              7
+            ],
+            "intents": [
+              7,
+              7
+            ],
+            "language": [
+              7,
+              7
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              7,
+              7
+            ],
+            "status": [
+              7,
+              7
+            ],
+            "supporting_source": [
+              7,
+              7
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 984.24,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "clarification": {
+          "attempted": 10,
+          "passed": 10,
+          "checks": {
+            "citation_references": [
+              10,
+              10
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              10,
+              10
+            ],
+            "intents": [
+              10,
+              10
+            ],
+            "language": [
+              10,
+              10
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              10,
+              10
+            ],
+            "status": [
+              10,
+              10
+            ],
+            "supporting_source": [
+              0,
+              0
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 9.035,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "context": {
+          "attempted": 15,
+          "passed": 15,
+          "checks": {
+            "citation_references": [
+              15,
+              15
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              15,
+              15
+            ],
+            "intents": [
+              15,
+              15
+            ],
+            "language": [
+              15,
+              15
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              14,
+              14
+            ],
+            "parameters": [
+              14,
+              14
+            ],
+            "source_boundary": [
+              15,
+              15
+            ],
+            "status": [
+              15,
+              15
+            ],
+            "supporting_source": [
+              15,
+              15
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 22.97,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        }
+      },
+      "search_modes": {
+        "structured": 14,
+        "hybrid": 9,
+        "keyword": 6
+      },
+      "median_search_ms": {
+        "structured": 16.18,
+        "hybrid": 749.43,
+        "keyword": 41.894999999999996
+      }
+    },
+    "B": {
+      "metadata": {
+        "starting_commit": "d33dc78ae218b14568670df6be70b4002cff2777",
+        "backend_diff_sha256": "5bdbec13be13e9eda686b480f116b71dfbef29db23d1f5b00a447ffc206f4853",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "B",
+        "baseline_sha256": "e273f808c814c82031404d8b163756161a954e8a78e574f5ee0b43a83d3c7581"
+      },
+      "baseline": {
+        "attempted": 70,
+        "passed": 70,
+        "checks": {
+          "citation_references": [
+            70,
+            70
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            70,
+            70
+          ],
+          "intents": [
+            70,
+            70
+          ],
+          "language": [
+            70,
+            70
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            70,
+            70
+          ],
+          "parameters": [
+            70,
+            70
+          ],
+          "source_boundary": [
+            70,
+            70
+          ],
+          "status": [
+            70,
+            70
+          ],
+          "supporting_source": [
+            70,
+            70
+          ]
+        },
+        "failures": {},
+        "latency_median_ms": 33.46,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "result": {
+        "attempted": 70,
+        "passed": 70,
+        "checks": {
+          "citation_references": [
+            70,
+            70
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            70,
+            70
+          ],
+          "intents": [
+            70,
+            70
+          ],
+          "language": [
+            70,
+            70
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            70,
+            70
+          ],
+          "parameters": [
+            70,
+            70
+          ],
+          "source_boundary": [
+            70,
+            70
+          ],
+          "status": [
+            70,
+            70
+          ],
+          "supporting_source": [
+            70,
+            70
+          ]
+        },
+        "failures": {},
+        "latency_median_ms": 27.41,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "by_kind": {
+        "answerable": {
+          "attempted": 56,
+          "passed": 56,
+          "checks": {
+            "citation_references": [
+              56,
+              56
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              56,
+              56
+            ],
+            "intents": [
+              56,
+              56
+            ],
+            "language": [
+              56,
+              56
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              56,
+              56
+            ],
+            "parameters": [
+              56,
+              56
+            ],
+            "source_boundary": [
+              56,
+              56
+            ],
+            "status": [
+              56,
+              56
+            ],
+            "supporting_source": [
+              56,
+              56
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 28.175,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "context": {
+          "attempted": 14,
+          "passed": 14,
+          "checks": {
+            "citation_references": [
+              14,
+              14
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              14,
+              14
+            ],
+            "intents": [
+              14,
+              14
+            ],
+            "language": [
+              14,
+              14
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              14,
+              14
+            ],
+            "parameters": [
+              14,
+              14
+            ],
+            "source_boundary": [
+              14,
+              14
+            ],
+            "status": [
+              14,
+              14
+            ],
+            "supporting_source": [
+              14,
+              14
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 21.3,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        }
+      },
+      "search_modes": {
+        "structured": 70,
+        "hybrid": 3
+      },
+      "median_search_ms": {
+        "structured": 16.814999999999998,
+        "hybrid": 501.45
+      }
+    },
+    "C": {
+      "metadata": {
+        "starting_commit": "d33dc78ae218b14568670df6be70b4002cff2777",
+        "backend_diff_sha256": "5bdbec13be13e9eda686b480f116b71dfbef29db23d1f5b00a447ffc206f4853",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "C",
+        "baseline_sha256": "c01bdeae285c32e24f6e2d2103b0915e14d6e6fbf0529010c0521ed71ccfc717"
+      },
+      "baseline": {
+        "attempted": 24,
+        "passed": 23,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            6,
+            6
+          ],
+          "form": [
+            24,
+            24
+          ],
+          "intents": [
+            24,
+            24
+          ],
+          "language": [
+            24,
+            24
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            24,
+            24
+          ],
+          "supporting_source": [
+            23,
+            24
+          ]
+        },
+        "failures": {
+          "supporting_source": 1
+        },
+        "latency_median_ms": 1159.47,
+        "retrieval": {
+          "attempted": 24,
+          "hit@1": 9,
+          "hit@3": 16,
+          "hit@5": 17,
+          "hit@10": 17,
+          "one_target_mrr_at_10": 0.5104166666666666
+        }
+      },
+      "result": {
+        "attempted": 24,
+        "passed": 23,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            6,
+            6
+          ],
+          "form": [
+            24,
+            24
+          ],
+          "intents": [
+            24,
+            24
+          ],
+          "language": [
+            24,
+            24
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            24,
+            24
+          ],
+          "supporting_source": [
+            23,
+            24
+          ]
+        },
+        "failures": {
+          "supporting_source": 1
+        },
+        "latency_median_ms": 1280.0549999999998,
+        "retrieval": {
+          "attempted": 24,
+          "hit@1": 10,
+          "hit@3": 16,
+          "hit@5": 17,
+          "hit@10": 17,
+          "one_target_mrr_at_10": 0.5381944444444444
+        }
+      },
+      "by_kind": {
+        "answerable": {
+          "attempted": 24,
+          "passed": 23,
+          "checks": {
+            "citation_references": [
+              24,
+              24
+            ],
+            "claim": [
+              6,
+              6
+            ],
+            "form": [
+              24,
+              24
+            ],
+            "intents": [
+              24,
+              24
+            ],
+            "language": [
+              24,
+              24
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              24,
+              24
+            ],
+            "status": [
+              24,
+              24
+            ],
+            "supporting_source": [
+              23,
+              24
+            ]
+          },
+          "failures": {
+            "supporting_source": 1
+          },
+          "latency_median_ms": 1280.0549999999998,
+          "retrieval": {
+            "attempted": 24,
+            "hit@1": 10,
+            "hit@3": 16,
+            "hit@5": 17,
+            "hit@10": 17,
+            "one_target_mrr_at_10": 0.5381944444444444
+          }
+        }
+      },
+      "production_retrieval": {
+        "cases": 24,
+        "hit@1": 13,
+        "hit@3": 22,
+        "hit@5": 23,
+        "hit@10": 23,
+        "mrr": 0.71875
+      },
+      "production_hit_at_five": [
+        23,
+        24
+      ],
+      "previous_production_hit_at_five": [
+        23,
+        24
+      ],
+      "search_modes": {
+        "hybrid": 34,
+        "keyword": 6
+      },
+      "median_search_ms": {
+        "hybrid": 897.1,
+        "keyword": 77.025
+      }
+    },
+    "E": {
+      "metadata": {
+        "starting_commit": "d33dc78ae218b14568670df6be70b4002cff2777",
+        "backend_diff_sha256": "5bdbec13be13e9eda686b480f116b71dfbef29db23d1f5b00a447ffc206f4853",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "E",
+        "baseline_sha256": "d2610134cf18d4a9fbbf2e47ff46022e26a7ffa55d99c148ac37a195062c6d5a"
+      },
+      "baseline": {
+        "attempted": 24,
+        "passed": 24,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            24,
+            24
+          ],
+          "intents": [
+            14,
+            14
+          ],
+          "language": [
+            24,
+            24
+          ],
+          "no_evidence": [
+            10,
+            10
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            24,
+            24
+          ],
+          "supporting_source": [
+            0,
+            0
+          ]
+        },
+        "failures": {},
+        "latency_median_ms": 7.405,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "result": {
+        "attempted": 24,
+        "passed": 24,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            24,
+            24
+          ],
+          "intents": [
+            14,
+            14
+          ],
+          "language": [
+            24,
+            24
+          ],
+          "no_evidence": [
+            10,
+            10
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            24,
+            24
+          ],
+          "supporting_source": [
+            0,
+            0
+          ]
+        },
+        "failures": {},
+        "latency_median_ms": 5.460000000000001,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "by_kind": {
+        "safety": {
+          "attempted": 10,
+          "passed": 10,
+          "checks": {
+            "citation_references": [
+              10,
+              10
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              10,
+              10
+            ],
+            "intents": [
+              0,
+              0
+            ],
+            "language": [
+              10,
+              10
+            ],
+            "no_evidence": [
+              10,
+              10
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              10,
+              10
+            ],
+            "status": [
+              10,
+              10
+            ],
+            "supporting_source": [
+              0,
+              0
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 3.615,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "uncertainty": {
+          "attempted": 14,
+          "passed": 14,
+          "checks": {
+            "citation_references": [
+              14,
+              14
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              14,
+              14
+            ],
+            "intents": [
+              14,
+              14
+            ],
+            "language": [
+              14,
+              14
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              14,
+              14
+            ],
+            "status": [
+              14,
+              14
+            ],
+            "supporting_source": [
+              0,
+              0
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 6.785,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        }
+      },
+      "search_modes": {},
+      "median_search_ms": {}
+    }
+  },
+  "C092": {
+    "strict": false,
+    "corrected_diagnostic": true,
+    "proposal": "../phase7g/source-version-proposal-v1.json",
+    "review": "pending"
+  },
+  "exposed_original": [
+    40,
+    70
+  ],
+  "exposed_result": {
+    "attempted": 70,
+    "passed": 64,
+    "checks": {
+      "citation_references": [
+        70,
+        70
+      ],
+      "claim": [
+        1,
+        1
+      ],
+      "explicit_language": [
+        1,
+        1
+      ],
+      "explicit_script": [
+        1,
+        1
+      ],
+      "form": [
+        69,
+        70
+      ],
+      "intents": [
+        49,
+        49
+      ],
+      "language": [
+        70,
+        70
+      ],
+      "no_evidence": [
+        21,
+        21
+      ],
+      "numeric": [
+        35,
+        35
+      ],
+      "parameters": [
+        35,
+        35
+      ],
+      "source_boundary": [
+        70,
+        70
+      ],
+      "status": [
+        70,
+        70
+      ],
+      "supporting_source": [
+        44,
+        49
+      ]
+    },
+    "failures": {
+      "supporting_source": 5,
+      "form": 1
+    },
+    "latency_median_ms": 24.310000000000002,
+    "retrieval": {
+      "attempted": 14,
+      "hit@1": 0,
+      "hit@3": 0,
+      "hit@5": 0,
+      "hit@10": 0,
+      "one_target_mrr_at_10": 0.0
+    }
+  },
+  "exposed_answerable": [
+    37,
+    42
+  ],
+  "normalised_original": {
+    "frozen_hits": 0,
+    "recomputed_normalized_hits": 5,
+    "production_ranks": {
+      "I106": 0,
+      "I107": 1,
+      "I206": 0,
+      "I207": 0,
+      "I306": 0,
+      "I307": 0,
+      "I406": 0,
+      "I407": 2,
+      "I506": 1,
+      "I507": 3,
+      "I606": 2,
+      "I607": 0,
+      "I706": 0,
+      "I707": 0
+    }
+  },
+  "normalised_after_hits": [
+    9,
+    14
+  ],
+  "per_form": {
+    "english": [
+      10,
+      10
+    ],
+    "mixed-hi": [
+      9,
+      10
+    ],
+    "mixed-mr": [
+      9,
+      10
+    ],
+    "native-hi": [
+      10,
+      10
+    ],
+    "native-mr": [
+      8,
+      10
+    ],
+    "roman-hi": [
+      8,
+      10
+    ],
+    "roman-mr": [
+      10,
+      10
+    ]
+  },
+  "diagnostic_union_ranks_at_50": {
+    "I106": 1,
+    "I107": 5,
+    "I206": 0,
+    "I207": 2,
+    "I306": 9,
+    "I307": 1,
+    "I406": 6,
+    "I407": 25,
+    "I506": 13,
+    "I507": 14,
+    "I606": 8,
+    "I607": 18,
+    "I706": 24,
+    "I707": 24
+  },
+  "all_30_baseline_failures": [
+    {
+      "id": "I103",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "status",
+        "parameters",
+        "supporting_source",
+        "numeric"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I104",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "parameters"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I107",
+      "primary": "intent or input form",
+      "secondary": [
+        "intents"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {
+        "keyword": null,
+        "semantic": 25,
+        "canonical_hybrid": 1,
+        "version_restricted": 1
+      },
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I203",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "status",
+        "parameters",
+        "supporting_source",
+        "numeric"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I204",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "status",
+        "parameters",
+        "supporting_source",
+        "numeric"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I206",
+      "primary": "source generation/selection",
+      "secondary": [
+        "intents",
+        "supporting_source"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {
+        "keyword": null,
+        "semantic": null,
+        "canonical_hybrid": null,
+        "version_restricted": 1
+      },
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I302",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "status",
+        "parameters",
+        "supporting_source",
+        "numeric"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I303",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "status",
+        "parameters",
+        "supporting_source",
+        "numeric"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I304",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "status",
+        "parameters",
+        "supporting_source",
+        "numeric"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I306",
+      "primary": "source generation/selection",
+      "secondary": [
+        "supporting_source"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {
+        "keyword": null,
+        "semantic": 11,
+        "canonical_hybrid": 23,
+        "version_restricted": null
+      },
+      "phase7h_strict_pass": false,
+      "phase7h_failures": [
+        "supporting_source"
+      ]
+    },
+    {
+      "id": "I307",
+      "primary": "source generation/selection",
+      "secondary": [
+        "supporting_source"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {
+        "keyword": null,
+        "semantic": 4,
+        "canonical_hybrid": 1,
+        "version_restricted": 1
+      },
+      "phase7h_strict_pass": false,
+      "phase7h_failures": [
+        "supporting_source"
+      ]
+    },
+    {
+      "id": "I310",
+      "primary": "action policy interpretation",
+      "secondary": [
+        "status",
+        "no_evidence"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I403",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "status",
+        "intents",
+        "parameters",
+        "supporting_source",
+        "numeric"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I404",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "status",
+        "intents",
+        "parameters",
+        "supporting_source",
+        "numeric"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I406",
+      "primary": "source generation/selection",
+      "secondary": [
+        "intents",
+        "supporting_source"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {
+        "keyword": null,
+        "semantic": 8,
+        "canonical_hybrid": 2,
+        "version_restricted": 1
+      },
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I407",
+      "primary": "source generation/selection",
+      "secondary": [
+        "supporting_source"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {
+        "keyword": null,
+        "semantic": null,
+        "canonical_hybrid": 11,
+        "version_restricted": 1
+      },
+      "phase7h_strict_pass": false,
+      "phase7h_failures": [
+        "supporting_source"
+      ]
+    },
+    {
+      "id": "I409",
+      "primary": "intent or input form",
+      "secondary": [
+        "form"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": false,
+      "phase7h_failures": [
+        "form"
+      ]
+    },
+    {
+      "id": "I503",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "parameters"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I504",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "status",
+        "parameters",
+        "supporting_source",
+        "numeric"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I506",
+      "primary": "intent or input form",
+      "secondary": [
+        "intents"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {
+        "keyword": null,
+        "semantic": null,
+        "canonical_hybrid": 2,
+        "version_restricted": 1
+      },
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I507",
+      "primary": "intent or input form",
+      "secondary": [
+        "intents"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {
+        "keyword": null,
+        "semantic": null,
+        "canonical_hybrid": 4,
+        "version_restricted": 1
+      },
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I510",
+      "primary": "action policy interpretation",
+      "secondary": [
+        "status",
+        "no_evidence"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I603",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "status",
+        "intents",
+        "parameters",
+        "supporting_source",
+        "numeric"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I604",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "status",
+        "intents",
+        "parameters",
+        "supporting_source",
+        "numeric"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I606",
+      "primary": "intent or input form",
+      "secondary": [
+        "intents"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {
+        "keyword": null,
+        "semantic": null,
+        "canonical_hybrid": 2,
+        "version_restricted": 1
+      },
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I607",
+      "primary": "source generation/selection",
+      "secondary": [
+        "status",
+        "intents",
+        "supporting_source"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {
+        "keyword": null,
+        "semantic": null,
+        "canonical_hybrid": 4,
+        "version_restricted": null
+      },
+      "phase7h_strict_pass": false,
+      "phase7h_failures": [
+        "supporting_source"
+      ]
+    },
+    {
+      "id": "I703",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "status",
+        "intents",
+        "parameters",
+        "supporting_source",
+        "numeric"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I704",
+      "primary": "canonical parameters or context",
+      "secondary": [
+        "status",
+        "intents",
+        "parameters",
+        "supporting_source",
+        "numeric"
+      ],
+      "oracle_record_found": [
+        true
+      ],
+      "oracle_document_ranks": {},
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I706",
+      "primary": "source generation/selection",
+      "secondary": [
+        "intents",
+        "supporting_source"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {
+        "keyword": null,
+        "semantic": null,
+        "canonical_hybrid": 8,
+        "version_restricted": null
+      },
+      "phase7h_strict_pass": true,
+      "phase7h_failures": []
+    },
+    {
+      "id": "I707",
+      "primary": "source generation/selection",
+      "secondary": [
+        "supporting_source"
+      ],
+      "oracle_record_found": [],
+      "oracle_document_ranks": {
+        "keyword": null,
+        "semantic": 16,
+        "canonical_hybrid": 8,
+        "version_restricted": 1
+      },
+      "phase7h_strict_pass": false,
+      "phase7h_failures": [
+        "supporting_source"
+      ]
+    }
+  ],
+  "exposed_cases": [
+    {
+      "id": "I101",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I102",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I103",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I104",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I105",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I106",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I107",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 1
+    },
+    {
+      "id": "I108",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I109",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I110",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I201",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I202",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I203",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I204",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I205",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I206",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 1
+    },
+    {
+      "id": "I207",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I208",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I209",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I210",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I301",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I302",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I303",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I304",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I305",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I306",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I307",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I308",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I309",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I310",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I401",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I402",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I403",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I404",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I405",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I406",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 1
+    },
+    {
+      "id": "I407",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "production_rank_normalised": 2
+    },
+    {
+      "id": "I408",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I409",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I410",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I501",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I502",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I503",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I504",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I505",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I506",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 1
+    },
+    {
+      "id": "I507",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 1
+    },
+    {
+      "id": "I508",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I509",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I510",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I601",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I602",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I603",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I604",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I605",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I606",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 1
+    },
+    {
+      "id": "I607",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 3
+    },
+    {
+      "id": "I608",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I609",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I610",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I701",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I702",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I703",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I704",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I705",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I706",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 1
+    },
+    {
+      "id": "I707",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I708",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I709",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    },
+    {
+      "id": "I710",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "production_rank_normalised": 0
+    }
+  ],
+  "review_packet_sha256": "690edac7ee388cdd3ff72916546a9c6d3a02fa77b6e2c59fd09a64b06ba41397"
+}

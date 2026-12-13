@@ -4,6 +4,24 @@ import re
 
 from sqlalchemy import text
 
+DOCUMENT_IDENTITIES = {
+    "funded projects": r"funded projects?|research grants?",
+    "faculty publications": r"faculty publications?|research publications?",
+    "patents": r"\mpatents?\M",
+    "departmental library": r"departmental library",
+    "placement announcements": r"placement announcements?|placement notices?",
+    "industry connect partners": r"industry connect partners?",
+    "consultancy": r"\mconsultancy\M",
+}
+DEPARTMENT_PATHS = {
+    "Electronics and Telecommunication Engg": "e-tc",
+    "Artificial Intelligence and Data Science": "ai-ds",
+    "Computer Engineering": "computer",
+    "Electrical Engineering": "electrical",
+    "Mechanical Engineering": "mechanical",
+    "Information Technology": "information-technology",
+}
+
 
 def ranked_passages(connection, params, where, evidence_join, active):
     # The parent catalogue uses the existing resource, document and version keys.

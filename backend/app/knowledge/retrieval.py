@@ -179,6 +179,8 @@ class SearchRequest(BaseModel):
     candidates: int = Field(30, ge=1, le=120)
     rerank_metadata: bool = True
     document_first: bool = False
+    document_kind: str | None = Field(None, max_length=60)
+    document_department: str | None = Field(None, max_length=120)
 
     @model_validator(mode="after")
     def valid_request(self):
@@ -516,11 +518,25 @@ class KnowledgeService:
         ]
 
     def documents(self, connection, request):
-        from .document_catalog import ranked_passages, title_year_pattern
+        from .document_catalog import (
+            DEPARTMENT_PATHS,
+            DOCUMENT_IDENTITIES,
+            ranked_passages,
+            title_year_pattern,
+        )
         from .embeddings import MODEL_ID, LocalEncoder, vector_literal
 
         filters = request.filters
         where, params = query_conditions(filters)
+        if pattern := DOCUMENT_IDENTITIES.get(request.document_kind):
+            where += (
+                " AND regexp_replace(v.title || ' ' || split_part(r.url,'?',1) || ' ' || "
+                "coalesce(e.section,''), '[-_/]+', ' ', 'g') ~* :document_label"
+            )
+            params["document_label"] = pattern
+            if department := DEPARTMENT_PATHS.get(request.document_department):
+                where += " AND strpos(split_part(r.url,'?',1), :department_path) > 0"
+                params["department_path"] = f"/departments/{department}/"
         catalog_sources = DOCUMENT_AUTHORITIES.get(filters.topic)
         catalog = (
             request.document_first

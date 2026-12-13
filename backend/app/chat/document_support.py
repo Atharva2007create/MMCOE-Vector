@@ -19,6 +19,64 @@ ATTRIBUTES = {
     "availability": r"\b(?:available|availability|vacanc(?:y|ies)|vacant|appointments?)\b",
 }
 
+DOCUMENT_KINDS = (
+    (
+        "funded projects",
+        r"funded projects?|research grants?",
+        r"funded projects?|research grants?|consultancy",
+    ),
+    (
+        "faculty publications",
+        r"faculty publications?|research publications?",
+        r"faculty publications?|research publications?",
+    ),
+    ("patents", r"\bpatents?\b", r"\bpatents?\b"),
+    (
+        "departmental library",
+        r"department(?:al)?.{0,32}library|library.{0,25}department",
+        r"departmental library",
+    ),
+    (
+        "placement announcements",
+        r"placement announcements?|placement notices?",
+        r"placement announcements?|placement notices?",
+    ),
+    ("industry connect partners", r"industry connect partners?", r"industry connect partners?"),
+    ("consultancy", r"\bconsultancy\b", r"\bconsultancy\b"),
+)
+
+DEPARTMENT_LABELS = {
+    "Electronics and Telecommunication Engg": r"e tc|entc|electronics.{0,10}telecommunication",
+    "Artificial Intelligence and Data Science": r"ai ds|aids|artificial intelligence",
+    "Computer Engineering": r"\bcomputer\b",
+    "Electrical Engineering": r"\belectrical\b",
+    "Mechanical Engineering": r"\bmechanical\b",
+    "Information Technology": r"information technology|\bit\b",
+}
+
+
+@dataclass(frozen=True)
+class ArchiveIdentity:
+    kind: str
+    pattern: str
+    department: str | None
+
+    @classmethod
+    def from_query(cls, query, branches):
+        for kind, trigger, label in DOCUMENT_KINDS:
+            if re.search(trigger, query, re.I):
+                department = branches[0] if len(branches) == 1 else None
+                return cls(kind, label, department)
+        return None
+
+    def accepts(self, citation):
+        label = re.sub(r"[-_/]+", " ", citation_label(citation))
+        department = DEPARTMENT_LABELS.get(self.department)
+        return bool(
+            re.search(self.pattern, label, re.I)
+            and (not department or re.search(department, label, re.I))
+        )
+
 
 @dataclass(frozen=True)
 class DocumentScope:
