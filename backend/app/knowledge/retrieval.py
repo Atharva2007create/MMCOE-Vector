@@ -80,6 +80,10 @@ TOPIC_FAMILY = {
     "scholarship": "MAHADBT",
     "regulated_fee": "MAHA_FRA",
 }
+DOCUMENT_AUTHORITIES = {
+    topic: (family, "MMCOE") if topic in {"admission", "regulated_fee"} else (family,)
+    for topic, family in TOPIC_FAMILY.items()
+}
 KIND_TOPIC = {
     "approved_fee": "regulated_fee",
     "hostel_fee": "institution",
@@ -174,6 +178,7 @@ class SearchRequest(BaseModel):
     limit: int = Field(5, ge=1, le=30)
     candidates: int = Field(30, ge=1, le=120)
     rerank_metadata: bool = True
+    document_first: bool = False
 
     @model_validator(mode="after")
     def valid_request(self):
@@ -347,7 +352,7 @@ def fuse(rankings, authority, statuses):
             ranks[identifier][name] = index
     scores = {
         identifier: sum(
-            {"identifier": 1.4, "metadata": 1.25}.get(method, 1) / (60 + rank)
+            {"identifier": 1.4, "metadata": 1.25, "catalog": 1.45}.get(method, 1) / (60 + rank)
             for method, rank in methods.items()
         )
         + (0.002 if authority.get(identifier) else 0)
@@ -511,10 +516,27 @@ class KnowledgeService:
         ]
 
     def documents(self, connection, request):
+        from .document_catalog import ranked_passages, title_year_pattern
         from .embeddings import MODEL_ID, LocalEncoder, vector_literal
 
         filters = request.filters
         where, params = query_conditions(filters)
+        catalog_sources = DOCUMENT_AUTHORITIES.get(filters.topic)
+        catalog = (
+            request.document_first
+            and request.mode == "hybrid"
+            and catalog_sources
+            and not (filters.latest_available or filters.include_historical_versions)
+        )
+        if catalog and filters.academic_year:
+            params["title_year"] = title_year_pattern(filters.academic_year)
+            # A document with a missing date may supply it explicitly in its title or
+            # filename. Conflicting registered dates remain excluded.
+            where = where.replace(
+                "v.academic_year = :year",
+                "(v.academic_year = :year OR (v.academic_year IS NULL "
+                "AND (v.title ~ :title_year OR split_part(r.url,'?',1) ~ :title_year)))",
+            )
         params["candidate"] = request.candidates
         keywords, identifiers = document_keywords(request.query, filters.topic)
         params.update(lexical=keywords, identifiers=identifiers)
@@ -546,7 +568,17 @@ class KnowledgeService:
                     params,
                 )
             )
-        if request.mode == "hybrid" and request.rerank_metadata:
+        if catalog:
+            params.update(
+                authority=TOPIC_FAMILY.get(filters.topic),
+                catalog_sources=list(catalog_sources),
+                catalog_query=" ".join(
+                    sorted(set(METADATA_WORD.findall(keywords)) - COMMON_METADATA)
+                ),
+                catalog_limit=min(request.candidates, max(10, request.limit)),
+            )
+            ranked["catalog"] = ranked_passages(connection, params, where, EVIDENCE_JOIN, active)
+        elif request.mode == "hybrid" and request.rerank_metadata:
             where_metadata = where
             if filters.latest_available:
                 where_metadata += f" AND v.academic_year=(SELECT max(v.academic_year) FROM kb_evidence e {EVIDENCE_JOIN} WHERE {where} AND e.chunk_id IS NOT NULL)"
@@ -640,7 +672,11 @@ class KnowledgeService:
                 content=bodies[key],
                 verification=statuses[key],
                 citations=citations[key],
-                academic_year=citations[key][0].academic_year,
+                academic_year=(
+                    citations[key][0].academic_year or filters.academic_year
+                    if catalog
+                    else citations[key][0].academic_year
+                ),
                 score=score,
                 semantic_similarity=similarities.get(key),
                 ranks=ranks,

@@ -158,6 +158,20 @@ def citation_label(citation):
     return f"{citation.title} {citation.section or ''} {path}"
 
 
+def compatible_academic_year(citation, year):
+    """Reject explicit contradictory academic years in a title or filename."""
+    filename = unquote(urlsplit(citation.url).path).rsplit("/", 1)[-1]
+    for label in (citation.title, filename):
+        years = {
+            f"{start}-{end}"
+            for start, end in re.findall(r"\b(20\d{2})\s*[-–—]\s*(?:20)?(\d{2})\b", label)
+            if int(end) == (int(start) + 1) % 100
+        }
+        if years and year not in years:
+            return False
+    return citation.academic_year in {None, year}
+
+
 def verify_passage(row, lines, *, terms, attributes, query, locator, field):
     """Separate locating a source from finding a passage that supports a claim."""
     if not lines or not row.citations:

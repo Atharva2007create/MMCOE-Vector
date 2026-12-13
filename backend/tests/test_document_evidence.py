@@ -2,7 +2,12 @@ from types import SimpleNamespace
 from uuid import uuid4
 
 from app.chat.contracts import Context
-from app.chat.document_support import DocumentScope, Support, verify_passage
+from app.chat.document_support import (
+    DocumentScope,
+    Support,
+    compatible_academic_year,
+    verify_passage,
+)
 from app.chat.query import plan_query
 from app.chat.service import ChatService
 from app.core.settings import Settings
@@ -100,3 +105,39 @@ def test_accessibility_disambiguation_preserves_requested_reply_script():
     assert response.answer_language == "mr"
     assert response.answer_script == "roman"
     assert not response.citations
+
+
+def test_meal_fee_clarification_does_not_confirm_a_standalone_charge():
+    service = ChatService(None, Settings())
+    question, _ = service.answer(
+        "What is the mess fee if I have not decided between being a hostel resident "
+        "and a day scholar?",
+        Context(),
+        uuid4(),
+    )
+    charge, _ = service.answer("What is the standalone mess fee?", Context(), uuid4())
+    assert question.status == "clarification_required"
+    assert not question.citations
+    assert charge.status == "information_unavailable"
+    assert not charge.citations
+
+
+def test_archive_locator_keeps_the_year_when_the_followup_refers_to_the_same_context():
+    earlier = plan_query("I am checking B.Tech admissions for 2025-26", Context())
+    followup = plan_query(
+        "आणि त्याच संदर्भात अखिल भारतीय जागांसाठी कोणते अधिकृत पान आहे?",
+        earlier.context,
+    )
+    assert followup.context.parameters.year == "2025-26"
+
+
+def test_stale_pdf_title_cannot_override_a_conflicting_filename_year():
+    citation = SimpleNamespace(
+        title="Registration Manual 2022 - 23",
+        url="https://example.invalid/uploads/2023/07/Registration-Manual-2023-24.pdf",
+        academic_year=None,
+    )
+    assert not compatible_academic_year(citation, "2022-23")
+    assert not compatible_academic_year(citation, "2023-24")
+    citation.title = "Registration Manual"
+    assert compatible_academic_year(citation, "2023-24")

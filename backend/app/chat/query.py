@@ -27,12 +27,12 @@ INTENT = tuple(
         r"accredit|aicte|university.{0,20}autonom|\bnaac\b|\bnba\b|\bnirf\b|ranking|recognition",
         r"courses?|programmes?|offer|intake|sanctioned|शाखा|\bchoice code\b|\bdepartment\b",
         r"eligib|qualify|can i apply|candidature|पात्रता|योग्यता|patrata",
-        r"entrance|entrance[- ]exam|exam dates|which score|merit list|syllabus for .*cet|jee.*(?:exam|session|syllabus|bulletin)",
+        r"entrance|entrance[- ]exam|exam dates|which score|merit list|syllabus for .*cet|jee.*(?:exam|session|syllabus|bulletin|गुणवत्ता)",
         r"cut[ -]?off|close at|closing (?:rank|merit|percentile)|admission chance|कट[ -]?ऑफ",
         r"option[- ]form|\bcap\b.{0,45}registrat|\bcap\b.{0,20}process|process.{0,20}\bcap\b|\bapply (?:through|via) (?:the )?cap\b|list .* in cap|steps? for (?:cap|admission)|seat allotment|cap allotment|cap कसे",
         r"\bacap\b|institute.level|institutional quota|against cap|संस्थास्तर",
-        r"reservation|caste validity|reserved categor|आरक्षण",
-        r"direct second|lateral entr|second year after|\bdse\b|थेट द्वितीय",
+        r"reservation|caste validity|reserved categor|\btfws\b|आरक्षण",
+        r"direct[- ]second|lateral entr|diploma entry|second year after|\bdse\b|थेट द्वितीय",
         r"\bm\.?tech\b|\bmba\b|postgraduate|\bphd\b|पदव्युत्तर",
         r"documents?|checklist|upload.{0,20}candidature|candidature.{0,35}upload|\boriginals\b|\bpapers\b.{0,35}\b(?:nationality|domicile|admission)\b|कागदपत्र|दस्तावेज|kagadpatr",
         r"reporting requirements?|reporting|application process|admission process|seat acceptance|admission confirmation|अर्ज कसा",
@@ -51,13 +51,13 @@ INTENT = tuple(
         r"laptop|computer centres?|computing facilit|blockchain|wi.fi",
         r"library|journals?|ग्रंथालय|पुस्तकालय|granthalay",
         r"hostel|accommodation|वसतिगृह|छात्रावास|vasatigruh",
-        r"\bmess\b|canteen|food|उपाहारगृह|भोजनालय",
+        r"\bmess(?:madhye|madhe)?\b|canteen|food|उपाहारगृह|भोजनालय",
         r"address|postal|pin code|location|reach mmcoe|transport|पत्ता|\bpatta\b",
         r"\bclubs?\b|student associations?|विद्यार्थी संघटन",
         r"sports|gym|cultural|festivals?|campus life at mmcoe|खेळ|व्यायामशाळा",
         r"hackathon|competition|\bsih\b|स्पर्धा",
         r"research|publish research|संशोधन",
-        r"startup|entrepreneur|incubation|innovation council|\biic\b|उद्योजकता",
+        r"startup|entrepreneur|incubation|innovation council|\b(?:iic|nisp)\b|उद्योजकता",
         r"international|binghamton|exchange programme|आंतरराष्ट्रीय",
         r"ragging|wellbeing|well-being|student welfare|grievance|discipline",
         r"wheelchair|accessibility|\bscribe\b|sign language|interpreter|bina seedhi|दिव्यांग",
@@ -67,9 +67,9 @@ INTENT = tuple(
         r"compare.{0,55}another college|other colleges?|better college|दो महाविद्यालय|दोन्ही colleges|दूसरे institute|local alternatives?",
         r"campus baghay|campus[- ]visit|visit (?:the )?campus|campus tour|counsell|समुपदेशन",
         r"contact|phone|email|enquiry (?:cell|form)|who handles|संपर्क|चौकशी",
-        r"official links?|where can i download|official (?:page|document|source)|दुवा",
-        r"available right now|(?:live|archived|historical) vacan|vacan\w* (?:document|notice|list)|vacan.{0,20}today|current vacancies|जागा.{0,12}रिक्त",
-        r"can i get|will i get|my options|guarantee|admission chances?|give me a chance|मला प्रवेश|admission milega",
+        r"official links?|where can i download|official (?:page|document|source|mmcoe source|index)|अधिकृत (?:पान|दस्तऐवज)|दुवा",
+        r"available right now|seat available|(?:live|archived|historical) vacan|vacan\w* (?:document|notice|list)|vacan.{0,20}today|current vacancies|जागा.{0,12}रिक्त",
+        r"can i get|will i get|my options|guarantee|admission chances?|give me a chance|मला प्रवेश|admission (?:milega|pakka)|गारंटी|हमी",
     )
 )
 BRANCHES = {
@@ -87,7 +87,7 @@ FOLLOW = re.compile(
 BACK_REFERENCE = re.compile(
     r"\b(?:that|this|the same|previous)\s+(?:academic )?(?:year|notice|round|scheme|programme|entry|record)\b|"
     r"\b(?:those|these)\s+(?:vacant )?seats\b|\b(?:where|what) does (?:it|that)\b|"
-    r"उसी साल|उस वर्ष|उसी सूचना|त्याच वर्षी|त्या वर्षी|त्या सूचनेत|tyach varshi|usi saal",
+    r"उसी साल|उस वर्ष|उसी सूचना|त्याच वर्षी|त्या वर्षी|त्या सूचनेत|त्याच संदर्भात|tyach varshi|usi saal",
     re.I,
 )
 SOURCE_LOCATION = re.compile(

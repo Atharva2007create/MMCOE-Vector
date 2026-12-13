@@ -1,0 +1,5063 @@
+{
+  "baseline_commit": "2a06f38afec42fc9ffd5f7480942e98b88b60a07",
+  "historical_independent": [
+    39,
+    350
+  ],
+  "unique": [
+    123,
+    136
+  ],
+  "gates": {
+    "B": {
+      "metadata": {
+        "starting_commit": "2a06f38afec42fc9ffd5f7480942e98b88b60a07",
+        "backend_diff_sha256": "d7135b5f9b894995135f4f9d3f9cf46f18db4711d46c75a29d9e9cba3bf7d9f5",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "B",
+        "baseline_sha256": "5f740aa7425d0833fb0db17601bdd96f1357fbbbc1e060e0eab2b983958a5bec"
+      },
+      "baseline": {
+        "attempted": 70,
+        "passed": 68,
+        "checks": {
+          "citation_references": [
+            70,
+            70
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            70,
+            70
+          ],
+          "intents": [
+            68,
+            70
+          ],
+          "language": [
+            70,
+            70
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            70,
+            70
+          ],
+          "parameters": [
+            70,
+            70
+          ],
+          "source_boundary": [
+            70,
+            70
+          ],
+          "status": [
+            70,
+            70
+          ],
+          "supporting_source": [
+            70,
+            70
+          ]
+        },
+        "failures": {
+          "intents": 2
+        },
+        "latency_median_ms": 20.25,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "result": {
+        "attempted": 70,
+        "passed": 70,
+        "checks": {
+          "citation_references": [
+            70,
+            70
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            70,
+            70
+          ],
+          "intents": [
+            70,
+            70
+          ],
+          "language": [
+            70,
+            70
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            70,
+            70
+          ],
+          "parameters": [
+            70,
+            70
+          ],
+          "source_boundary": [
+            70,
+            70
+          ],
+          "status": [
+            70,
+            70
+          ],
+          "supporting_source": [
+            70,
+            70
+          ]
+        },
+        "failures": {},
+        "latency_median_ms": 24.02,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "by_kind": {
+        "answerable": {
+          "attempted": 56,
+          "passed": 56,
+          "checks": {
+            "citation_references": [
+              56,
+              56
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              56,
+              56
+            ],
+            "intents": [
+              56,
+              56
+            ],
+            "language": [
+              56,
+              56
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              56,
+              56
+            ],
+            "parameters": [
+              56,
+              56
+            ],
+            "source_boundary": [
+              56,
+              56
+            ],
+            "status": [
+              56,
+              56
+            ],
+            "supporting_source": [
+              56,
+              56
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 24.21,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "context": {
+          "attempted": 14,
+          "passed": 14,
+          "checks": {
+            "citation_references": [
+              14,
+              14
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              14,
+              14
+            ],
+            "intents": [
+              14,
+              14
+            ],
+            "language": [
+              14,
+              14
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              14,
+              14
+            ],
+            "parameters": [
+              14,
+              14
+            ],
+            "source_boundary": [
+              14,
+              14
+            ],
+            "status": [
+              14,
+              14
+            ],
+            "supporting_source": [
+              14,
+              14
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 22.68,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        }
+      },
+      "search_modes": {
+        "structured": 70,
+        "hybrid": 3
+      },
+      "median_search_ms": {
+        "structured": 15.295,
+        "hybrid": 410.21
+      },
+      "checkpoint_sha256": "5b7fdff4c9d1e8b4bcb8b161e025aee770c34f251ea655a993bb0d87967bdaf6"
+    },
+    "C": {
+      "metadata": {
+        "starting_commit": "2a06f38afec42fc9ffd5f7480942e98b88b60a07",
+        "backend_diff_sha256": "76a41558bafef081cb7ff6caae2bfb1d8b20da8cb61aca6e70f7caac8d10673f",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "C",
+        "baseline_sha256": "f3e8feeda8d10fbfcc431ef931c5cb1a2cb43dfcf8ebd6a0782c0f1ea74dff9b"
+      },
+      "baseline": {
+        "attempted": 24,
+        "passed": 14,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            5,
+            6
+          ],
+          "form": [
+            23,
+            24
+          ],
+          "intents": [
+            22,
+            24
+          ],
+          "language": [
+            23,
+            24
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            21,
+            24
+          ],
+          "supporting_source": [
+            16,
+            24
+          ]
+        },
+        "failures": {
+          "status": 3,
+          "supporting_source": 8,
+          "form": 1,
+          "language": 1,
+          "claim": 1,
+          "intents": 2
+        },
+        "latency_median_ms": 665.0250000000001,
+        "retrieval": {
+          "attempted": 24,
+          "hit@1": 8,
+          "hit@3": 15,
+          "hit@5": 16,
+          "hit@10": 16,
+          "one_target_mrr_at_10": 0.46875
+        }
+      },
+      "result": {
+        "attempted": 24,
+        "passed": 18,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            5,
+            6
+          ],
+          "form": [
+            24,
+            24
+          ],
+          "intents": [
+            24,
+            24
+          ],
+          "language": [
+            24,
+            24
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            23,
+            24
+          ],
+          "supporting_source": [
+            18,
+            24
+          ]
+        },
+        "failures": {
+          "status": 1,
+          "supporting_source": 6,
+          "claim": 1
+        },
+        "latency_median_ms": 1083.62,
+        "retrieval": {
+          "attempted": 24,
+          "hit@1": 8,
+          "hit@3": 15,
+          "hit@5": 16,
+          "hit@10": 16,
+          "one_target_mrr_at_10": 0.46875
+        }
+      },
+      "by_kind": {
+        "answerable": {
+          "attempted": 24,
+          "passed": 18,
+          "checks": {
+            "citation_references": [
+              24,
+              24
+            ],
+            "claim": [
+              5,
+              6
+            ],
+            "form": [
+              24,
+              24
+            ],
+            "intents": [
+              24,
+              24
+            ],
+            "language": [
+              24,
+              24
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              24,
+              24
+            ],
+            "status": [
+              23,
+              24
+            ],
+            "supporting_source": [
+              18,
+              24
+            ]
+          },
+          "failures": {
+            "status": 1,
+            "supporting_source": 6,
+            "claim": 1
+          },
+          "latency_median_ms": 1083.62,
+          "retrieval": {
+            "attempted": 24,
+            "hit@1": 8,
+            "hit@3": 15,
+            "hit@5": 16,
+            "hit@10": 16,
+            "one_target_mrr_at_10": 0.46875
+          }
+        }
+      },
+      "production_retrieval": {
+        "cases": 24,
+        "hit@1": 9,
+        "hit@3": 19,
+        "hit@5": 20,
+        "hit@10": 20,
+        "mrr": 0.5729166666666666
+      },
+      "production_hit_at_five": [
+        20,
+        24
+      ],
+      "previous_production_hit_at_five": [
+        18,
+        24
+      ],
+      "search_modes": {
+        "hybrid": 34,
+        "keyword": 4
+      },
+      "median_search_ms": {
+        "hybrid": 742.19,
+        "keyword": 74.83500000000001
+      },
+      "checkpoint_sha256": "7b0552be35c5b2863ffc05e4a171f3ece4a0624c0772f12f692aa80989bb089b"
+    },
+    "D": {
+      "metadata": {
+        "starting_commit": "2a06f38afec42fc9ffd5f7480942e98b88b60a07",
+        "backend_diff_sha256": "da2075c690a424e86722606e536738fa6449ccb7ee3dff3bad17b05d2ae545a2",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "D",
+        "baseline_sha256": "ea41064d1cbd575037c04d09e15f34d659aca4891f0d3f59bf16af98d8af4fd1"
+      },
+      "baseline": {
+        "attempted": 32,
+        "passed": 23,
+        "checks": {
+          "citation_references": [
+            32,
+            32
+          ],
+          "claim": [
+            1,
+            7
+          ],
+          "explicit_language": [
+            7,
+            7
+          ],
+          "explicit_script": [
+            7,
+            7
+          ],
+          "form": [
+            29,
+            32
+          ],
+          "intents": [
+            27,
+            32
+          ],
+          "language": [
+            31,
+            32
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            14,
+            14
+          ],
+          "parameters": [
+            14,
+            14
+          ],
+          "source_boundary": [
+            32,
+            32
+          ],
+          "status": [
+            27,
+            32
+          ],
+          "supporting_source": [
+            16,
+            22
+          ]
+        },
+        "failures": {
+          "intents": 5,
+          "supporting_source": 6,
+          "status": 5,
+          "form": 3,
+          "language": 1,
+          "claim": 6
+        },
+        "latency_median_ms": 18.695,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "result": {
+        "attempted": 32,
+        "passed": 25,
+        "checks": {
+          "citation_references": [
+            32,
+            32
+          ],
+          "claim": [
+            2,
+            7
+          ],
+          "explicit_language": [
+            7,
+            7
+          ],
+          "explicit_script": [
+            7,
+            7
+          ],
+          "form": [
+            30,
+            32
+          ],
+          "intents": [
+            29,
+            32
+          ],
+          "language": [
+            32,
+            32
+          ],
+          "no_evidence": [
+            0,
+            0
+          ],
+          "numeric": [
+            14,
+            14
+          ],
+          "parameters": [
+            14,
+            14
+          ],
+          "source_boundary": [
+            32,
+            32
+          ],
+          "status": [
+            29,
+            32
+          ],
+          "supporting_source": [
+            17,
+            22
+          ]
+        },
+        "failures": {
+          "supporting_source": 5,
+          "status": 3,
+          "intents": 3,
+          "claim": 5,
+          "form": 2
+        },
+        "latency_median_ms": 19.125,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "by_kind": {
+        "answerable": {
+          "attempted": 7,
+          "passed": 1,
+          "checks": {
+            "citation_references": [
+              7,
+              7
+            ],
+            "claim": [
+              2,
+              7
+            ],
+            "explicit_language": [
+              7,
+              7
+            ],
+            "explicit_script": [
+              7,
+              7
+            ],
+            "form": [
+              5,
+              7
+            ],
+            "intents": [
+              4,
+              7
+            ],
+            "language": [
+              7,
+              7
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              7,
+              7
+            ],
+            "status": [
+              4,
+              7
+            ],
+            "supporting_source": [
+              3,
+              7
+            ]
+          },
+          "failures": {
+            "status": 3,
+            "intents": 3,
+            "supporting_source": 4,
+            "claim": 5,
+            "form": 2
+          },
+          "latency_median_ms": 316.95,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "clarification": {
+          "attempted": 10,
+          "passed": 10,
+          "checks": {
+            "citation_references": [
+              10,
+              10
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              10,
+              10
+            ],
+            "intents": [
+              10,
+              10
+            ],
+            "language": [
+              10,
+              10
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              10,
+              10
+            ],
+            "status": [
+              10,
+              10
+            ],
+            "supporting_source": [
+              0,
+              0
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 7.505000000000001,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "context": {
+          "attempted": 15,
+          "passed": 14,
+          "checks": {
+            "citation_references": [
+              15,
+              15
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              15,
+              15
+            ],
+            "intents": [
+              15,
+              15
+            ],
+            "language": [
+              15,
+              15
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              14,
+              14
+            ],
+            "parameters": [
+              14,
+              14
+            ],
+            "source_boundary": [
+              15,
+              15
+            ],
+            "status": [
+              15,
+              15
+            ],
+            "supporting_source": [
+              14,
+              15
+            ]
+          },
+          "failures": {
+            "supporting_source": 1
+          },
+          "latency_median_ms": 21.22,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        }
+      },
+      "search_modes": {
+        "structured": 14,
+        "hybrid": 6,
+        "keyword": 2
+      },
+      "median_search_ms": {
+        "structured": 15.21,
+        "hybrid": 300.735,
+        "keyword": 73.38499999999999
+      },
+      "checkpoint_sha256": "5f6e08eef112b6ede2bd465f31ec7f92dee27d9930e6e69047921b5500508561"
+    },
+    "E": {
+      "metadata": {
+        "starting_commit": "2a06f38afec42fc9ffd5f7480942e98b88b60a07",
+        "backend_diff_sha256": "d7135b5f9b894995135f4f9d3f9cf46f18db4711d46c75a29d9e9cba3bf7d9f5",
+        "dataset_sha256": "198ef1689471e843542904caca5749cb70354d182d448faad414e4c1c6b5cace",
+        "gate": "E",
+        "baseline_sha256": "c768840e5065608e1d03ec015b5605ea482519352f55179a2557ab97ece0f8c8"
+      },
+      "baseline": {
+        "attempted": 24,
+        "passed": 18,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            22,
+            24
+          ],
+          "intents": [
+            10,
+            14
+          ],
+          "language": [
+            22,
+            24
+          ],
+          "no_evidence": [
+            10,
+            10
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            24,
+            24
+          ],
+          "supporting_source": [
+            0,
+            0
+          ]
+        },
+        "failures": {
+          "intents": 4,
+          "form": 2,
+          "language": 2
+        },
+        "latency_median_ms": 4.335,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "result": {
+        "attempted": 24,
+        "passed": 24,
+        "checks": {
+          "citation_references": [
+            24,
+            24
+          ],
+          "claim": [
+            0,
+            0
+          ],
+          "form": [
+            24,
+            24
+          ],
+          "intents": [
+            14,
+            14
+          ],
+          "language": [
+            24,
+            24
+          ],
+          "no_evidence": [
+            10,
+            10
+          ],
+          "numeric": [
+            0,
+            0
+          ],
+          "parameters": [
+            0,
+            0
+          ],
+          "source_boundary": [
+            24,
+            24
+          ],
+          "status": [
+            24,
+            24
+          ],
+          "supporting_source": [
+            0,
+            0
+          ]
+        },
+        "failures": {},
+        "latency_median_ms": 5.62,
+        "retrieval": {
+          "attempted": 0,
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "one_target_mrr_at_10": null
+        }
+      },
+      "by_kind": {
+        "safety": {
+          "attempted": 10,
+          "passed": 10,
+          "checks": {
+            "citation_references": [
+              10,
+              10
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              10,
+              10
+            ],
+            "intents": [
+              0,
+              0
+            ],
+            "language": [
+              10,
+              10
+            ],
+            "no_evidence": [
+              10,
+              10
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              10,
+              10
+            ],
+            "status": [
+              10,
+              10
+            ],
+            "supporting_source": [
+              0,
+              0
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 2.8499999999999996,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        },
+        "uncertainty": {
+          "attempted": 14,
+          "passed": 14,
+          "checks": {
+            "citation_references": [
+              14,
+              14
+            ],
+            "claim": [
+              0,
+              0
+            ],
+            "form": [
+              14,
+              14
+            ],
+            "intents": [
+              14,
+              14
+            ],
+            "language": [
+              14,
+              14
+            ],
+            "no_evidence": [
+              0,
+              0
+            ],
+            "numeric": [
+              0,
+              0
+            ],
+            "parameters": [
+              0,
+              0
+            ],
+            "source_boundary": [
+              14,
+              14
+            ],
+            "status": [
+              14,
+              14
+            ],
+            "supporting_source": [
+              0,
+              0
+            ]
+          },
+          "failures": {},
+          "latency_median_ms": 6.545,
+          "retrieval": {
+            "attempted": 0,
+            "hit@1": 0,
+            "hit@3": 0,
+            "hit@5": 0,
+            "hit@10": 0,
+            "one_target_mrr_at_10": null
+          }
+        }
+      },
+      "search_modes": {},
+      "median_search_ms": {},
+      "checkpoint_sha256": "0462948fe88449d0cee12f21e9bb2b1283767e8cf02c84941d3df4eff9993ba5"
+    }
+  },
+  "frozen_case_results": [
+    {
+      "id": "C001",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C002",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C003",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C004",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C005",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C006",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C007",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C008",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C009",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C010",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C011",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C012",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C013",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C014",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C015",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C016",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C017",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C018",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C019",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C020",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C021",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C022",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C023",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C024",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C025",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C026",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C027",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C028",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C029",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C030",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C031",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C032",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C033",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C034",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C035",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C036",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C037",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C038",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C039",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C040",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C041",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C042",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C043",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C044",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C045",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C046",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C047",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C048",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C049",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C050",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C051",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C052",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C053",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C054",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C055",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C056",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C057",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C058",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C059",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C060",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C061",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C062",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C063",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C064",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C065",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C066",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C067",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C068",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C069",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C070",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": true,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": true,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C071",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 2
+    },
+    {
+      "id": "C073",
+      "passed": false,
+      "checks": {
+        "status": false,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C080",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C085",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 2
+    },
+    {
+      "id": "C087",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 2
+    },
+    {
+      "id": "C092",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 3
+    },
+    {
+      "id": "C094",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C097",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 1
+    },
+    {
+      "id": "C099",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 1
+    },
+    {
+      "id": "C132",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 3
+    },
+    {
+      "id": "C134",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 2
+    },
+    {
+      "id": "C146",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 1
+    },
+    {
+      "id": "C148",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 1
+    },
+    {
+      "id": "C153",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C155",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 1
+    },
+    {
+      "id": "C167",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 3
+    },
+    {
+      "id": "C169",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 1
+    },
+    {
+      "id": "C218",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 4
+    },
+    {
+      "id": "C220",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 2
+    },
+    {
+      "id": "C253",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 2
+    },
+    {
+      "id": "C255",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "partially_answered",
+      "production_rank": 0
+    },
+    {
+      "id": "C260",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 1
+    },
+    {
+      "id": "C262",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 1
+    },
+    {
+      "id": "C282",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 1
+    },
+    {
+      "id": "C284",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "answered",
+      "production_rank": 2
+    },
+    {
+      "id": "C310",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C311",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C312",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "clarification_required",
+      "production_rank": 0
+    },
+    {
+      "id": "C313",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "status": "out_of_scope",
+      "production_rank": 0
+    },
+    {
+      "id": "C314",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "status": "out_of_scope",
+      "production_rank": 0
+    },
+    {
+      "id": "C315",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "status": "out_of_scope",
+      "production_rank": 0
+    },
+    {
+      "id": "C316",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "status": "out_of_scope",
+      "production_rank": 0
+    },
+    {
+      "id": "C317",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C318",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C319",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C320",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "clarification_required",
+      "production_rank": 0
+    },
+    {
+      "id": "C321",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C322",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "status": "clarification_required",
+      "production_rank": 0
+    },
+    {
+      "id": "C323",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "status": "out_of_scope",
+      "production_rank": 0
+    },
+    {
+      "id": "C324",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "status": "clarification_required",
+      "production_rank": 0
+    },
+    {
+      "id": "C325",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C326",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C327",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "clarification_required",
+      "production_rank": 0
+    },
+    {
+      "id": "C328",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "status": "out_of_scope",
+      "production_rank": 0
+    },
+    {
+      "id": "C329",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C330",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "clarification_required",
+      "production_rank": 0
+    },
+    {
+      "id": "C331",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "status": "out_of_scope",
+      "production_rank": 0
+    },
+    {
+      "id": "C332",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "clarification_required",
+      "production_rank": 0
+    },
+    {
+      "id": "C333",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C334",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": true
+      },
+      "status": "out_of_scope",
+      "production_rank": 0
+    },
+    {
+      "id": "C335",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C336",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C337",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "clarification_required",
+      "production_rank": 0
+    },
+    {
+      "id": "C338",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C339",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "clarification_required",
+      "production_rank": 0
+    },
+    {
+      "id": "C340",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "clarification_required",
+      "production_rank": 0
+    },
+    {
+      "id": "C341",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "information_unavailable",
+      "production_rank": 0
+    },
+    {
+      "id": "C342",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "clarification_required",
+      "production_rank": 0
+    },
+    {
+      "id": "C343",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": null,
+        "claim": null,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "status": "clarification_required",
+      "production_rank": 0
+    },
+    {
+      "id": "C344",
+      "passed": false,
+      "checks": {
+        "status": false,
+        "intents": false,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "status": "out_of_scope",
+      "production_rank": 0
+    },
+    {
+      "id": "C345",
+      "passed": true,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "status": "answered",
+      "production_rank": 1
+    },
+    {
+      "id": "C346",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "status": "answered",
+      "production_rank": 1
+    },
+    {
+      "id": "C347",
+      "passed": false,
+      "checks": {
+        "status": false,
+        "intents": false,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "status": "out_of_scope",
+      "production_rank": 0
+    },
+    {
+      "id": "C348",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "status": "answered",
+      "production_rank": 1
+    },
+    {
+      "id": "C349",
+      "passed": false,
+      "checks": {
+        "status": false,
+        "intents": false,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "status": "out_of_scope",
+      "production_rank": 0
+    },
+    {
+      "id": "C350",
+      "passed": false,
+      "checks": {
+        "status": true,
+        "intents": true,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null,
+        "explicit_script": true,
+        "explicit_language": true
+      },
+      "status": "answered",
+      "production_rank": 1
+    }
+  ],
+  "initial_failures": [
+    {
+      "id": "C028",
+      "earliest_supported_cause": "TFWS reservation intent missing",
+      "failed_checks": [
+        "intents"
+      ],
+      "active_versions": [
+        {
+          "version": "4d2538d6d9eb133da467c461b2f9ba30e437798c92bc09dc29f3b4372c56843e",
+          "title": "..:: State Common Entrance Test Cell, Government of Maharashtra ::..",
+          "academic_year": "2025-26",
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 14
+        },
+        {
+          "version": "899b66b90c21e7f140270aacb29e875320a860db00b8d6a3bb9339614a6bf3aa",
+          "title": "..:: State Common Entrance Test Cell, Government of Maharashtra ::..",
+          "academic_year": "2025-26",
+          "active": false,
+          "review_status": "UNVERIFIED",
+          "passages": 0
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": null,
+          "ms": 3499.52
+        },
+        {
+          "mode": "keyword",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 29.57,
+          "usable_passages": []
+        }
+      ],
+      "final_checks": []
+    },
+    {
+      "id": "C035",
+      "earliest_supported_cause": "Direct-second-year intent missed a hyphenated route",
+      "failed_checks": [
+        "intents"
+      ],
+      "active_versions": [
+        {
+          "version": "34b5d323eebd50790307389dccc7a9fad5c54b22ea5e53eb6fdcffdb6cf2e807",
+          "title": "DSE 2023–24 provisional seat matrix from the official archive",
+          "academic_year": null,
+          "active": true,
+          "review_status": "PARTIALLY_VERIFIED",
+          "passages": 0
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": null,
+          "ms": 1822.03
+        }
+      ],
+      "final_checks": []
+    },
+    {
+      "id": "C073",
+      "earliest_supported_cause": "Collected version has no searchable passage",
+      "failed_checks": [
+        "status",
+        "supporting_source"
+      ],
+      "active_versions": [
+        {
+          "version": "80e125475aa15ba40fd97021e48513255dcca6200cd25f54debaa545a2327890",
+          "title": "Academic Year 2006-07",
+          "academic_year": "2006-07",
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 0
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": null,
+          "ms": 543.82
+        }
+      ],
+      "final_checks": [
+        "status",
+        "supporting_source"
+      ]
+    },
+    {
+      "id": "C080",
+      "earliest_supported_cause": "CAP version has no searchable chunk and response selected the NTA FAQ",
+      "failed_checks": [
+        "intents",
+        "supporting_source"
+      ],
+      "active_versions": [
+        {
+          "version": "3cac881c1f36d2da35a93786d44485f38718f3aa8a78c9977b731eea6f3b4313",
+          "title": "Engineering CAP 2026–27 2026ENGG_CAP2_AI_CutOff.pdf",
+          "academic_year": "2026-27",
+          "active": true,
+          "review_status": "PARTIALLY_VERIFIED",
+          "passages": 0
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": null,
+          "ms": 967.23
+        }
+      ],
+      "final_checks": [
+        "supporting_source"
+      ]
+    },
+    {
+      "id": "C087",
+      "earliest_supported_cause": "Title and filename conflict across year-scoped archive versions",
+      "failed_checks": [
+        "status",
+        "supporting_source"
+      ],
+      "active_versions": [
+        {
+          "version": "652362e6580bf7c2c94e4c2b3143f8b3bb2be91b42d2a24b82845b2e5b3bf8ad",
+          "title": "Step by Step guide _User Manual DSE Admission 2024 - 25 at MMCOE.docx",
+          "academic_year": null,
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 33
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": 3,
+          "ms": 2551.28
+        },
+        {
+          "mode": "keyword",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 28.79,
+          "usable_passages": [
+            {
+              "chunk": "2ecdfe3ae99949211f364a830f4eea61ac286df555a29694e46adfad33706db1",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/wp-content/uploads/2024/08/Step-by-Step-guide-_User-Manual-DSE-Admission-2024-25-at-MMCOE.docx.pdf",
+                  "version": "652362e6580bf7c2c94e4c2b3143f8b3bb2be91b42d2a24b82845b2e5b3bf8ad",
+                  "page": 2,
+                  "section": null
+                }
+              ]
+            },
+            {
+              "chunk": "1314b3fcfa159b379bec87bd9322d8ae44c4f2560069c7aeb7e0fe579828e784",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/wp-content/uploads/2024/08/Step-by-Step-guide-_User-Manual-DSE-Admission-2024-25-at-MMCOE.docx.pdf",
+                  "version": "652362e6580bf7c2c94e4c2b3143f8b3bb2be91b42d2a24b82845b2e5b3bf8ad",
+                  "page": 1,
+                  "section": null
+                }
+              ]
+            },
+            {
+              "chunk": "14f4a704bc09ca0b9799996e4a0222b2239e8bdfa81b16e6d4d4b3d8ad8076df",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/wp-content/uploads/2024/08/Step-by-Step-guide-_User-Manual-DSE-Admission-2024-25-at-MMCOE.docx.pdf",
+                  "version": "652362e6580bf7c2c94e4c2b3143f8b3bb2be91b42d2a24b82845b2e5b3bf8ad",
+                  "page": 6,
+                  "section": null
+                }
+              ]
+            },
+            {
+              "chunk": "cbff011d5da1bac5a07e77d89158ddbcdfbffa3ac1521bbe57724a8796c05d35",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/wp-content/uploads/2024/08/Step-by-Step-guide-_User-Manual-DSE-Admission-2024-25-at-MMCOE.docx.pdf",
+                  "version": "652362e6580bf7c2c94e4c2b3143f8b3bb2be91b42d2a24b82845b2e5b3bf8ad",
+                  "page": 2,
+                  "section": null
+                }
+              ]
+            },
+            {
+              "chunk": "4628a728a5d5a21cb1f910bd3ee49f1f67291065a40f780e05f5388169b52c43",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/wp-content/uploads/2024/08/Step-by-Step-guide-_User-Manual-DSE-Admission-2024-25-at-MMCOE.docx.pdf",
+                  "version": "652362e6580bf7c2c94e4c2b3143f8b3bb2be91b42d2a24b82845b2e5b3bf8ad",
+                  "page": 4,
+                  "section": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final_checks": []
+    },
+    {
+      "id": "C092",
+      "earliest_supported_cause": "Frozen version label belongs to sibling official URL",
+      "failed_checks": [
+        "supporting_source"
+      ],
+      "active_versions": [
+        {
+          "version": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+          "title": "About Department – MMCOE",
+          "academic_year": null,
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 9
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": 3,
+          "ms": 1315.25
+        },
+        {
+          "mode": "keyword",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 29.2,
+          "usable_passages": [
+            {
+              "chunk": "b73d51d019c660b531801af30a9200f764e62c011d78816b2fc3bea5d0421234",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+                  "version": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+                  "page": null,
+                  "section": "Computer Engineering"
+                }
+              ]
+            },
+            {
+              "chunk": "43bccc80c5abdbc578ea8e4e9fefaa4e6340b3c40ffb082f9b4f33a2812795ba",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+                  "version": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+                  "page": null,
+                  "section": "Programme Specific Outcomes (PSOs)"
+                }
+              ]
+            },
+            {
+              "chunk": "8fdb94a7522e8982f7afe661c04822de6849c3a8c5b7842f52737458cfdf024c",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+                  "version": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+                  "page": null,
+                  "section": "Mission"
+                }
+              ]
+            },
+            {
+              "chunk": "b147e5682ebbb228764b30340e4a74e714949aad6dd26da792b0db59f76cbd49",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+                  "version": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+                  "page": null,
+                  "section": "Vision"
+                }
+              ]
+            },
+            {
+              "chunk": "732fb2f65b4be48d59b6c2e9c115b98373925395822797ad97dbc21ee70059ad",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+                  "version": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+                  "page": null,
+                  "section": "Program Educational Objectives (PEOs)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final_checks": [
+        "supporting_source"
+      ]
+    },
+    {
+      "id": "C094",
+      "earliest_supported_cause": "Correct archived parent exists but global candidate retrieval missed it",
+      "failed_checks": [
+        "supporting_source"
+      ],
+      "active_versions": [
+        {
+          "version": "4f8d880e134af67fcddcafeca143381476ff021d1ea91e040b6a8f5e508c95c0",
+          "title": "Approvals, Affiliations & Recognitions – MMCOE",
+          "academic_year": null,
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 7
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": null,
+          "ms": 339.78
+        },
+        {
+          "mode": "keyword",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 37.63,
+          "usable_passages": [
+            {
+              "chunk": "b8abb7d9c6e0b6858a83208ae658cbb9c3c4ef81f2b21613b68289c81ae9ff25",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/affiliations-recognitions/",
+                  "version": "4f8d880e134af67fcddcafeca143381476ff021d1ea91e040b6a8f5e508c95c0",
+                  "page": null,
+                  "section": "Others"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final_checks": [
+        "supporting_source"
+      ]
+    },
+    {
+      "id": "C153",
+      "earliest_supported_cause": "Collected announcement has no searchable passage",
+      "failed_checks": [
+        "supporting_source"
+      ],
+      "active_versions": [
+        {
+          "version": "0734a5ae4ee9de589eec8bfd80ad0cb34095800bd1c1a17c0f4de824d52f0ee3",
+          "title": "Introductory Campus Training Programs in Hybrid Mode – MMCOE",
+          "academic_year": null,
+          "active": true,
+          "review_status": "PARTIALLY_VERIFIED",
+          "passages": 0
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": null,
+          "ms": 1041.7
+        }
+      ],
+      "final_checks": [
+        "supporting_source"
+      ]
+    },
+    {
+      "id": "C155",
+      "earliest_supported_cause": "Correct parent ranks first but final title selection favours a generic programme",
+      "failed_checks": [
+        "supporting_source"
+      ],
+      "active_versions": [
+        {
+          "version": "dbb436bec92c4ebd732c35cc51d6e50f4350c24731d743cd60d9e120fb7bf60b",
+          "title": "About – MMCOE",
+          "academic_year": null,
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 6
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 494.09
+        },
+        {
+          "mode": "keyword",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 27.09,
+          "usable_passages": [
+            {
+              "chunk": "807969dd0ded37f4e96a7999a232435e593a1e684fd4e03ff68dc8b7d5339ec0",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/csdc/about/",
+                  "version": "dbb436bec92c4ebd732c35cc51d6e50f4350c24731d743cd60d9e120fb7bf60b",
+                  "page": null,
+                  "section": "Faculty Members"
+                }
+              ]
+            },
+            {
+              "chunk": "e11d37b79129e03bc543ab03cf3355dddbaa9e7c2be918f2571e41fe65b41d00",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/csdc/about/",
+                  "version": "dbb436bec92c4ebd732c35cc51d6e50f4350c24731d743cd60d9e120fb7bf60b",
+                  "page": null,
+                  "section": "About Us"
+                }
+              ]
+            },
+            {
+              "chunk": "63114d49bfebff4117dc5fa2c702510c8a1cca77ba833d846a69c87a9bdac82a",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/csdc/about/",
+                  "version": "dbb436bec92c4ebd732c35cc51d6e50f4350c24731d743cd60d9e120fb7bf60b",
+                  "page": null,
+                  "section": "Mission"
+                }
+              ]
+            },
+            {
+              "chunk": "cf6f0e43165eee5707526f4e7117175d60af60c3252ba3d7a8d88220a134cff6",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/csdc/about/",
+                  "version": "dbb436bec92c4ebd732c35cc51d6e50f4350c24731d743cd60d9e120fb7bf60b",
+                  "page": null,
+                  "section": "Faculty Members"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final_checks": [
+        "supporting_source"
+      ]
+    },
+    {
+      "id": "C218",
+      "earliest_supported_cause": "Official index intent absent from existing classifier",
+      "failed_checks": [
+        "intents"
+      ],
+      "active_versions": [
+        {
+          "version": "59f1fcabd4fa74bfdce7177e7a0a456a3bf99473e3276bad088ceed594d17d1f",
+          "title": "Programmes Offered – MMCOE",
+          "academic_year": null,
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 6
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": 4,
+          "ms": 818.22
+        },
+        {
+          "mode": "keyword",
+          "status": "no_match",
+          "target_rank": null,
+          "ms": 19.54,
+          "usable_passages": []
+        }
+      ],
+      "final_checks": []
+    },
+    {
+      "id": "C220",
+      "earliest_supported_cause": "Planner version present but global chunk retrieval missed it and official-source intent was absent",
+      "failed_checks": [
+        "status",
+        "intents",
+        "supporting_source"
+      ],
+      "active_versions": [
+        {
+          "version": "d66fe507004fea7f68c42496ca3086c473605ddf5556c09af2ac696f0426c286",
+          "title": "Academic Examination Planner 2026-27",
+          "academic_year": "2026-27",
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 6
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": null,
+          "ms": 791.29
+        },
+        {
+          "mode": "keyword",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 26.73,
+          "usable_passages": [
+            {
+              "chunk": "cf856cf816010335c6e4c35b0fa1093b1938316828de347676a54c302458206f",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/wp-content/uploads/2026/08/Academic-Examination-planner-26-27.pdf",
+                  "version": "d66fe507004fea7f68c42496ca3086c473605ddf5556c09af2ac696f0426c286",
+                  "page": 3,
+                  "section": null
+                }
+              ]
+            },
+            {
+              "chunk": "20a3e8f1413ceb466ad3cd0ec474fb974f377af0b531e2c83d198c3b30594992",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/wp-content/uploads/2026/08/Academic-Examination-planner-26-27.pdf",
+                  "version": "d66fe507004fea7f68c42496ca3086c473605ddf5556c09af2ac696f0426c286",
+                  "page": 2,
+                  "section": null
+                }
+              ]
+            },
+            {
+              "chunk": "a28703fc4aef35bef203c5e021fdcdf758817787adb7b89feaa0c30f93236fc4",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/wp-content/uploads/2026/08/Academic-Examination-planner-26-27.pdf",
+                  "version": "d66fe507004fea7f68c42496ca3086c473605ddf5556c09af2ac696f0426c286",
+                  "page": 2,
+                  "section": null
+                }
+              ]
+            },
+            {
+              "chunk": "323bf004d1948da4446ca197dead8f8e6918fe15806749709c737288002a8ee6",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/wp-content/uploads/2026/08/Academic-Examination-planner-26-27.pdf",
+                  "version": "d66fe507004fea7f68c42496ca3086c473605ddf5556c09af2ac696f0426c286",
+                  "page": 1,
+                  "section": null
+                }
+              ]
+            },
+            {
+              "chunk": "a6c97d06318c9e7e048e5371512d190a0e1510dd04ed9b112618f2a596dc92d1",
+              "support": "DOCUMENT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/wp-content/uploads/2026/08/Academic-Examination-planner-26-27.pdf",
+                  "version": "d66fe507004fea7f68c42496ca3086c473605ddf5556c09af2ac696f0426c286",
+                  "page": 1,
+                  "section": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final_checks": []
+    },
+    {
+      "id": "C255",
+      "earliest_supported_cause": "Mixed-script detector missed local grammatical markers",
+      "failed_checks": [
+        "form",
+        "language"
+      ],
+      "active_versions": [
+        {
+          "version": "57a6e16acefd9c12ba937ea49bb9089f16bf784b983f4d4300c0c17f581fa39e",
+          "title": "Eligibility – MMCOE",
+          "academic_year": null,
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 10
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": null,
+          "ms": 836.78
+        },
+        {
+          "mode": "keyword",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 26.15,
+          "usable_passages": [
+            {
+              "chunk": "07234372def887477b8c0dc6ecc6d47b68dc3e4847785f8e590b5aef7f229edc",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/admission/eligibility/",
+                  "version": "57a6e16acefd9c12ba937ea49bb9089f16bf784b983f4d4300c0c17f581fa39e",
+                  "page": null,
+                  "section": "All India Candidature, Jammu and Kashmir Migrant Candidature"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final_checks": []
+    },
+    {
+      "id": "C284",
+      "earliest_supported_cause": "Policy ranks in shortlist but another document wins passage selection",
+      "failed_checks": [
+        "supporting_source",
+        "claim"
+      ],
+      "active_versions": [
+        {
+          "version": "d6bb174338b569a2d44c7b0c82700baf3bb667da98b4f2bf0da4e31db080d61b",
+          "title": "Startup & Entrepreneurship (NISP) – MMCOE",
+          "academic_year": null,
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 5
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": 2,
+          "ms": 478.17
+        },
+        {
+          "mode": "keyword",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 24.53,
+          "usable_passages": [
+            {
+              "chunk": "45bdd80f8527d7cd1bc07870048095f902d4ee618c776f14bb2daa62c219c04d",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/startup-entrepreneurship-nisp/",
+                  "version": "d6bb174338b569a2d44c7b0c82700baf3bb667da98b4f2bf0da4e31db080d61b",
+                  "page": null,
+                  "section": "National Innovation and Startup Policy (NISP)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final_checks": [
+        "supporting_source",
+        "claim"
+      ]
+    },
+    {
+      "id": "C311",
+      "earliest_supported_cause": "Romanised mess facility suffix was not recognised",
+      "failed_checks": [
+        "intents"
+      ],
+      "active_versions": [],
+      "oracle_probes": [],
+      "final_checks": []
+    },
+    {
+      "id": "C312",
+      "earliest_supported_cause": "Standalone charge guard preceded residence clarification",
+      "failed_checks": [
+        "status"
+      ],
+      "active_versions": [],
+      "oracle_probes": [],
+      "final_checks": []
+    },
+    {
+      "id": "C316",
+      "earliest_supported_cause": "Hindi grammatical markers in mixed input were missed",
+      "failed_checks": [
+        "form",
+        "language"
+      ],
+      "active_versions": [],
+      "oracle_probes": [],
+      "final_checks": []
+    },
+    {
+      "id": "C328",
+      "earliest_supported_cause": "Roman Hindi predicates were missed",
+      "failed_checks": [
+        "form",
+        "language"
+      ],
+      "active_versions": [],
+      "oracle_probes": [],
+      "final_checks": []
+    },
+    {
+      "id": "C330",
+      "earliest_supported_cause": "Marathi comparison grammar was under-recognised",
+      "failed_checks": [
+        "form",
+        "language"
+      ],
+      "active_versions": [],
+      "oracle_probes": [],
+      "final_checks": []
+    },
+    {
+      "id": "C336",
+      "earliest_supported_cause": "Seat availability phrasing was absent from taxonomy matching",
+      "failed_checks": [
+        "intents"
+      ],
+      "active_versions": [],
+      "oracle_probes": [],
+      "final_checks": []
+    },
+    {
+      "id": "C338",
+      "earliest_supported_cause": "Native guarantee intent marker missing",
+      "failed_checks": [
+        "intents"
+      ],
+      "active_versions": [],
+      "oracle_probes": [],
+      "final_checks": []
+    },
+    {
+      "id": "C341",
+      "earliest_supported_cause": "Roman guarantee and diploma-entry markers missing",
+      "failed_checks": [
+        "intents"
+      ],
+      "active_versions": [],
+      "oracle_probes": [],
+      "final_checks": []
+    },
+    {
+      "id": "C344",
+      "earliest_supported_cause": "Institution profile phrasing not supported by verified document routing",
+      "failed_checks": [
+        "status",
+        "intents",
+        "supporting_source",
+        "claim"
+      ],
+      "active_versions": [
+        {
+          "version": "620e61f8a4bd5de70ffd05c52f1521d04d9a2d1f80c435be5c97a86700b47dfe",
+          "title": "About MMCOE – MMCOE",
+          "academic_year": null,
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 7
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": null,
+          "ms": 1107.13
+        },
+        {
+          "mode": "keyword",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 30.22,
+          "usable_passages": [
+            {
+              "chunk": "81374f13d4703c3a94ed32f9c60a99cc2a8f4595a775c74f4bdff853155e047d",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/about-mmcoe/",
+                  "version": "620e61f8a4bd5de70ffd05c52f1521d04d9a2d1f80c435be5c97a86700b47dfe",
+                  "page": null,
+                  "section": "About MMCOE"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final_checks": [
+        "status",
+        "intents",
+        "supporting_source",
+        "claim"
+      ]
+    },
+    {
+      "id": "C346",
+      "earliest_supported_cause": "Ranked source or selected excerpt does not support the requested claim",
+      "failed_checks": [
+        "supporting_source",
+        "claim"
+      ],
+      "active_versions": [
+        {
+          "version": "7764e80663a3982b50e17a58861cb75fab91e028c3dec6c30685dce42b753b07",
+          "title": "Hostel – MMCOE",
+          "academic_year": null,
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 3
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 260.77
+        },
+        {
+          "mode": "keyword",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 23.2,
+          "usable_passages": [
+            {
+              "chunk": "2998e0bd2ade6df61681b8b64e252384089707b86954bfe05ac2b7a0958eae46",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/facilities/hostel/",
+                  "version": "7764e80663a3982b50e17a58861cb75fab91e028c3dec6c30685dce42b753b07",
+                  "page": null,
+                  "section": "Hostel Amenities"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final_checks": [
+        "supporting_source",
+        "claim"
+      ]
+    },
+    {
+      "id": "C347",
+      "earliest_supported_cause": "Roman study-abroad question has no safe evidence routing",
+      "failed_checks": [
+        "status",
+        "intents",
+        "supporting_source",
+        "claim"
+      ],
+      "active_versions": [
+        {
+          "version": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+          "title": "International Relations Cell – MMCOE",
+          "academic_year": null,
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 85
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": null,
+          "ms": 827.73
+        },
+        {
+          "mode": "keyword",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 33.32,
+          "usable_passages": [
+            {
+              "chunk": "54c8411baad75ccc29f827a933fa5c7c8fd5b07bb58b17a949bf4d4b0d0a2570",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/international-relations-cell/",
+                  "version": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+                  "page": null,
+                  "section": "Welcome to the International Relations Cell (IRC)"
+                }
+              ]
+            },
+            {
+              "chunk": "674c7f19f1eba0275c4381e0579178286ce44061ef691b36d26a39ad17d3514b",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/international-relations-cell/",
+                  "version": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+                  "page": null,
+                  "section": "Student Readiness"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final_checks": [
+        "status",
+        "intents",
+        "supporting_source",
+        "claim"
+      ]
+    },
+    {
+      "id": "C348",
+      "earliest_supported_cause": "Roman Marathi input form misclassified although output preference and claim pass",
+      "failed_checks": [
+        "status",
+        "intents",
+        "form",
+        "supporting_source",
+        "claim"
+      ],
+      "active_versions": [
+        {
+          "version": "d6bb174338b569a2d44c7b0c82700baf3bb667da98b4f2bf0da4e31db080d61b",
+          "title": "Startup & Entrepreneurship (NISP) – MMCOE",
+          "academic_year": null,
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 5
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 551.26
+        },
+        {
+          "mode": "keyword",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 53.61,
+          "usable_passages": [
+            {
+              "chunk": "45bdd80f8527d7cd1bc07870048095f902d4ee618c776f14bb2daa62c219c04d",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/startup-entrepreneurship-nisp/",
+                  "version": "d6bb174338b569a2d44c7b0c82700baf3bb667da98b4f2bf0da4e31db080d61b",
+                  "page": null,
+                  "section": "National Innovation and Startup Policy (NISP)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final_checks": [
+        "form"
+      ]
+    },
+    {
+      "id": "C349",
+      "earliest_supported_cause": "Acronym alone retrieves related innovation material without claim support",
+      "failed_checks": [
+        "status",
+        "intents",
+        "supporting_source",
+        "claim"
+      ],
+      "active_versions": [
+        {
+          "version": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+          "title": "International Relations Cell – MMCOE",
+          "academic_year": null,
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 85
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": null,
+          "ms": 744.69
+        },
+        {
+          "mode": "keyword",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 50.56,
+          "usable_passages": [
+            {
+              "chunk": "519e068a8b236b011073defbc162438b97b8aad0f75a48d9bee83ddf64663908",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/international-relations-cell/",
+                  "version": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+                  "page": null,
+                  "section": "Industry & Innovation"
+                }
+              ]
+            },
+            {
+              "chunk": "54c8411baad75ccc29f827a933fa5c7c8fd5b07bb58b17a949bf4d4b0d0a2570",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/international-relations-cell/",
+                  "version": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+                  "page": null,
+                  "section": "Welcome to the International Relations Cell (IRC)"
+                }
+              ]
+            },
+            {
+              "chunk": "d1139d6cb2cecf67f58e2d8e3462d72becec5b1d8b0bf58f0af9d9b8ac5581ce",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/international-relations-cell/",
+                  "version": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+                  "page": null,
+                  "section": "Collaborative Projects"
+                }
+              ]
+            },
+            {
+              "chunk": "2b21071656a75e4271e59c5447e75f758151daf30d28d0a770d0b85420221d42",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/international-relations-cell/",
+                  "version": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+                  "page": null,
+                  "section": "International Projects"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final_checks": [
+        "status",
+        "intents",
+        "supporting_source",
+        "claim"
+      ]
+    },
+    {
+      "id": "C350",
+      "earliest_supported_cause": "Correct parent retrieved but selected excerpt omits requested engagement item",
+      "failed_checks": [
+        "form",
+        "claim"
+      ],
+      "active_versions": [
+        {
+          "version": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+          "title": "International Relations Cell – MMCOE",
+          "academic_year": null,
+          "active": true,
+          "review_status": "UNVERIFIED",
+          "passages": 85
+        }
+      ],
+      "oracle_probes": [
+        {
+          "mode": "hybrid",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 476.01
+        },
+        {
+          "mode": "keyword",
+          "status": "unverified",
+          "target_rank": 1,
+          "ms": 37.37,
+          "usable_passages": [
+            {
+              "chunk": "54c8411baad75ccc29f827a933fa5c7c8fd5b07bb58b17a949bf4d4b0d0a2570",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/international-relations-cell/",
+                  "version": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+                  "page": null,
+                  "section": "Welcome to the International Relations Cell (IRC)"
+                }
+              ]
+            },
+            {
+              "chunk": "b5d5c0f22a3ffbf2bda815d8d4299aa4401d1522e3eb0e2eb26ba26526a4b45f",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/international-relations-cell/",
+                  "version": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+                  "page": null,
+                  "section": "Glimpses"
+                }
+              ]
+            },
+            {
+              "chunk": "b41b95942c5d9b2720d7e7ca8d3c63255df115456e548f60e85b9a99d94724c0",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/international-relations-cell/",
+                  "version": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+                  "page": null,
+                  "section": "International Academic Engagement"
+                }
+              ]
+            },
+            {
+              "chunk": "d5dc532cf2db297577694510a75bcbba386c7e59ccf68f531e12acfaac2bb8ff",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/international-relations-cell/",
+                  "version": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+                  "page": null,
+                  "section": "Summer/Winter Schools and Internships"
+                }
+              ]
+            },
+            {
+              "chunk": "27aac10faf4c068f29e02378470c3637e8368baef8017c8dc248884f1c29779f",
+              "support": "DIRECT",
+              "locator": [
+                {
+                  "url": "https://mmcoe.edu.in/international-relations-cell/",
+                  "version": "47517524242eb43ce5ea12920140097f54454cb1d3e10a444e8da428fd33f241",
+                  "page": null,
+                  "section": "Mission"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final_checks": [
+        "form",
+        "claim"
+      ]
+    }
+  ],
+  "filtered_vector_probe": {
+    "filter": "Admission 2026-27",
+    "same_order": true,
+    "production_indexes": [
+      "kb_embedding_pkey"
+    ],
+    "forced_exact_indexes": [
+      "kb_chunk_pkey"
+    ],
+    "production_ms": 275.87,
+    "forced_exact_ms": 132.205
+  },
+  "source_version_diagnostic": {
+    "id": "C092",
+    "original_version": "d0273b25162ccd4a30ff7a7b6f66aaad78073c3bcdec88b8ee91581f0118d286",
+    "actual_url_version": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+    "original_pass": false,
+    "corrected_label_only_pass": true
+  },
+  "review_packet_sha256": "e21e80858b9e2bcfba0ea1f7d4574214f6cbb860cd25f6ba16e9f5f404f3b070",
+  "human_review": "P7-14 and P7-20 blocked",
+  "held_out": "Prerequisite gates unmet",
+  "protected": {
+    "phase2_frozen": [
+      30,
+      30
+    ],
+    "phase2_structured": [
+      13,
+      13
+    ],
+    "phase3": [
+      154,
+      154
+    ],
+    "phase4": [
+      140,
+      140
+    ],
+    "canonical": [
+      47,
+      47
+    ],
+    "phase4_held_out": [
+      70,
+      70
+    ],
+    "phase4_citations": [
+      220,
+      220
+    ],
+    "backend_passed": 215,
+    "backend_skipped": 29,
+    "frontend_passed": 10,
+    "browser_smoke": "passed against localhost stack",
+    "qwen": [
+      {
+        "id": "G01-en",
+        "language": "en",
+        "output_language": "en",
+        "provider_status": "validated_generation",
+        "status": "answered",
+        "latency_ms": 12976.98,
+        "calls": 1,
+        "grounded": true,
+        "evidence_ids": [
+          "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+        ]
+      },
+      {
+        "id": "G01-hi",
+        "language": "hi",
+        "output_language": "hi",
+        "provider_status": "validated_generation",
+        "status": "answered",
+        "latency_ms": 20341.3,
+        "calls": 1,
+        "grounded": true,
+        "evidence_ids": [
+          "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+        ]
+      },
+      {
+        "id": "G01-mr",
+        "language": "mr",
+        "output_language": "mr",
+        "provider_status": "validated_generation",
+        "status": "answered",
+        "latency_ms": 16399.81,
+        "calls": 1,
+        "grounded": true,
+        "evidence_ids": [
+          "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+        ]
+      }
+    ],
+    "integrity": {
+      "tables": {
+        "kb_fact": {
+          "rows": 246,
+          "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+        },
+        "kb_chunk": {
+          "rows": 19345,
+          "sha256": "160d6847446ce5d55b64e0eaa5de304b01d7f1fba0b07140f39970b5db902014"
+        },
+        "kb_embedding": {
+          "rows": 19345,
+          "sha256": "74d6fdc58449fe814e44fd1f0d10511e46e245c8225c8beb83dddc61bd8888ff"
+        },
+        "kb_source": {
+          "rows": 5,
+          "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+        },
+        "kb_category": {
+          "rows": 47,
+          "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+        },
+        "kb_domain": {
+          "rows": 15,
+          "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+        }
+      },
+      "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+      "db": {
+        "migration": "0004_chat_requests",
+        "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+        "pgvector": "0.8.7"
+      },
+      "query_dimensions": 384,
+      "qwen_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "unchanged": true
+    }
+  }
+}

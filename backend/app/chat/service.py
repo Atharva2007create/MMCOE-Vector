@@ -15,6 +15,7 @@ from .contracts import Answer, Block, Citation, Context
 from .document_support import (
     DocumentScope,
     Support,
+    compatible_academic_year,
     public_topic,
     requested_attributes,
     verify_passage,
@@ -278,7 +279,7 @@ class ChatService:
         self.settings = settings
         self.provider = provider
 
-    def lookup(self, evidence, mode, fields, query="", *, limit=None):
+    def lookup(self, evidence, mode, fields, query="", *, limit=None, document_first=False):
         if evidence.calls >= 8:
             evidence.limits.append(
                 "This request spans more topics than can be checked in one reply."
@@ -293,6 +294,7 @@ class ChatService:
                 mode=mode,
                 query=query[:320],
                 limit=limit or (9 if mode == "structured" else 5),
+                document_first=document_first,
                 filters=SearchFilters(**fields),
             )
         )
@@ -570,6 +572,7 @@ class ChatService:
     def documents(self, e, query, topic, p, kind, *, anchor=None):
         fields = {"topic": topic}
         scope = DocumentScope.from_query(query, p.programme, p.branches)
+        locate = bool(SOURCE_LOCATION.search(query))
         if p.year and topic in {"admission", "regulated_fee", "scholarship"}:
             fields["academic_year"] = p.year
         if p.exam_year and topic == "jee":
@@ -599,9 +602,20 @@ class ChatService:
             attributes.discard("access")
         if attributes and p.year:
             fields["academic_year"] = p.year
-        rows = self.lookup(e, "hybrid", fields, reference)
+        document_first = (
+            locate
+            and not (qualified_hsc or anchor or attributes)
+            and (
+                scope.document_type in {"registration_guide", "exam_planner", "syllabus"}
+                or scope.issuer == "university"
+                and "affiliation" in query.casefold()
+            )
+        )
+        if document_first and p.year:
+            fields["academic_year"] = p.year
+        rows = self.lookup(e, "hybrid", fields, reference, document_first=document_first)
         if not rows and e.original_query and e.original_query != reference:
-            rows = self.lookup(e, "hybrid", fields, e.original_query)
+            rows = self.lookup(e, "hybrid", fields, e.original_query, document_first=document_first)
         if qualified_hsc:
             rows = sorted(
                 rows,
@@ -656,7 +670,6 @@ class ChatService:
             "does",
         }
         terms -= generic
-        locate = SOURCE_LOCATION.search(query)
         if not any(scope.accepts(row.citations) for row in rows):
             cues = (
                 "postgraduate programme"
@@ -670,10 +683,16 @@ class ChatService:
             )
             if any(cues):
                 scoped_reference = " ".join([*(cue for cue in cues if cue), query])
-                rows.extend(self.lookup(e, "hybrid", fields, scoped_reference))
+                rows.extend(
+                    self.lookup(
+                        e, "hybrid", fields, scoped_reference, document_first=document_first
+                    )
+                )
         if locate and not (qualified_hsc or anchor or attributes):
             if e.original_query and e.original_query != reference:
-                variants = self.lookup(e, "hybrid", fields, e.original_query)
+                variants = self.lookup(
+                    e, "hybrid", fields, e.original_query, document_first=document_first
+                )
                 seen = {row.id for row in rows}
                 rows.extend(row for row in variants if row.id not in seen)
             rows = sorted(rows, key=lambda row: -document_label_matches(row, terms))
@@ -685,10 +704,7 @@ class ChatService:
                 for cite in row.citations
                 if scope.accepts([cite])
                 and not (
-                    p.year
-                    and scope.document_type
-                    and cite.academic_year
-                    and cite.academic_year != p.year
+                    p.year and scope.document_type and not compatible_academic_year(cite, p.year)
                 )
             ]
             if not content or INJECTION.search(content) or not compatible:
@@ -726,7 +742,7 @@ class ChatService:
             )
             if passage.support >= Support.DOCUMENT:
                 verified.append((passage, row, content))
-        verified.sort(key=lambda item: item[0].relevance, reverse=True)
+        verified.sort(key=lambda item: (item[0].support, item[0].relevance), reverse=True)
         for passage, row, content in verified:
             if passage.support == Support.CONFLICTING:
                 e.conflict = True
@@ -892,11 +908,13 @@ class ChatService:
                     )
                 )
             p, intents = context.parameters, set(context.intents)
+            need = guidance_clarification(plan, query)
             if (
                 (plan and plan.route == "live_information")
                 or unresolved_scope(query, intents)
                 or (
                     requires_confirmation(query)
+                    and not (need and {"Q28", "Q29"} <= intents)
                     and not ({"Q06", "Q47"} & intents and p.merit is not None)
                 )
             ):
@@ -909,7 +927,7 @@ class ChatService:
                     "out_of_scope",
                     "Ask about MMCOE, its courses, Maharashtra admissions, entrance exams or scholarships.",
                 )
-            elif need := guidance_clarification(plan, query):
+            elif need:
                 clarification = [need.question]
                 context = context.model_copy(update={"pending_parameters": need.parameters})
             else:
