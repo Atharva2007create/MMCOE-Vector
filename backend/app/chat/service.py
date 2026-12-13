@@ -9,9 +9,11 @@ from urllib.parse import unquote, urlsplit
 from uuid import uuid4
 
 from app.knowledge.common import search_form
+from app.knowledge.documentary import versioned_union
 from app.knowledge.retrieval import SearchFilters, SearchRequest, lexical_query
 from app.knowledge.terminology import requires_confirmation
 
+from .claim_evidence import Sufficiency, select_claim
 from .contracts import Answer, Block, Citation, Context
 from .document_support import (
     ArchiveIdentity,
@@ -643,6 +645,64 @@ class ChatService:
             reference = f"eligibility HSC qualifying subjects {reference}"[:320]
         if cap_archive:
             document_first = True
+        if (
+            self.settings.documentary_rag != "baseline"
+            and topic == "institution"
+            and not anchor
+            and (locate or requirement and requirement.claim)
+        ):
+            shadow = self.settings.documentary_rag == "shadow"
+            probe = Evidence() if shadow else e
+            originals = [reference, e.original_query or query]
+            lanes = [
+                self.lookup(
+                    probe,
+                    "hybrid",
+                    fields,
+                    phrase,
+                    limit=12,
+                    document_first=True,
+                    identity=identity,
+                )
+                for phrase in dict.fromkeys(originals)
+                if phrase
+            ]
+            lanes.append(
+                self.lookup(probe, "keyword", fields, reference, limit=12, identity=identity)
+            )
+            pool = versioned_union(lanes)
+            pool = [
+                row
+                for row in pool
+                if scope.accepts(row.citations)
+                and (not identity or identity.accepts(row.citations[0]))
+                and (not requirement or requirement.accepts(row.citations[0]))
+                and (
+                    not (p.year and scope.document_type)
+                    or compatible_academic_year(row.citations[0], p.year)
+                )
+            ]
+            claim = select_claim(pool, reference, locator=locate, requirement=requirement)
+            if shadow:
+                logging.getLogger(__name__).debug(
+                    "documentary shadow candidates=%s support=%s",
+                    len(pool),
+                    claim.sufficiency.value if claim else "insufficient",
+                )
+            else:
+                if claim and claim.sufficiency == Sufficiency.CONFLICTING:
+                    e.conflict = True
+                elif claim:
+                    e.add(
+                        kind,
+                        f"Official source excerpt: “{claim.verified_text}”",
+                        [claim.passage.row],
+                    )
+                else:
+                    e.limits.append(
+                        "No applicable published passage was found for this part of the question."
+                    )
+                return
         rows = self.lookup(
             e, "hybrid", fields, reference, document_first=document_first, identity=identity
         )

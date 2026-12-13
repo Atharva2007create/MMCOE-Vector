@@ -518,6 +518,7 @@ class KnowledgeService:
         ]
 
     def documents(self, connection, request):
+        from .disclosure import restricted_passage
         from .document_catalog import (
             DEPARTMENT_PATHS,
             DOCUMENT_IDENTITIES,
@@ -664,6 +665,8 @@ class KnowledgeService:
         bodies, statuses, authority, document_ids = {}, {}, {}, {}
         family = TOPIC_FAMILY.get(filters.topic)
         for row in rows:
+            if restricted_passage(row["body"], row["url"]):
+                continue
             key = row["id"]
             citations[key].append(Citation.model_validate(dict(row)))
             bodies[key] = row["body"]
