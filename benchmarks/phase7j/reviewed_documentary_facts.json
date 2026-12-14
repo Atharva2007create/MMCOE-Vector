@@ -1,0 +1,44 @@
+[
+  {
+    "evidence_id": "97215e519f10e0d3ea6dc62c21090b606598b4036e8d8615c1a7ca9a3aaf48c4",
+    "subject": "MMCOE institutional profile",
+    "relationship": "college_establishment",
+    "quote": "Since its inception in the year 2006",
+    "review_basis": "Technical review of the About MMCOE passage and the paragraph identifying MMCOE. Historical institutional statement; independent evaluation review pending."
+  },
+  {
+    "evidence_id": "809d0280d928b3eaefc7085e20b8bfffe91045fa297b895f6f85351709a95d73",
+    "subject": "MMCOE hostel amenities",
+    "relationship": "hostel_fire_protection",
+    "quote": "Complete Fire Protection System",
+    "review_basis": "Technical review of the Hostel Amenities list. A published amenity, with no claim about present operational status."
+  },
+  {
+    "evidence_id": "b49f0e3d55cdd8be720e12e8f49e77e03b7478b29f8f6930ba0d7cdb1334ea44",
+    "subject": "MMCOE International Relations Cell",
+    "relationship": "irc_masterclasses",
+    "quote": "Masterclasses",
+    "review_basis": "Technical review of the International Academic Engagement list. Describes a listed activity only."
+  },
+  {
+    "evidence_id": "d64166f8a5aac6f059b2a1cb40ef90a74798639b145703ac9be32e68eeb88b8f",
+    "subject": "MMCOE International Relations Cell",
+    "relationship": "irc_industry_projects",
+    "quote": "Industry Projects",
+    "review_basis": "Technical review of the Industry & Innovation list. Describes a listed activity only."
+  },
+  {
+    "evidence_id": "56ab3fb1cd3f9ad843e99e958507043a7e2d7230d3421a4bf095ed93d46c2102",
+    "subject": "MMCOE International Relations Cell",
+    "relationship": "irc_profile_building",
+    "quote": "Profile Building",
+    "review_basis": "Technical review of the Student Readiness list. Describes a listed activity only."
+  },
+  {
+    "evidence_id": "065efe4b17a4777aabf0a39adf2af46efd9927cf49e175c6937dff5e0d9bc907",
+    "subject": "MMCOE National Innovation and Startup Policy",
+    "relationship": "nisp_student_faculty_support",
+    "quote": "The initiative strives to strengthen industry–academia collaboration, facilitate access to mentorship and funding opportunities, and support the development of student and faculty entrepreneurs, contributing to a vibrant and sustainable innovation ecosystem.",
+    "review_basis": "Technical review of the entire source sentence. This is an objective of the initiative, with no guaranteed funding or outcomes."
+  }
+]

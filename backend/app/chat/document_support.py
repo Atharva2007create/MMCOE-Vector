@@ -239,6 +239,7 @@ class EvidenceRequirement:
     search_terms: str
     claim: tuple[str, ...] = ()
     linked_issuer_record: bool = False
+    catalogue_relationship: str | None = None
 
     def accepts(self, citation):
         label = re.sub(r"[-_/]+", " ", citation_label(citation))
@@ -261,7 +262,10 @@ def institutional_requirement(query):
 
     if has(r"\bhostel\b") and has(ATTRIBUTES["fire safety"]):
         return EvidenceRequirement(
-            r"\bhostel\b", "hostel amenities fire protection system", (ATTRIBUTES["fire safety"],)
+            r"\bhostel\b",
+            "hostel amenities fire protection system",
+            (ATTRIBUTES["fire safety"],),
+            catalogue_relationship="hostel_fire_protection",
         )
     if has(r"\b(?:certification|skill development) cent(?:re|er)\b|\bcsdc\b"):
         return EvidenceRequirement(
@@ -284,6 +288,7 @@ def institutional_requirement(query):
             r"about mmcoe|institutional profile",
             "about MMCOE inception established founding institutional profile",
             (r"(?:inception|founded|established).{0,45}\b(?:19|20)\d{2}\b",),
+            catalogue_relationship="college_establishment",
         )
     if has(r"entrepreneur|startup|\bnisp\b") and has(r"students?") and has(r"faculty"):
         return EvidenceRequirement(
@@ -292,29 +297,36 @@ def institutional_requirement(query):
             (
                 r"\b(?:students?\s*(?:,|and|&)\s*faculty|faculty\s*(?:,|and|&)\s*students?)\b.{0,35}\bentrepreneur\w*\b",
             ),
+            catalogue_relationship="nisp_student_faculty_support",
         )
     if has(r"international relations|\birc\b|study abroad"):
         entity = r"international relations cell|\birc\b"
-        for pattern, keywords, claim in (
+        for pattern, keywords, claim, relationship in (
             (
                 r"masterclass",
                 "international academic engagement masterclasses",
                 r"\bmaster\s*classes?\b",
+                "irc_masterclasses",
             ),
             (
                 r"industry projects?",
                 "industry innovation industry projects",
                 r"\bindustry projects?\b",
+                "irc_industry_projects",
             ),
             (
                 r"profile (?:building|improvement)|student profile",
                 "student readiness profile building",
                 r"\bprofile building\b",
+                "irc_profile_building",
             ),
         ):
             if has(pattern):
                 return EvidenceRequirement(
-                    entity, f"international relations cell {keywords}", (claim,)
+                    entity,
+                    f"international relations cell {keywords}",
+                    (claim,),
+                    catalogue_relationship=relationship,
                 )
     return None
 

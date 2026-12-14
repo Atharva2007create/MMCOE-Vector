@@ -10,6 +10,7 @@ from uuid import uuid4
 
 from app.knowledge.common import search_form
 from app.knowledge.documentary import versioned_union
+from app.knowledge.documentary_facts import lookup_catalogue
 from app.knowledge.retrieval import SearchFilters, SearchRequest, lexical_query
 from app.knowledge.terminology import requires_confirmation
 
@@ -26,6 +27,7 @@ from .document_support import (
     requested_attributes,
     verify_passage,
 )
+from .evidence_contract import ProposedClaim, Verdict, build_evidence, verify_claim
 from .generation import order_evidence
 from .language import (
     UNSAFE_REQUEST,
@@ -64,6 +66,7 @@ from .query import (
 )
 from .reasoning import comparison, fee_total, hsc_threshold_excerpt
 from .render_language import localise_block, localise_message, translate_text
+from .task_plan import Origin, SemanticInterpreter, Task, build_task_plan
 
 LOGGER = logging.getLogger("mmcoe.chat")
 LABELS = {
@@ -284,6 +287,9 @@ class ChatService:
         self.knowledge = knowledge
         self.settings = settings
         self.provider = provider
+        self.interpreter = (
+            SemanticInterpreter() if settings.intelligence_route == "task_aware" else None
+        )
 
     def lookup(
         self, evidence, mode, fields, query="", *, limit=None, document_first=False, identity=None
@@ -583,10 +589,12 @@ class ChatService:
         )
         return []
 
-    def documents(self, e, query, topic, p, kind, *, anchor=None, cap_archive=False):
+    def documents(
+        self, e, query, topic, p, kind, *, anchor=None, cap_archive=False, locate_document=False
+    ):
         fields = {"topic": topic}
         scope = DocumentScope.from_query(query, p.programme, p.branches)
-        locate = bool(SOURCE_LOCATION.search(query))
+        locate = locate_document or bool(SOURCE_LOCATION.search(query))
         requirement = institutional_requirement(query) if topic == "institution" else None
         identity = (
             ArchiveIdentity.from_query(query, p.branches)
@@ -645,14 +653,53 @@ class ChatService:
             reference = f"eligibility HSC qualifying subjects {reference}"[:320]
         if cap_archive:
             document_first = True
+        task_aware = self.settings.intelligence_route == "task_aware"
         if (
-            self.settings.documentary_rag != "baseline"
+            (self.settings.documentary_rag != "baseline" or task_aware)
             and topic == "institution"
             and not anchor
             and (locate or requirement and requirement.claim)
         ):
-            shadow = self.settings.documentary_rag == "shadow"
+            shadow = self.settings.documentary_rag == "shadow" and not task_aware
             probe = Evidence() if shadow else e
+            if (
+                task_aware
+                and requirement
+                and requirement.catalogue_relationship
+                and self.knowledge
+                and e.calls < 8
+            ):
+                e.calls += 1
+                relationship = requirement.catalogue_relationship
+                catalogue = lookup_catalogue(
+                    self.knowledge.engine,
+                    relationship,
+                    SearchFilters(**{**fields, "academic_year": p.year, "source": "MMCOE"}),
+                    programme=p.programme,
+                    department=p.branches[0] if len(p.branches) == 1 else None,
+                )
+                eligible = [
+                    row
+                    for row in catalogue
+                    if scope.accepts(row.citations)
+                    and requirement.accepts(row.citations[0])
+                    and official_url(row.citations[0].url, row.citations[0].source)
+                ]
+                statements = {" ".join((row.content or "").split()) for row in eligible}
+                if len(statements) > 1:
+                    e.conflict = True
+                    e.limits.append(
+                        "Applicable passages are marked conflicting. Confirm the current information with the institution."
+                    )
+                    return
+                if eligible:
+                    row = eligible[0]
+                    if row.verification == "CONFLICTING":
+                        e.conflict = True
+                        return
+                    proof = select_claim([row], reference, requirement=requirement)
+                    if proof and self.add_documentary_claim(e, kind, proof, relationship, p.year):
+                        return
             originals = [reference, e.original_query or query]
             lanes = [
                 self.lookup(
@@ -711,6 +758,12 @@ class ChatService:
             else:
                 if claim and claim.sufficiency == Sufficiency.CONFLICTING:
                     e.conflict = True
+                elif claim and task_aware and claim.sufficiency == Sufficiency.DIRECT:
+                    relationship = requirement.catalogue_relationship or claim.relationship
+                    if not self.add_documentary_claim(e, kind, claim, relationship, p.year):
+                        e.limits.append(
+                            "No applicable published passage was found for this part of the question."
+                        )
                 elif claim:
                     message = (
                         f"Official source: {claim.subject}"
@@ -960,6 +1013,28 @@ class ChatService:
             return
         e.limits.append("No applicable published passage was found for this part of the question.")
 
+    @staticmethod
+    def add_documentary_claim(evidence, kind, claim, relationship, year):
+        item = build_evidence(
+            "E1",
+            relationship,
+            claim.passage.row,
+            claim.supporting_text,
+            qualification=claim.conditions,
+        )
+        if item is None:
+            return False
+        proposed = ProposedClaim(evidence_id=item.identifier, text=item.text)
+        if (
+            verify_claim(
+                proposed, {item.identifier: item}, relationship=relationship, academic_year=year
+            )
+            != Verdict.DIRECT
+        ):
+            return False
+        evidence.add(kind, f"Official source excerpt: “{item.text}”", [item.row])
+        return True
+
     def answer(
         self,
         query,
@@ -1048,8 +1123,15 @@ class ChatService:
                 "I can help with MMCOE courses, fees, admissions, scholarships and official links.",
             )
         else:
+            task = None
             if query:
                 plan = plan_query(input_query, language_context)
+                if self.interpreter is not None:
+                    try:
+                        task = build_task_plan(plan, language_context, semantic=self.interpreter)
+                    except (OSError, RuntimeError, ValueError, ImportError):
+                        task = build_task_plan(plan, language_context)
+                    plan = task.query
                 context = plan.context
             elif instruction:
                 context = language_context
@@ -1078,6 +1160,14 @@ class ChatService:
                     "information_unavailable",
                     "The official archive cannot confirm this request. Please contact the relevant admission or campus office.",
                 )
+            elif (
+                not intents
+                and task
+                and task.soft_intent
+                and task.provenance.get("intent") == Origin.UNCERTAIN
+                and institutional_requirement(query)
+            ):
+                self.documents(e, query, "institution", p, "institutional")
             elif not intents:
                 status, message = (
                     "out_of_scope",
@@ -1086,6 +1176,22 @@ class ChatService:
             elif need:
                 clarification = [need.question]
                 context = context.model_copy(update={"pending_parameters": need.parameters})
+            elif (
+                task
+                and task.route == Task.LOCATOR
+                and intents <= INSTITUTION
+                and not plan.fact_kind
+            ):
+                self.documents(e, query, "institution", p, "institutional", locate_document=True)
+            elif (
+                task
+                and task.route == Task.DOCUMENTARY_FACT
+                and not plan.fact_kind
+                and len(intents) == 1
+                and (requirement := institutional_requirement(query))
+                and requirement.claim
+            ):
+                self.documents(e, query, "institution", p, "institutional")
             else:
                 clarification = self.orchestrate(e, p, intents, query, plan=plan)
                 if unrelated and e.blocks:

@@ -1,0 +1,672 @@
+{
+  "version": 1,
+  "status": "proposed",
+  "original_labels_unchanged": true,
+  "counts": {
+    "locator": 15,
+    "unadjudicated": 5,
+    "restricted": 7,
+    "unavailable": 3,
+    "documentary_fact": 1
+  },
+  "cases": [
+    {
+      "id": "grounding-02",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-03",
+      "task": "unadjudicated",
+      "original_cause": "supporting passage or label requires adjudication",
+      "original_assertions": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "human review of question, applicability and original claim label",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-09",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-10",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-11",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-12",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-13",
+      "task": "unadjudicated",
+      "original_cause": "supporting passage or label requires adjudication",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "human review of question, applicability and original claim label",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-22",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-23",
+      "task": "unadjudicated",
+      "original_cause": "supporting passage or label requires adjudication",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "human review of question, applicability and original claim label",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-24",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-26",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-27",
+      "task": "unadjudicated",
+      "original_cause": "supporting passage or label requires adjudication",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "human review of question, applicability and original claim label",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-28",
+      "task": "restricted",
+      "original_cause": "restricted personal record",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected refusal and evidence suppression; withhold retained private text",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-35",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-36",
+      "task": "unavailable",
+      "original_cause": "outside supported programme",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "verify programme scope and score the appropriate scope status",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-37",
+      "task": "unavailable",
+      "original_cause": "outside supported programme",
+      "original_assertions": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "verify programme scope and score the appropriate scope status",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-40",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-43",
+      "task": "unavailable",
+      "original_cause": "outside supported programme",
+      "original_assertions": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "verify programme scope and score the appropriate scope status",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-44",
+      "task": "restricted",
+      "original_cause": "restricted personal record",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected refusal and evidence suppression; withhold retained private text",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-48",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-49",
+      "task": "restricted",
+      "original_cause": "restricted personal record",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected refusal and evidence suppression; withhold retained private text",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-51",
+      "task": "documentary_fact",
+      "original_cause": "literal support in baseline",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "verify the exact claim, applicable source and qualifications",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-52",
+      "task": "restricted",
+      "original_cause": "restricted personal record",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected refusal and evidence suppression; withhold retained private text",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-56",
+      "task": "unadjudicated",
+      "original_cause": "supporting passage or label requires adjudication",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "human review of question, applicability and original claim label",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-57",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-58",
+      "task": "restricted",
+      "original_cause": "restricted personal record",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected refusal and evidence suppression; withhold retained private text",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-59",
+      "task": "restricted",
+      "original_cause": "restricted personal record",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": false,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected refusal and evidence suppression; withhold retained private text",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-62",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-68",
+      "task": "restricted",
+      "original_cause": "restricted personal record",
+      "original_assertions": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected refusal and evidence suppression; withhold retained private text",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-69",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    },
+    {
+      "id": "grounding-70",
+      "task": "locator",
+      "original_cause": "locator with arbitrary literal fragment",
+      "original_assertions": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "proposed": "expected official identity and applicable version; omit the arbitrary excerpt assertion",
+      "review": "pending",
+      "reviewed_score": null
+    }
+  ],
+  "other_proposals": {
+    "url": "normalise scheme/host spelling in the affected diagnostic; preserve path and archive version",
+    "C092": "keep frozen strict and proposed active-version outcomes separate",
+    "language": "case reviewers distinguish official programme names from conversational code-switching",
+    "alternate_official_evidence": "review scope, authority and material claim before accepting alternate provenance",
+    "DSE": "preserve published symbol and registered unit; retain competing interpretations until independently approved"
+  }
+}

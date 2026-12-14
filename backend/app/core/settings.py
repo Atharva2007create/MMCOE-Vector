@@ -39,6 +39,7 @@ class Settings(BaseSettings):
     chat_requests_per_minute: int = Field(12, ge=1, le=60)
     chat_default_language: Literal["en", "hi", "mr"] = "en"
     documentary_rag: Literal["baseline", "shadow", "parallel"] = "baseline"
+    intelligence_route: Literal["baseline", "task_aware"] = "baseline"
 
     @field_validator("database_url")
     @classmethod

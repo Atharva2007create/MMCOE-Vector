@@ -30,7 +30,7 @@ def test_migrate_connect_and_verify_vector(monkeypatch):
         with client.app.state.engine.connect() as connection:
             assert (
                 connection.scalar(text("SELECT version_num FROM alembic_version"))
-                == "0004_chat_requests"
+                == "0005_documentary_facts"
             )
             version = connection.scalar(
                 text("SELECT extversion FROM pg_extension WHERE extname='vector'")

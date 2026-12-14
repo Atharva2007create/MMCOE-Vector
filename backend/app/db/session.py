@@ -33,7 +33,14 @@ def check_database(engine: Engine | None) -> bool:
             distance = session.scalar(text("SELECT '[1,2]'::vector <-> '[4,6]'::vector"))
             return bool(
                 installed
-                and revision in {"0001_vector", "0002_knowledge", "0003_chat", "0004_chat_requests"}
+                and revision
+                in {
+                    "0001_vector",
+                    "0002_knowledge",
+                    "0003_chat",
+                    "0004_chat_requests",
+                    "0005_documentary_facts",
+                }
                 and distance == 5
             )
     except SQLAlchemyError:
