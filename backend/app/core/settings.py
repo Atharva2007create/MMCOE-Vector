@@ -22,12 +22,9 @@ class Settings(BaseSettings):
     postgres_password: SecretStr | None = None
     database_url: SecretStr | None = None
     cors_allowed_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
-    ai_provider: str = "gemini"
-    gemini_api_key: SecretStr | None = None
-    gemini_model: str = ""
     embedding_provider: str = ""
     embedding_model: str = ""
-    llm_provider: Literal["deterministic", "gemini", "ollama", "llama_cpp"] = "deterministic"
+    llm_provider: Literal["deterministic", "gemini"] = "deterministic"
     llm_model: str = ""
     llm_enabled: bool = False
     llm_timeout_seconds: float = Field(8, ge=1, le=40)

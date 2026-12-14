@@ -134,7 +134,6 @@ def main():
             raise ValueError("Generation checkpoint picks differ from the frozen plan")
     completed = {row["id"] for row in state["rows"]}
     settings = Settings(
-        llm_provider="llama_cpp",
         llm_enabled=True,
         llm_model=MODEL,
         llm_timeout_seconds=35,

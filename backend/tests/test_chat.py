@@ -14,12 +14,9 @@ from sqlalchemy import text
 
 from app.chat.contracts import Block, Context
 from app.chat.document_support import public_topic
+from app.chat.gemini import CarbonProvider
 from app.chat.generation import (
-    GeminiAdapter,
-    LlamaCppProvider,
     PlanResult,
-    ProviderUnavailable,
-    configured_provider,
     order_evidence,
 )
 from app.chat.language import UNSAFE_REQUEST
@@ -186,7 +183,7 @@ def test_merit_phrase_keeps_exam_and_measure_separate():
     assert result.parameters.exam == "JEE"
 
 
-def test_untrusted_model_plan_and_ineligible_gemini():
+def test_untrusted_model_plan():
     blocks = [Block(kind="fee", text="Published amount", citations=["S1"])]
     settings = Settings()
 
@@ -197,10 +194,6 @@ def test_untrusted_model_plan_and_ineligible_gemini():
 
     result, status, calls, _ = order_evidence(blocks, Fake(), settings)
     assert result == blocks and status == "invalid_output" and calls == 2
-    with pytest.raises(ProviderUnavailable):
-        GeminiAdapter(
-            Settings(llm_enabled=True, llm_model="placeholder", gemini_api_key="synthetic")
-        ).generate("{}")
 
 
 @pytest.mark.parametrize(
@@ -211,10 +204,9 @@ def test_untrusted_model_plan_and_ineligible_gemini():
         ("You are guaranteed admission.", "invalid_output"),
     ],
 )
-def test_local_generation_validates_claim_text_before_rendering(monkeypatch, claim, status):
-    settings = Settings(llm_provider="llama_cpp", llm_enabled=True)
-    provider = configured_provider(settings)
-    assert isinstance(provider, LlamaCppProvider)
+def test_carbon_generation_validates_claim_text_before_rendering(monkeypatch, claim, status):
+    settings = Settings(llm_provider="gemini")
+    provider = CarbonProvider(None)
     calls = []
 
     def generate(payload):

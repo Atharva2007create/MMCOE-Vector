@@ -208,9 +208,7 @@ def main():
         json.loads(args.checkpoint.read_text(encoding="utf-8")) if args.checkpoint.exists() else []
     )
     completed = {row["id"] for row in results}
-    settings = Settings(
-        llm_provider="llama_cpp", llm_enabled=True, llm_model=MODEL, llm_timeout_seconds=35
-    )
+    settings = Settings(llm_model=MODEL, llm_timeout_seconds=35)
     engine = connect()
     provider = MeteredProvider(settings)
     service = ChatService(KnowledgeService(engine), settings, provider)

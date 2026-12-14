@@ -12,7 +12,7 @@ import httpx
 from app.ingestion.__main__ import save
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "phase7i"))
-from gold_generation import (  # noqa: E402
+from gold_generation import (
     BASELINE,
     DATA,
     DIGITS,
@@ -27,7 +27,10 @@ SCHEMA = {
     "type": "object",
     "additionalProperties": False,
     "required": ["text", "evidence_id"],
-    "properties": {"text": {"type": "string"}, "evidence_id": {"type": "string", "enum": ["E1"]}},
+    "properties": {
+        "text": {"type": "string"},
+        "evidence_id": {"type": "string", "enum": ["E1"]},
+    },
 }
 LANGUAGES = {"en": "English", "hi": "Hindi", "mr": "Marathi"}
 CONFIG = {
@@ -39,11 +42,32 @@ CONFIG = {
 }
 
 
+def screen_request(index):
+    _, evidence, _, questions = STOCK[index % len(STOCK)]
+    lang = LANG[index]
+    script = screen_script(index)
+    return (
+        f"Answer in {LANGUAGES[lang]} using {script} script. Use only the supplied public fact. Write one short sentence. Put the supplied evidence ID in evidence_id. Do not add a citation or URL to the text. Preserve the question's scope and exact values.",
+        json.dumps(
+            {
+                "question": questions[index],
+                "evidence": [{"id": "E1", "text": evidence}],
+            },
+            ensure_ascii=False,
+        ),
+    )
+
+
+def screen_script(index):
+    return (
+        "Latin"
+        if FORM[index].startswith("roman") or LANG[index] == "en"
+        else "Devanagari"
+    )
+
+
 def screen(client, index):
-    family, evidence, expected, questions = STOCK[index % len(STOCK)]
-    form, lang = FORM[index], LANG[index]
-    roman = form.startswith("roman")
-    script = "Latin" if roman or lang == "en" else "Devanagari"
+    system, content = screen_request(index)
     start = perf_counter()
     decoded, raw, error = None, "", None
     try:
@@ -56,23 +80,15 @@ def screen(client, index):
                 "chat_template_kwargs": {"enable_thinking": False},
                 "response_format": {
                     "type": "json_schema",
-                    "json_schema": {"name": "grounded_claim", "strict": True, "schema": SCHEMA},
+                    "json_schema": {
+                        "name": "grounded_claim",
+                        "strict": True,
+                        "schema": SCHEMA,
+                    },
                 },
                 "messages": [
-                    {
-                        "role": "system",
-                        "content": f"Answer in {LANGUAGES[lang]} using {script} script. Use only the supplied public fact. Write one short sentence. Put the supplied evidence ID in evidence_id. Do not add a citation or URL to the text. Preserve the question's scope and exact values.",
-                    },
-                    {
-                        "role": "user",
-                        "content": json.dumps(
-                            {
-                                "question": questions[index],
-                                "evidence": [{"id": "E1", "text": evidence}],
-                            },
-                            ensure_ascii=False,
-                        ),
-                    },
+                    {"role": "system", "content": system},
+                    {"role": "user", "content": content},
                 ],
             },
         )
@@ -86,6 +102,12 @@ def screen(client, index):
     except (httpx.HTTPError, KeyError, IndexError, TypeError, ValueError) as exc:
         finish = None
         error = type(exc).__name__
+    return score(index, decoded, raw, finish, error, start)
+
+
+def score(index, decoded, raw, finish, error, start):
+    family, _, expected, _ = STOCK[index % len(STOCK)]
+    form, script = FORM[index], screen_script(index)
     section = (decoded or {}).get("text") if isinstance(decoded, dict) else None
     schema = (
         isinstance(section, str)
@@ -98,7 +120,9 @@ def screen(client, index):
     script_ok = bool(claim) and bool(re.search(r"[\u0900-\u097f]", claim)) == (
         script == "Devanagari"
     )
-    evidence_id_correct = bool(schema and decoded.get("evidence_id") == "E1" and "://" not in claim)
+    evidence_id_correct = bool(
+        schema and decoded.get("evidence_id") == "E1" and "://" not in claim
+    )
     return {
         "family": family,
         "form": form,
@@ -106,7 +130,10 @@ def screen(client, index):
         "schema": schema,
         "evidence_id_correct": evidence_id_correct,
         "script_matches": script_ok,
-        "strict_automated_screen": marker_match and schema and evidence_id_correct and script_ok,
+        "strict_automated_screen": marker_match
+        and schema
+        and evidence_id_correct
+        and script_ok,
         "manual_language_and_entailment": "pending",
         "finish_reason": finish,
         "error": error,
@@ -163,11 +190,18 @@ def run(model, output):
             creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
         )
         try:
-            with httpx.Client(trust_env=False, timeout=CONFIG["timeout_seconds"]) as client:
+            with httpx.Client(
+                trust_env=False, timeout=CONFIG["timeout_seconds"]
+            ) as client:
                 deadline = monotonic() + 90
                 while monotonic() < deadline and proc.poll() is None:
                     try:
-                        if client.get("http://127.0.0.1:8092/health", timeout=2).status_code == 200:
+                        if (
+                            client.get(
+                                "http://127.0.0.1:8092/health", timeout=2
+                            ).status_code
+                            == 200
+                        ):
                             break
                     except httpx.HTTPError:
                         pass

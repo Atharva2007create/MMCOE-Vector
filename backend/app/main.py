@@ -10,7 +10,6 @@ from starlette.exceptions import HTTPException
 
 from app.api.chat import router as chat_router
 from app.api.status import router, v1_router
-from app.chat.generation import configured_provider
 from app.chat.service import ChatService
 from app.core.settings import Settings
 from app.db.session import create_database_engine
@@ -37,9 +36,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             if application.state.engine is not None
             else None
         )
-        application.state.chat = ChatService(
-            application.state.knowledge, settings, configured_provider(settings)
-        )
+        # The admissions audience includes minors. Cloud generation is evaluation-only.
+        application.state.chat = ChatService(application.state.knowledge, settings)
         logger.info(json.dumps({"event": "application_started", "environment": settings.app_env}))
         try:
             yield

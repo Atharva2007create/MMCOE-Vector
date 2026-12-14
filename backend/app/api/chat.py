@@ -49,13 +49,7 @@ def status(request: Request):
     except (SQLAlchemyError, HTTPException):
         pass
     settings = request.app.state.settings
-    generation = (
-        "provider_ineligible"
-        if settings.llm_provider == "gemini"
-        else "local_configured"
-        if request.app.state.chat.provider
-        else "deterministic"
-    )
+    generation = "provider_ineligible" if settings.llm_provider == "gemini" else "deterministic"
     return StatusResponse(available=available, generation=generation)
 
 

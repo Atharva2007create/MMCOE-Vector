@@ -1,7 +1,6 @@
 -r requirements.lock
 beautifulsoup4==4.15.0
 cffi==2.1.1
-charset-normalizer==3.5.3
 cryptography==51.0.1
 defusedxml==0.7.1
 et-xmlfile==2.0.0

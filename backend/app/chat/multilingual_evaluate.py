@@ -224,7 +224,6 @@ def deterministic(engine):
 
 def live(engine):
     settings = Settings(
-        llm_provider="llama_cpp",
         llm_enabled=True,
         llm_model="qwen2.5-1.5b-instruct-q4_k_m",
         llm_max_calls_per_request=1,

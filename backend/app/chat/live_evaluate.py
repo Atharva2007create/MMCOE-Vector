@@ -14,8 +14,8 @@ from app.ingestion.__main__ import DATA, save
 from app.knowledge.__main__ import connect
 from app.knowledge.retrieval import KnowledgeService
 
+from ._historical_qwen import LlamaCppProvider
 from .contracts import Context
-from .generation import LlamaCppProvider
 from .service import ChatService, official_url
 
 # A text token and source are independent checks of the requested fact. "deterministic"
@@ -334,7 +334,6 @@ if __name__ == "__main__":
     engine = connect()
     try:
         settings = Settings(
-            llm_provider="llama_cpp",
             llm_enabled=True,
             llm_model="qwen2.5-1.5b-instruct-q4_k_m",
             llm_timeout_seconds=40,

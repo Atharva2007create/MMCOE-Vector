@@ -1,14 +1,11 @@
-"""Bounded local synthesis and independently validated factual rendering."""
+"""Bounded synthesis and independently validated factual rendering."""
 
 import json
 from dataclasses import dataclass
 from threading import BoundedSemaphore
 from typing import Protocol
 
-import httpx
 from pydantic import ValidationError
-
-from app.core.settings import Settings
 
 from .contracts import Block, GeneratedSummary, ProviderPlan
 
@@ -43,154 +40,8 @@ class GenerationProvider(Protocol):
     def generate(self, context: str) -> PlanResult: ...
 
 
-class GeminiAdapter:
-    """Optional SDK adapter for a separately approved execution context."""
-
-    def __init__(self, settings: Settings, *, permitted: bool = False):
-        self.settings = settings
-        self.permitted = permitted
-
-    def generate(self, context: str) -> PlanResult:
-        s = self.settings
-        if not (self.permitted and s.llm_enabled and s.llm_model and s.gemini_api_key):
-            raise ProviderUnavailable
-        from google import genai
-        from google.genai import types
-
-        with genai.Client(
-            api_key=s.gemini_api_key.get_secret_value(),
-            http_options=types.HttpOptions(
-                timeout=int(s.llm_timeout_seconds * 1000),
-                retry_options=types.HttpRetryOptions(attempts=1),
-            ),
-        ) as client:
-            response = client.models.generate_content(
-                model=s.llm_model,
-                contents=context,
-                config=types.GenerateContentConfig(
-                    system_instruction=SYSTEM_PROMPT,
-                    response_mime_type="application/json",
-                    response_json_schema=ProviderPlan.model_json_schema(),
-                    max_output_tokens=s.llm_max_output_tokens,
-                ),
-            )
-        return PlanResult(
-            response.text or "", getattr(response.usage_metadata, "total_token_count", 0) or 0
-        )
-
-
-class LoopbackProvider:
-    def __init__(self, settings):
-        self.settings = settings
-
-    def generate(self, context):
-        settings = self.settings
-        if (
-            not settings.llm_model
-            or "cloud" in settings.llm_model.casefold()
-            or "/" in settings.llm_model
-        ):
-            raise ProviderUnavailable
-        with httpx.Client(timeout=settings.llm_timeout_seconds, trust_env=False) as client:
-            response = client.post(
-                "http://127.0.0.1:11434/api/generate",
-                json={
-                    "model": settings.llm_model,
-                    "prompt": context,
-                    "system": SYSTEM_PROMPT,
-                    "stream": False,
-                    "format": ProviderPlan.model_json_schema(),
-                    "options": {"num_predict": settings.llm_max_output_tokens},
-                },
-            )
-            response.raise_for_status()
-        value = response.json()
-        return PlanResult(
-            value["response"], value.get("eval_count", 0) + value.get("prompt_eval_count", 0)
-        )
-
-
-class LlamaCppProvider:
-    """OpenAI-compatible llama.cpp on a fixed local endpoint with tools disabled."""
-
-    def __init__(self, settings):
-        self.settings = settings
-
-    def generate(self, context):
-        settings = self.settings
-        if settings.llm_model != "qwen2.5-1.5b-instruct-q4_k_m":
-            raise ProviderUnavailable
-        request = json.loads(context)
-        choices = request["evidence"]
-        language = {"hi": "Hindi", "mr": "Marathi"}.get(request.get("response_language"), "English")
-        script = request.get("response_script", "native")
-        schema = {
-            "type": "object",
-            "additionalProperties": False,
-            "required": ["claims"],
-            "properties": {
-                "claims": {
-                    "type": "array",
-                    "minItems": 1,
-                    "maxItems": 1,
-                    "items": {
-                        "anyOf": [
-                            {
-                                "type": "object",
-                                "additionalProperties": False,
-                                "required": ["evidence_id", "text"],
-                                "properties": {
-                                    "evidence_id": {"const": item["id"]},
-                                    "text": {"const": item["text"]},
-                                },
-                            }
-                            for item in choices
-                        ],
-                    },
-                },
-            },
-        }
-        with httpx.Client(timeout=settings.llm_timeout_seconds, trust_env=False) as client:
-            response = client.post(
-                "http://127.0.0.1:8088/v1/chat/completions",
-                json={
-                    "model": settings.llm_model,
-                    "messages": [
-                        {
-                            "role": "system",
-                            "content": f"{SUMMARY_PROMPT} Copy the approved {language} text in its supplied {script} script.",
-                        },
-                        {"role": "user", "content": context},
-                    ],
-                    "response_format": {
-                        "type": "json_schema",
-                        "json_schema": {
-                            "name": "mmcoe_summary",
-                            "strict": True,
-                            "schema": schema,
-                        },
-                    },
-                    "temperature": 0,
-                    "max_tokens": settings.llm_max_output_tokens,
-                    "stream": False,
-                },
-            )
-            response.raise_for_status()
-        value = response.json()
-        if value.get("model") != settings.llm_model:
-            raise ProviderUnavailable
-        return PlanResult(
-            value["choices"][0]["message"]["content"], value.get("usage", {}).get("total_tokens", 0)
-        )
-
-
-def configured_provider(settings):
-    if settings.llm_provider == "ollama" and settings.llm_enabled:
-        return LoopbackProvider(settings)
-    if settings.llm_provider == "llama_cpp" and settings.llm_enabled:
-        return LlamaCppProvider(settings)
-    # This application's intended audience includes under-18s.
-    return None
+class ExtractiveProvider:
+    """Provider whose output must pass the exact official-excerpt validator."""
 
 
 def validated_summary(output, indexed):
@@ -237,7 +88,7 @@ def order_evidence(
         status = "provider_ineligible" if settings.llm_provider == "gemini" else "deterministic"
         return blocks, status, 0, 0
     indexed = {f"E{i}": block for i, block in enumerate(blocks)}
-    synthesis = isinstance(provider, LlamaCppProvider)
+    synthesis = isinstance(provider, ExtractiveProvider)
     if synthesis:
         ranked = sorted(indexed.items(), key=lambda item: summary_priority(item[1]))
         if "Q15" in intents:
