@@ -1,0 +1,41 @@
+{
+  "implementation_checkpoint": "06551b7baa5615c7753fdd23de300cdab9e6b0c9",
+  "milestone": "verification_and_publication",
+  "production_route": "baseline",
+  "experimental_route": "task_aware",
+  "database_revision": "0005_documentary_facts",
+  "opening_vectors_preserved": 19355,
+  "added_verified_documentary_facts": 6,
+  "completed_cases": {
+    "component_baseline": 350,
+    "component_task_aware": 350,
+    "intermediate_baseline": 70,
+    "intermediate_task_aware": 70,
+    "parallel_passage_control": 54,
+    "focused_baseline": 136,
+    "local_model_screen": 14
+  },
+  "pending": {
+    "hosted_reference": "approved, provider credential absent",
+    "locked_70": "gated",
+    "historical_1050": "gated",
+    "independent_350": "gated",
+    "independent_review": [
+      "P7-14",
+      "P7-20"
+    ],
+    "publication": "verify exact final GitHub head and four jobs"
+  },
+  "artifacts": {
+    "acceptance.json": "93140e7a7332828ca9bbf9bd5c5ba49f945371469045cc3b861dea98d06c296f",
+    "results.json": "3bb39eb42732654e3d396ce9864d898d61149364144591bae1496117651be45a",
+    "rubric-proposal.json": "b700f4c7cde30ebbcd4f4558e842bf095811c3a751c3a1069c764949a5ab4409",
+    "failure-matrix.json": "73256eb9d51c36de3eca2c30db20251780e2653fb977696887911ea59a8a2563",
+    "reviewed_documentary_facts.json": "39a5f3d46eeb91248a7c5e60329c69610c908619e2aa019493a303dcbf859dff"
+  },
+  "formal_acceptance": {
+    "PASS": 29,
+    "FAIL": 17,
+    "BLOCKED": 2
+  }
+}

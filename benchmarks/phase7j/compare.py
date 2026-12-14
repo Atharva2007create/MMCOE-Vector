@@ -109,12 +109,42 @@ def main():
     }
     planner = report("planner-screen")
     summary["planner"] = planner
-    exposed = report("exposed-task-aware")
-    summary["exposed_task_aware"] = (
-        {"pending": exposed["pending"], "result": exposed.get("result")} if exposed else None
+    for mode in ("baseline", "task-aware"):
+        exposed = report(f"exposed-{mode}")
+        summary[f"exposed_{mode.replace('-', '_')}"] = (
+            {"pending": exposed["pending"], "result": exposed.get("result")} if exposed else None
+        )
+    isolated = report("parallel-control-54")
+    summary["parallel_passage_patch_control"] = (
+        {
+            "pending": isolated["pending"],
+            "metrics": component_summary(isolated["results"]),
+            "sql_error_classes": isolated.get("sql_error_classes"),
+        }
+        if isolated
+        else None
     )
+    summary["quiet_recheck"] = report("quiet-recheck")
+    summary["path_timing"] = report("path-timing")
+    summary["catalogue_transition"] = report("catalogue-transition")
     summary["focused_baseline"] = {
         gate: (report(f"focused-{gate}") or {}).get("result") for gate in "BCDE"
+    }
+    focused = {
+        row["id"]: row
+        for gate in "BCDE"
+        for row in (report(f"focused-{gate}") or {}).get("rows", [])
+    }
+    summary["focused_unique"] = {
+        "strict": [sum(r["confirmation"]["passed"] for r in focused.values()), len(focused)],
+        "failures": [r["id"] for r in focused.values() if not r["confirmation"]["passed"]],
+        "by_kind": {
+            kind: [
+                sum(r["confirmation"]["passed"] for r in focused.values() if r["kind"] == kind),
+                sum(r["kind"] == kind for r in focused.values()),
+            ]
+            for kind in sorted({r["kind"] for r in focused.values()})
+        },
     }
 
     for mode, rows in by_mode.items():

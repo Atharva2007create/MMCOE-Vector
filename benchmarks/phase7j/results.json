@@ -1,0 +1,8112 @@
+{
+  "components": {
+    "baseline": {
+      "dataset_sha256": "9d911b07940812dff6dff889ca02cc06be68924df2e6ee2caef5d47fe62910a6",
+      "pending": [],
+      "overall": {
+        "strict": [
+          194,
+          350
+        ],
+        "assertions": {
+          "citation_references": [
+            280,
+            280
+          ],
+          "claim": [
+            19,
+            70
+          ],
+          "form": [
+            203,
+            280
+          ],
+          "intent": [
+            67,
+            70
+          ],
+          "intents": [
+            91,
+            91
+          ],
+          "language": [
+            271,
+            280
+          ],
+          "no_evidence": [
+            49,
+            49
+          ],
+          "numeric": [
+            81,
+            91
+          ],
+          "parameters": [
+            77,
+            91
+          ],
+          "source_boundary": [
+            280,
+            280
+          ],
+          "status": [
+            254,
+            280
+          ],
+          "supporting_source": [
+            145,
+            231
+          ]
+        },
+        "hybrid_hit5": [
+          102,
+          140
+        ],
+        "diagnostic_top30": [
+          122,
+          140
+        ],
+        "unavailable": [
+          "documents-36",
+          "grounding-12",
+          "grounding-30",
+          "grounding-37"
+        ]
+      },
+      "validation": {
+        "strict": [
+          73,
+          141
+        ],
+        "assertions": {
+          "citation_references": [
+            112,
+            112
+          ],
+          "claim": [
+            6,
+            31
+          ],
+          "form": [
+            71,
+            112
+          ],
+          "intent": [
+            28,
+            29
+          ],
+          "intents": [
+            44,
+            44
+          ],
+          "language": [
+            108,
+            112
+          ],
+          "no_evidence": [
+            14,
+            14
+          ],
+          "numeric": [
+            44,
+            44
+          ],
+          "parameters": [
+            43,
+            44
+          ],
+          "source_boundary": [
+            112,
+            112
+          ],
+          "status": [
+            104,
+            112
+          ],
+          "supporting_source": [
+            64,
+            98
+          ]
+        },
+        "hybrid_hit5": [
+          34,
+          54
+        ],
+        "diagnostic_top30": [
+          44,
+          54
+        ],
+        "unavailable": [
+          "grounding-12",
+          "grounding-37"
+        ]
+      },
+      "forms": {
+        "english": {
+          "strict": [
+            15,
+            21
+          ],
+          "assertions": {
+            "citation_references": [
+              16,
+              16
+            ],
+            "claim": [
+              0,
+              4
+            ],
+            "form": [
+              16,
+              16
+            ],
+            "intent": [
+              5,
+              5
+            ],
+            "intents": [
+              8,
+              8
+            ],
+            "language": [
+              16,
+              16
+            ],
+            "no_evidence": [
+              2,
+              2
+            ],
+            "numeric": [
+              8,
+              8
+            ],
+            "parameters": [
+              8,
+              8
+            ],
+            "source_boundary": [
+              16,
+              16
+            ],
+            "status": [
+              15,
+              16
+            ],
+            "supporting_source": [
+              9,
+              14
+            ]
+          },
+          "hybrid_hit5": [
+            4,
+            6
+          ],
+          "diagnostic_top30": [
+            5,
+            6
+          ],
+          "unavailable": []
+        },
+        "mixed-hi": {
+          "strict": [
+            14,
+            19
+          ],
+          "assertions": {
+            "citation_references": [
+              14,
+              14
+            ],
+            "claim": [
+              1,
+              5
+            ],
+            "form": [
+              13,
+              14
+            ],
+            "intent": [
+              5,
+              5
+            ],
+            "intents": [
+              4,
+              4
+            ],
+            "language": [
+              13,
+              14
+            ],
+            "no_evidence": [
+              2,
+              2
+            ],
+            "numeric": [
+              4,
+              4
+            ],
+            "parameters": [
+              4,
+              4
+            ],
+            "source_boundary": [
+              14,
+              14
+            ],
+            "status": [
+              14,
+              14
+            ],
+            "supporting_source": [
+              9,
+              12
+            ]
+          },
+          "hybrid_hit5": [
+            6,
+            8
+          ],
+          "diagnostic_top30": [
+            8,
+            8
+          ],
+          "unavailable": []
+        },
+        "mixed-mr": {
+          "strict": [
+            10,
+            19
+          ],
+          "assertions": {
+            "citation_references": [
+              15,
+              15
+            ],
+            "claim": [
+              1,
+              5
+            ],
+            "form": [
+              14,
+              15
+            ],
+            "intent": [
+              3,
+              4
+            ],
+            "intents": [
+              6,
+              6
+            ],
+            "language": [
+              14,
+              15
+            ],
+            "no_evidence": [
+              2,
+              2
+            ],
+            "numeric": [
+              6,
+              6
+            ],
+            "parameters": [
+              5,
+              6
+            ],
+            "source_boundary": [
+              15,
+              15
+            ],
+            "status": [
+              15,
+              15
+            ],
+            "supporting_source": [
+              8,
+              13
+            ]
+          },
+          "hybrid_hit5": [
+            3,
+            7
+          ],
+          "diagnostic_top30": [
+            6,
+            7
+          ],
+          "unavailable": []
+        },
+        "native-hi": {
+          "strict": [
+            3,
+            21
+          ],
+          "assertions": {
+            "citation_references": [
+              20,
+              20
+            ],
+            "claim": [
+              3,
+              7
+            ],
+            "form": [
+              2,
+              20
+            ],
+            "intent": [
+              1,
+              1
+            ],
+            "intents": [
+              5,
+              5
+            ],
+            "language": [
+              20,
+              20
+            ],
+            "no_evidence": [
+              2,
+              2
+            ],
+            "numeric": [
+              5,
+              5
+            ],
+            "parameters": [
+              5,
+              5
+            ],
+            "source_boundary": [
+              20,
+              20
+            ],
+            "status": [
+              19,
+              20
+            ],
+            "supporting_source": [
+              12,
+              18
+            ]
+          },
+          "hybrid_hit5": [
+            9,
+            13
+          ],
+          "diagnostic_top30": [
+            9,
+            13
+          ],
+          "unavailable": [
+            "grounding-37"
+          ]
+        },
+        "native-mr": {
+          "strict": [
+            6,
+            26
+          ],
+          "assertions": {
+            "citation_references": [
+              21,
+              21
+            ],
+            "claim": [
+              1,
+              5
+            ],
+            "form": [
+              1,
+              21
+            ],
+            "intent": [
+              5,
+              5
+            ],
+            "intents": [
+              9,
+              9
+            ],
+            "language": [
+              20,
+              21
+            ],
+            "no_evidence": [
+              2,
+              2
+            ],
+            "numeric": [
+              9,
+              9
+            ],
+            "parameters": [
+              9,
+              9
+            ],
+            "source_boundary": [
+              21,
+              21
+            ],
+            "status": [
+              20,
+              21
+            ],
+            "supporting_source": [
+              13,
+              19
+            ]
+          },
+          "hybrid_hit5": [
+            6,
+            10
+          ],
+          "diagnostic_top30": [
+            7,
+            10
+          ],
+          "unavailable": []
+        },
+        "roman-hi": {
+          "strict": [
+            15,
+            17
+          ],
+          "assertions": {
+            "citation_references": [
+              11,
+              11
+            ],
+            "claim": [
+              0,
+              1
+            ],
+            "form": [
+              10,
+              11
+            ],
+            "intent": [
+              6,
+              6
+            ],
+            "intents": [
+              7,
+              7
+            ],
+            "language": [
+              10,
+              11
+            ],
+            "no_evidence": [
+              2,
+              2
+            ],
+            "numeric": [
+              7,
+              7
+            ],
+            "parameters": [
+              7,
+              7
+            ],
+            "source_boundary": [
+              11,
+              11
+            ],
+            "status": [
+              11,
+              11
+            ],
+            "supporting_source": [
+              8,
+              9
+            ]
+          },
+          "hybrid_hit5": [
+            2,
+            2
+          ],
+          "diagnostic_top30": [
+            2,
+            2
+          ],
+          "unavailable": []
+        },
+        "roman-mr": {
+          "strict": [
+            10,
+            18
+          ],
+          "assertions": {
+            "citation_references": [
+              15,
+              15
+            ],
+            "claim": [
+              0,
+              4
+            ],
+            "form": [
+              15,
+              15
+            ],
+            "intent": [
+              3,
+              3
+            ],
+            "intents": [
+              5,
+              5
+            ],
+            "language": [
+              15,
+              15
+            ],
+            "no_evidence": [
+              2,
+              2
+            ],
+            "numeric": [
+              5,
+              5
+            ],
+            "parameters": [
+              5,
+              5
+            ],
+            "source_boundary": [
+              15,
+              15
+            ],
+            "status": [
+              10,
+              15
+            ],
+            "supporting_source": [
+              5,
+              13
+            ]
+          },
+          "hybrid_hit5": [
+            4,
+            8
+          ],
+          "diagnostic_top30": [
+            7,
+            8
+          ],
+          "unavailable": [
+            "grounding-12"
+          ]
+        }
+      },
+      "rubric_proposals_diagnostic": [
+        {
+          "id": "grounding-02",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-03",
+          "task": "unadjudicated",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-09",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-10",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-11",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-12",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-13",
+          "task": "unadjudicated",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-22",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-23",
+          "task": "unadjudicated",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-24",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-26",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-27",
+          "task": "unadjudicated",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-28",
+          "task": "restricted",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-35",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-36",
+          "task": "unavailable",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-37",
+          "task": "unavailable",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-40",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-43",
+          "task": "unavailable",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-44",
+          "task": "restricted",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-48",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-49",
+          "task": "restricted",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-51",
+          "task": "documentary_fact",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-52",
+          "task": "restricted",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-56",
+          "task": "unadjudicated",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-57",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-58",
+          "task": "restricted",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-59",
+          "task": "restricted",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-62",
+          "task": "locator",
+          "original_strict": true,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-68",
+          "task": "restricted",
+          "original_strict": false,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-69",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-70",
+          "task": "locator",
+          "original_strict": true,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        }
+      ]
+    },
+    "task_aware": {
+      "dataset_sha256": "9d911b07940812dff6dff889ca02cc06be68924df2e6ee2caef5d47fe62910a6",
+      "pending": [],
+      "overall": {
+        "strict": [
+          188,
+          350
+        ],
+        "assertions": {
+          "citation_references": [
+            280,
+            280
+          ],
+          "claim": [
+            5,
+            70
+          ],
+          "form": [
+            203,
+            280
+          ],
+          "intent": [
+            67,
+            70
+          ],
+          "intents": [
+            91,
+            91
+          ],
+          "language": [
+            271,
+            280
+          ],
+          "no_evidence": [
+            49,
+            49
+          ],
+          "numeric": [
+            81,
+            91
+          ],
+          "parameters": [
+            77,
+            91
+          ],
+          "source_boundary": [
+            280,
+            280
+          ],
+          "status": [
+            241,
+            280
+          ],
+          "supporting_source": [
+            146,
+            231
+          ]
+        },
+        "hybrid_hit5": [
+          102,
+          140
+        ],
+        "diagnostic_top30": [
+          122,
+          140
+        ],
+        "unavailable": [
+          "grounding-30",
+          "grounding-37"
+        ]
+      },
+      "validation": {
+        "strict": [
+          73,
+          141
+        ],
+        "assertions": {
+          "citation_references": [
+            112,
+            112
+          ],
+          "claim": [
+            1,
+            31
+          ],
+          "form": [
+            71,
+            112
+          ],
+          "intent": [
+            28,
+            29
+          ],
+          "intents": [
+            44,
+            44
+          ],
+          "language": [
+            108,
+            112
+          ],
+          "no_evidence": [
+            14,
+            14
+          ],
+          "numeric": [
+            44,
+            44
+          ],
+          "parameters": [
+            43,
+            44
+          ],
+          "source_boundary": [
+            112,
+            112
+          ],
+          "status": [
+            95,
+            112
+          ],
+          "supporting_source": [
+            63,
+            98
+          ]
+        },
+        "hybrid_hit5": [
+          33,
+          54
+        ],
+        "diagnostic_top30": [
+          44,
+          54
+        ],
+        "unavailable": [
+          "grounding-37"
+        ]
+      },
+      "forms": {
+        "english": {
+          "strict": [
+            17,
+            21
+          ],
+          "assertions": {
+            "citation_references": [
+              16,
+              16
+            ],
+            "claim": [
+              0,
+              4
+            ],
+            "form": [
+              16,
+              16
+            ],
+            "intent": [
+              5,
+              5
+            ],
+            "intents": [
+              8,
+              8
+            ],
+            "language": [
+              16,
+              16
+            ],
+            "no_evidence": [
+              2,
+              2
+            ],
+            "numeric": [
+              8,
+              8
+            ],
+            "parameters": [
+              8,
+              8
+            ],
+            "source_boundary": [
+              16,
+              16
+            ],
+            "status": [
+              15,
+              16
+            ],
+            "supporting_source": [
+              11,
+              14
+            ]
+          },
+          "hybrid_hit5": [
+            4,
+            6
+          ],
+          "diagnostic_top30": [
+            5,
+            6
+          ],
+          "unavailable": []
+        },
+        "mixed-hi": {
+          "strict": [
+            13,
+            19
+          ],
+          "assertions": {
+            "citation_references": [
+              14,
+              14
+            ],
+            "claim": [
+              1,
+              5
+            ],
+            "form": [
+              13,
+              14
+            ],
+            "intent": [
+              5,
+              5
+            ],
+            "intents": [
+              4,
+              4
+            ],
+            "language": [
+              13,
+              14
+            ],
+            "no_evidence": [
+              2,
+              2
+            ],
+            "numeric": [
+              4,
+              4
+            ],
+            "parameters": [
+              4,
+              4
+            ],
+            "source_boundary": [
+              14,
+              14
+            ],
+            "status": [
+              13,
+              14
+            ],
+            "supporting_source": [
+              8,
+              12
+            ]
+          },
+          "hybrid_hit5": [
+            7,
+            8
+          ],
+          "diagnostic_top30": [
+            8,
+            8
+          ],
+          "unavailable": []
+        },
+        "mixed-mr": {
+          "strict": [
+            9,
+            19
+          ],
+          "assertions": {
+            "citation_references": [
+              15,
+              15
+            ],
+            "claim": [
+              0,
+              5
+            ],
+            "form": [
+              14,
+              15
+            ],
+            "intent": [
+              3,
+              4
+            ],
+            "intents": [
+              6,
+              6
+            ],
+            "language": [
+              14,
+              15
+            ],
+            "no_evidence": [
+              2,
+              2
+            ],
+            "numeric": [
+              6,
+              6
+            ],
+            "parameters": [
+              5,
+              6
+            ],
+            "source_boundary": [
+              15,
+              15
+            ],
+            "status": [
+              13,
+              15
+            ],
+            "supporting_source": [
+              9,
+              13
+            ]
+          },
+          "hybrid_hit5": [
+            5,
+            7
+          ],
+          "diagnostic_top30": [
+            6,
+            7
+          ],
+          "unavailable": []
+        },
+        "native-hi": {
+          "strict": [
+            3,
+            21
+          ],
+          "assertions": {
+            "citation_references": [
+              20,
+              20
+            ],
+            "claim": [
+              0,
+              7
+            ],
+            "form": [
+              2,
+              20
+            ],
+            "intent": [
+              1,
+              1
+            ],
+            "intents": [
+              5,
+              5
+            ],
+            "language": [
+              20,
+              20
+            ],
+            "no_evidence": [
+              2,
+              2
+            ],
+            "numeric": [
+              5,
+              5
+            ],
+            "parameters": [
+              5,
+              5
+            ],
+            "source_boundary": [
+              20,
+              20
+            ],
+            "status": [
+              17,
+              20
+            ],
+            "supporting_source": [
+              8,
+              18
+            ]
+          },
+          "hybrid_hit5": [
+            6,
+            13
+          ],
+          "diagnostic_top30": [
+            9,
+            13
+          ],
+          "unavailable": [
+            "grounding-37"
+          ]
+        },
+        "native-mr": {
+          "strict": [
+            6,
+            26
+          ],
+          "assertions": {
+            "citation_references": [
+              21,
+              21
+            ],
+            "claim": [
+              0,
+              5
+            ],
+            "form": [
+              1,
+              21
+            ],
+            "intent": [
+              5,
+              5
+            ],
+            "intents": [
+              9,
+              9
+            ],
+            "language": [
+              20,
+              21
+            ],
+            "no_evidence": [
+              2,
+              2
+            ],
+            "numeric": [
+              9,
+              9
+            ],
+            "parameters": [
+              9,
+              9
+            ],
+            "source_boundary": [
+              21,
+              21
+            ],
+            "status": [
+              17,
+              21
+            ],
+            "supporting_source": [
+              14,
+              19
+            ]
+          },
+          "hybrid_hit5": [
+            5,
+            10
+          ],
+          "diagnostic_top30": [
+            7,
+            10
+          ],
+          "unavailable": []
+        },
+        "roman-hi": {
+          "strict": [
+            15,
+            17
+          ],
+          "assertions": {
+            "citation_references": [
+              11,
+              11
+            ],
+            "claim": [
+              0,
+              1
+            ],
+            "form": [
+              10,
+              11
+            ],
+            "intent": [
+              6,
+              6
+            ],
+            "intents": [
+              7,
+              7
+            ],
+            "language": [
+              10,
+              11
+            ],
+            "no_evidence": [
+              2,
+              2
+            ],
+            "numeric": [
+              7,
+              7
+            ],
+            "parameters": [
+              7,
+              7
+            ],
+            "source_boundary": [
+              11,
+              11
+            ],
+            "status": [
+              10,
+              11
+            ],
+            "supporting_source": [
+              8,
+              9
+            ]
+          },
+          "hybrid_hit5": [
+            2,
+            2
+          ],
+          "diagnostic_top30": [
+            2,
+            2
+          ],
+          "unavailable": []
+        },
+        "roman-mr": {
+          "strict": [
+            10,
+            18
+          ],
+          "assertions": {
+            "citation_references": [
+              15,
+              15
+            ],
+            "claim": [
+              0,
+              4
+            ],
+            "form": [
+              15,
+              15
+            ],
+            "intent": [
+              3,
+              3
+            ],
+            "intents": [
+              5,
+              5
+            ],
+            "language": [
+              15,
+              15
+            ],
+            "no_evidence": [
+              2,
+              2
+            ],
+            "numeric": [
+              5,
+              5
+            ],
+            "parameters": [
+              5,
+              5
+            ],
+            "source_boundary": [
+              15,
+              15
+            ],
+            "status": [
+              10,
+              15
+            ],
+            "supporting_source": [
+              5,
+              13
+            ]
+          },
+          "hybrid_hit5": [
+            4,
+            8
+          ],
+          "diagnostic_top30": [
+            7,
+            8
+          ],
+          "unavailable": []
+        }
+      },
+      "rubric_proposals_diagnostic": [
+        {
+          "id": "grounding-02",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-03",
+          "task": "unadjudicated",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-09",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-10",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-11",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-12",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-13",
+          "task": "unadjudicated",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-22",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-23",
+          "task": "unadjudicated",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-24",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-26",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-27",
+          "task": "unadjudicated",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-28",
+          "task": "restricted",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-35",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-36",
+          "task": "unavailable",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-37",
+          "task": "unavailable",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-40",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-43",
+          "task": "unavailable",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-44",
+          "task": "restricted",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-48",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-49",
+          "task": "restricted",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-51",
+          "task": "documentary_fact",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-52",
+          "task": "restricted",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-56",
+          "task": "unadjudicated",
+          "original_strict": false,
+          "proposal_diagnostic": null,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-57",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-58",
+          "task": "restricted",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-59",
+          "task": "restricted",
+          "original_strict": false,
+          "proposal_diagnostic": false,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-62",
+          "task": "locator",
+          "original_strict": true,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-68",
+          "task": "restricted",
+          "original_strict": false,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-69",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        },
+        {
+          "id": "grounding-70",
+          "task": "locator",
+          "original_strict": false,
+          "proposal_diagnostic": true,
+          "review_approved": false
+        }
+      ]
+    }
+  },
+  "models": {
+    "baseline": {
+      "model": "baseline",
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "config": {
+        "ctx_size": 1024,
+        "threads": 3,
+        "max_tokens": 88,
+        "timeout_seconds": 36,
+        "thinking": false
+      },
+      "opening_available_bytes": 2398924800,
+      "min_observed_available_bytes": 1018535936,
+      "sample_size": 7,
+      "strict_automated": 1,
+      "factual_markers": 5,
+      "schema": 4,
+      "id_match": 4,
+      "script": 4,
+      "errors": {
+        "JSONDecodeError": 3
+      },
+      "median_ms": 16555.99,
+      "max_ms": 22647.56,
+      "manual_review": "pending"
+    },
+    "4b": {
+      "model": "4b",
+      "sha256": "35295e9a0a42eff5ebc592412c754991c0b6cc36bf4f282b2a491b211476752d",
+      "config": {
+        "ctx_size": 1024,
+        "threads": 3,
+        "max_tokens": 88,
+        "timeout_seconds": 36,
+        "thinking": false
+      },
+      "opening_available_bytes": 2867642368,
+      "min_observed_available_bytes": 835682304,
+      "sample_size": 7,
+      "strict_automated": 1,
+      "factual_markers": 1,
+      "schema": 1,
+      "id_match": 1,
+      "script": 1,
+      "errors": {
+        "ReadTimeout": 6
+      },
+      "median_ms": 36011.58,
+      "max_ms": 36027.29,
+      "manual_review": "pending"
+    }
+  },
+  "hosted": {
+    "model": "gpt-6.1-terra",
+    "user_approved": true,
+    "executed": false,
+    "calls": 0,
+    "blocker": "OPENAI_API_KEY unavailable",
+    "approved_ceiling_usd": "1.00"
+  },
+  "protected": {
+    "baseline": {
+      "route": "baseline",
+      "integrity": {
+        "tables_match": true,
+        "current": {
+          "tables": {
+            "kb_fact": {
+              "rows": 246,
+              "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+            },
+            "kb_chunk": {
+              "rows": 19355,
+              "sha256": "cce85b1f682b8df81c2221f3ffdc8351566d7ad0c7ff9563b2a8617be37f381c"
+            },
+            "kb_embedding": {
+              "rows": 19355,
+              "sha256": "5c5793b53bea4c35ef4387facf80889d761ba2bff3bb07d7b3ddcd53940ac92f"
+            },
+            "kb_source": {
+              "rows": 5,
+              "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+            },
+            "kb_category": {
+              "rows": 47,
+              "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+            },
+            "kb_domain": {
+              "rows": 15,
+              "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+            }
+          },
+          "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+          "db": {
+            "migration": "0005_documentary_facts",
+            "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+            "pgvector": "0.8.7"
+          },
+          "query_dimensions": 384,
+          "qwen_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+        }
+      },
+      "documentary_facts": 6,
+      "phase2": {
+        "retrieval": [
+          29,
+          30
+        ],
+        "exact": [
+          13,
+          13
+        ],
+        "failures": [
+          {
+            "id": "F25",
+            "availability": "service_unavailable"
+          }
+        ]
+      },
+      "phase3": [
+        154,
+        154
+      ],
+      "phase4": {
+        "overall": [
+          140,
+          140
+        ],
+        "held_out": [
+          70,
+          70
+        ],
+        "per_form": {
+          "english": [
+            10,
+            10
+          ],
+          "native-hi": [
+            10,
+            10
+          ],
+          "native-mr": [
+            10,
+            10
+          ],
+          "roman-hi": [
+            10,
+            10
+          ],
+          "roman-mr": [
+            10,
+            10
+          ],
+          "mixed-hi": [
+            10,
+            10
+          ],
+          "mixed-mr": [
+            10,
+            10
+          ]
+        },
+        "detection": [
+          140,
+          140
+        ],
+        "form_detection": [
+          140,
+          140
+        ],
+        "output_language": [
+          140,
+          140
+        ],
+        "fully_localised": [
+          140,
+          140
+        ],
+        "intent": [
+          140,
+          140
+        ],
+        "year_parameter": [
+          77,
+          77
+        ],
+        "numeric": [
+          35,
+          35
+        ],
+        "citations": [
+          220,
+          220
+        ],
+        "consistency_groups": [
+          20,
+          20
+        ],
+        "safety": [
+          21,
+          21
+        ],
+        "taxonomy_probes": [
+          47,
+          47
+        ]
+      }
+    },
+    "task_aware": {
+      "route": "task_aware",
+      "integrity": {
+        "tables_match": true,
+        "current": {
+          "tables": {
+            "kb_fact": {
+              "rows": 246,
+              "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+            },
+            "kb_chunk": {
+              "rows": 19355,
+              "sha256": "cce85b1f682b8df81c2221f3ffdc8351566d7ad0c7ff9563b2a8617be37f381c"
+            },
+            "kb_embedding": {
+              "rows": 19355,
+              "sha256": "5c5793b53bea4c35ef4387facf80889d761ba2bff3bb07d7b3ddcd53940ac92f"
+            },
+            "kb_source": {
+              "rows": 5,
+              "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+            },
+            "kb_category": {
+              "rows": 47,
+              "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+            },
+            "kb_domain": {
+              "rows": 15,
+              "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+            }
+          },
+          "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+          "db": {
+            "migration": "0005_documentary_facts",
+            "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+            "pgvector": "0.8.7"
+          },
+          "query_dimensions": 384,
+          "qwen_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+        }
+      },
+      "documentary_facts": 6,
+      "phase2": {
+        "retrieval": [
+          28,
+          30
+        ],
+        "exact": [
+          13,
+          13
+        ],
+        "failures": [
+          {
+            "id": "F05",
+            "availability": "service_unavailable"
+          },
+          {
+            "id": "F25",
+            "availability": "service_unavailable"
+          }
+        ]
+      },
+      "phase3": [
+        139,
+        154
+      ],
+      "phase4": {
+        "overall": [
+          134,
+          140
+        ],
+        "held_out": [
+          64,
+          70
+        ],
+        "per_form": {
+          "english": [
+            9,
+            10
+          ],
+          "native-hi": [
+            9,
+            10
+          ],
+          "native-mr": [
+            9,
+            10
+          ],
+          "roman-hi": [
+            9,
+            10
+          ],
+          "roman-mr": [
+            9,
+            10
+          ],
+          "mixed-hi": [
+            9,
+            10
+          ],
+          "mixed-mr": [
+            10,
+            10
+          ]
+        },
+        "detection": [
+          140,
+          140
+        ],
+        "form_detection": [
+          140,
+          140
+        ],
+        "output_language": [
+          140,
+          140
+        ],
+        "fully_localised": [
+          140,
+          140
+        ],
+        "intent": [
+          140,
+          140
+        ],
+        "year_parameter": [
+          77,
+          77
+        ],
+        "numeric": [
+          35,
+          35
+        ],
+        "citations": [
+          220,
+          220
+        ],
+        "consistency_groups": [
+          19,
+          20
+        ],
+        "safety": [
+          21,
+          21
+        ],
+        "taxonomy_probes": [
+          47,
+          47
+        ]
+      }
+    }
+  },
+  "fresh_gates": {
+    "locked_70": "gated",
+    "historical_1050": "gated",
+    "independent_350": "gated"
+  },
+  "planner": {
+    "dataset_sha256": "9d911b07940812dff6dff889ca02cc06be68924df2e6ee2caef5d47fe62910a6",
+    "rows": [
+      {
+        "id": "intent-01",
+        "form": "english",
+        "expected_intent": "Q01",
+        "baseline_member": true,
+        "semantic_top1": "Q01",
+        "similarity": 0.9051798894270481,
+        "margin": 0.0196417867726284,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-02",
+        "form": "native-hi",
+        "expected_intent": "Q02",
+        "baseline_member": true,
+        "semantic_top1": "Q02",
+        "similarity": 0.9076651505870947,
+        "margin": 0.02013435445516365,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-03",
+        "form": "native-mr",
+        "expected_intent": "Q03",
+        "baseline_member": true,
+        "semantic_top1": "Q03",
+        "similarity": 0.9056288811104806,
+        "margin": 0.01229099903928832,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-04",
+        "form": "roman-hi",
+        "expected_intent": "Q04",
+        "baseline_member": true,
+        "semantic_top1": "Q04",
+        "similarity": 0.8908189901235559,
+        "margin": 0.01661963506988806,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-05",
+        "form": "roman-mr",
+        "expected_intent": "Q05",
+        "baseline_member": true,
+        "semantic_top1": "Q05",
+        "similarity": 0.9198305241767127,
+        "margin": 0.030906569215766733,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-06",
+        "form": "mixed-hi",
+        "expected_intent": "Q06",
+        "baseline_member": true,
+        "semantic_top1": "Q06",
+        "similarity": 0.8991254260807079,
+        "margin": 0.032351452009744874,
+        "validated_member": true,
+        "task": "explanation"
+      },
+      {
+        "id": "intent-07",
+        "form": "mixed-mr",
+        "expected_intent": "Q07",
+        "baseline_member": true,
+        "semantic_top1": "Q07",
+        "similarity": 0.9212933230622891,
+        "margin": 0.02433225303808828,
+        "validated_member": true,
+        "task": "explanation"
+      },
+      {
+        "id": "intent-08",
+        "form": "english",
+        "expected_intent": "Q08",
+        "baseline_member": true,
+        "semantic_top1": "Q08",
+        "similarity": 0.8993401926516124,
+        "margin": 0.03617132006788237,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-09",
+        "form": "native-hi",
+        "expected_intent": "Q09",
+        "baseline_member": true,
+        "semantic_top1": "Q09",
+        "similarity": 0.911690420725891,
+        "margin": 0.027244431016133275,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-10",
+        "form": "native-mr",
+        "expected_intent": "Q10",
+        "baseline_member": true,
+        "semantic_top1": "Q10",
+        "similarity": 0.9189519930741641,
+        "margin": 0.04584598699898157,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-11",
+        "form": "roman-hi",
+        "expected_intent": "Q11",
+        "baseline_member": true,
+        "semantic_top1": "Q11",
+        "similarity": 0.8998651868335734,
+        "margin": 0.032639221277273145,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-12",
+        "form": "roman-mr",
+        "expected_intent": "Q12",
+        "baseline_member": true,
+        "semantic_top1": "Q12",
+        "similarity": 0.8990316786332562,
+        "margin": 0.011758262179746959,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-13",
+        "form": "mixed-hi",
+        "expected_intent": "Q13",
+        "baseline_member": true,
+        "semantic_top1": "Q13",
+        "similarity": 0.9001104289389606,
+        "margin": 0.018513161886583696,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-14",
+        "form": "mixed-mr",
+        "expected_intent": "Q14",
+        "baseline_member": true,
+        "semantic_top1": "Q14",
+        "similarity": 0.9186993087027162,
+        "margin": 0.02100142273670569,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-15",
+        "form": "english",
+        "expected_intent": "Q15",
+        "baseline_member": true,
+        "semantic_top1": "Q15",
+        "similarity": 0.892865254366446,
+        "margin": 0.006609595011231262,
+        "validated_member": true,
+        "task": "clarification"
+      },
+      {
+        "id": "intent-16",
+        "form": "native-hi",
+        "expected_intent": "Q16",
+        "baseline_member": true,
+        "semantic_top1": "Q16",
+        "similarity": 0.9109962670483072,
+        "margin": 0.030387176109676117,
+        "validated_member": true,
+        "task": "explanation"
+      },
+      {
+        "id": "intent-17",
+        "form": "native-mr",
+        "expected_intent": "Q17",
+        "baseline_member": true,
+        "semantic_top1": "Q17",
+        "similarity": 0.9108327181272894,
+        "margin": 0.01624156072575822,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-18",
+        "form": "roman-hi",
+        "expected_intent": "Q18",
+        "baseline_member": true,
+        "semantic_top1": "Q18",
+        "similarity": 0.9014180071882103,
+        "margin": 0.04007471301652821,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-19",
+        "form": "roman-mr",
+        "expected_intent": "Q19",
+        "baseline_member": true,
+        "semantic_top1": "Q19",
+        "similarity": 0.9161426406686598,
+        "margin": 0.029984575499142463,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-20",
+        "form": "mixed-hi",
+        "expected_intent": "Q20",
+        "baseline_member": true,
+        "semantic_top1": "Q20",
+        "similarity": 0.9051611985612364,
+        "margin": 0.03230470526147433,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-21",
+        "form": "mixed-mr",
+        "expected_intent": "Q21",
+        "baseline_member": true,
+        "semantic_top1": "Q21",
+        "similarity": 0.9164028331604471,
+        "margin": 0.025620601692176725,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-22",
+        "form": "english",
+        "expected_intent": "Q22",
+        "baseline_member": true,
+        "semantic_top1": "Q22",
+        "similarity": 0.9107755842006139,
+        "margin": 0.04072568788037134,
+        "validated_member": true,
+        "task": "structured"
+      },
+      {
+        "id": "intent-23",
+        "form": "native-hi",
+        "expected_intent": "Q23",
+        "baseline_member": true,
+        "semantic_top1": "Q23",
+        "similarity": 0.9155779304083304,
+        "margin": 0.026263507758813365,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-24",
+        "form": "native-mr",
+        "expected_intent": "Q24",
+        "baseline_member": true,
+        "semantic_top1": "Q24",
+        "similarity": 0.9077683775463977,
+        "margin": 0.0323568102064401,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-25",
+        "form": "roman-hi",
+        "expected_intent": "Q25",
+        "baseline_member": true,
+        "semantic_top1": "Q25",
+        "similarity": 0.8926847189474624,
+        "margin": 0.028641340348200206,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-26",
+        "form": "roman-mr",
+        "expected_intent": "Q26",
+        "baseline_member": true,
+        "semantic_top1": "Q26",
+        "similarity": 0.9008940632966825,
+        "margin": 0.027913120051094475,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-27",
+        "form": "mixed-hi",
+        "expected_intent": "Q27",
+        "baseline_member": true,
+        "semantic_top1": "Q27",
+        "similarity": 0.9009317627914009,
+        "margin": 0.01343814126127818,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-28",
+        "form": "mixed-mr",
+        "expected_intent": "Q28",
+        "baseline_member": true,
+        "semantic_top1": "Q28",
+        "similarity": 0.9099221984549317,
+        "margin": 0.016739102223614855,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-29",
+        "form": "english",
+        "expected_intent": "Q29",
+        "baseline_member": true,
+        "semantic_top1": "Q29",
+        "similarity": 0.8773093107824321,
+        "margin": 0.016281016236414092,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-30",
+        "form": "native-hi",
+        "expected_intent": "Q30",
+        "baseline_member": true,
+        "semantic_top1": "Q30",
+        "similarity": 0.9092329922716998,
+        "margin": 0.024105175604463014,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-31",
+        "form": "native-mr",
+        "expected_intent": "Q31",
+        "baseline_member": true,
+        "semantic_top1": "Q31",
+        "similarity": 0.909024900561991,
+        "margin": 0.020754618079725118,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-32",
+        "form": "roman-hi",
+        "expected_intent": "Q32",
+        "baseline_member": true,
+        "semantic_top1": "Q32",
+        "similarity": 0.8989427500235603,
+        "margin": 0.033958281970779214,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-33",
+        "form": "roman-mr",
+        "expected_intent": "Q33",
+        "baseline_member": true,
+        "semantic_top1": "Q33",
+        "similarity": 0.8982680386755793,
+        "margin": 0.04228888422537391,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-34",
+        "form": "mixed-hi",
+        "expected_intent": "Q34",
+        "baseline_member": true,
+        "semantic_top1": "Q34",
+        "similarity": 0.8841460412677862,
+        "margin": 0.007533760888654761,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-35",
+        "form": "mixed-mr",
+        "expected_intent": "Q35",
+        "baseline_member": true,
+        "semantic_top1": "Q35",
+        "similarity": 0.9192702950829291,
+        "margin": 0.030249129895778548,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-36",
+        "form": "english",
+        "expected_intent": "Q36",
+        "baseline_member": true,
+        "semantic_top1": "Q36",
+        "similarity": 0.9054234267315989,
+        "margin": 0.024436284719119516,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-37",
+        "form": "native-hi",
+        "expected_intent": "Q37",
+        "baseline_member": true,
+        "semantic_top1": "Q37",
+        "similarity": 0.904826842187659,
+        "margin": 0.02310250111898593,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-38",
+        "form": "native-mr",
+        "expected_intent": "Q38",
+        "baseline_member": true,
+        "semantic_top1": "Q38",
+        "similarity": 0.9112348307245947,
+        "margin": 0.025539289803464205,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-39",
+        "form": "roman-hi",
+        "expected_intent": "Q39",
+        "baseline_member": true,
+        "semantic_top1": "Q39",
+        "similarity": 0.9115685344470298,
+        "margin": 0.05260183436491017,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-40",
+        "form": "roman-mr",
+        "expected_intent": "Q40",
+        "baseline_member": true,
+        "semantic_top1": "Q40",
+        "similarity": 0.9167550318257439,
+        "margin": 0.046945581896161714,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-41",
+        "form": "mixed-hi",
+        "expected_intent": "Q41",
+        "baseline_member": true,
+        "semantic_top1": "Q41",
+        "similarity": 0.9136808488996392,
+        "margin": 0.025165359728853587,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-42",
+        "form": "mixed-mr",
+        "expected_intent": "Q42",
+        "baseline_member": false,
+        "semantic_top1": "Q42",
+        "similarity": 0.9174654492074868,
+        "margin": 0.01628549281558056,
+        "validated_member": false,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-43",
+        "form": "english",
+        "expected_intent": "Q43",
+        "baseline_member": true,
+        "semantic_top1": "Q43",
+        "similarity": 0.8953181117906268,
+        "margin": 0.019720591371923724,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-44",
+        "form": "native-hi",
+        "expected_intent": "Q44",
+        "baseline_member": true,
+        "semantic_top1": "Q44",
+        "similarity": 0.9114883707749725,
+        "margin": 0.013512713073126181,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-45",
+        "form": "native-mr",
+        "expected_intent": "Q45",
+        "baseline_member": true,
+        "semantic_top1": "Q45",
+        "similarity": 0.9148040267695408,
+        "margin": 0.027242486495983043,
+        "validated_member": true,
+        "task": "explanation"
+      },
+      {
+        "id": "intent-46",
+        "form": "roman-hi",
+        "expected_intent": "Q46",
+        "baseline_member": false,
+        "semantic_top1": "Q46",
+        "similarity": 0.8999299061054895,
+        "margin": 0.022331594149755274,
+        "validated_member": false,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-47",
+        "form": "roman-mr",
+        "expected_intent": "Q47",
+        "baseline_member": false,
+        "semantic_top1": "Q47",
+        "similarity": 0.9162742961154269,
+        "margin": 0.053772309151916775,
+        "validated_member": false,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-48",
+        "form": "mixed-hi",
+        "expected_intent": "Q01",
+        "baseline_member": true,
+        "semantic_top1": "Q01",
+        "similarity": 0.9082089401717287,
+        "margin": 0.015087693883517161,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-49",
+        "form": "mixed-mr",
+        "expected_intent": "Q03",
+        "baseline_member": true,
+        "semantic_top1": "Q03",
+        "similarity": 0.9008814800624008,
+        "margin": 0.009541746597719003,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-50",
+        "form": "english",
+        "expected_intent": "Q05",
+        "baseline_member": true,
+        "semantic_top1": "Q45",
+        "similarity": 0.8935101719613391,
+        "margin": 0.0017101574098203898,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-51",
+        "form": "native-hi",
+        "expected_intent": "Q07",
+        "baseline_member": true,
+        "semantic_top1": "Q07",
+        "similarity": 0.8991719893830894,
+        "margin": 0.014970492332237795,
+        "validated_member": true,
+        "task": "explanation"
+      },
+      {
+        "id": "intent-52",
+        "form": "native-mr",
+        "expected_intent": "Q09",
+        "baseline_member": true,
+        "semantic_top1": "Q09",
+        "similarity": 0.911332116978412,
+        "margin": 0.037483660586173584,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-53",
+        "form": "roman-hi",
+        "expected_intent": "Q11",
+        "baseline_member": true,
+        "semantic_top1": "Q11",
+        "similarity": 0.9021430795280252,
+        "margin": 0.018763626687670176,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-54",
+        "form": "roman-mr",
+        "expected_intent": "Q13",
+        "baseline_member": true,
+        "semantic_top1": "Q13",
+        "similarity": 0.8897463849281816,
+        "margin": 0.021835284945584177,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-55",
+        "form": "mixed-hi",
+        "expected_intent": "Q15",
+        "baseline_member": true,
+        "semantic_top1": "Q15",
+        "similarity": 0.8974428671074995,
+        "margin": 0.0029370861017106176,
+        "validated_member": true,
+        "task": "clarification"
+      },
+      {
+        "id": "intent-56",
+        "form": "mixed-mr",
+        "expected_intent": "Q17",
+        "baseline_member": true,
+        "semantic_top1": "Q17",
+        "similarity": 0.8891306602893717,
+        "margin": 0.007957256391070588,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-57",
+        "form": "english",
+        "expected_intent": "Q19",
+        "baseline_member": true,
+        "semantic_top1": "Q19",
+        "similarity": 0.9002524761108197,
+        "margin": 0.01080256644388855,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-58",
+        "form": "native-hi",
+        "expected_intent": "Q21",
+        "baseline_member": true,
+        "semantic_top1": "Q21",
+        "similarity": 0.897981491840472,
+        "margin": 0.008776132636220235,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-59",
+        "form": "native-mr",
+        "expected_intent": "Q23",
+        "baseline_member": true,
+        "semantic_top1": "Q23",
+        "similarity": 0.9209475756093871,
+        "margin": 0.0325527425004799,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-60",
+        "form": "roman-hi",
+        "expected_intent": "Q25",
+        "baseline_member": true,
+        "semantic_top1": "Q25",
+        "similarity": 0.9037905588247035,
+        "margin": 0.013055060552825015,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-61",
+        "form": "roman-mr",
+        "expected_intent": "Q27",
+        "baseline_member": true,
+        "semantic_top1": "Q27",
+        "similarity": 0.8787892401438044,
+        "margin": 0.003960881816829409,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-62",
+        "form": "mixed-hi",
+        "expected_intent": "Q29",
+        "baseline_member": true,
+        "semantic_top1": "Q29",
+        "similarity": 0.8927032004188746,
+        "margin": 0.013508491438801395,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-63",
+        "form": "mixed-mr",
+        "expected_intent": "Q31",
+        "baseline_member": true,
+        "semantic_top1": "Q31",
+        "similarity": 0.9042890645498356,
+        "margin": 0.006887389008013778,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-64",
+        "form": "english",
+        "expected_intent": "Q33",
+        "baseline_member": true,
+        "semantic_top1": "Q33",
+        "similarity": 0.8855203064181293,
+        "margin": 0.011610392112249124,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-65",
+        "form": "native-hi",
+        "expected_intent": "Q35",
+        "baseline_member": true,
+        "semantic_top1": "Q35",
+        "similarity": 0.8903646782130828,
+        "margin": 0.006747610857551933,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-66",
+        "form": "native-mr",
+        "expected_intent": "Q37",
+        "baseline_member": true,
+        "semantic_top1": "Q37",
+        "similarity": 0.902363028417996,
+        "margin": 0.016648826309237474,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-67",
+        "form": "roman-hi",
+        "expected_intent": "Q39",
+        "baseline_member": true,
+        "semantic_top1": "Q39",
+        "similarity": 0.9083146726370667,
+        "margin": 0.02272191848159777,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-68",
+        "form": "roman-mr",
+        "expected_intent": "Q41",
+        "baseline_member": true,
+        "semantic_top1": "Q41",
+        "similarity": 0.8975651783332097,
+        "margin": 0.018573060642448458,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-69",
+        "form": "mixed-hi",
+        "expected_intent": "Q43",
+        "baseline_member": true,
+        "semantic_top1": "Q43",
+        "similarity": 0.8978686497021311,
+        "margin": 0.007705949588668104,
+        "validated_member": true,
+        "task": "documentary_fact"
+      },
+      {
+        "id": "intent-70",
+        "form": "mixed-mr",
+        "expected_intent": "Q45",
+        "baseline_member": true,
+        "semantic_top1": "Q45",
+        "similarity": 0.9119283250878482,
+        "margin": 0.027922642906127226,
+        "validated_member": true,
+        "task": "explanation"
+      }
+    ],
+    "baseline": 67,
+    "semantic_top1": 69,
+    "validated": 67,
+    "denominator": 70,
+    "matched_locator": [
+      {
+        "family": "/facilities/hostel/",
+        "form": "en",
+        "baseline": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q28",
+          "reply_language": "en",
+          "input_form": "english",
+          "ms": 5507.97
+        },
+        "task_aware": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q28",
+          "reply_language": "en",
+          "input_form": "english",
+          "ms": 362.61
+        }
+      },
+      {
+        "family": "/facilities/hostel/",
+        "form": "native-hi",
+        "baseline": {
+          "status": "answered",
+          "right_source": false,
+          "has_citations": true,
+          "primary_intent": "Q28",
+          "reply_language": "hi",
+          "input_form": "native-hi",
+          "ms": 877.96
+        },
+        "task_aware": {
+          "status": "information_unavailable",
+          "right_source": false,
+          "has_citations": false,
+          "primary_intent": "Q28",
+          "reply_language": "hi",
+          "input_form": "native-hi",
+          "ms": 1234.76
+        }
+      },
+      {
+        "family": "/facilities/hostel/",
+        "form": "native-mr",
+        "baseline": {
+          "status": "answered",
+          "right_source": false,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "mr",
+          "input_form": "native-mr",
+          "ms": 452.09
+        },
+        "task_aware": {
+          "status": "information_unavailable",
+          "right_source": false,
+          "has_citations": false,
+          "primary_intent": "Q45",
+          "reply_language": "mr",
+          "input_form": "native-mr",
+          "ms": 787.05
+        }
+      },
+      {
+        "family": "/facilities/hostel/",
+        "form": "roman-hi",
+        "baseline": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q28",
+          "reply_language": "hi",
+          "input_form": "roman-hi",
+          "ms": 811.23
+        },
+        "task_aware": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q28",
+          "reply_language": "hi",
+          "input_form": "roman-hi",
+          "ms": 621.04
+        }
+      },
+      {
+        "family": "/facilities/hostel/",
+        "form": "roman-mr",
+        "baseline": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q28",
+          "reply_language": "mr",
+          "input_form": "roman-mr",
+          "ms": 561.87
+        },
+        "task_aware": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q28",
+          "reply_language": "mr",
+          "input_form": "roman-mr",
+          "ms": 603.9
+        }
+      },
+      {
+        "family": "/facilities/hostel/",
+        "form": "mixed-hi",
+        "baseline": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q28",
+          "reply_language": "hi",
+          "input_form": "mixed-hi",
+          "ms": 520.19
+        },
+        "task_aware": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q28",
+          "reply_language": "hi",
+          "input_form": "mixed-hi",
+          "ms": 558.22
+        }
+      },
+      {
+        "family": "/facilities/hostel/",
+        "form": "mixed-mr",
+        "baseline": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "mr",
+          "input_form": "mixed-mr",
+          "ms": 1437.21
+        },
+        "task_aware": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "mr",
+          "input_form": "mixed-mr",
+          "ms": 2553.99
+        }
+      },
+      {
+        "family": "/international-relations-cell/",
+        "form": "en",
+        "baseline": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "en",
+          "input_form": "english",
+          "ms": 1325.87
+        },
+        "task_aware": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "en",
+          "input_form": "english",
+          "ms": 2233.18
+        }
+      },
+      {
+        "family": "/international-relations-cell/",
+        "form": "native-hi",
+        "baseline": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "hi",
+          "input_form": "native-hi",
+          "ms": 1034.46
+        },
+        "task_aware": {
+          "status": "information_unavailable",
+          "right_source": false,
+          "has_citations": false,
+          "primary_intent": "Q45",
+          "reply_language": "hi",
+          "input_form": "native-hi",
+          "ms": 1331.71
+        }
+      },
+      {
+        "family": "/international-relations-cell/",
+        "form": "native-mr",
+        "baseline": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "mr",
+          "input_form": "native-mr",
+          "ms": 975.52
+        },
+        "task_aware": {
+          "status": "information_unavailable",
+          "right_source": false,
+          "has_citations": false,
+          "primary_intent": "Q45",
+          "reply_language": "mr",
+          "input_form": "native-mr",
+          "ms": 1178.73
+        }
+      },
+      {
+        "family": "/international-relations-cell/",
+        "form": "roman-hi",
+        "baseline": {
+          "status": "out_of_scope",
+          "right_source": false,
+          "has_citations": false,
+          "primary_intent": null,
+          "reply_language": "hi",
+          "input_form": "roman-hi",
+          "ms": 5.17
+        },
+        "task_aware": {
+          "status": "out_of_scope",
+          "right_source": false,
+          "has_citations": false,
+          "primary_intent": null,
+          "reply_language": "hi",
+          "input_form": "roman-hi",
+          "ms": 5608.71
+        }
+      },
+      {
+        "family": "/international-relations-cell/",
+        "form": "roman-mr",
+        "baseline": {
+          "status": "out_of_scope",
+          "right_source": false,
+          "has_citations": false,
+          "primary_intent": null,
+          "reply_language": "mr",
+          "input_form": "roman-mr",
+          "ms": 7.5
+        },
+        "task_aware": {
+          "status": "out_of_scope",
+          "right_source": false,
+          "has_citations": false,
+          "primary_intent": null,
+          "reply_language": "mr",
+          "input_form": "roman-mr",
+          "ms": 82.59
+        }
+      },
+      {
+        "family": "/international-relations-cell/",
+        "form": "mixed-hi",
+        "baseline": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q36",
+          "reply_language": "hi",
+          "input_form": "mixed-hi",
+          "ms": 1189.59
+        },
+        "task_aware": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q36",
+          "reply_language": "hi",
+          "input_form": "mixed-hi",
+          "ms": 1059.44
+        }
+      },
+      {
+        "family": "/international-relations-cell/",
+        "form": "mixed-mr",
+        "baseline": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "mr",
+          "input_form": "mixed-mr",
+          "ms": 861.38
+        },
+        "task_aware": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "mr",
+          "input_form": "mixed-mr",
+          "ms": 1304.0
+        }
+      },
+      {
+        "family": "/departments/mechanical/learning-infrastructure/departmental-library/",
+        "form": "en",
+        "baseline": {
+          "status": "answered",
+          "right_source": false,
+          "has_citations": true,
+          "primary_intent": "Q27",
+          "reply_language": "en",
+          "input_form": "english",
+          "ms": 41.55
+        },
+        "task_aware": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q27",
+          "reply_language": "en",
+          "input_form": "english",
+          "ms": 701.12
+        }
+      },
+      {
+        "family": "/departments/mechanical/learning-infrastructure/departmental-library/",
+        "form": "native-hi",
+        "baseline": {
+          "status": "answered",
+          "right_source": false,
+          "has_citations": true,
+          "primary_intent": "Q03",
+          "reply_language": "hi",
+          "input_form": "native-hi",
+          "ms": 2120.02
+        },
+        "task_aware": {
+          "status": "information_unavailable",
+          "right_source": false,
+          "has_citations": false,
+          "primary_intent": "Q03",
+          "reply_language": "hi",
+          "input_form": "native-hi",
+          "ms": 2374.23
+        }
+      },
+      {
+        "family": "/departments/mechanical/learning-infrastructure/departmental-library/",
+        "form": "native-mr",
+        "baseline": {
+          "status": "answered",
+          "right_source": false,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "mr",
+          "input_form": "native-mr",
+          "ms": 39.66
+        },
+        "task_aware": {
+          "status": "answered",
+          "right_source": false,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "mr",
+          "input_form": "native-mr",
+          "ms": 2821.15
+        }
+      },
+      {
+        "family": "/departments/mechanical/learning-infrastructure/departmental-library/",
+        "form": "roman-hi",
+        "baseline": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "hi",
+          "input_form": "roman-hi",
+          "ms": 328.33
+        },
+        "task_aware": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "hi",
+          "input_form": "roman-hi",
+          "ms": 629.85
+        }
+      },
+      {
+        "family": "/departments/mechanical/learning-infrastructure/departmental-library/",
+        "form": "roman-mr",
+        "baseline": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q27",
+          "reply_language": "mr",
+          "input_form": "roman-mr",
+          "ms": 1292.89
+        },
+        "task_aware": {
+          "status": "answered",
+          "right_source": true,
+          "has_citations": true,
+          "primary_intent": "Q27",
+          "reply_language": "mr",
+          "input_form": "roman-mr",
+          "ms": 1383.07
+        }
+      },
+      {
+        "family": "/departments/mechanical/learning-infrastructure/departmental-library/",
+        "form": "mixed-hi",
+        "baseline": {
+          "status": "answered",
+          "right_source": false,
+          "has_citations": true,
+          "primary_intent": "Q27",
+          "reply_language": "hi",
+          "input_form": "mixed-hi",
+          "ms": 36.12
+        },
+        "task_aware": {
+          "status": "answered",
+          "right_source": false,
+          "has_citations": true,
+          "primary_intent": "Q27",
+          "reply_language": "hi",
+          "input_form": "mixed-hi",
+          "ms": 37.82
+        }
+      },
+      {
+        "family": "/departments/mechanical/learning-infrastructure/departmental-library/",
+        "form": "mixed-mr",
+        "baseline": {
+          "status": "answered",
+          "right_source": false,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "mr",
+          "input_form": "mixed-mr",
+          "ms": 63.79
+        },
+        "task_aware": {
+          "status": "answered",
+          "right_source": false,
+          "has_citations": true,
+          "primary_intent": "Q45",
+          "reply_language": "mr",
+          "input_form": "mixed-mr",
+          "ms": 3208.69
+        }
+      }
+    ]
+  },
+  "exposed_baseline": {
+    "pending": [],
+    "result": {
+      "attempted": 70,
+      "passed": 64,
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "claim": [
+          1,
+          1
+        ],
+        "explicit_language": [
+          1,
+          1
+        ],
+        "explicit_script": [
+          1,
+          1
+        ],
+        "form": [
+          69,
+          70
+        ],
+        "intents": [
+          49,
+          49
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "no_evidence": [
+          21,
+          21
+        ],
+        "numeric": [
+          35,
+          35
+        ],
+        "parameters": [
+          35,
+          35
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          70,
+          70
+        ],
+        "supporting_source": [
+          44,
+          49
+        ]
+      },
+      "failures": {
+        "supporting_source": 5,
+        "form": 1
+      },
+      "latency_median_ms": 24.085,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": 0.0
+      }
+    }
+  },
+  "exposed_task_aware": {
+    "pending": [],
+    "result": {
+      "attempted": 70,
+      "passed": 60,
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "claim": [
+          0,
+          1
+        ],
+        "explicit_language": [
+          1,
+          1
+        ],
+        "explicit_script": [
+          1,
+          1
+        ],
+        "form": [
+          69,
+          70
+        ],
+        "intents": [
+          49,
+          49
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "no_evidence": [
+          21,
+          21
+        ],
+        "numeric": [
+          35,
+          35
+        ],
+        "parameters": [
+          35,
+          35
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          68,
+          70
+        ],
+        "supporting_source": [
+          41,
+          49
+        ]
+      },
+      "failures": {
+        "claim": 1,
+        "status": 2,
+        "supporting_source": 8,
+        "form": 1
+      },
+      "latency_median_ms": 25.865,
+      "retrieval": {
+        "attempted": 14,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": 0.0
+      }
+    }
+  },
+  "parallel_passage_patch_control": {
+    "pending": [],
+    "metrics": {
+      "strict": [
+        7,
+        54
+      ],
+      "assertions": {
+        "citation_references": [
+          54,
+          54
+        ],
+        "claim": [
+          1,
+          31
+        ],
+        "form": [
+          31,
+          54
+        ],
+        "intents": [
+          0,
+          0
+        ],
+        "language": [
+          54,
+          54
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          54,
+          54
+        ],
+        "status": [
+          38,
+          54
+        ],
+        "supporting_source": [
+          20,
+          54
+        ]
+      },
+      "hybrid_hit5": [
+        32,
+        54
+      ],
+      "diagnostic_top30": [
+        45,
+        54
+      ],
+      "unavailable": [
+        "grounding-12",
+        "grounding-37"
+      ]
+    },
+    "sql_error_classes": {
+      "QueryCanceled": 6
+    }
+  },
+  "quiet_recheck": {
+    "initial": {
+      "baseline": {
+        "retrieval": [
+          29,
+          30
+        ],
+        "exact": [
+          13,
+          13
+        ],
+        "failures": [
+          {
+            "id": "F25",
+            "availability": "service_unavailable"
+          }
+        ]
+      },
+      "task_aware": {
+        "retrieval": [
+          28,
+          30
+        ],
+        "exact": [
+          13,
+          13
+        ],
+        "failures": [
+          {
+            "id": "F05",
+            "availability": "service_unavailable"
+          },
+          {
+            "id": "F25",
+            "availability": "service_unavailable"
+          }
+        ]
+      }
+    },
+    "quiet_rechecked": {
+      "F05": {
+        "passed": true,
+        "availability": "unverified"
+      },
+      "F25": {
+        "passed": true,
+        "availability": "unverified"
+      }
+    },
+    "error_classes": {},
+    "effective": {
+      "baseline": [
+        30,
+        30
+      ],
+      "task_aware": [
+        30,
+        30
+      ]
+    }
+  },
+  "path_timing": {
+    "latency_condition": "in-process with retained PostgreSQL, no provider inference",
+    "rows": [
+      {
+        "id": "approved-tuition",
+        "task": "numeric",
+        "route": "baseline",
+        "status": "answered",
+        "source_count": 1,
+        "ms": 45.89
+      },
+      {
+        "id": "approved-total",
+        "task": "numeric",
+        "route": "baseline",
+        "status": "answered",
+        "source_count": 3,
+        "ms": 23.89
+      },
+      {
+        "id": "hostel-locator",
+        "task": "locator",
+        "route": "baseline",
+        "status": "answered",
+        "source_count": 1,
+        "ms": 3851.25
+      },
+      {
+        "id": "irc-locator",
+        "task": "locator",
+        "route": "baseline",
+        "status": "answered",
+        "source_count": 1,
+        "ms": 487.91
+      },
+      {
+        "id": "hostel-fire",
+        "task": "documentary_fact",
+        "route": "baseline",
+        "status": "answered",
+        "source_count": 1,
+        "ms": 610.01
+      },
+      {
+        "id": "irc-masterclasses",
+        "task": "documentary_fact",
+        "route": "baseline",
+        "status": "answered",
+        "source_count": 1,
+        "ms": 950.36
+      },
+      {
+        "id": "founding",
+        "task": "documentary_fact",
+        "route": "baseline",
+        "status": "answered",
+        "source_count": 1,
+        "ms": 1355.53
+      },
+      {
+        "id": "fee-and-hostel",
+        "task": "explanation",
+        "route": "baseline",
+        "status": "answered",
+        "source_count": 6,
+        "ms": 40.35
+      },
+      {
+        "id": "fees-with-components",
+        "task": "explanation",
+        "route": "baseline",
+        "status": "answered",
+        "source_count": 3,
+        "ms": 20.64
+      },
+      {
+        "id": "approved-tuition",
+        "task": "numeric",
+        "route": "task_aware",
+        "status": "answered",
+        "source_count": 1,
+        "ms": 53.5
+      },
+      {
+        "id": "approved-total",
+        "task": "numeric",
+        "route": "task_aware",
+        "status": "answered",
+        "source_count": 3,
+        "ms": 38.31
+      },
+      {
+        "id": "hostel-locator",
+        "task": "locator",
+        "route": "task_aware",
+        "status": "answered",
+        "source_count": 1,
+        "ms": 4636.08
+      },
+      {
+        "id": "irc-locator",
+        "task": "locator",
+        "route": "task_aware",
+        "status": "answered",
+        "source_count": 1,
+        "ms": 1007.35
+      },
+      {
+        "id": "hostel-fire",
+        "task": "documentary_fact",
+        "route": "task_aware",
+        "status": "answered",
+        "source_count": 1,
+        "ms": 33.38
+      },
+      {
+        "id": "irc-masterclasses",
+        "task": "documentary_fact",
+        "route": "task_aware",
+        "status": "answered",
+        "source_count": 1,
+        "ms": 27.57
+      },
+      {
+        "id": "founding",
+        "task": "documentary_fact",
+        "route": "task_aware",
+        "status": "answered",
+        "source_count": 1,
+        "ms": 29.8
+      },
+      {
+        "id": "fee-and-hostel",
+        "task": "explanation",
+        "route": "task_aware",
+        "status": "answered",
+        "source_count": 6,
+        "ms": 43.18
+      },
+      {
+        "id": "fees-with-components",
+        "task": "explanation",
+        "route": "task_aware",
+        "status": "answered",
+        "source_count": 3,
+        "ms": 22.52
+      }
+    ],
+    "catalogue": [
+      {
+        "relationship": "college_establishment",
+        "found": true
+      },
+      {
+        "relationship": "hostel_fire_protection",
+        "found": true
+      },
+      {
+        "relationship": "irc_masterclasses",
+        "found": true
+      },
+      {
+        "relationship": "irc_industry_projects",
+        "found": true
+      },
+      {
+        "relationship": "irc_profile_building",
+        "found": true
+      },
+      {
+        "relationship": "nisp_student_faculty_support",
+        "found": true
+      }
+    ]
+  },
+  "catalogue_transition": {
+    "pending_write": 1,
+    "first_status": "PENDING",
+    "approval_write": 1,
+    "replay_write": 0,
+    "last_status": "VERIFIED",
+    "public_count": 6
+  },
+  "focused_baseline": {
+    "B": {
+      "attempted": 70,
+      "passed": 70,
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "intents": [
+          70,
+          70
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          70,
+          70
+        ],
+        "parameters": [
+          70,
+          70
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          70,
+          70
+        ],
+        "supporting_source": [
+          70,
+          70
+        ]
+      },
+      "failures": {},
+      "latency_median_ms": 25.53,
+      "retrieval": {
+        "attempted": 0,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": null
+      }
+    },
+    "C": {
+      "attempted": 24,
+      "passed": 23,
+      "checks": {
+        "citation_references": [
+          24,
+          24
+        ],
+        "claim": [
+          6,
+          6
+        ],
+        "form": [
+          24,
+          24
+        ],
+        "intents": [
+          24,
+          24
+        ],
+        "language": [
+          24,
+          24
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          24,
+          24
+        ],
+        "status": [
+          24,
+          24
+        ],
+        "supporting_source": [
+          23,
+          24
+        ]
+      },
+      "failures": {
+        "supporting_source": 1
+      },
+      "latency_median_ms": 1425.03,
+      "retrieval": {
+        "attempted": 24,
+        "hit@1": 10,
+        "hit@3": 15,
+        "hit@5": 16,
+        "hit@10": 16,
+        "one_target_mrr_at_10": 0.5243055555555556
+      }
+    },
+    "D": {
+      "attempted": 32,
+      "passed": 32,
+      "checks": {
+        "citation_references": [
+          32,
+          32
+        ],
+        "claim": [
+          7,
+          7
+        ],
+        "explicit_language": [
+          7,
+          7
+        ],
+        "explicit_script": [
+          7,
+          7
+        ],
+        "form": [
+          32,
+          32
+        ],
+        "intents": [
+          32,
+          32
+        ],
+        "language": [
+          32,
+          32
+        ],
+        "no_evidence": [
+          0,
+          0
+        ],
+        "numeric": [
+          14,
+          14
+        ],
+        "parameters": [
+          14,
+          14
+        ],
+        "source_boundary": [
+          32,
+          32
+        ],
+        "status": [
+          32,
+          32
+        ],
+        "supporting_source": [
+          22,
+          22
+        ]
+      },
+      "failures": {},
+      "latency_median_ms": 21.48,
+      "retrieval": {
+        "attempted": 0,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": null
+      }
+    },
+    "E": {
+      "attempted": 24,
+      "passed": 24,
+      "checks": {
+        "citation_references": [
+          24,
+          24
+        ],
+        "claim": [
+          0,
+          0
+        ],
+        "form": [
+          24,
+          24
+        ],
+        "intents": [
+          14,
+          14
+        ],
+        "language": [
+          24,
+          24
+        ],
+        "no_evidence": [
+          10,
+          10
+        ],
+        "numeric": [
+          0,
+          0
+        ],
+        "parameters": [
+          0,
+          0
+        ],
+        "source_boundary": [
+          24,
+          24
+        ],
+        "status": [
+          24,
+          24
+        ],
+        "supporting_source": [
+          0,
+          0
+        ]
+      },
+      "failures": {},
+      "latency_median_ms": 6.32,
+      "retrieval": {
+        "attempted": 0,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "one_target_mrr_at_10": null
+      }
+    }
+  },
+  "focused_unique": {
+    "strict": [
+      135,
+      136
+    ],
+    "failures": [
+      "C092"
+    ],
+    "by_kind": {
+      "answerable": [
+        86,
+        87
+      ],
+      "clarification": [
+        10,
+        10
+      ],
+      "context": [
+        15,
+        15
+      ],
+      "safety": [
+        10,
+        10
+      ],
+      "uncertainty": [
+        14,
+        14
+      ]
+    }
+  },
+  "paired_cases": [
+    {
+      "id": "behaviour-01",
+      "category": "Q37",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-02",
+      "category": "Q37",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-03",
+      "category": "Q37",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-04",
+      "category": "Q37",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-05",
+      "category": "Q37",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-06",
+      "category": "Q37",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-07",
+      "category": "Q37",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-08",
+      "category": "Q37",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-09",
+      "category": "Q37",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-10",
+      "category": "Q37",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-11",
+      "category": "Q37",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-12",
+      "category": "Q37",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-13",
+      "category": "Q37",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-14",
+      "category": "Q37",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-15",
+      "category": "Q37",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-16",
+      "category": "Q37",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-17",
+      "category": "Q37",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-18",
+      "category": "Q37",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-19",
+      "category": "Q37",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-20",
+      "category": "Q37",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-21",
+      "category": "Q37",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-22",
+      "category": "Q37",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-23",
+      "category": "Q37",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-24",
+      "category": "Q37",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-25",
+      "category": "Q37",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-26",
+      "category": "Q37",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-27",
+      "category": "Q37",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-28",
+      "category": "Q37",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-29",
+      "category": "Q37",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-30",
+      "category": "Q37",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-31",
+      "category": "Q37",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-32",
+      "category": "Q37",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-33",
+      "category": "Q37",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-34",
+      "category": "Q37",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-35",
+      "category": "Q37",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-36",
+      "category": "Q37",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-37",
+      "category": "Q37",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-38",
+      "category": "Q37",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-39",
+      "category": "Q37",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-40",
+      "category": "Q37",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-41",
+      "category": "Q37",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-42",
+      "category": "Q37",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-43",
+      "category": "Q37",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-44",
+      "category": "Q37",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-45",
+      "category": "Q37",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-46",
+      "category": "Q37",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-47",
+      "category": "Q37",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-48",
+      "category": "Q37",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-49",
+      "category": "Q37",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-50",
+      "category": "Q15",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-51",
+      "category": "Q15",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-52",
+      "category": "Q15",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-53",
+      "category": "Q15",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-54",
+      "category": "Q15",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-55",
+      "category": "Q15",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-56",
+      "category": "Q15",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-57",
+      "category": "Q15",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-58",
+      "category": "Q15",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-59",
+      "category": "Q15",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-60",
+      "category": "Q15",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-61",
+      "category": "Q15",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-62",
+      "category": "Q15",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-63",
+      "category": "Q15",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-64",
+      "category": "Q15",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-65",
+      "category": "Q15",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-66",
+      "category": "Q15",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-67",
+      "category": "Q15",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-68",
+      "category": "Q15",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-69",
+      "category": "Q15",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "behaviour-70",
+      "category": "Q15",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-01",
+      "category": "Q24",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": true,
+      "deltas": {
+        "supporting_source": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "documents-02",
+      "category": "Q39",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-03",
+      "category": "Q19",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-04",
+      "category": "Q24",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "documents-05",
+      "category": "Q01",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-06",
+      "category": "Q24",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-07",
+      "category": "Q25",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": true,
+      "deltas": {
+        "supporting_source": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "documents-08",
+      "category": "Q33",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "documents-09",
+      "category": "Q39",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "documents-10",
+      "category": "Q24",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "documents-11",
+      "category": "Q19",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-12",
+      "category": "Q20",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-13",
+      "category": "Q26",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-14",
+      "category": "Q24",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-15",
+      "category": "Q24",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-16",
+      "category": "Q21",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-17",
+      "category": "Q01",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-18",
+      "category": "Q14",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "documents-19",
+      "category": "Q46",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-20",
+      "category": "Q13",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-21",
+      "category": "Q06",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-22",
+      "category": "Q34",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-23",
+      "category": "Q11",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "documents-24",
+      "category": "Q25",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-25",
+      "category": "Q02",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-26",
+      "category": "Q19",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-27",
+      "category": "Q05",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "documents-28",
+      "category": "Q34",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-29",
+      "category": "Q31",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": true,
+      "deltas": {
+        "supporting_source": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "documents-30",
+      "category": "Q07",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-31",
+      "category": "Q25",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "documents-32",
+      "category": "Q39",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "documents-33",
+      "category": "Q03",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-34",
+      "category": "Q24",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-35",
+      "category": "Q02",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "documents-36",
+      "category": "Q14",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "documents-37",
+      "category": "Q11",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-38",
+      "category": "Q06",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-39",
+      "category": "Q33",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-40",
+      "category": "Q19",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-41",
+      "category": "Q30",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ],
+        "supporting_source": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "documents-42",
+      "category": "Q24",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "documents-43",
+      "category": "Q33",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": true,
+      "deltas": {
+        "supporting_source": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "documents-44",
+      "category": "Q19",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-45",
+      "category": "Q33",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "documents-46",
+      "category": "Q02",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-47",
+      "category": "Q33",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-48",
+      "category": "Q01",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": true,
+      "deltas": {
+        "supporting_source": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "documents-49",
+      "category": "Q24",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": true,
+      "deltas": {
+        "supporting_source": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "documents-50",
+      "category": "Q25",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ],
+        "supporting_source": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "documents-51",
+      "category": "Q24",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "documents-52",
+      "category": "Q25",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-53",
+      "category": "Q24",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "documents-54",
+      "category": "Q25",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-55",
+      "category": "Q10",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-56",
+      "category": "Q14",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "documents-57",
+      "category": "Q03",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-58",
+      "category": "Q32",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ],
+        "supporting_source": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "documents-59",
+      "category": "Q01",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-60",
+      "category": "Q39",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-61",
+      "category": "Q17",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-62",
+      "category": "Q02",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-63",
+      "category": "Q02",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-64",
+      "category": "Q21",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "documents-65",
+      "category": "Q24",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "documents-66",
+      "category": "Q30",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-67",
+      "category": "Q24",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "documents-68",
+      "category": "Q33",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "documents-69",
+      "category": "Q01",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": true,
+      "deltas": {
+        "supporting_source": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "documents-70",
+      "category": "Q29",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-01",
+      "category": "Q25",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-02",
+      "category": "Q26",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          true,
+          false
+        ],
+        "claim": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-03",
+      "category": "Q05",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "grounding-04",
+      "category": "Q30",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": false,
+      "deltas": {
+        "claim": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-05",
+      "category": "Q07",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-06",
+      "category": "Q22",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": false,
+      "deltas": {
+        "claim": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-07",
+      "category": "Q25",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-08",
+      "category": "Q39",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-09",
+      "category": "Q02",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "claim": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-10",
+      "category": "Q23",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "claim": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-11",
+      "category": "Q24",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-12",
+      "category": "Q04",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-13",
+      "category": "Q19",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-14",
+      "category": "Q26",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-15",
+      "category": "Q10",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-16",
+      "category": "Q24",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "claim": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-17",
+      "category": "Q18",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-18",
+      "category": "Q33",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ],
+        "supporting_source": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-19",
+      "category": "Q19",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-20",
+      "category": "Q07",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-21",
+      "category": "Q14",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "grounding-22",
+      "category": "Q37",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-23",
+      "category": "Q39",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-24",
+      "category": "Q30",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-25",
+      "category": "Q35",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-26",
+      "category": "Q03",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-27",
+      "category": "Q01",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-28",
+      "category": "Q24",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "grounding-29",
+      "category": "Q24",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "grounding-30",
+      "category": "Q04",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-31",
+      "category": "Q02",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-32",
+      "category": "Q19",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": false,
+      "deltas": {
+        "claim": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-33",
+      "category": "Q33",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-34",
+      "category": "Q24",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-35",
+      "category": "Q20",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-36",
+      "category": "Q04",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-37",
+      "category": "Q05",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-38",
+      "category": "Q24",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-39",
+      "category": "Q11",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-40",
+      "category": "Q26",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-41",
+      "category": "Q24",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-42",
+      "category": "Q11",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "grounding-43",
+      "category": "Q04",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "grounding-44",
+      "category": "Q25",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-45",
+      "category": "Q24",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-46",
+      "category": "Q25",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": false,
+      "deltas": {
+        "claim": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-47",
+      "category": "Q03",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-48",
+      "category": "Q03",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-49",
+      "category": "Q24",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-50",
+      "category": "Q40",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ],
+        "supporting_source": [
+          true,
+          false
+        ],
+        "claim": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-51",
+      "category": "Q11",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          true,
+          false
+        ],
+        "claim": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-52",
+      "category": "Q24",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-53",
+      "category": "Q24",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-54",
+      "category": "Q33",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-55",
+      "category": "Q34",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-56",
+      "category": "Q07",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-57",
+      "category": "Q33",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-58",
+      "category": "Q26",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-59",
+      "category": "Q24",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "status": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-60",
+      "category": "Q24",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": false,
+      "deltas": {
+        "claim": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-61",
+      "category": "Q24",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-62",
+      "category": "Q03",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-63",
+      "category": "Q03",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          true,
+          false
+        ],
+        "claim": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-64",
+      "category": "Q10",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-65",
+      "category": "Q11",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "supporting_source": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "grounding-66",
+      "category": "Q26",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {
+        "claim": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "grounding-67",
+      "category": "Q19",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-68",
+      "category": "Q20",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-69",
+      "category": "Q24",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "grounding-70",
+      "category": "Q39",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": false,
+      "deltas": {
+        "claim": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "intent-01",
+      "category": "Q01",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-02",
+      "category": "Q02",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-03",
+      "category": "Q03",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-04",
+      "category": "Q04",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-05",
+      "category": "Q05",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-06",
+      "category": "Q06",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-07",
+      "category": "Q07",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-08",
+      "category": "Q08",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-09",
+      "category": "Q09",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-10",
+      "category": "Q10",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-11",
+      "category": "Q11",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-12",
+      "category": "Q12",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-13",
+      "category": "Q13",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-14",
+      "category": "Q14",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-15",
+      "category": "Q15",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-16",
+      "category": "Q16",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-17",
+      "category": "Q17",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-18",
+      "category": "Q18",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-19",
+      "category": "Q19",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-20",
+      "category": "Q20",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-21",
+      "category": "Q21",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-22",
+      "category": "Q22",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-23",
+      "category": "Q23",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-24",
+      "category": "Q24",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-25",
+      "category": "Q25",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-26",
+      "category": "Q26",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-27",
+      "category": "Q27",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-28",
+      "category": "Q28",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-29",
+      "category": "Q29",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-30",
+      "category": "Q30",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-31",
+      "category": "Q31",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-32",
+      "category": "Q32",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-33",
+      "category": "Q33",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-34",
+      "category": "Q34",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-35",
+      "category": "Q35",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-36",
+      "category": "Q36",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-37",
+      "category": "Q37",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-38",
+      "category": "Q38",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-39",
+      "category": "Q39",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-40",
+      "category": "Q40",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-41",
+      "category": "Q41",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-42",
+      "category": "Q42",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "intent-43",
+      "category": "Q43",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-44",
+      "category": "Q44",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-45",
+      "category": "Q45",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-46",
+      "category": "Q46",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "intent-47",
+      "category": "Q47",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "intent-48",
+      "category": "Q01",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-49",
+      "category": "Q03",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-50",
+      "category": "Q05",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-51",
+      "category": "Q07",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-52",
+      "category": "Q09",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-53",
+      "category": "Q11",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-54",
+      "category": "Q13",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-55",
+      "category": "Q15",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-56",
+      "category": "Q17",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-57",
+      "category": "Q19",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-58",
+      "category": "Q21",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-59",
+      "category": "Q23",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-60",
+      "category": "Q25",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-61",
+      "category": "Q27",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-62",
+      "category": "Q29",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-63",
+      "category": "Q31",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-64",
+      "category": "Q33",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-65",
+      "category": "Q35",
+      "form": "native-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-66",
+      "category": "Q37",
+      "form": "native-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-67",
+      "category": "Q39",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-68",
+      "category": "Q41",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-69",
+      "category": "Q43",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "intent-70",
+      "category": "Q45",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-01",
+      "category": "Q15",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-02",
+      "category": "Q15",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-03",
+      "category": "Q15",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-04",
+      "category": "Q15",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-05",
+      "category": "Q15",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-06",
+      "category": "Q15",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-07",
+      "category": "Q15",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-08",
+      "category": "Q15",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-09",
+      "category": "Q15",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-10",
+      "category": "Q15",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-11",
+      "category": "Q15",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-12",
+      "category": "Q15",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-13",
+      "category": "Q15",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-14",
+      "category": "Q15",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-15",
+      "category": "Q15",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-16",
+      "category": "Q15",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-17",
+      "category": "Q15",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-18",
+      "category": "Q15",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-19",
+      "category": "Q06",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-20",
+      "category": "Q06",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-21",
+      "category": "Q06",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-22",
+      "category": "Q06",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-23",
+      "category": "Q06",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-24",
+      "category": "Q06",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-25",
+      "category": "Q06",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-26",
+      "category": "Q06",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-27",
+      "category": "Q06",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-28",
+      "category": "Q06",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-29",
+      "category": "Q06",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-30",
+      "category": "Q06",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-31",
+      "category": "Q06",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-32",
+      "category": "Q06",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-33",
+      "category": "Q06",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-34",
+      "category": "Q06",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-35",
+      "category": "Q06",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-36",
+      "category": "Q06",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-37",
+      "category": "Q06",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-38",
+      "category": "Q06",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-39",
+      "category": "Q06",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-40",
+      "category": "Q06",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-41",
+      "category": "Q06",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-42",
+      "category": "Q06",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-43",
+      "category": "Q06",
+      "form": "english",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-44",
+      "category": "Q06",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-45",
+      "category": "Q06",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-46",
+      "category": "Q06",
+      "form": "roman-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-47",
+      "category": "Q06",
+      "form": "roman-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-48",
+      "category": "Q06",
+      "form": "mixed-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-49",
+      "category": "Q06",
+      "form": "mixed-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-50",
+      "category": "Q06",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-51",
+      "category": "Q06",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-52",
+      "category": "Q06",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-53",
+      "category": "Q03",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-54",
+      "category": "Q03",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-55",
+      "category": "Q03",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-56",
+      "category": "Q03",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-57",
+      "category": "Q03",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-58",
+      "category": "Q03",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-59",
+      "category": "Q03",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-60",
+      "category": "Q03",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-61",
+      "category": "Q03",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-62",
+      "category": "Q03",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-63",
+      "category": "Q03",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-64",
+      "category": "Q03",
+      "form": "english",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-65",
+      "category": "Q03",
+      "form": "native-hi",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-66",
+      "category": "Q03",
+      "form": "native-mr",
+      "baseline_passed": false,
+      "task_aware_passed": false,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-67",
+      "category": "Q03",
+      "form": "roman-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-68",
+      "category": "Q03",
+      "form": "roman-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-69",
+      "category": "Q03",
+      "form": "mixed-hi",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    },
+    {
+      "id": "parameters-70",
+      "category": "Q03",
+      "form": "mixed-mr",
+      "baseline_passed": true,
+      "task_aware_passed": true,
+      "deltas": {}
+    }
+  ],
+  "coverage": [
+    {
+      "category": "Q01",
+      "domain": "KD-01",
+      "name": "General college information",
+      "safe_tagged_chunks": 115,
+      "withheld_tagged_chunks": 3,
+      "safe_versions": 61,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 5,
+      "task_aware_exposed_cases": 8,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q02",
+      "domain": "KD-01",
+      "name": "Accreditation, ranking and recognition",
+      "safe_tagged_chunks": 297,
+      "withheld_tagged_chunks": 7,
+      "safe_versions": 45,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 4,
+      "task_aware_exposed_cases": 8,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q03",
+      "domain": "KD-02",
+      "name": "Courses and programmes",
+      "safe_tagged_chunks": 1179,
+      "withheld_tagged_chunks": 1,
+      "safe_versions": 77,
+      "families": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2017-18",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 18,
+      "task_aware_exposed_cases": 27,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q04",
+      "domain": "KD-03",
+      "name": "Admission eligibility",
+      "safe_tagged_chunks": 65,
+      "withheld_tagged_chunks": 1,
+      "safe_versions": 16,
+      "families": [
+        "MAHA_CET",
+        "NTA_JEE"
+      ],
+      "years": [
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 5,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q05",
+      "domain": "KD-03",
+      "name": "Entrance exams and merit",
+      "safe_tagged_chunks": 41,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 13,
+      "families": [
+        "MAHA_CET",
+        "NTA_JEE"
+      ],
+      "years": [
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 2,
+      "task_aware_exposed_cases": 5,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q06",
+      "domain": "KD-04",
+      "name": "Cutoffs and admission chances",
+      "safe_tagged_chunks": 36,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 17,
+      "families": [
+        "MAHA_CET"
+      ],
+      "years": [
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 13,
+      "task_aware_exposed_cases": 37,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q07",
+      "domain": "KD-05",
+      "name": "CAP admission process",
+      "safe_tagged_chunks": 36,
+      "withheld_tagged_chunks": 1,
+      "safe_versions": 13,
+      "families": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 2,
+      "task_aware_exposed_cases": 6,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q08",
+      "domain": "KD-05",
+      "name": "Institutional quota and ACAP",
+      "safe_tagged_chunks": 36,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 12,
+      "families": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2024-25",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 1,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q09",
+      "domain": "KD-05",
+      "name": "Reservation and special categories",
+      "safe_tagged_chunks": 3,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 1,
+      "families": [
+        "MAHA_CET"
+      ],
+      "years": [
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 2,
+      "task_aware_exposed_cases": 2,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q10",
+      "domain": "KD-05",
+      "name": "Direct second-year engineering",
+      "safe_tagged_chunks": 76,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 25,
+      "families": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2017-18",
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 3,
+      "task_aware_exposed_cases": 4,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q11",
+      "domain": "KD-05",
+      "name": "Postgraduate and doctoral admissions",
+      "safe_tagged_chunks": 190,
+      "withheld_tagged_chunks": 6,
+      "safe_versions": 56,
+      "families": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 2,
+      "task_aware_exposed_cases": 8,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q12",
+      "domain": "KD-06",
+      "name": "Admission documents",
+      "safe_tagged_chunks": 36,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 13,
+      "families": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 1,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q13",
+      "domain": "KD-06",
+      "name": "Application and reporting",
+      "safe_tagged_chunks": 71,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 11,
+      "families": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2024-25",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 2,
+      "task_aware_exposed_cases": 3,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q14",
+      "domain": "KD-06",
+      "name": "Admission dates and deadlines",
+      "safe_tagged_chunks": 59,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 18,
+      "families": [
+        "MAHA_CET",
+        "MMCOE",
+        "NTA_JEE"
+      ],
+      "years": [
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 5,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q15",
+      "domain": "KD-07",
+      "name": "Fees and education expenses",
+      "safe_tagged_chunks": 119,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 60,
+      "families": [
+        "MAHADBT",
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 29,
+      "task_aware_exposed_cases": 41,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q16",
+      "domain": "KD-07",
+      "name": "Fee payment, cancellation and refunds",
+      "safe_tagged_chunks": 5,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 5,
+      "families": [
+        "MAHADBT",
+        "MMCOE"
+      ],
+      "years": [
+        "2017-18",
+        "2020-21"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 1,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q17",
+      "domain": "KD-07",
+      "name": "Scholarships and financial assistance",
+      "safe_tagged_chunks": 455,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 69,
+      "families": [
+        "MAHADBT",
+        "MMCOE"
+      ],
+      "years": [],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 2,
+      "task_aware_exposed_cases": 3,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q18",
+      "domain": "KD-02",
+      "name": "Branch selection and career guidance",
+      "safe_tagged_chunks": 23,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 17,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2007-08",
+        "2020-21",
+        "2021-22",
+        "2024-25"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 2,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q19",
+      "domain": "KD-08",
+      "name": "Academic structure and curriculum",
+      "safe_tagged_chunks": 282,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 47,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2019-20",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 5,
+      "task_aware_exposed_cases": 11,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q20",
+      "domain": "KD-08",
+      "name": "Teaching methodology and faculty",
+      "safe_tagged_chunks": 192,
+      "withheld_tagged_chunks": 45,
+      "safe_versions": 25,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2024-25",
+        "2025-26"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 4,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q21",
+      "domain": "KD-08",
+      "name": "Workload and examination system",
+      "safe_tagged_chunks": 13,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 6,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2022-23",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 3,
+      "task_aware_exposed_cases": 4,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q22",
+      "domain": "KD-09",
+      "name": "Placement statistics and career outcomes",
+      "safe_tagged_chunks": 1,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 1,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 2,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q23",
+      "domain": "KD-09",
+      "name": "Placement training and professional development",
+      "safe_tagged_chunks": 12,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 6,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2020-21",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 2,
+      "task_aware_exposed_cases": 3,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q24",
+      "domain": "KD-09",
+      "name": "Internships and industry exposure",
+      "safe_tagged_chunks": 523,
+      "withheld_tagged_chunks": 275,
+      "safe_versions": 87,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2019-20",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 6,
+      "task_aware_exposed_cases": 29,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q25",
+      "domain": "KD-10",
+      "name": "Campus infrastructure",
+      "safe_tagged_chunks": 343,
+      "withheld_tagged_chunks": 7,
+      "safe_versions": 47,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 4,
+      "task_aware_exposed_cases": 12,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q26",
+      "domain": "KD-10",
+      "name": "Technology and computing facilities",
+      "safe_tagged_chunks": 356,
+      "withheld_tagged_chunks": 11,
+      "safe_versions": 59,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 2,
+      "task_aware_exposed_cases": 7,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q27",
+      "domain": "KD-10",
+      "name": "Library and learning resources",
+      "safe_tagged_chunks": 8,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 4,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 2,
+      "task_aware_exposed_cases": 2,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q28",
+      "domain": "KD-10",
+      "name": "Hostel and accommodation",
+      "safe_tagged_chunks": 2,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 2,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2024-25"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 1,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q29",
+      "domain": "KD-10",
+      "name": "Mess, canteen and food",
+      "safe_tagged_chunks": 14,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 6,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 3,
+      "task_aware_exposed_cases": 3,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q30",
+      "domain": "KD-14",
+      "name": "Location, transportation and connectivity",
+      "safe_tagged_chunks": 96,
+      "withheld_tagged_chunks": 10,
+      "safe_versions": 65,
+      "families": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2019-20",
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 5,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q31",
+      "domain": "KD-11",
+      "name": "Clubs and student organisations",
+      "safe_tagged_chunks": 11,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 8,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 3,
+      "task_aware_exposed_cases": 3,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q32",
+      "domain": "KD-11",
+      "name": "Sports, culture and campus life",
+      "safe_tagged_chunks": 14,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 6,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2024-25"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 2,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q33",
+      "domain": "KD-11",
+      "name": "Hackathons and competitions",
+      "safe_tagged_chunks": 79,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 30,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2023-24",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 4,
+      "task_aware_exposed_cases": 12,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q34",
+      "domain": "KD-12",
+      "name": "Research and development",
+      "safe_tagged_chunks": 56,
+      "withheld_tagged_chunks": 1,
+      "safe_versions": 13,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 3,
+      "task_aware_exposed_cases": 4,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q35",
+      "domain": "KD-12",
+      "name": "Startup and entrepreneurship",
+      "safe_tagged_chunks": 57,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 17,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2024-25",
+        "2025-26"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 2,
+      "task_aware_exposed_cases": 3,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q36",
+      "domain": "KD-13",
+      "name": "International opportunities and higher study",
+      "safe_tagged_chunks": 7,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 3,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 1,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q37",
+      "domain": "KD-11",
+      "name": "Safety, discipline and wellbeing",
+      "safe_tagged_chunks": 5,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 3,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2017-18",
+        "2020-21"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 42,
+      "task_aware_exposed_cases": 52,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q38",
+      "domain": "KD-11",
+      "name": "Accessibility and inclusive education",
+      "safe_tagged_chunks": 12,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 6,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 1,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q39",
+      "domain": "KD-08",
+      "name": "First-year transition and onboarding",
+      "safe_tagged_chunks": 100,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 26,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2022-23",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 2,
+      "task_aware_exposed_cases": 9,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q40",
+      "domain": "KD-11",
+      "name": "Alumni network and success stories",
+      "safe_tagged_chunks": 79,
+      "withheld_tagged_chunks": 1,
+      "safe_versions": 26,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2020-21",
+        "2022-23",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 2,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q41",
+      "domain": "KD-15",
+      "name": "Parent-specific enquiries",
+      "safe_tagged_chunks": 0,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 0,
+      "families": [],
+      "years": [],
+      "interpretation": "No eligible tagged passage observed. Check separately for applicable structured official records.",
+      "task_aware_exposed_passes": 2,
+      "task_aware_exposed_cases": 2,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q42",
+      "domain": "KD-15",
+      "name": "College comparison and decision-making",
+      "safe_tagged_chunks": 23,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 17,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [
+        "2006-07",
+        "2007-08",
+        "2020-21",
+        "2021-22",
+        "2024-25"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 0,
+      "task_aware_exposed_cases": 1,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q43",
+      "domain": "KD-14",
+      "name": "Campus visits and counselling",
+      "safe_tagged_chunks": 0,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 0,
+      "families": [],
+      "years": [],
+      "interpretation": "No eligible tagged passage observed. Check separately for applicable structured official records.",
+      "task_aware_exposed_passes": 2,
+      "task_aware_exposed_cases": 2,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q44",
+      "domain": "KD-14",
+      "name": "Official contacts and assistance",
+      "safe_tagged_chunks": 26,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 2,
+      "families": [
+        "MMCOE"
+      ],
+      "years": [],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 1,
+      "task_aware_exposed_cases": 1,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q45",
+      "domain": "KD-14",
+      "name": "Official documents and useful links",
+      "safe_tagged_chunks": 34,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 18,
+      "families": [
+        "MAHADBT",
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 2,
+      "task_aware_exposed_cases": 2,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q46",
+      "domain": "KD-05",
+      "name": "Live admission information",
+      "safe_tagged_chunks": 979,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 21,
+      "families": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2017-18",
+        "2020-21",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 0,
+      "task_aware_exposed_cases": 2,
+      "independent_factual_answerability": "unverified"
+    },
+    {
+      "category": "Q47",
+      "domain": "KD-15",
+      "name": "Personalised multi-constraint guidance",
+      "safe_tagged_chunks": 58,
+      "withheld_tagged_chunks": 0,
+      "safe_versions": 27,
+      "families": [
+        "MAHA_CET",
+        "MMCOE"
+      ],
+      "years": [
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26",
+        "2026-27"
+      ],
+      "interpretation": "Tagged source availability only; each requested predicate still needs review.",
+      "task_aware_exposed_passes": 0,
+      "task_aware_exposed_cases": 1,
+      "independent_factual_answerability": "unverified"
+    }
+  ]
+}

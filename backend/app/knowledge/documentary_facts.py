@@ -35,7 +35,7 @@ class FactCandidate(BaseModel):
 
 
 def import_candidates(engine, candidates):
-    inserted = 0
+    written = 0
     with engine.begin() as db:
         for item in candidates:
             row = (
@@ -72,17 +72,23 @@ def import_candidates(engine, candidates):
                 status="VERIFIED" if item.review_basis else "PENDING",
                 eligible=bool(item.review_basis),
             )
-            inserted += db.execute(
+            written += db.execute(
                 text("""INSERT INTO kb_documentary_fact
                 (id, evidence_id, subject, relationship, statement, programme, department, academic_year,
                  span_start, span_end, conditions, exceptions, review_basis, status, disclosure_eligible)
                 VALUES (:id, :evidence_id, :subject, :relationship, :statement, :programme, :department,
                         :academic_year, :span_start, :span_end, :conditions, :exceptions, :review_basis,
                         :status, :eligible)
-                ON CONFLICT (id) DO NOTHING"""),
+                ON CONFLICT (id) DO UPDATE SET
+                    subject=EXCLUDED.subject, programme=EXCLUDED.programme,
+                    department=EXCLUDED.department, academic_year=EXCLUDED.academic_year,
+                    conditions=EXCLUDED.conditions, exceptions=EXCLUDED.exceptions,
+                    review_basis=EXCLUDED.review_basis, status=EXCLUDED.status,
+                    disclosure_eligible=EXCLUDED.disclosure_eligible
+                WHERE kb_documentary_fact.status='PENDING' AND EXCLUDED.status='VERIFIED'"""),
                 fields,
             ).rowcount
-    return inserted
+    return written
 
 
 def lookup_catalogue(
@@ -143,7 +149,7 @@ def main():
     try:
         print(
             json.dumps(
-                {"candidates": len(candidates), "inserted": import_candidates(engine, candidates)}
+                {"candidates": len(candidates), "written": import_candidates(engine, candidates)}
             )
         )
     finally:

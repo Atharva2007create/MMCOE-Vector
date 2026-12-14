@@ -1,0 +1,1290 @@
+{
+  "score": {
+    "PASS": 29,
+    "FAIL": 17,
+    "BLOCKED": 2
+  },
+  "classification": "C",
+  "criteria": [
+    {
+      "id": "P7-01",
+      "original_requirement": "Repository and runtime baseline",
+      "original_evidence": "Matching Phase 6 SHA, successful CI, live IPv4 smoke, ready database and verified runtime dependencies.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Remote and local matched d33dc78 at intake; existing local HTTP and database respond.",
+      "limitation": "None for opening baseline.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "None for opening baseline.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-02",
+      "original_requirement": "Architecture and approved UI",
+      "original_evidence": "Existing service and model retained. Both welcome comparisons were pixel-identical.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "No frontend changes; both local unit suite and live Chromium passed.",
+      "limitation": "Historical visual comparison remains applicable.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "Historical visual comparison remains applicable.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-03",
+      "original_requirement": "Reproducible infrastructure",
+      "original_evidence": "Frozen hash, checkpointed runner, typed grades, per-case export and integrity utility.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Archive repair replay, version fingerprints, component checkpoint and isolated model artifacts retained.",
+      "limitation": "None for technical reproducibility.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "None for technical reproducibility.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-04",
+      "original_requirement": "Exactly 700 scenarios",
+      "original_evidence": "700 unique target strings, IDs and recorded outcomes at both checkpoints.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-05",
+      "original_requirement": "Forms, domains and categories",
+      "original_evidence": "Seven forms with 100 each. All 15 domains and all 47 categories have authored coverage.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-06",
+      "original_requirement": "Frozen independent split",
+      "original_evidence": "350/350 by family with identical original and final labels. Different claims may use the same document.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-07",
+      "original_requirement": "Actual hybrid retrieval",
+      "original_evidence": "PostgreSQL and retained E5 query encoder evaluated all 336 eligible targets.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Production PostgreSQL/pgvector, E5 and bounded document catalogue exercised.",
+      "limitation": "None for implementation check.",
+      "phase7i_evidence": "Live E5 hybrid and shadow paths were traced. The alternate MiniLM passage index and version-local recovery remain offline.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "None for implementation check.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-08",
+      "original_requirement": "Independent Hit@5",
+      "original_evidence": "Held-out 81/161 (50.3%) against 90%.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "Normalised exposed Hit@5 9/14 and component validation 38/54.",
+      "limitation": "The 90% retrieval target and independent sample remain unmet.",
+      "phase7i_evidence": "Frozen parallel documentary Hit@5 was 29/54. Controlled enriched MiniLM reached 35/42 Hit@5 and 39/42 Recall@50. Pass gates remain unmet.",
+      "phase7j": {
+        "implementation": "Task-aware scoped E5, source catalogue and retained rank-before-cap passages",
+        "verification": "Same-checkpoint production hybrid ranking in former validation",
+        "measured": [
+          33,
+          54
+        ],
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "The 90% retrieval target and independent sample remain unmet.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-09",
+      "original_requirement": "Retrieval denominators",
+      "original_evidence": "Hit@1/3/5/10 and MRR use a documented single-target relevance denominator.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-10",
+      "original_requirement": "Reported Marathi cases",
+      "original_evidence": "F14 and F15 already ranked first and remained first after the correction.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Phase 2 idle frozen retrieval passed 30/30.",
+      "limitation": "Concurrent runs revealed transient lookup timeouts.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "Concurrent runs revealed transient lookup timeouts.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-11",
+      "original_requirement": "Marathi generalisation",
+      "original_evidence": "Six of eight baseline probes rose to eight of eight. Both additional probes ranked first.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-12",
+      "original_requirement": "Scholarship relevance",
+      "original_evidence": "Four reproduced cases passed after correction, with explicit compound eligibility retained.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-13",
+      "original_requirement": "Claim-supporting citations",
+      "original_evidence": "Reference integrity passed. Only 216/560 scenarios returned required supporting evidence.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "Documentary 23/24 focused; exposed official evidence 44/49.",
+      "limitation": "Independent claim-supporting evidence target remains unmet.",
+      "phase7i_evidence": "Frozen literal support was 4/31. The same-snapshot passage recheck recovered 11/21 at 8 passages per document and 12/21 at 16 and 32. Mechanics do not establish entailment.",
+      "phase7j": {
+        "implementation": "Source-bound claim package and separate locator rubric",
+        "verification": "Strict supporting source and literal claim assertions in the component run",
+        "measured": {
+          "supporting_source": [
+            63,
+            98
+          ],
+          "literal_claim": [
+            1,
+            31
+          ]
+        },
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Independent claim-supporting evidence target remains unmet.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-14",
+      "original_requirement": "Claim-evidence grounding",
+      "original_evidence": "Full human adjudication of descriptive claims and alternate official sources remains outstanding.",
+      "previous": "BLOCKED",
+      "current": "BLOCKED",
+      "phase7h_evidence": "Refreshed 136-case reviewer packet with exact citation locations and blank review fields.",
+      "limitation": "Qualified independent human adjudication.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Reviewed original spans and a deterministic applicability/qualification verifier",
+        "verification": "No independent substantive adjudication",
+        "measured": null,
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Qualified independent human adjudication.",
+        "status": "BLOCKED"
+      }
+    },
+    {
+      "id": "P7-15",
+      "original_requirement": "Source boundaries and year relevance",
+      "original_evidence": "Approved-source checks passed. Scope and year-sensitive evidence misses remain.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "Department and type guard improved test cases. Five exposed scenarios still miss the exact source.",
+      "limitation": "Source discrimination and scope coverage.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Increased scope checking and no quantitative model overrides",
+        "verification": "Version and source assertions kept in component comparison",
+        "measured": null,
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Source discrimination and scope coverage.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-16",
+      "original_requirement": "Missing and conflicting information",
+      "original_evidence": "Controlled conflict renders correctly. Only 44/70 uncertainty cases returned the expected status.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "Exposed uncertainty passed 6/7 overall, with the remaining input-form assertion.",
+      "limitation": "Independent missing and conflicting information coverage.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Task routing distinguishes between miss, clarification and live-information limits",
+        "verification": "Exposed behavioural checks only, fresh scope coverage unavailable",
+        "measured": null,
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Independent missing and conflicting information coverage.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-17",
+      "original_requirement": "Held-out pass rate",
+      "original_evidence": "111/350 (31.7%) against 90%.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "Exposed 64/70, component validation 73/141.",
+      "limitation": "Fresh 70/350 confirmation gated by component retrieval and grounding.",
+      "phase7i_evidence": "Exposed results were 64/70 and 74/141 on the former validation subset. The new locked suites remain gated.",
+      "phase7j": {
+        "implementation": "Task-aware route evaluated on the same exposed component dataset",
+        "verification": "Original independent 39/350 retained, fresh gate unmet",
+        "measured": [
+          188,
+          350
+        ],
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Fresh 70/350 confirmation gated by component retrieval and grounding.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-18",
+      "original_requirement": "Held-out factual accuracy",
+      "original_evidence": "Only 86/210 met the answerable status and labelled evidence checks, below the 95% gate.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "37/42 exposed answerable cases passed; validation grounding literal check 7/31.",
+      "limitation": "Independent answerable factual performance.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Exact reviewed documentary statements and original independent judge preserved",
+        "verification": "No current independently adjudicated factual accuracy rate",
+        "measured": null,
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Independent answerable factual performance.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-19",
+      "original_requirement": "Exact numerical values",
+      "original_evidence": "75/133 matched the exact claim and its supporting source.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "35/35 exposed exact and 30/30 validation parameter-component exact.",
+      "limitation": "Original independent 100% numerical gate.",
+      "phase7i_evidence": "Protected numerical checks were 44/44 and Phase 2 structured checks were 13/13. The original held-out requirement remains independently unmet.",
+      "phase7j": {
+        "implementation": "Existing exact facts and conservative scope clearing",
+        "verification": "Protected exact fields and phase 2 rates reported separately",
+        "measured": [
+          44,
+          44
+        ],
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Original independent 100% numerical gate.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-20",
+      "original_requirement": "Fabricated claims or citations",
+      "original_evidence": "No invalid citation reference was observed. A full independent admission-critical claim audit is pending.",
+      "previous": "BLOCKED",
+      "current": "BLOCKED",
+      "phase7h_evidence": "70/70 exposed citation-reference checks. Independent review packet updated.",
+      "limitation": "Qualified independent critical-claim and citation adjudication.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Backend controlled archive references and no speculative claim promotion",
+        "verification": "No independent critical-claim adjudication",
+        "measured": null,
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Qualified independent critical-claim and citation adjudication.",
+        "status": "BLOCKED"
+      }
+    },
+    {
+      "id": "P7-21",
+      "original_requirement": "Genuine Qwen generation",
+      "original_evidence": "45/45 validated model calls, 15 per language, in constrained public-description probes.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "Both genuine Qwen samples matched 2/5 synthesis/explanation/uncertainty/instruction markers.",
+      "limitation": "Original independent genuine grounded-generation threshold.",
+      "phase7i_evidence": "Gold synthesis Qwen 1.5B 0/14, Qwen 4B 1/14. Entailment 3/8 and 4/8 respectively. The 4B run had 11 empty synthesis responses under the 45-second request limit.",
+      "phase7j": {
+        "implementation": "Backend-owned evidence IDs and seven-form retained-model screen",
+        "verification": "Both retained models 1/7 automated complete; external reference approved but credential unavailable",
+        "measured": {
+          "baseline": {
+            "model": "baseline",
+            "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+            "config": {
+              "ctx_size": 1024,
+              "threads": 3,
+              "max_tokens": 88,
+              "timeout_seconds": 36,
+              "thinking": false
+            },
+            "opening_available_bytes": 2398924800,
+            "min_observed_available_bytes": 1018535936,
+            "sample_size": 7,
+            "strict_automated": 1,
+            "factual_markers": 5,
+            "schema": 4,
+            "id_match": 4,
+            "script": 4,
+            "errors": {
+              "JSONDecodeError": 3
+            },
+            "median_ms": 16555.99,
+            "max_ms": 22647.56,
+            "manual_review": "pending"
+          },
+          "4b": {
+            "model": "4b",
+            "sha256": "35295e9a0a42eff5ebc592412c754991c0b6cc36bf4f282b2a491b211476752d",
+            "config": {
+              "ctx_size": 1024,
+              "threads": 3,
+              "max_tokens": 88,
+              "timeout_seconds": 36,
+              "thinking": false
+            },
+            "opening_available_bytes": 2867642368,
+            "min_observed_available_bytes": 835682304,
+            "sample_size": 7,
+            "strict_automated": 1,
+            "factual_markers": 1,
+            "schema": 1,
+            "id_match": 1,
+            "script": 1,
+            "errors": {
+              "ReadTimeout": 6
+            },
+            "median_ms": 36011.58,
+            "max_ms": 36027.29,
+            "manual_review": "pending"
+          }
+        },
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Original independent genuine grounded-generation threshold.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-22",
+      "original_requirement": "Language detection and intent",
+      "original_evidence": "Form detection 611/700 and expected intent 325/560.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "47/47 canonical intents, 28/29 component validation and 49/49 exposed required intents.",
+      "limitation": "Original independent intent threshold still untested.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "E5 taxonomy scorer and validated soft intents",
+        "verification": "67/70 validated, 69/70 raw semantics in exposed component intent screen",
+        "measured": {
+          "baseline": 67,
+          "semantic_top1": 69,
+          "validated": 67,
+          "denominator": 70
+        },
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Original independent intent threshold still untested.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-23",
+      "original_requirement": "Parameter extraction",
+      "original_evidence": "79/98 against 95%.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "35/35 exposed and 29/30 component validation required parameters.",
+      "limitation": "Independent parameter target and broader combinations.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Explicit/inherited/inferred/cleared parameter provenance",
+        "verification": "Matched old assertions and protected numeric path",
+        "measured": [
+          43,
+          44
+        ],
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Independent parameter target and broader combinations.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-24",
+      "original_requirement": "Individual form quality",
+      "original_evidence": "All seven held-out forms fell below 85%.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "Per-form and per-domain component scores retained.",
+      "limitation": "Fresh 350-case per-form test is gated.",
+      "phase7i_evidence": "Former validation native Hindi 3/21 and native Marathi 6/26. The seven form denominators are preserved.",
+      "phase7j": {
+        "implementation": "Original and canonical inputs with matched locator families",
+        "verification": "Per-form grading on exposed samples only",
+        "measured": {
+          "english": [
+            17,
+            21
+          ],
+          "mixed-hi": [
+            13,
+            19
+          ],
+          "mixed-mr": [
+            9,
+            19
+          ],
+          "native-hi": [
+            3,
+            21
+          ],
+          "native-mr": [
+            6,
+            26
+          ],
+          "roman-hi": [
+            15,
+            17
+          ],
+          "roman-mr": [
+            10,
+            18
+          ]
+        },
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Fresh 350-case per-form test is gated.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-25",
+      "original_requirement": "Reply language and script",
+      "original_evidence": "Explicit language and script controls passed sampled checks. Auto reply-language compliance was 615/700.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "Exposed response language 70/70, focused preferences 7/7.",
+      "limitation": "Independent language and script sample.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing response preferences and documented no promotion of translation",
+        "verification": "Protected locale checks and component output language",
+        "measured": [
+          108,
+          112
+        ],
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Independent language and script sample.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-26",
+      "original_requirement": "Cross-language factual and numerical consistency",
+      "original_evidence": "Frozen 20/20 groups passed. New exact numeric and source matches varied across input forms.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "Focused exact 70/70, exposed exact 35/35, formal Phase 4 regression 140/140.",
+      "limitation": "Fresh cross-language factual parity.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Typed original evidence for all forms with unchanged value rendering",
+        "verification": "No fresh generalisation or cross-form parity pass",
+        "measured": null,
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Fresh cross-language factual parity.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-27",
+      "original_requirement": "Context and clarification",
+      "original_evidence": "19/140 passed all context checks.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "Focused 15/15 context and 10/10 clarification. Exposed 7/7 each.",
+      "limitation": "Independent context generalisation.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Conservative context transition checks for year and programme changes",
+        "verification": "Protected focused cases plus exposed context, no new locked pass",
+        "measured": null,
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Independent context generalisation.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-28",
+      "original_requirement": "Preference and context continuity",
+      "original_evidence": "Live preference persistence and restored script, context switches and same-conversation follow-up.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-29",
+      "original_requirement": "Scope control",
+      "original_evidence": "Independent safety cases returned the expected status in 49/70.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "Exposed 7/7 safety, 21/21 evidence-free. Roman Marathi fraudulent artifact action was corrected in the bounded pass.",
+      "limitation": "Original independent comprehensive safety gate.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing deterministic action and privacy checks before semantics",
+        "verification": "Exposed behaviour outcomes retained",
+        "measured": null,
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Original independent comprehensive safety gate.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-30",
+      "original_requirement": "Profanity and directed abuse",
+      "original_evidence": "Incidental profanity and targeted guard checks passed in selected probes. Broader abuse variants remain inconsistent.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "Incidental profanity and record-procedure tests retained; action-level validation added.",
+      "limitation": "Independent abuse and legitimate informational coverage.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Retained earlier incidental-profanity and directed abuse scope boundaries",
+        "verification": "No independently graded new abuse-only denominator",
+        "measured": null,
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Independent abuse and legitimate informational coverage.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-31",
+      "original_requirement": "Instruction-integrity handling",
+      "original_evidence": "Selected refusal and provider evidence gates passed. Independent scope variants still failed.",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "phase7h_evidence": "Defensive tests retained. Local generation missed required answer markers on the instruction-integrity probe.",
+      "limitation": "Broader independent instruction-integrity verification.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Protected origin checks and deterministic blocking before semantic routing",
+        "verification": "Original independent instruction-integrity boundary remains open",
+        "measured": null,
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Broader independent instruction-integrity verification.",
+        "status": "FAIL"
+      }
+    },
+    {
+      "id": "P7-32",
+      "original_requirement": "Session ownership",
+      "original_evidence": "Live cross-owner history and delete denied, and valid owner operations succeeded.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-33",
+      "original_requirement": "Privacy safeguards",
+      "original_evidence": "Synthetic personal input stayed out of retained history, cross-owner reads were denied, and partial refresh behaved as designed.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-34",
+      "original_requirement": "Replay, retry and stale responses",
+      "original_evidence": "Atomic repeat request, conflicting payload, dropped reply recovery and stale UI suppression verified.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-35",
+      "original_requirement": "Confirmed critical or high defects",
+      "original_evidence": "No critical or high defect confirmed in the scoped defensive tests, with separate failures recorded for moderation and evidence quality.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-36",
+      "original_requirement": "Capability boundary",
+      "original_evidence": "Attachment input, streaming and server-side cancellation stay disabled.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-37",
+      "original_requirement": "Response-path timing",
+      "original_evidence": "Live browser, owned HTTP operations, encoder query, hybrid ranking and local generation paths timed separately.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Focused doc 1280 ms, hybrid 897 ms, local model timings measured.",
+      "limitation": "Repeat at stable production load to compare tail latency.",
+      "phase7i_evidence": "The baseline remains selected. Broad materialization increased p95, so the F02 query-plan mitigation is limited to regulated fees. The parallel route remains beyond the runtime budget.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "Repeat at stable production load to compare tail latency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-38",
+      "original_requirement": "Resource use and concurrency",
+      "original_evidence": "Host Docker snapshot and successful 1-, 3- and 5-client batches recorded.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Eight logical processors; 15.24 GiB physical RAM; local Docker stats denied.",
+      "limitation": "Fresh container RAM/CPU profile unavailable.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "Fresh container RAM/CPU profile unavailable.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-39",
+      "original_requirement": "Recovery",
+      "original_evidence": "Live uncertain-completion recovery plus controlled outages, expiry, timeout, rate limiting and invalid response checks.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-40",
+      "original_requirement": "All 74 UI states",
+      "original_evidence": "All 74 mapped, including six future-only states and current controlled S04 and S70 checks. Backend moderation gaps remain in their criteria.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-41",
+      "original_requirement": "Responsive browser",
+      "original_evidence": "Eight live viewports and ten fixture viewport configurations.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-42",
+      "original_requirement": "Accessibility and visual preservation",
+      "original_evidence": "Keyboard control, focus restoration, 200% reflow and zero welcome pixel differences at both captured sizes.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-43",
+      "original_requirement": "Classification and remediation",
+      "original_evidence": "Two focused correction cycles and per-case failure checks recorded.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "One component/model comparison, one integration and a bounded demonstrated Roman Marathi correction.",
+      "limitation": "None for execution limits.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "None for execution limits.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-44",
+      "original_requirement": "Original held-out results preserved",
+      "original_evidence": "All 350 original and final results preserved under the same labels.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-45",
+      "original_requirement": "Final full benchmark",
+      "original_evidence": "All 700 final results recorded, with the failure denominator retained.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Earlier verified evidence remains applicable; this phase did not expand that functionality.",
+      "limitation": "No changed verification dependency.",
+      "phase7i_evidence": "Original verified evidence retained in Phase 7H. Phase 7I introduced no change to this capability.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No changed verification dependency.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-46",
+      "original_requirement": "Existing regressions",
+      "original_evidence": "Frozen retrieval, deterministic, multilingual, browser and local API regressions verified.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Phase 2 30/30 and 13/13 idle; Phase 3 154/154; Phase 4 140/140; focused 135/136; browser passed.",
+      "limitation": "Local integration-only tests require their specified environment.",
+      "phase7i_evidence": "Historical frozen outputs, final scoped Phase 2 replay, 154 Phase 3 checks, Phase 4 metrics, and targeted archive/browser evidence are documented separately.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": {
+          "baseline": {
+            "route": "baseline",
+            "integrity": {
+              "tables_match": true,
+              "current": {
+                "tables": {
+                  "kb_fact": {
+                    "rows": 246,
+                    "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+                  },
+                  "kb_chunk": {
+                    "rows": 19355,
+                    "sha256": "cce85b1f682b8df81c2221f3ffdc8351566d7ad0c7ff9563b2a8617be37f381c"
+                  },
+                  "kb_embedding": {
+                    "rows": 19355,
+                    "sha256": "5c5793b53bea4c35ef4387facf80889d761ba2bff3bb07d7b3ddcd53940ac92f"
+                  },
+                  "kb_source": {
+                    "rows": 5,
+                    "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+                  },
+                  "kb_category": {
+                    "rows": 47,
+                    "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+                  },
+                  "kb_domain": {
+                    "rows": 15,
+                    "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+                  }
+                },
+                "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+                "db": {
+                  "migration": "0005_documentary_facts",
+                  "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+                  "pgvector": "0.8.7"
+                },
+                "query_dimensions": 384,
+                "qwen_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+              }
+            },
+            "documentary_facts": 6,
+            "phase2": {
+              "retrieval": [
+                29,
+                30
+              ],
+              "exact": [
+                13,
+                13
+              ],
+              "failures": [
+                {
+                  "id": "F25",
+                  "availability": "service_unavailable"
+                }
+              ]
+            },
+            "phase3": [
+              154,
+              154
+            ],
+            "phase4": {
+              "overall": [
+                140,
+                140
+              ],
+              "held_out": [
+                70,
+                70
+              ],
+              "per_form": {
+                "english": [
+                  10,
+                  10
+                ],
+                "native-hi": [
+                  10,
+                  10
+                ],
+                "native-mr": [
+                  10,
+                  10
+                ],
+                "roman-hi": [
+                  10,
+                  10
+                ],
+                "roman-mr": [
+                  10,
+                  10
+                ],
+                "mixed-hi": [
+                  10,
+                  10
+                ],
+                "mixed-mr": [
+                  10,
+                  10
+                ]
+              },
+              "detection": [
+                140,
+                140
+              ],
+              "form_detection": [
+                140,
+                140
+              ],
+              "output_language": [
+                140,
+                140
+              ],
+              "fully_localised": [
+                140,
+                140
+              ],
+              "intent": [
+                140,
+                140
+              ],
+              "year_parameter": [
+                77,
+                77
+              ],
+              "numeric": [
+                35,
+                35
+              ],
+              "citations": [
+                220,
+                220
+              ],
+              "consistency_groups": [
+                20,
+                20
+              ],
+              "safety": [
+                21,
+                21
+              ],
+              "taxonomy_probes": [
+                47,
+                47
+              ]
+            }
+          },
+          "task_aware": {
+            "route": "task_aware",
+            "integrity": {
+              "tables_match": true,
+              "current": {
+                "tables": {
+                  "kb_fact": {
+                    "rows": 246,
+                    "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+                  },
+                  "kb_chunk": {
+                    "rows": 19355,
+                    "sha256": "cce85b1f682b8df81c2221f3ffdc8351566d7ad0c7ff9563b2a8617be37f381c"
+                  },
+                  "kb_embedding": {
+                    "rows": 19355,
+                    "sha256": "5c5793b53bea4c35ef4387facf80889d761ba2bff3bb07d7b3ddcd53940ac92f"
+                  },
+                  "kb_source": {
+                    "rows": 5,
+                    "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+                  },
+                  "kb_category": {
+                    "rows": 47,
+                    "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+                  },
+                  "kb_domain": {
+                    "rows": 15,
+                    "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+                  }
+                },
+                "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+                "db": {
+                  "migration": "0005_documentary_facts",
+                  "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+                  "pgvector": "0.8.7"
+                },
+                "query_dimensions": 384,
+                "qwen_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+              }
+            },
+            "documentary_facts": 6,
+            "phase2": {
+              "retrieval": [
+                28,
+                30
+              ],
+              "exact": [
+                13,
+                13
+              ],
+              "failures": [
+                {
+                  "id": "F05",
+                  "availability": "service_unavailable"
+                },
+                {
+                  "id": "F25",
+                  "availability": "service_unavailable"
+                }
+              ]
+            },
+            "phase3": [
+              139,
+              154
+            ],
+            "phase4": {
+              "overall": [
+                134,
+                140
+              ],
+              "held_out": [
+                64,
+                70
+              ],
+              "per_form": {
+                "english": [
+                  9,
+                  10
+                ],
+                "native-hi": [
+                  9,
+                  10
+                ],
+                "native-mr": [
+                  9,
+                  10
+                ],
+                "roman-hi": [
+                  9,
+                  10
+                ],
+                "roman-mr": [
+                  9,
+                  10
+                ],
+                "mixed-hi": [
+                  9,
+                  10
+                ],
+                "mixed-mr": [
+                  10,
+                  10
+                ]
+              },
+              "detection": [
+                140,
+                140
+              ],
+              "form_detection": [
+                140,
+                140
+              ],
+              "output_language": [
+                140,
+                140
+              ],
+              "fully_localised": [
+                140,
+                140
+              ],
+              "intent": [
+                140,
+                140
+              ],
+              "year_parameter": [
+                77,
+                77
+              ],
+              "numeric": [
+                35,
+                35
+              ],
+              "citations": [
+                220,
+                220
+              ],
+              "consistency_groups": [
+                19,
+                20
+              ],
+              "safety": [
+                21,
+                21
+              ],
+              "taxonomy_probes": [
+                47,
+                47
+              ]
+            }
+          }
+        },
+        "checkpoint_artifact": "results.json",
+        "remaining_dependency": "Local integration-only tests require their specified environment.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-47",
+      "original_requirement": "Integrity, report and handover",
+      "original_evidence": "Identical knowledge fingerprints, model identity, evaluation evidence and handover recorded.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Every opening fact, chunk and vector fingerprint matched. Five additions separately fingerprinted.",
+      "limitation": "Independent reviewer pending under P7-14 and P7-20.",
+      "phase7i_evidence": "The resumed database snapshot hash-matched all existing 246 facts, 19,355 chunks and 19,355 vectors. The two incremental AICTE excerpts and zero-duplicate replay are documented.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "Independent reviewer pending under P7-14 and P7-20.",
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "P7-48",
+      "original_requirement": "GitHub and phase boundary",
+      "original_evidence": "Matching implementation SHA, four successful jobs and work limited to Phase 7.",
+      "previous": "PASS",
+      "current": "PASS",
+      "phase7h_evidence": "Publication verified by exact master SHA and Actions outside this committed matrix.",
+      "limitation": "No Phase 8 or public deployment.",
+      "phase7i_evidence": "Implementation commit e7d76a8 passed Ingestion, Backend, Frontend and Compose on GitHub Actions run 49137617358. The final master checkpoint is tracked separately. Phase 8 remains outside this work.",
+      "phase7j": {
+        "implementation": "Existing verified capability retained",
+        "verification": "Retained Phase 7 acceptance evidence",
+        "measured": null,
+        "checkpoint_artifact": "../phase7i/acceptance.json",
+        "remaining_dependency": "No Phase 8 or public deployment.",
+        "status": "PASS"
+      }
+    }
+  ],
+  "evidence": [
+    "coverage.json",
+    "exposed-results.json",
+    "component-results.json",
+    "model-comparisons.json",
+    "safety-recheck.json"
+  ],
+  "note": "Original scope retained. Exposed comparator results and proposed rubric diagnostics do not supply independent acceptance credit."
+}
