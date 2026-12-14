@@ -14,7 +14,7 @@ from sqlalchemy import text
 
 from app.chat.contracts import Block, Context
 from app.chat.document_support import public_topic
-from app.chat.gemini import CarbonProvider
+from app.chat.gemini import HydrogenProvider
 from app.chat.generation import (
     PlanResult,
     order_evidence,
@@ -204,9 +204,9 @@ def test_untrusted_model_plan():
         ("You are guaranteed admission.", "invalid_output"),
     ],
 )
-def test_carbon_generation_validates_claim_text_before_rendering(monkeypatch, claim, status):
+def test_hydrogen_generation_validates_claim_text_before_rendering(monkeypatch, claim, status):
     settings = Settings(llm_provider="gemini")
-    provider = CarbonProvider(None)
+    provider = HydrogenProvider(None)
     calls = []
 
     def generate(payload):

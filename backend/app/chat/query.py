@@ -97,7 +97,7 @@ SOURCE_LOCATION = re.compile(
     r"\bpoint me to\b|\bwhich (?:official )?(?:mmcoe )?(?:page|source)\b|"
     r"\b(?:show|find|open|give me|link)\s+(?:me\s+)?(?:to\s+)?(?:the\s+)?(?:official\s+)?(?:mmcoe\s+)?(?:page|source|notice|document)\b|"
     r"\b(?:download|link to)\b|\bofficial (?:page|source)\b|कुठे.{0,30}(?:प्रकाशित|दुवा)|"
-    r"कहाँ.{0,30}(?:प्रकाशित|लिंक)|अधिकृत (?:पान|पृष्ठ)|आधिकारिक (?:पृष्ठ|स्रोत)",
+    r"कहाँ.{0,30}(?:प्रकाशित|लिंक)|अधिकृत (?:पान|पृष्ठ)|आधिकारिक (?:पृष्ठ|स्रोत)|(?:पृष्ठ|स्रोत|दस्तावेज़)\s+(?:दिखा|बताइए)",
     re.I,
 )
 UNRELATED_WRITING = re.compile(

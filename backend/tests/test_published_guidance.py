@@ -6,14 +6,14 @@ import pytest
 from sqlalchemy import text
 
 from app.chat.contracts import Context
-from app.chat.document_support import direct_passage, requested_attributes
+from app.chat.document_support import ArchiveIdentity, direct_passage, requested_attributes
 from app.chat.published_guidance import (
     condition_outcome,
     declared_condition,
     maintenance_amount,
     reimbursement,
 )
-from app.chat.query import parsed, safe_context, understand
+from app.chat.query import SOURCE_LOCATION, parsed, safe_context, understand
 from app.chat.service import ChatService, official_url
 from app.core.settings import Settings
 from app.knowledge.__main__ import connect
@@ -303,3 +303,15 @@ def test_frozen_archive_guidance(archived_knowledge, query, kind, expected):
                     "section": citation.section,
                 },
             )
+
+
+def test_localised_document_identity_and_explicit_source_request():
+    department = "Mechanical Engineering"
+    library = ArchiveIdentity.from_query(
+        "यांत्रिकी विभागाच्या स्वतःच्या ग्रंथालयाचे अधिकृत पान", [department]
+    )
+    assert library and library.kind == "departmental library" and library.department == department
+    assert ArchiveIdentity.from_query("महाविद्यालयाचे केंद्रीय ग्रंथालय", []) is None
+
+    assert SOURCE_LOCATION.search("Placement announcements का स्रोत दिखाइए।")
+    assert not SOURCE_LOCATION.search("Placement announcements और training का अंतर बताइए।")

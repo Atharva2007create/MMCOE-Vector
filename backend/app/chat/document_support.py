@@ -33,7 +33,7 @@ DOCUMENT_KINDS = (
     ("patents", r"\bpatents?\b", r"\bpatents?\b"),
     (
         "departmental library",
-        r"department(?:al)?.{0,32}library|library.{0,25}department",
+        r"department(?:al)?.{0,32}library|library.{0,25}department|विभाग.{0,20}(?:ग्रंथालय|पुस्तकालय)",
         r"departmental library",
     ),
     (

@@ -1,5 +1,7 @@
 # Gemini 4 Carbon migration
 
+> Historical checkpoint. The current private runner is documented in the [Hydrogen evaluation report](GEMINI_4_HYDROGEN_EVALUATION_REPORT.md).
+
 ## Outcome
 
 The migration opened on clean local and remote `master` at `0ca92320c732f40101105c3702978a889c600cda`. The opening CI run passed Ingestion, Backend, Frontend and Compose. The prior Phase 7 acceptance remains 29/48 passed, 17 failed and two blocked. The baseline remains the selected route. [Opening CI](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/49291772064) · [Phase 7J report](PHASE_7J_TASK_AWARE_INTELLIGENCE_AND_VERIFIED_EVIDENCE_REPORT.md)

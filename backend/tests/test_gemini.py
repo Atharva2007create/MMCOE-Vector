@@ -5,8 +5,6 @@ import json
 import httpx
 import pytest
 from fastapi.testclient import TestClient
-from google.auth.exceptions import DefaultCredentialsError
-from google.oauth2.credentials import Credentials
 
 from app.chat import gemini
 from app.chat.contracts import Block
@@ -16,7 +14,7 @@ from app.main import create_app
 
 
 @pytest.fixture
-def carbon(monkeypatch):
+def hydrogen(monkeypatch):
     client = gemini.genai.Client
     calls = []
     fixture = {
@@ -28,6 +26,8 @@ def carbon(monkeypatch):
 
     def respond(request):
         calls.append(request)
+        if fixture.get("wire_failure"):
+            raise fixture["wire_failure"]("private payload", request=request)
         if fixture["status"] != 200:
             return httpx.Response(fixture["status"], json={"error": {"message": "private payload"}})
         return httpx.Response(
@@ -59,23 +59,17 @@ def carbon(monkeypatch):
         kwargs["http_options"].client_args["transport"] = httpx.MockTransport(respond)
         return client(**kwargs)
 
-    # A non-expiring synthetic token goes only to the local MockTransport.
-    monkeypatch.setattr(
-        gemini.google.auth, "default", lambda **_: (Credentials("synthetic-token"), None)
-    )
     monkeypatch.setattr(gemini.genai, "Client", mock_client)
-    settings = gemini.CarbonSettings(
-        google_cloud_project="synthetic-project",
-        google_cloud_location="global",
+    settings = gemini.HydrogenSettings(
+        mmcoe_hydrogen_free_tier_api_key="synthetic-test-key",
         gemini_max_requests=1,
-        gemini_budget_cents=5,
     )
-    transport = gemini.CarbonTransport(settings)
-    return gemini.CarbonProvider(transport), calls, fixture
+    transport = gemini.HydrogenTransport(settings, confirmed_unbilled_adult_project=True)
+    return gemini.HydrogenProvider(transport), calls, fixture
 
 
-def test_cloud_carbon_wire_contract_and_exact_extractive_validation(carbon):
-    provider, calls, _ = carbon
+def test_cloud_hydrogen_wire_contract_and_exact_extractive_validation(hydrogen):
+    provider, calls, _ = hydrogen
     block = Block(kind="fee", text="मंजूर शुल्क ₹१०० आहे.", citations=["S1"])
     settings = Settings(llm_provider="gemini", llm_max_calls_per_request=1)
     output, status, attempts, tokens = order_evidence(
@@ -84,10 +78,9 @@ def test_cloud_carbon_wire_contract_and_exact_extractive_validation(carbon):
     assert (status, attempts, tokens) == ("validated_generation", 1, 262)
     assert output[0].text == block.text and output[0].citations == ["S1"]
     (request,) = calls
-    assert request.url.host == "aiplatform.googleapis.com"
-    assert request.url.path.endswith(
-        "/locations/global/publishers/google/models/gemini-4-carbon:generateContent"
-    )
+    assert request.url.host == "generativelanguage.googleapis.com"
+    assert request.headers["x-goog-api-key"] == "synthetic-test-key"
+    assert request.url.path.endswith("/v1beta/models/gemini-4-hydrogen:generateContent")
     body = json.loads(request.content)
     config = body["generationConfig"]
     assert config["thinkingConfig"] == {"include_thoughts": False, "thinking_level": "MEDIUM"}
@@ -115,48 +108,67 @@ def test_cloud_carbon_wire_contract_and_exact_extractive_validation(carbon):
         ({"status": 403}, "access_denied"),
         ({"status": 404}, "model_or_region_unavailable"),
         ({"status": 429}, "quota_or_rate_limit"),
+        ({"status": 503}, "provider_unavailable"),
+        ({"status": 504}, "provider_deadline"),
+        ({"wire_failure": httpx.ReadTimeout}, "timeout"),
+        ({"wire_failure": httpx.RemoteProtocolError}, "connection_interrupted"),
         ({"reason": "SAFETY"}, "blocked_or_incomplete"),
         ({"reason": "MAX_TOKENS"}, "output_limit"),
-        ({"version": "gemini-4-carbon-cyber-permissive"}, "unexpected_model"),
+        ({"version": "gemini-4-carbon"}, "unexpected_model"),
     ],
 )
-def test_unusable_responses_are_sanitised_and_not_retried(carbon, fixture_update, reason):
-    provider, calls, fixture = carbon
+def test_unusable_responses_are_sanitised_and_not_retried(hydrogen, fixture_update, reason):
+    provider, calls, fixture = hydrogen
     fixture.update(fixture_update)
-    with pytest.raises(gemini.CarbonUnavailable, match=f"^{reason}$") as failure:
+    with pytest.raises(gemini.HydrogenUnavailable, match=f"^{reason}$") as failure:
         provider.transport.generate("public", "Synthetic test", {"type": "object"})
     assert len(calls) == 1
+    assert failure.value.http_status == fixture_update.get("status")
+    if "wire_failure" in fixture_update:
+        assert failure.value.error_type == fixture_update["wire_failure"].__name__
+        assert "private payload" not in str(failure.value)
     if fixture_update.get("reason"):
         assert failure.value.usage.thinking_tokens == 82
-        assert failure.value.usage.estimated_micro_usd == 2744
         assert failure.value.usage.output == ""
 
 
-def test_missing_adc_and_exhausted_budget_prevent_sdk_requests(carbon, monkeypatch):
-    provider, calls, _ = carbon
-
-    def no_credentials(**kwargs):
-        raise DefaultCredentialsError("secret path")
-
-    monkeypatch.setattr(gemini.google.auth, "default", no_credentials)
-    for expected in ("credentials_unavailable", "budget_exhausted"):
-        with pytest.raises(gemini.CarbonUnavailable, match=f"^{expected}$"):
-            provider.transport.generate("public", "Synthetic test", {"type": "object"})
+def test_confirmation_and_dedicated_key_required_before_sdk_requests(hydrogen):
+    provider, calls, _ = hydrogen
+    settings = provider.transport.settings.model_copy(
+        update={"mmcoe_hydrogen_free_tier_api_key": None}
+    )
+    for confirmed, expected in (
+        (False, "unbilled_adult_project_unconfirmed"),
+        (True, "credentials_unavailable"),
+    ):
+        transport = gemini.HydrogenTransport(settings, confirmed_unbilled_adult_project=confirmed)
+        with pytest.raises(gemini.HydrogenUnavailable, match=f"^{expected}$"):
+            transport.generate("public", "Synthetic test", {"type": "object"})
     assert not calls
 
 
-def test_admissions_http_app_never_constructs_hosted_provider(carbon):
-    _, calls, _ = carbon
+def test_quota_response_stops_further_transport_requests(hydrogen):
+    provider, calls, fixture = hydrogen
+    provider.transport.settings.gemini_max_requests = 7
+    fixture["status"] = 429
+    for _ in range(2):
+        with pytest.raises(gemini.HydrogenUnavailable, match="^quota_or_rate_limit$"):
+            provider.transport.generate("public", "Synthetic test", {"type": "object"})
+    assert len(calls) == 1
+
+
+def test_admissions_http_app_never_constructs_hosted_provider(hydrogen):
+    _, calls, _ = hydrogen
     with TestClient(create_app(Settings(llm_provider="gemini"))) as client:
         assert client.get("/api/v1/chat/status").json()["generation"] == "provider_ineligible"
         assert client.app.state.chat.provider is None
     assert not calls
 
 
-def test_carbon_evidence_order_keeps_the_existing_id_contract(carbon):
-    extractive, calls, fixture = carbon
+def test_hydrogen_evidence_order_keeps_the_existing_id_contract(hydrogen):
+    extractive, calls, fixture = hydrogen
     fixture["answer"] = '{"evidence_ids":["E1"]}'
-    provider = gemini.CarbonEvidenceOrderProvider(extractive.transport)
+    provider = gemini.HydrogenEvidenceOrderProvider(extractive.transport)
     blocks = [
         Block(kind="fee", text="First published amount", citations=["S1"]),
         Block(kind="fee", text="Second published amount", citations=["S2"]),

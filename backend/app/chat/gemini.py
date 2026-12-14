@@ -1,4 +1,4 @@
-"""Google Cloud transport for isolated, operator-authorised public-evidence evaluations."""
+"""Google Gemini Developer API transport for isolated, operator-authorised public-evidence evaluations."""
 
 import json
 import re
@@ -6,12 +6,10 @@ from dataclasses import dataclass, replace
 from threading import BoundedSemaphore, Lock
 from typing import Literal
 
-import google.auth
 import httpx
 from google import genai
-from google.auth.exceptions import GoogleAuthError
 from google.genai import errors, types
-from pydantic import Field
+from pydantic import Field, SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 from .contracts import ProviderPlan
@@ -23,71 +21,80 @@ from .generation import (
     ProviderUnavailable,
 )
 
-MODEL = "gemini-4-carbon"
-# US cents per million tokens, December 2026 standard list price. Use uncached input rates.
-RATES = {"global": (400, 2000), "us": (440, 2200), "eu": (440, 2200)}
+MODEL = "gemini-4-hydrogen"
+DEVELOPER_API = "https://generativelanguage.googleapis.com/"
 
 
-class CarbonSettings(BaseSettings):
-    model_config = SettingsConfigDict(env_ignore_empty=True, hide_input_in_errors=True)
+class HydrogenSettings(BaseSettings):
+    model_config = SettingsConfigDict(
+        env_ignore_empty=True, hide_input_in_errors=True, extra="ignore"
+    )
 
-    google_cloud_project: str = Field(pattern=r"^[a-z][a-z0-9-]{4,28}[a-z0-9]$|^[0-9]{6,20}$")
-    google_cloud_location: Literal["global", "us", "eu"] = "global"
-    gemini_model: Literal["gemini-4-carbon"] = MODEL
+    mmcoe_hydrogen_free_tier_api_key: SecretStr | None = None
+    gemini_model: Literal["gemini-4-hydrogen"] = MODEL
     gemini_thinking_level: Literal["LOW", "MEDIUM", "HIGH"] = "MEDIUM"
-    gemini_timeout_seconds: float = Field(36, ge=1, le=60)
+    gemini_timeout_seconds: float = Field(55, ge=1, le=60)
     gemini_max_input_tokens: int = Field(5000, ge=512, le=5000)
     gemini_max_output_tokens: int = Field(1024, ge=128, le=4096)
     gemini_concurrency: int = Field(1, ge=1, le=2)
     gemini_max_requests: int = Field(0, ge=0, le=20)
-    gemini_budget_cents: int = Field(0, ge=0, le=100)
 
 
 @dataclass(frozen=True)
-class CarbonResult(PlanResult):
+class HydrogenResult(PlanResult):
     model_version: str | None = None
     input_tokens: int | None = None
     output_tokens: int | None = None
     thinking_tokens: int | None = None
-    estimated_micro_usd: int | None = None
 
 
-class CarbonUnavailable(ProviderUnavailable):
+class HydrogenUnavailable(ProviderUnavailable):
     """Contains an allowlisted error reason and, when available, usage for the failed attempt."""
 
-    def __init__(self, reason, usage=None):
+    def __init__(self, reason, usage=None, *, http_status=None, error_type=None):
         super().__init__(reason)
         self.usage = usage
+        self.http_status = http_status
+        self.error_type = error_type
 
 
 def provider_error(exc):
     code = getattr(exc, "code", None)
-    if isinstance(exc, httpx.TimeoutException) or code == 504:
+    if isinstance(exc, httpx.TimeoutException):
         return "timeout"
+    if isinstance(exc, (httpx.NetworkError, httpx.RemoteProtocolError)):
+        return "connection_interrupted"
     return {
         400: "request_rejected",
         401: "credentials_invalid",
         403: "access_denied",
         404: "model_or_region_unavailable",
         429: "quota_or_rate_limit",
+        500: "provider_internal",
+        502: "provider_bad_gateway",
+        503: "provider_unavailable",
+        504: "provider_deadline",
     }.get(code, "transport_error")
 
 
-class CarbonTransport:
-    def __init__(self, settings: CarbonSettings):
+class HydrogenTransport:
+    def __init__(
+        self, settings: HydrogenSettings, *, confirmed_unbilled_adult_project: bool = False
+    ):
         self.settings = settings
+        self.confirmed_unbilled_adult_project = confirmed_unbilled_adult_project
         self.slots = BoundedSemaphore(settings.gemini_concurrency)
         self.lock = Lock()
         self.requests = 0
-        self.reserved_micro_usd = 0
+        self.quota_exhausted = False
 
-    def cost(self, input_tokens, output_tokens):
-        # RATES are in cents per million tokens. Round up to whole microdollars.
-        input_rate, output_rate = RATES[self.settings.google_cloud_location]
-        return (input_tokens * input_rate + output_tokens * output_rate + 99) // 100
-
-    def generate(self, context: str, system: str, schema: dict) -> CarbonResult:
+    def generate(self, context: str, system: str, schema: dict) -> HydrogenResult:
         s = self.settings
+        if not self.confirmed_unbilled_adult_project:
+            raise HydrogenUnavailable("unbilled_adult_project_unconfirmed")
+        key = s.mmcoe_hydrogen_free_tier_api_key
+        if not key or not key.get_secret_value().strip():
+            raise HydrogenUnavailable("credentials_unavailable")
         config = types.GenerateContentConfig(
             system_instruction=system,
             response_mime_type="application/json",
@@ -98,42 +105,30 @@ class CarbonTransport:
             ),
             automatic_function_calling=types.AutomaticFunctionCallingConfig(disable=True),
         )
-        # Reserve a conservative text-only estimate including schema, system and framing.
+        # Bound the text-only input estimate including schema, system and framing.
         input_estimate = (
             len(context.encode("utf-8"))
             + len(config.model_dump_json(exclude_none=True).encode("utf-8"))
             + 256
         )
         if input_estimate > s.gemini_max_input_tokens:
-            raise CarbonUnavailable("input_limit")
+            raise HydrogenUnavailable("input_limit")
         if not self.slots.acquire(blocking=False):
-            raise CarbonUnavailable("busy")
+            raise HydrogenUnavailable("busy")
         try:
-            reserve = self.cost(s.gemini_max_input_tokens, s.gemini_max_output_tokens)
             with self.lock:
-                if (
-                    self.requests >= s.gemini_max_requests
-                    or self.reserved_micro_usd + reserve > s.gemini_budget_cents * 10_000
-                ):
-                    raise CarbonUnavailable("budget_exhausted")
-                # A failed or timed-out request may still be billable. Never refund a slot.
+                if self.quota_exhausted:
+                    raise HydrogenUnavailable("quota_or_rate_limit")
+                if self.requests >= s.gemini_max_requests:
+                    raise HydrogenUnavailable("request_limit")
                 self.requests += 1
-                self.reserved_micro_usd += reserve
-
-            try:
-                credentials, _ = google.auth.default(
-                    scopes=["https://www.googleapis.com/auth/cloud-platform"]
-                )
-            except GoogleAuthError:
-                raise CarbonUnavailable("credentials_unavailable") from None
             try:
                 with genai.Client(
-                    enterprise=True,
-                    project=s.google_cloud_project,
-                    location=s.google_cloud_location,
-                    credentials=credentials,
+                    enterprise=False,
+                    api_key=key.get_secret_value(),
                     http_options=types.HttpOptions(
-                        api_version="v1",
+                        api_version="v1beta",
+                        base_url=DEVELOPER_API,
                         timeout=int(s.gemini_timeout_seconds * 1000),
                         retry_options=types.HttpRetryOptions(attempts=1),
                         client_args={"follow_redirects": False},
@@ -142,28 +137,29 @@ class CarbonTransport:
                     response = client.models.generate_content(
                         model=s.gemini_model, contents=context, config=config
                     )
-            except (errors.APIError, httpx.HTTPError, GoogleAuthError) as exc:
-                reason = (
-                    "credentials_invalid"
-                    if isinstance(exc, GoogleAuthError)
-                    else provider_error(exc)
-                )
-                raise CarbonUnavailable(reason) from None
+            except (errors.APIError, httpx.HTTPError) as exc:
+                reason = provider_error(exc)
+                if reason == "quota_or_rate_limit":
+                    with self.lock:
+                        self.quota_exhausted = True
+                raise HydrogenUnavailable(
+                    reason,
+                    http_status=getattr(exc, "code", None),
+                    error_type=type(exc).__name__,
+                ) from None
 
             metadata = response.usage_metadata
             prompt = metadata.prompt_token_count if metadata else None
             output = metadata.candidates_token_count if metadata else None
             thinking = metadata.thoughts_token_count if metadata else None
             total = (metadata.total_token_count or 0) if metadata else 0
-            billed_output = max((output or 0) + (thinking or 0), total - (prompt or 0))
-            usage = CarbonResult(
+            usage = HydrogenResult(
                 "",
                 total,
                 response.model_version,
                 prompt,
                 output,
                 thinking,
-                self.cost(prompt, billed_output) if prompt is not None else None,
             )
             candidates = response.candidates or []
             if len(candidates) != 1 or candidates[0].finish_reason != types.FinishReason.STOP:
@@ -172,20 +168,20 @@ class CarbonTransport:
                     if candidates and candidates[0].finish_reason == types.FinishReason.MAX_TOKENS
                     else "blocked_or_incomplete"
                 )
-                raise CarbonUnavailable(reason, usage)
+                raise HydrogenUnavailable(reason, usage)
             version = usage.model_version
             if version and version != MODEL and not re.fullmatch(rf"{MODEL}-[0-9-]+", version):
-                raise CarbonUnavailable("unexpected_model", usage)
+                raise HydrogenUnavailable("unexpected_model", usage)
             output_text = response.text
             if not output_text or not output_text.strip():
-                raise CarbonUnavailable("missing_output", usage)
+                raise HydrogenUnavailable("missing_output", usage)
             return replace(usage, output=output_text)
         finally:
             self.slots.release()
 
 
-class CarbonProvider(ExtractiveProvider):
-    def __init__(self, transport: CarbonTransport):
+class HydrogenProvider(ExtractiveProvider):
+    def __init__(self, transport: HydrogenTransport):
         self.transport = transport
 
     def generate(self, context: str) -> PlanResult:
@@ -224,10 +220,10 @@ class CarbonProvider(ExtractiveProvider):
         )
 
 
-class CarbonEvidenceOrderProvider:
+class HydrogenEvidenceOrderProvider:
     """Private equivalent of the previous local evidence-ID selector."""
 
-    def __init__(self, transport: CarbonTransport):
+    def __init__(self, transport: HydrogenTransport):
         self.transport = transport
 
     def generate(self, context: str) -> PlanResult:
