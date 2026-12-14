@@ -565,17 +565,26 @@ class KnowledgeService:
         ranked = {}
         similarities = {}
         if request.mode in {"keyword", "hybrid"} and keywords:
-            ranked["keyword"] = list(
-                connection.scalars(
-                    text(f"""SELECT c.id FROM kb_chunk c {chunk_join},
+            keyword_sql = f"""SELECT c.id FROM kb_chunk c {chunk_join},
                 plainto_tsquery('simple', :lexical) AS all_words,
                 (SELECT to_tsquery('simple', string_agg(quote_literal(term), ' | ')) AS tokens
                  FROM unnest(tsvector_to_array(to_tsvector('simple', :lexical))) term) AS any_words
                 WHERE {active} AND c.search_vector @@ any_words.tokens
-                ORDER BY (c.search_vector @@ all_words) DESC, ts_rank_cd(c.search_vector, any_words.tokens) DESC, c.id LIMIT :candidate"""),
-                    params,
+                ORDER BY (c.search_vector @@ all_words) DESC, ts_rank_cd(c.search_vector, any_words.tokens) DESC, c.id LIMIT :candidate"""
+            # Fee-notice searches benefited from materialization in the archive replay.
+            # Retain the existing planner path on other topics, where it had a lower tail.
+            if filters.topic == "regulated_fee":
+                keyword_sql = f"""WITH search_terms AS MATERIALIZED (
+                    SELECT plainto_tsquery('simple', :lexical) AS all_words,
+                           to_tsquery('simple', string_agg(quote_literal(term), ' | ')) AS any_words
+                    FROM unnest(tsvector_to_array(to_tsvector('simple', :lexical))) term
                 )
-            )
+                SELECT c.id FROM kb_chunk c {chunk_join} CROSS JOIN search_terms
+                WHERE {active} AND c.search_vector @@ search_terms.any_words
+                ORDER BY (c.search_vector @@ search_terms.all_words) DESC,
+                         ts_rank_cd(c.search_vector, search_terms.any_words) DESC,
+                         c.id LIMIT :candidate"""
+            ranked["keyword"] = list(connection.scalars(text(keyword_sql), params))
         if request.mode in {"keyword", "hybrid"} and identifiers:
             ranked["identifier"] = list(
                 connection.scalars(

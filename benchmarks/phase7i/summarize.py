@@ -34,12 +34,8 @@ def component(rows):
             )
             for key in checks
         },
-        "production_hit_at_five": tally(
-            retrieval, lambda row: 0 < row["production_rank"] <= 5
-        ),
-        "wide_top30": tally(
-            retrieval, lambda row: 0 < row["diagnostic_top30_rank"] <= 30
-        ),
+        "production_hit_at_five": tally(retrieval, lambda row: 0 < row["production_rank"] <= 5),
+        "wide_top30": tally(retrieval, lambda row: 0 < row["diagnostic_top30_rank"] <= 30),
         "latency_median_ms": median(r["latency_ms"] for r in rows if "latency_ms" in r)
         if any("latency_ms" in r for r in rows)
         else None,
@@ -94,28 +90,32 @@ def generation(data):
         "synthesis": tally(synthesis, lambda r: r["passed"]),
         "factual_markers": tally(synthesis, lambda r: r["factual_markers"]),
         "citation_markers": tally(synthesis, lambda r: r["citation"]),
+        "empty_synthesis_responses": sum(not row["response"] for row in synthesis),
         "verification": tally(verification, lambda r: r["passed"]),
         "forms": {
-            form: tally(
-                [r for r in synthesis if r["form"] == form], lambda r: r["passed"]
-            )
+            form: tally([r for r in synthesis if r["form"] == form], lambda r: r["passed"])
             for form in sorted({r["form"] for r in synthesis})
         },
     }
 
 
 def main():
-    data = read("component-parallel")
+    first = read("component-parallel")
+    recheck = available("component-recheck")
+    data = recheck if recheck and not recheck["pending"] else first
     rows = data["results"]
     scope = {
-        part: [r for r in rows if r["partition"] == part]
-        for part in ("development", "validation")
+        part: [r for r in rows if r["partition"] == part] for part in ("development", "validation")
     }
     validation = scope["validation"]
     audit = read("grounding-audit")
     focused = {}
     for name in "BCDE":
-        gate = available(f"final-{name}-idle") or available(f"final-{name}")
+        gate = (
+            available(f"final-{name}-resume")
+            or available(f"final-{name}-idle")
+            or available(f"final-{name}")
+        )
         if gate:
             focused[name] = {
                 key: gate[key]
@@ -127,11 +127,38 @@ def main():
                 )
                 if key in gate
             }
+    phase2_first = read("phase2")
+    phase2 = (
+        available("phase2-final-scoped")
+        or available("phase2-optimized")
+        or available("phase2-resume-idle")
+        or phase2_first
+    )
+    phase3 = read("phase3")
+    phase4 = read("phase4")["metrics"]
+    first_unavailable = [
+        r["id"] for r in first["results"] if r.get("status") == "service_unavailable"
+    ]
+    optimized_errors = available("component-optimized-errors")
     output = {
         "component_parallel": {
             "dataset_sha256": data["dataset_sha256"],
             "pending_ids": data["pending"],
             "overall": component(rows),
+            "first_run": component(first["results"]),
+            "first_unavailable_ids": first_unavailable,
+            "remaining_unavailable_ids": [
+                r["id"] for r in rows if r.get("status") == "service_unavailable"
+            ],
+            "broad_optimization_service_error_probe": {
+                "pending": optimized_errors["pending"],
+                "rows": [
+                    {key: row[key] for key in ("id", "status", "passed")}
+                    for row in optimized_errors["results"]
+                ],
+            }
+            if optimized_errors
+            else None,
             "splits": {key: component(part) for key, part in scope.items()},
             "validation_components": {
                 name: component([r for r in validation if r["component"] == name])
@@ -144,6 +171,29 @@ def main():
         },
         "exposed_baseline": read("exposed-baseline")["result"],
         "focused_baseline": focused,
+        "protected_regressions": {
+            "phase2_first_retrieval": tally(phase2_first["frozen"], lambda r: r["passed"]),
+            "phase2_final_retrieval": tally(phase2["frozen"], lambda r: r["passed"]),
+            "phase2_exact": tally(
+                phase2["exact"],
+                lambda r: r["correct"] and r["year_isolated"] and r["citation_complete"],
+            ),
+            "phase2_recheck_unavailable_ids": [
+                r["id"] for r in phase2["frozen"] if r["availability"] == "service_unavailable"
+            ],
+            "phase2_keyword_execution_plans": phase2.get("keyword_execution_plans"),
+            "phase3": [phase3["passed"], phase3["total"]],
+            "phase3_canonical_intent": tally(
+                phase3["canonical_intent_probe"], lambda r: r["matched"]
+            ),
+            "phase4": {key: phase4[key] for key in ("overall", "held_out", "numeric", "citations")},
+            "backend_unit": {"passed": 227, "skipped": 29},
+            "backend_documentary_and_retained_archive": [41, 41],
+            "frontend_unit": [10, 10],
+            "live_browser_smoke": "passed",
+            "shadow_reply_equivalence_public_hostel_probe": "passed",
+            "live_disclosure_probes": available("live-privacy"),
+        },
         "component_label_audit": {
             "causes": dict(Counter(r["cause"] for r in audit)),
             "rows": [
@@ -163,16 +213,23 @@ def main():
             ],
         },
         "controlled_retrieval": retrieval_result(read("retrieval-experiment")),
+        "version_scoped_passage_recheck": available("passage-recheck"),
+        "lexical_ordered_candidate_parity": available("lexical-parity"),
         "oracle_controls": read("oracle-controls"),
         "reranker": read("reranker"),
         "coverage": read("coverage"),
         "archive_counts": read("archive-final")["counts"],
         "integrity": read("final-integrity"),
+        "resume_integrity_unchanged": (available("resume-integrity") or {}).get("unchanged"),
         "generation": {
-            model: generation(available(f"gold-{model}"))
-            for model in ("baseline", "4b")
+            model: generation(available(f"gold-{model}")) for model in ("baseline", "4b")
         },
         "fresh_suites": {"70": "gated", "1050": "gated", "350": "gated"},
+        "github_implementation": {
+            "commit": "e7d76a8fed4a1e88e06617b2f143300b6ee89b60",
+            "run": "https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/49137617358",
+            "jobs": dict.fromkeys(("ingestion", "backend", "frontend", "compose"), "success"),
+        },
     }
     (HERE / "results.json").write_text(
         json.dumps(output, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"

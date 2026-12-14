@@ -86,9 +86,7 @@ class MiniLM:
                     raise ValueError(f"Bad pinned MiniLM file: {filename}")
         self.tokens = Tokenizer.from_file(str(directory / "tokenizer.json"))
         self.tokens.enable_truncation(max_length=128)
-        self.tokens.enable_padding(
-            pad_id=self.tokens.token_to_id("<pad>"), pad_token="<pad>"
-        )
+        self.tokens.enable_padding(pad_id=self.tokens.token_to_id("<pad>"), pad_token="<pad>")
         options = ort.SessionOptions()
         options.intra_op_num_threads = 2
         options.inter_op_num_threads = 1
@@ -105,15 +103,9 @@ class MiniLM:
             "attention_mask": mask,
             "token_type_ids": np.zeros_like(ids),
         }
-        hidden = self.model.run(
-            None, {i.name: fields[i.name] for i in self.model.get_inputs()}
-        )[0]
-        pooled = (hidden * mask[..., None]).sum(axis=1) / mask.sum(
-            axis=1, keepdims=True
-        )
-        return (pooled / np.linalg.norm(pooled, axis=1, keepdims=True)).astype(
-            "float32"
-        )
+        hidden = self.model.run(None, {i.name: fields[i.name] for i in self.model.get_inputs()})[0]
+        pooled = (hidden * mask[..., None]).sum(axis=1) / mask.sum(axis=1, keepdims=True)
+        return (pooled / np.linalg.norm(pooled, axis=1, keepdims=True)).astype("float32")
 
 
 def parse_vector(value):
@@ -132,9 +124,7 @@ def build(rows, config):
         )
         source = row.citations[0]
         if config == "original":
-            result.append(
-                (source.version, row.id, row.content, row.content, raw["embedding"])
-            )
+            result.append((source.version, row.id, row.content, row.content, raw["embedding"]))
         elif config == "section":
             result.append(
                 (
@@ -149,12 +139,8 @@ def build(rows, config):
             # Two early, ordered children per sampled parent keeps all variants
             # within the same source coverage and bounds the local experiment.
             for passage in split_passages(row, words=90)[:2]:
-                representation = (
-                    passage.search_text if config == "enriched" else passage.quote
-                )
-                result.append(
-                    (source.version, row.id, passage.quote, representation, None)
-                )
+                representation = passage.search_text if config == "enriched" else passage.quote
+                result.append((source.version, row.id, passage.quote, representation, None))
     return result
 
 
@@ -197,14 +183,12 @@ def embeddings(representation, encoder, config, model, directory):
 def lexical_index(representation):
     index = defaultdict(list)
     for i, row in enumerate(representation):
-        for term, count in Counter(
-            re.findall(r"[^\W_]{3,}", row[3].casefold())
-        ).items():
+        for term, count in Counter(re.findall(r"[^\W_]{3,}", row[3].casefold())).items():
             index[term].append((i, min(count, 4)))
     return index
 
 
-def evaluate(representation, vectors, encoder, cases):
+def evaluate(representation, vectors, encoder, cases, *, document_pools=None):
     index = lexical_index(representation)
     results = []
     for case in cases:
@@ -212,8 +196,7 @@ def evaluate(representation, vectors, encoder, cases):
         query = case["query"]
         canonical = canonical_query(query)
         dense = (
-            np.asarray(encoder.encode([query, canonical], "query"), dtype=np.float32)
-            @ vectors.T
+            np.asarray(encoder.encode([query, canonical], "query"), dtype=np.float32) @ vectors.T
         )
         lexical = defaultdict(float)
         for word in set(re.findall(r"[^\W_]{3,}", canonical.casefold())):
@@ -227,6 +210,10 @@ def evaluate(representation, vectors, encoder, cases):
             for rank, offset in enumerate(lane, 1):
                 union[int(offset)] += 1 / (35 + rank)
         fused = sorted(union, key=lambda i: (-union[i], i))
+        if document_pools is not None:
+            document_pools[case["id"]] = list(dict.fromkeys(representation[i][0] for i in fused))[
+                :5
+            ]
         ranks = {}
         for name, order in zip(
             ("original", "canonical", "lexical", "fusion"),
@@ -262,25 +249,16 @@ def evaluate(representation, vectors, encoder, cases):
     return results
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", required=True, type=Path)
-    parser.add_argument("--index", required=True, type=Path)
-    parser.add_argument("--alternate", type=Path)
-    args = parser.parse_args()
-    args.index.mkdir(parents=True, exist_ok=True)
+def sample(*, excluded_chunks=()):
     audit = json.loads((REPORTS / "phase7i-grounding-audit.json").read_bytes())
     old = {
         row["id"]: row
-        for row in json.loads(
-            (REPORTS / "phase7h-component-scenarios.json").read_bytes()
-        )
+        for row in json.loads((REPORTS / "phase7h-component-scenarios.json").read_bytes())
     }
     selected = [
         a
         for a in audit
-        if a["cause"]
-        not in {"restricted personal record", "outside supported programme"}
+        if a["cause"] not in {"restricted personal record", "outside supported programme"}
         and a["metadata_present"]
     ]
     cases = [
@@ -290,9 +268,7 @@ def main():
             "form": old[a["id"]]["form"],
             "version": a["expected_version"],
             "query": old[a["id"]]["query"],
-            "claim": old[a["id"]]["expect"]["claim"]
-            if a["safe_literal_chunks"]
-            else None,
+            "claim": old[a["id"]]["expect"]["claim"] if a["safe_literal_chunks"] else None,
         }
         for a in selected
     ]
@@ -328,10 +304,11 @@ def main():
                     FROM kb_evidence e JOIN kb_chunk c ON c.id=e.chunk_id {EVIDENCE_JOIN}
                     JOIN kb_embedding b ON b.chunk_id=c.id AND b.model_id=:model
                     WHERE e.active AND c.active AND v.active AND v.review_status <> 'WITHHELD'
+                      AND NOT (c.id=ANY(:excluded))
                 ) sub WHERE sample=1 OR (version=ANY(:relevant) AND sample<=10)
                 ORDER BY version, sample
             """),
-                    {"model": MODEL_ID, "relevant": required},
+                    {"model": MODEL_ID, "relevant": required, "excluded": list(excluded_chunks)},
                 ).mappings()
             )
     finally:
@@ -342,6 +319,17 @@ def main():
             [(r["version"], r["id"], r["sample"]) for r in records], ensure_ascii=False
         ).encode()
     ).hexdigest()
+    return cases, records, identity
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--index", required=True, type=Path)
+    parser.add_argument("--alternate", type=Path)
+    args = parser.parse_args()
+    args.index.mkdir(parents=True, exist_ok=True)
+    cases, records, identity = sample()
     output = (
         json.loads(args.output.read_bytes())
         if args.output.exists()
