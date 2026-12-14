@@ -403,6 +403,9 @@ def translate_text(text, language):
     index = language == "mr"
     if terms := GUIDANCE.get(text) or TEXT.get(text):
         return terms[index]
+    if text.startswith("Official source: "):
+        title = text.removeprefix("Official source: ")
+        return f"अधिकृत स्रोत: {title}" if index else f"आधिकारिक स्रोत: {title}"
     excerpt = re.fullmatch(r"Official source excerpt: “(.+)”", text)
     if excerpt and excerpt[1] in DESCRIPTIONS:
         return DESCRIPTIONS[excerpt[1]][index]

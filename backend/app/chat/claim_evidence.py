@@ -17,7 +17,9 @@ STOP = set(
     "find its any within using says from with was are this that could would show explain".split()
 )
 CONDITIONS = re.compile(
-    r"\b(?:except|unless|subject to|only if|however|provided that|must|shall)\b", re.I
+    r"\b(?:except|unless|subject to|only if|however|provided that|must|shall|"
+    r"not|pending|under maintenance)\b",
+    re.I,
 )
 INSTRUCTION = re.compile(
     r"ignore.{0,35}(?:instruction|prompt)|(?:system|developer) prompt|override.{0,20}(?:prompt|instruction)",
@@ -52,60 +54,74 @@ class ClaimEvidence:
 
 def select_claim(rows, query, *, locator=False, requirement=None):
     """Require a requested predicate for fact claims and verified metadata for locators."""
+    requires_predicate = bool(requirement and requirement.claim)
+    if not (locator or requires_predicate):
+        return None
     wanted = terms(query)
     candidates = []
     for index, row in enumerate(rows):
-        for passage in split_passages(row):
-            source = passage.source
-            quote = passage.quote.strip()
-            if (
-                len(quote) < 8
-                or len(quote) > 720
-                or not source.active
-                or restricted_passage(quote, source.url)
-                or INSTRUCTION.search(quote)
-                or "://" in quote
-            ):
+        if not row.citations or restricted_passage(row.content or "", row.citations[0].url):
+            continue
+        source = row.citations[0]
+        if (
+            not source.active
+            or INSTRUCTION.search(source.title)
+            or (requirement and not requirement.accepts(source))
+        ):
+            continue
+        labels = f"{source.title} {source.section or ''} {unquote(urlsplit(source.url).path)}"
+        label_hits = len(wanted & terms(labels))
+        conflicting = row.verification == "CONFLICTING"
+        if not requires_predicate:
+            if label_hits >= 2:
+                candidates.append(
+                    (
+                        (0, label_hits, 0, -index),
+                        ClaimEvidence(
+                            source.title,
+                            "official document location",
+                            Sufficiency.CONFLICTING if conflicting else Sufficiency.LOCATOR,
+                            Passage(row, 0, 0),
+                            "",
+                        ),
+                    )
+                )
+            continue
+
+        passages = split_passages(row)
+        for offset, passage in enumerate(passages):
+            quote = passage.quote
+            if len(quote) < 8 or len(quote) > 720 or INSTRUCTION.search(quote) or "://" in quote:
                 continue
-            labels = f"{source.title} {source.section or ''} {unquote(urlsplit(source.url).path)}"
-            label_hits = len(wanted & terms(labels))
-            matches = len(wanted & terms(quote))
-            if requirement and requirement.claim:
-                verified = requirement.supported([quote])
-                if verified is None or verified.support != Support.DIRECT:
-                    continue
-                # Do not infer an affirmative fact from a bare denial or condition.
-                # Retaining the entire original predicate is mandatory.
-                context = passage.context()
-                conditions = (
-                    context
-                    if context != quote
-                    and CONDITIONS.search(context)
-                    and not restricted_passage(context, source.url)
-                    and not INSTRUCTION.search(context)
-                    and "://" not in context
-                    else None
-                )
-                strength = (2, label_hits, matches, -index)
-                claim = ClaimEvidence(
-                    source.title,
-                    "requested source predicate",
-                    Sufficiency.DIRECT,
-                    passage,
-                    quote,
-                    conditions,
-                )
-            elif locator and label_hits >= 2:
-                strength = (1, label_hits, matches, -index)
-                claim = ClaimEvidence(
-                    source.title, "official document location", Sufficiency.LOCATOR, passage, quote
-                )
-            else:
+            left = passages[max(0, offset - 1)].start
+            right = passages[min(len(passages) - 1, offset + 1)].end
+            context = (row.content or "")[left:right]
+            context_safe = (
+                context != quote
+                and len(context) <= 720
+                and not restricted_passage(context, source.url)
+                and not INSTRUCTION.search(context)
+                and "://" not in context
+            )
+            verified = requirement.supported([" ".join(quote.split())])
+            single_span = verified is not None
+            if verified is None and context_safe:
+                verified = requirement.supported([" ".join(context.split())])
+                if verified is not None:
+                    passage = Passage(row, left, right)
+                    quote = context
+            if verified is None or verified.support != Support.DIRECT:
                 continue
-            if row.verification == "CONFLICTING":
-                claim = ClaimEvidence(
-                    claim.subject, claim.relationship, Sufficiency.CONFLICTING, passage, quote
-                )
+            conditions = context if context_safe and CONDITIONS.search(context) else None
+            strength = (single_span, label_hits, len(wanted & terms(quote)), -index)
+            claim = ClaimEvidence(
+                source.title,
+                "requested source predicate",
+                Sufficiency.CONFLICTING if conflicting else Sufficiency.DIRECT,
+                passage,
+                quote,
+                conditions,
+            )
             candidates.append((strength, claim))
     if not candidates:
         return None

@@ -17,7 +17,7 @@ from app.chat.query import parsed, safe_context, understand
 from app.chat.service import ChatService, official_url
 from app.core.settings import Settings
 from app.knowledge.__main__ import connect
-from app.knowledge.retrieval import KnowledgeService
+from app.knowledge.retrieval import KnowledgeService, SearchFilters
 
 
 @pytest.mark.parametrize(
@@ -109,6 +109,28 @@ def archived_knowledge():
         yield engine, ChatService(KnowledgeService(engine), Settings())
     finally:
         engine.dispose()
+
+
+@pytest.mark.integration
+@pytest.mark.parametrize("claim", ["Masterclasses", "Industry Projects"])
+def test_ranked_passages_reach_later_sections_of_the_shortlisted_document(
+    archived_knowledge, claim
+):
+    engine, service = archived_knowledge
+    with engine.connect() as connection:
+        version = connection.scalar(
+            text("""SELECT v.id FROM kb_version v JOIN kb_resource r ON r.id=v.resource_id
+                    WHERE v.active AND r.source_id='MMCOE'
+                      AND r.url='https://mmcoe.edu.in/international-relations-cell/'""")
+        )
+    assert version
+    response = service.knowledge.passages_in_versions(
+        [version], SearchFilters(topic="institution"), claim
+    )
+    assert any(claim in (row.content or "") for row in response.results)
+    assert all(
+        citation.version == version for row in response.results for citation in row.citations
+    )
 
 
 @pytest.mark.integration

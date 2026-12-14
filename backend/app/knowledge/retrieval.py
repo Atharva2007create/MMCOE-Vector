@@ -12,6 +12,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 
 from .common import search_form
+from .disclosure import restricted_passage
 from .terminology import aliases_for, requires_confirmation
 
 Mode = Literal["keyword", "semantic", "hybrid", "structured"]
@@ -433,6 +434,48 @@ class KnowledgeService:
         self.engine = engine
         self.encoder = encoder
 
+    def passages_in_versions(self, versions, filters: SearchFilters, query=""):
+        """Read a bounded set of original passages from already shortlisted versions."""
+        versions = tuple(dict.fromkeys(versions))[:3]
+        if not versions:
+            return SearchResponse(availability="no_match")
+        where, params = query_conditions(filters)
+        try:
+            with self.engine.connect() as connection:
+                rows = list(
+                    connection.execute(
+                        text(f"""WITH terms AS MATERIALIZED (
+                        SELECT to_tsquery('simple', string_agg(quote_literal(term), ' | ')) AS query
+                        FROM unnest(tsvector_to_array(to_tsvector('simple', :query))) term
+                    ), scoped AS (
+                        SELECT {CITATION_SELECT}, c.id, c.body,
+                            row_number() OVER (PARTITION BY v.id
+                                ORDER BY ts_rank_cd(to_tsvector('simple', c.body), terms.query)
+                                         DESC NULLS LAST, e.page NULLS LAST, e.table_no NULLS LAST,
+                                         e.row_no NULLS LAST, e.id) AS position
+                        FROM kb_evidence e JOIN kb_chunk c ON c.id=e.chunk_id {EVIDENCE_JOIN}
+                        CROSS JOIN terms
+                        WHERE {where} AND c.active AND v.id=ANY(:versions)
+                    ) SELECT * FROM scoped WHERE position<=64 ORDER BY position, version"""),
+                        {**params, "versions": list(versions), "query": query[:320]},
+                    ).mappings()
+                )
+        except SQLAlchemyError:
+            return SearchResponse(availability="service_unavailable")
+        items = [
+            EvidenceResult(
+                id=row["id"],
+                type="chunk",
+                verification=row["review_status"],
+                academic_year=row["academic_year"],
+                content=row["body"],
+                citations=[Citation.model_validate(row)],
+            )
+            for row in rows
+            if not restricted_passage(row["body"], row["url"])
+        ]
+        return SearchResponse(availability="available" if items else "no_match", results=items)
+
     def search(self, request: SearchRequest) -> SearchResponse:
         filters = request.filters
         exact = (
@@ -518,7 +561,6 @@ class KnowledgeService:
         ]
 
     def documents(self, connection, request):
-        from .disclosure import restricted_passage
         from .document_catalog import (
             DEPARTMENT_PATHS,
             DOCUMENT_IDENTITIES,

@@ -670,32 +670,56 @@ class ChatService:
             lanes.append(
                 self.lookup(probe, "keyword", fields, reference, limit=12, identity=identity)
             )
-            pool = versioned_union(lanes)
-            pool = [
-                row
-                for row in pool
-                if scope.accepts(row.citations)
-                and (not identity or identity.accepts(row.citations[0]))
-                and (not requirement or requirement.accepts(row.citations[0]))
-                and (
-                    not (p.year and scope.document_type)
-                    or compatible_academic_year(row.citations[0], p.year)
+
+            def applicable(row):
+                source = row.citations[0]
+                return (
+                    source.active
+                    and source.source in DOC_AUTHORITY[topic]
+                    and official_url(source.url, source.source)
+                    and scope.accepts(row.citations)
+                    and (not identity or identity.accepts(source))
+                    and (not requirement or requirement.accepts(source))
+                    and (not p.year or compatible_academic_year(source, p.year))
                 )
-            ]
+
+            pool = [row for row in versioned_union(lanes) if applicable(row)]
             claim = select_claim(pool, reference, locator=locate, requirement=requirement)
+            inspected = 0
+            if claim is None and pool and requirement and requirement.claim and probe.calls < 8:
+                versions = list(dict.fromkeys(row.citations[0].version for row in pool))[:3]
+                probe.calls += 1
+                supplemental = self.knowledge.passages_in_versions(
+                    versions, SearchFilters(**fields), requirement.search_terms
+                )
+                if supplemental.availability == "service_unavailable":
+                    probe.outages += 1
+                scoped = [
+                    row
+                    for row in supplemental.results
+                    if row.citations[0].version in versions and applicable(row)
+                ]
+                inspected = len(scoped)
+                claim = select_claim(scoped, reference, requirement=requirement)
             if shadow:
                 logging.getLogger(__name__).debug(
-                    "documentary shadow candidates=%s support=%s",
+                    "documentary shadow candidates=%s scoped_passages=%s support=%s",
                     len(pool),
+                    inspected,
                     claim.sufficiency.value if claim else "insufficient",
                 )
             else:
                 if claim and claim.sufficiency == Sufficiency.CONFLICTING:
                     e.conflict = True
                 elif claim:
+                    message = (
+                        f"Official source: {claim.subject}"
+                        if claim.sufficiency == Sufficiency.LOCATOR
+                        else f"Official source excerpt: “{claim.verified_text}”"
+                    )
                     e.add(
                         kind,
-                        f"Official source excerpt: “{claim.verified_text}”",
+                        message,
                         [claim.passage.row],
                     )
                 else:
