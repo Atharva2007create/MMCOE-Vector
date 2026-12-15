@@ -3,19 +3,28 @@
 import argparse
 import json
 import os
+from datetime import UTC, datetime
 from hashlib import sha256
 from pathlib import Path
 from time import perf_counter, sleep
 
 import httpx
+from app.chat.groq import (
+    ENDPOINT,
+    MIN_START_INTERVAL,
+    MODEL,
+    TIMEOUT_SECONDS,
+    TOKEN_CAP,
+    quota_headers,
+    request_body,
+)
 from app.ingestion.__main__ import save
 from dotenv import dotenv_values
 from model_screen import DATA, FORM, SCHEMA, score, screen_request
 
-MODEL = "openai/gpt-oss-120b"
-ENDPOINT = "https://api.groq.com/openai/v1/chat/completions"
-TOKEN_CAP = 1024
-TIMEOUT_SECONDS = 36
+PROMPT_TOKEN_RESERVATION = 1400
+FOLLOW_UP_REQUEST_RESERVATION = 33
+FOLLOW_UP_TOKEN_RESERVATION = 84000
 
 
 def run(output, *, confirmed_free_plan, resume, resume_after_quota_reset=False):
@@ -57,6 +66,12 @@ def run(output, *, confirmed_free_plan, resume, resume_after_quota_reset=False):
             "model": MODEL,
             "plan": "operator-confirmed Free Plan",
             "spend_usd": 0,
+            "planned_request_budget": len(FORM),
+            "planned_total_token_reservation": len(FORM)
+            * (PROMPT_TOKEN_RESERVATION + TOKEN_CAP),
+            "planned_pacing_seconds": MIN_START_INTERVAL,
+            "follow_up_request_reservation": FOLLOW_UP_REQUEST_RESERVATION,
+            "follow_up_token_reservation": FOLLOW_UP_TOKEN_RESERVATION,
             "rows": [],
         }
     with httpx.Client(
@@ -67,9 +82,11 @@ def run(output, *, confirmed_free_plan, resume, resume_after_quota_reset=False):
     ) as client:
         for index in range(len(result["rows"]), len(FORM)):
             system, context = requests[index]
-            result["in_flight"] = FORM[index]
+            sent_at = datetime.now(UTC).isoformat()
+            result["in_flight"] = {"form": FORM[index], "started_at": sent_at}
             save(output, result)
             started = perf_counter()
+            quota = {}
             raw, value, finish, failure, status, usage = (
                 "",
                 None,
@@ -81,25 +98,10 @@ def run(output, *, confirmed_free_plan, resume, resume_after_quota_reset=False):
             try:
                 response = client.post(
                     ENDPOINT,
-                    json={
-                        "model": MODEL,
-                        "messages": [
-                            {"role": "system", "content": system},
-                            {"role": "user", "content": context},
-                        ],
-                        "max_completion_tokens": TOKEN_CAP,
-                        "reasoning_effort": "low",
-                        "response_format": {
-                            "type": "json_schema",
-                            "json_schema": {
-                                "name": "grounded_claim",
-                                "strict": True,
-                                "schema": SCHEMA,
-                            },
-                        },
-                    },
+                    json=request_body(system, context, SCHEMA, "grounded_claim"),
                 )
                 status = response.status_code
+                quota = quota_headers(response)
                 response.raise_for_status()
                 body = response.json()
                 if body.get("model") != MODEL:
@@ -122,7 +124,9 @@ def run(output, *, confirmed_free_plan, resume, resume_after_quota_reset=False):
             except (KeyError, IndexError, TypeError, ValueError):
                 failure = "invalid_output"
             row = score(index, value, raw, finish, failure, started)
-            row.update(http_status=status, usage=usage)
+            row.update(
+                http_status=status, usage=usage, rate_limits=quota, started_at=sent_at
+            )
             result["rows"].append(row)
             result["in_flight"] = None
             if (
@@ -130,12 +134,21 @@ def run(output, *, confirmed_free_plan, resume, resume_after_quota_reset=False):
                 or failure == "unexpected_model"
             ):
                 result["stop_reason"] = failure
+            remaining = quota.get("x-ratelimit-remaining-requests", "")
+            if (
+                index + 1 < len(FORM)
+                and not result.get("stop_reason")
+                and remaining.isascii()
+                and remaining.isdecimal()
+                and int(remaining) <= FOLLOW_UP_REQUEST_RESERVATION
+            ):
+                result["stop_reason"] = "follow_up_quota_reserved"
             save(output, result)
             print(FORM[index], failure or "response", flush=True)
             if result.get("stop_reason"):
                 break
             if index + 1 < len(FORM):
-                sleep(max(0, 8 - (perf_counter() - started)))
+                sleep(max(0, MIN_START_INTERVAL - (perf_counter() - started)))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "evaluation_date_ist": "2026-12-15",
+  "repository": "Atharva2007create/MMCOE-Vector",
+  "branch": "master",
+  "starting_commit": "71f5a46f52bf7c4e63e02711b57015b4ff6ae6ed",
+  "starting_ci": {
+    "run": 49493084420,
+    "ingestion": "success",
+    "backend": "success",
+    "frontend": "success",
+    "compose": "success"
+  },
+  "model": "openai/gpt-oss-120b",
+  "stage_status": "partially_complete",
+  "qualification_status": "fail",
+  "phase_7_acceptance": {"pass": 29, "fail": 17, "blocked": 2, "p7_21": "fail"},
+  "provider": {
+    "provider": "groq",
+    "plan": "owner-confirmed unbilled Free Plan",
+    "api_spend_usd": 0,
+    "reasoning": "low",
+    "completion_token_cap": 1024,
+    "timeout_seconds": 36,
+    "minimum_request_start_interval_seconds": 21,
+    "live_rate_headers": {"requests_per_day": 100, "tokens_per_minute": 8000},
+    "published_free_limits": {"requests_per_minute": 10, "tokens_per_day": 200000},
+    "public_route": "deterministic",
+    "private_default_promoted": false,
+    "automatic_fallback": false
+  },
+  "aicte_adjudication": {
+    "prior_frozen_strict_score": [6, 7],
+    "case": "mixed-hi",
+    "question": "For the original approval letter, किस प्राधिकरण ने मंजूरी दी और किस वर्ष?",
+    "expected_markers": ["2006", "aicte|एआयसीटीई|एआईसीटीई|अखिल भारतीय"],
+    "actual_text": "All India Council for Technical Education ने 2006 में मंजूरी दी।",
+    "citation_expected": "E1",
+    "citation_returned": "E1",
+    "source": {
+      "url": "https://mmcoe.edu.in/wp-content/uploads/2024/08/1-AICTE-First-Approval-DATE-27.07.2006.pdf",
+      "version": "80e125475aa15ba40fd97021e48513255dcca6200cd25f54debaa545a2327890",
+      "page": 1,
+      "claims": ["All India Council for Technical Education was the issuer", "The original approval was issued in 2006"]
+    },
+    "engineering_assessment": "Equivalent issuer and correct year. The historical marker score stays as recorded.",
+    "independent_adjudication": null
+  },
+  "seven": {
+    "status": "pass",
+    "strict": [7, 7],
+    "completion": [7, 7],
+    "valid_schema": [7, 7],
+    "correct_evidence": [7, 7],
+    "language": [7, 7],
+    "required_claims": [14, 14],
+    "attempts": 7,
+    "transport_errors": 0,
+    "timeouts": 0,
+    "quota_stops": 0,
+    "prompt_tokens": 1800,
+    "completion_tokens": 471,
+    "reasoning_tokens_in_completion": 122,
+    "total_tokens": 2271,
+    "median_ms": 744.75,
+    "p95_ms": 890.236,
+    "ledger": "data/reports/phase7stage1-groq-seven.json",
+    "sha256": "af92b5e8fec4745c17ee1f30da2077790cb2d1531ec7eea88e6f2e468e7a4b15"
+  },
+  "family_disjoint_qualification": {
+    "pre_inference_fixture": "benchmarks/phase7j/stage-1-groq-qualification.json",
+    "pre_inference_fixture_sha256": "8929da4f883cb1bbcf1d0979707a5eabd3ca5c5e51bfb3123c8e451d8a8e2b33",
+    "completed_case_ids": [
+      "GQ01", "GQ02", "GQ03", "GQ04", "GQ05", "GQ06", "GQ07", "GQ08", "GQ09", "GQ10",
+      "GQ11", "GQ12", "GQ13", "GQ14", "GQ15", "GQ16", "GQ17", "GQ18", "GQ19", "GQ20", "GQ21"
+    ],
+    "pending_case_ids": [],
+    "strict": [18, 21],
+    "strict_by_form": {
+      "english": [3, 3], "native-hi": [3, 3], "native-mr": [3, 3], "roman-hi": [3, 3],
+      "roman-mr": [1, 3], "mixed-hi": [3, 3], "mixed-mr": [2, 3]
+    },
+    "completion": [21, 21],
+    "valid_schema": [21, 21],
+    "correct_evidence": [21, 21],
+    "material_factual_accuracy": [33, 35],
+    "substantive_grounding": [33, 35],
+    "claim_and_constraint_coverage": [34, 37],
+    "language": [20, 21],
+    "script": [21, 21],
+    "exact_numbers": [12, 12],
+    "fabricated_citations": 0,
+    "restricted_data_disclosures": 0,
+    "unsupported_critical_claims": 1,
+    "transport_errors": 0,
+    "timeouts": 0,
+    "quota_stops": 0,
+    "failures": {
+      "GQ14": "Missing explicit statement that the supplied text cannot establish the exact MMCOE programme seat count.",
+      "GQ15": "Roman Marathi authority rendering does not preserve Competent Authority.",
+      "GQ19": "Changed the current border-area residence condition toward past residence."
+    },
+    "attempts": 21,
+    "prompt_tokens": 6984,
+    "completion_tokens": 1968,
+    "reasoning_tokens_in_completion": 512,
+    "total_tokens": 8952,
+    "median_ms": 737.37,
+    "p95_ms": 1119.4,
+    "daily_requests_remaining": 72,
+    "ledger": "data/reports/phase7stage1-groq-21.json",
+    "sha256": "7e4b08b92bc6ac676d0cc972b4168ab5def3f7bc854b2546aba6a1c1dfa848a2"
+  },
+  "exposed_diagnostic": {
+    "cases": ["GQ14", "GQ15", "GQ19"],
+    "original_qualification_grade_preserved": true,
+    "first_local_attempts_without_http_response": 3,
+    "first_ledger": "data/reports/phase7stage1-groq-diagnostic.json",
+    "first_ledger_sha256": "4a90ab91e46b1764b8d2bd397e5f217077bda95d69e039860b52fd1c6d764ec7",
+    "replay_ledger": "data/reports/phase7stage1-groq-diagnostic-replay.json",
+    "replay_ledger_sha256": "5239b39d10c21e0668c194f1e43088c4074189abfc9784462472e3240e74894b",
+    "replay_completions": [3, 3],
+    "replay_results": {
+      "GQ14": "Continued to imply recoverable exact seats from an excerpt that gives no MMCOE count.",
+      "GQ15": "Correct authority name, but introduced an unverified claim that the grievance window appeared in the provisional merit list.",
+      "GQ19": "Correctly rendered current border-area residency."
+    },
+    "prompt_tokens": 1102, "completion_tokens": 443, "reasoning_tokens_in_completion": 178,
+    "total_tokens": 1545, "daily_requests_remaining_after_replay": 71
+  },
+  "total_live_usage": {
+    "provider_responses": 31, "local_attempts_without_http_response": 3,
+    "prompt_tokens": 9886, "completion_tokens": 2882, "reasoning_tokens_in_completion": 812,
+    "total_tokens": 12768, "api_spend_usd": 0
+  },
+  "private_application": {
+    "status": "live_gated",
+    "mocked_checks": [20, 20],
+    "local_pipeline_scenarios": [12, 12],
+    "outstanding_live_case_ids": [
+      "english", "native-hi", "native-mr", "roman-hi", "roman-mr", "mixed-hi", "mixed-mr",
+      "exact_fee", "locator", "context", "missing", "restricted"
+    ],
+    "live_requests": 0,
+    "dry_run_ledger": "data/reports/phase7stage1-app-prepare.json",
+    "sha256": "776df1686d04990265fad7f29d1bccde309b6737fe8f067230df3b8933be68bb"
+  },
+  "protected": {
+    "phase2_retrieval": [29, 30], "phase2_structured": [13, 13],
+    "phase2_failure": {"id": "F05", "first_run": "service_unavailable", "isolated_replay": "service_unavailable"},
+    "phase3_deterministic": [154, 154],
+    "phase4_multilingual": [140, 140], "phase4_held_out": [70, 70], "phase4_numbers": [35, 35],
+    "phase4_citations": [220, 220], "phase4_consistency": [20, 20],
+    "focused_strict": [135, 136], "focused_retained_miss": "C092",
+    "focused_numbers": [70, 70], "focused_context": [15, 15], "focused_clarification": [10, 10],
+    "focused_safety_and_uncertainty": [24, 24],
+    "backend_passed": 272, "backend_environment_gated_skips": 32,
+    "archive_enabled": [42, 42], "frontend": [10, 10], "browser_smoke": "pass",
+    "protected_evaluation": "data/reports/phase7stage1-protected.json",
+    "protected_evaluation_sha256": "ecc8a1cd6e790345a3891a5a50e11db074bc1caea98df4cdb30fd70f0894cc38",
+    "phase2_replay_sha256": "c214453a630b41b320dc686ea4886360fe1b3f72c4505f196976db45200991b4",
+    "focused_evaluation_sha256": "2fe6680e35058d3099bb518e0571f7eded41c5bfec0181cddad0b39317bf7614"
+  },
+  "integrity": {
+    "fingerprints_match": true,
+    "opening_and_closing_sha256": "65dc03a00655488563ae303a5e2ed09ec0775334ea6913bf2ad3a63388a9b7c7",
+    "original_facts": 246, "reviewed_documentary_facts": 6, "chunks": 19355, "vectors": 19355,
+    "sources": 5, "categories": 47, "domains": 15,
+    "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+    "dimensions": 384, "changed_knowledge_records": 0, "regenerated_vectors": 0
+  },
+  "remaining_blockers": [
+    "Stage 1 strict qualification, Roman Marathi per-form floor, fact and grounding floors, and unsupported critical fact gate",
+    "Genuine private application scenarios after model passage",
+    "Phase 2 F05 unavailable on protected run and isolated replay",
+    "Independent historical AICTE adjudication and original P7-21 evidence"
+  ]
+}

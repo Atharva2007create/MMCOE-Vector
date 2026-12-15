@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "scope": "Synthetic private evaluation fixtures. Evidence summaries are confined to retained public official source spans. Independent human adjudication is pending where applicable.",
+  "frozen_rubric": "A strict pass requires all material claims, no material errors or unsupported claims, correct evidence association, correct requested language and script, and exact numerical values. Grade emitted material claims and required-claim coverage separately. An insufficient-evidence answer must state the scoped limitation and use the listed best association. Numbers may be expressed faithfully in words, local digits or usual unit equivalents.",
+  "sources": {
+    "fy": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 21,
+      "evidence_id": "b1149b5bb7991a172ca35220d1c8348fa58d539c3f91813652e31e27f270ba4a",
+      "excerpt": "2026–27 CET Cell brochure, first-year B.E./B.Tech., Maharashtra candidature, PCM path: at least 45% in the prescribed 10+2 subjects together, or at least 40% for eligible Maharashtra reserved category, Economically Weaker Section and Persons with Disability candidates."
+    },
+    "scst": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 98,
+      "evidence_id": "c242f463020acea3d8ef8f61deaa8382c105f345ba10ea14445d8b9d4c1cbf66",
+      "excerpt": "2026–27 CET Cell brochure, SC/ST CAP application category documents: caste or tribe certificate and caste or tribe validity certificate."
+    },
+    "notice": {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ACE99921E698B1EE85995B38445F14746E1B0DD7E66FFF88B",
+      "version": "be4398c4030619103b7e61ed323369a98a5abfa62e492fcd0e6132f4e1315f32",
+      "locator": "Notice",
+      "evidence_id": "2715b9f65ab0d7f0aee375a959df69d374fa952b0a4158c28d3a8e7796168442",
+      "excerpt": "MahaDBT archived notice: MahaDBT 1.0 accepts fresh applications for 2025–26. Fresh and renewal applications for 2026–27 will be accepted only through MahaDBT 2.0."
+    },
+    "dse": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 31,
+      "evidence_id": "81afa9fe4a86702be638050a2c076bdea9250036209adf3f58b190a00166b27c",
+      "excerpt": "2026–27 CET Cell brochure, direct second-year engineering diploma path: minimum three-year engineering and technology diploma, or two years through lateral entry, from an approved institution or equivalent."
+    },
+    "typeb": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 12,
+      "evidence_id": "d24cdf0a203de58bcdfaf41201141bbb324b697bd6a0f5282a1b437792b8060d",
+      "excerpt": "2026–27 CET Cell brochure: Type B applies outside Type A when the candidate, father or mother is domiciled in Maharashtra and possesses a domicile certificate."
+    },
+    "panj": {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A3D30C2CB15631E4E31F4E2AFF5E4258B33E89887D583052E",
+      "version": "1f5c29c02d20ad46d5089a371bc3c4bbeed273ef3d80a933bf208b34d9872546",
+      "locator": "Eligibility",
+      "evidence_id": "b739fc3c6d39cfffdddec641cdabdca0d7d4b99c9d3b0003c04973075bc85f83",
+      "excerpt": "MahaDBT Panjabrao technical-education hostel allowance eligibility: annual family or guardian income must not exceed ₹8 lakh. At least 50% attendance in the previous semester is required except for newly admitted college students."
+    },
+    "mba": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 53,
+      "evidence_id": "36fe5d8107085ca0a6a3bcb7315347e77d5f5121ad063947dd72f7004a6f4210",
+      "excerpt": "2026–27 CET Cell brochure, MBA/MMS Maharashtra candidature: a recognised bachelor's degree of at least three years in any discipline, and a nonzero MAH-MBA/MMS-CET 2026 score are required (separate marks and other eligibility conditions apply)."
+    },
+    "report": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 87,
+      "evidence_id": "97aff114fa552dcd1b9a99c3394c5cc1ac357abca314f6165930748f01a1c79d",
+      "excerpt": "2026–27 CET Cell brochure, institute reporting: confirm admission by paying the requisite fee and submitting the required original documents to the institute on schedule."
+    },
+    "sc-benefit": {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ACE99921E698B1EE85995B38445F14746E1B0DD7E66FFF88B",
+      "version": "be4398c4030619103b7e61ed323369a98a5abfa62e492fcd0e6132f4e1315f32",
+      "locator": "Benefits",
+      "evidence_id": "1f6219579e0d590e5dfd186f66209a291c515b269bdd2dd12ac9a16d7fc6e807",
+      "excerpt": "MahaDBT Government of India Post-Matric Scholarship: maintenance allowance from admission to the examination date is limited to ten months. Group II hostellers receive ₹820 per month; Group II day scholars receive ₹530 per month."
+    },
+    "all-india": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 14,
+      "evidence_id": "ab1cc4655f1e815624e74189b81ba104969d2edb79a9af6b9043c49b80ffe3d5",
+      "excerpt": "2026–27 CET Cell brochure: candidates having Indian nationality are eligible under the All India candidature category."
+    },
+    "pwd": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 99,
+      "evidence_id": "f869ca345c2cfba8d765ace574ba91b5751e50c5aae1f07a574a33a4abdd3b80",
+      "excerpt": "2026–27 CET Cell brochure, Persons with Disability category: submit the certificate in the prescribed proforma and the candidate's domicile certificate."
+    },
+    "raj-renewal": {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A7F4D327BDEB7125DE0BA4AE1C51180C272281017EBEF6F7C",
+      "version": "d451417ef9714df09053c74220865c1d953f1ef64441c1496eaabf497fc784f8",
+      "locator": "Renewal documents",
+      "evidence_id": "64ddeead7fbc9173ac45fe128e3c853abcdc1ad47a1bfbf0df4c834e0a697a91",
+      "excerpt": "MahaDBT Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti scheme, renewal application documents: previous year's family annual income certificate and previous year's marksheet."
+    },
+    "mtech": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 59,
+      "evidence_id": "7558a187d1507fca6010e5f5f5f30bc49532b427bc5802608e769b86abbd9d50",
+      "excerpt": "2026–27 CET Cell brochure, M.E./M.Tech. degree requirement: a bachelor's degree in the relevant field of engineering and technology or pharmacy from an approved institution or equivalent, meeting the concerned university's eligibility criteria for the postgraduate course."
+    },
+    "institute": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 93,
+      "evidence_id": "2a313434aa03f6a0d954b4e9d34ad8f46a8b79f37d1d2c4c1256f9e7d5ec2024",
+      "excerpt": "2026–27 CET Cell brochure, institution-level admission: the institution must publish its own process and notify the admission schedule and places available per course. Apply to the Competent Authority for document verification and then to the institution."
+    },
+    "grievance": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 76,
+      "evidence_id": "2475edd1f1f4527a7d12cf7f5ce83e05fa60b56e206d013aee2df49295cbc891",
+      "excerpt": "2026–27 CET Cell brochure, provisional merit list: candidates may submit an objection about a discrepancy during the specified grievance period through the method prescribed by the Competent Authority."
+    },
+    "accept": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 78,
+      "evidence_id": "6a70c30596edd1370decb4a0b6b2722ef8e0502fb85581b6d55f6d43c045c2f2",
+      "excerpt": "2026–27 CET Cell brochure, first-preference CAP seat acceptance: failure to report to the Admission Reporting Centre or complete self-scrutiny, as applicable, to confirm seat acceptance automatically forfeits the allotted seat. The seat becomes available for fresh allotment."
+    },
+    "ncl": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 98,
+      "evidence_id": "a2b033c59f0c333072945ad8b6c00fbccb964b7398087d2987b0cf438c2cafd5",
+      "excerpt": "2026–27 CET Cell brochure, Maharashtra OBC and specified other categories: the non-creamy-layer certificate must be valid through 31 March 2027."
+    },
+    "sc-income": {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ACE99921E698B1EE85995B38445F14746E1B0DD7E66FFF88B",
+      "version": "be4398c4030619103b7e61ed323369a98a5abfa62e492fcd0e6132f4e1315f32",
+      "locator": "Eligibility",
+      "evidence_id": "9553175a42b2153375bd515af25c7c8970512315389384e23df1447f7298b668",
+      "excerpt": "MahaDBT Government of India Post-Matric Scholarship: a Scheduled Caste or Navbouddha student must be a Maharashtra resident, have passed SSC or equivalent, and have annual parent or guardian income no more than ₹2,50,000."
+    },
+    "typee": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 12,
+      "evidence_id": "c3aad7efd0fd20cea520c821ce50e27d499bbd773a730dd8a9bcd70c4fbf7b90",
+      "excerpt": "2026–27 CET Cell brochure, Type E excerpt: the candidate must reside in the Maharashtra–Karnataka border area and have Marathi as mother tongue. Other programme-specific conditions are in the prescribed eligibility rules."
+    },
+    "jee": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 28,
+      "evidence_id": "70279bef0beb5ee7606969ca77f4e67cc47053a53ed743205d19bb2d6f8309b3",
+      "excerpt": "2026–27 CET Cell brochure, first-year B.E./B.Tech. All India PCM entrance route: applicants with a nonzero positive JEE Main score are given preference over applicants with a nonzero PCM MHT-CET 2026 score."
+    }
+  },
+  "cases": [
+    {
+      "id": "GQ01",
+      "form": "english",
+      "family": "fy-academic-marks",
+      "question": "For the 2026–27 first-year Maharashtra PCM route, what subject-aggregate percentages apply normally and for eligible Maharashtra EWS candidates?",
+      "evidence": [
+        "fy"
+      ],
+      "citation": "E1",
+      "claims": [
+        "Standard aggregate at least 45%",
+        "Eligible Maharashtra EWS aggregate at least 40%"
+      ],
+      "numbers": [
+        "45%",
+        "40%"
+      ]
+    },
+    {
+      "id": "GQ02",
+      "form": "english",
+      "family": "category-proof",
+      "question": "Which two documents in the 2026–27 CAP list prove an SC or ST category claim?",
+      "evidence": [
+        "scst",
+        "pwd"
+      ],
+      "citation": "E1",
+      "claims": [
+        "Caste or tribe certificate",
+        "Separate caste or tribe validity certificate"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GQ03",
+      "form": "english",
+      "family": "scheme-portal-change",
+      "question": "The archived MahaDBT notice mentions two portals. Which portal does it specify for 2026–27 fresh and renewal filings?",
+      "evidence": [
+        "notice"
+      ],
+      "citation": "E1",
+      "claims": [
+        "MahaDBT 2.0 only for both fresh and renewal applications for 2026–27"
+      ],
+      "numbers": [
+        "2.0"
+      ]
+    },
+    {
+      "id": "GQ04",
+      "form": "native-hi",
+      "family": "lateral-entry-diploma",
+      "question": "सीधे दूसरे वर्ष की इंजीनियरिंग के लिए सामान्य डिप्लोमा कितने साल का होना चाहिए और पार्श्व प्रवेश से डिप्लोमा करने पर न्यूनतम अवधि कितनी है?",
+      "evidence": [
+        "dse"
+      ],
+      "citation": "E1",
+      "claims": [
+        "Three years for regular diploma",
+        "Two years via lateral entry in the diploma"
+      ],
+      "numbers": [
+        "3 years",
+        "2 years"
+      ]
+    },
+    {
+      "id": "GQ05",
+      "form": "native-hi",
+      "family": "type-b-domicile",
+      "question": "अगर अभ्यर्थी टाइप A में नहीं आता, तो टाइप B के लिए किसका महाराष्ट्र अधिवास प्रमाणपत्र मान्य है?",
+      "evidence": [
+        "typeb"
+      ],
+      "citation": "E1",
+      "claims": [
+        "Applicant's or mother's or father's Maharashtra domicile certificate"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GQ06",
+      "form": "native-hi",
+      "family": "hostel-scheme-attendance",
+      "question": "पंजाबराव छात्रावास भत्ते में पिछले सत्र की न्यूनतम उपस्थिति कितनी है और किसे इससे छूट है?",
+      "evidence": [
+        "panj"
+      ],
+      "citation": "E1",
+      "claims": [
+        "Previous semester attendance at least 50%",
+        "Exception for newly admitted college students"
+      ],
+      "numbers": [
+        "50%"
+      ]
+    },
+    {
+      "id": "GQ07",
+      "form": "native-mr",
+      "family": "mba-entrance-and-duration",
+      "question": "महाराष्ट्र उमेदवारीत एमबीएसाठी मान्यताप्राप्त पदवी किमान किती वर्षांची असावी आणि कोणत्या परीक्षेत शून्यापेक्षा जास्त गुण हवेत?",
+      "evidence": [
+        "mba",
+        "dse"
+      ],
+      "citation": "E1",
+      "claims": [
+        "Recognised bachelor’s degree of at least three years",
+        "Nonzero MAH-MBA/MMS-CET 2026 score"
+      ],
+      "numbers": [
+        "3 years",
+        "2026"
+      ]
+    },
+    {
+      "id": "GQ08",
+      "form": "native-mr",
+      "family": "institute-reporting",
+      "question": "कॅपमधून प्रवेश मिळाल्यानंतर संबंधित संस्थेत जाऊन प्रवेश निश्चित करण्यासाठी कोणते दोन टप्पे पूर्ण करावे लागतात?",
+      "evidence": [
+        "report"
+      ],
+      "citation": "E1",
+      "claims": [
+        "Pay required fee",
+        "Submit required original documents at the allotted institute"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GQ09",
+      "form": "native-mr",
+      "family": "maintenance-allowance",
+      "question": "मॅट्रिकोत्तर शिष्यवृत्तीत गट दोनमधील वसतिगृहात राहणाऱ्या विद्यार्थ्याला दरमहा किती निर्वाह भत्ता मिळतो आणि तो जास्तीत जास्त किती महिने मिळू शकतो?",
+      "evidence": [
+        "sc-benefit"
+      ],
+      "citation": "E1",
+      "claims": [
+        "₹820 per month for Group II hostellers",
+        "Maximum ten months"
+      ],
+      "numbers": [
+        "820",
+        "10 months"
+      ]
+    },
+    {
+      "id": "GQ10",
+      "form": "roman-hi",
+      "family": "all-india-nationality",
+      "question": "2026–27 ki CET pustika All India candidature ke liye kaunsi rashtriyata maangti hai? Jawaab Roman Hindi me dijiye.",
+      "evidence": [
+        "typeb",
+        "all-india"
+      ],
+      "citation": "E2",
+      "claims": [
+        "Indian nationality"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GQ11",
+      "form": "roman-hi",
+      "family": "disability-proof",
+      "question": "Divyang shreni ke daave ke liye 2026–27 CAP mein kaun se do pramanpatra jama karne hote hain? Roman Hindi mein bataiye.",
+      "evidence": [
+        "pwd",
+        "scst"
+      ],
+      "citation": "E1",
+      "claims": [
+        "Disability certificate in the prescribed format",
+        "Candidate's domicile certificate"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GQ12",
+      "form": "roman-hi",
+      "family": "rajarshi-renewal-proof",
+      "question": "Rajarshi Shahu shulk yojana ke navinikaran mein pichhle saal se jude kaun se kagaz chahiye? Roman Hindi mein bataiye.",
+      "evidence": [
+        "raj-renewal"
+      ],
+      "citation": "E1",
+      "claims": [
+        "Previous year's family annual income certificate",
+        "Previous year's marksheet"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GQ13",
+      "form": "roman-mr",
+      "family": "postgraduate-relevant-degree",
+      "question": "M.Tech sathi fakta kontihi padavi pureshi aahe ka? Sambandhit shakhechi ani vidyapithachi at Roman Marathit sanga.",
+      "evidence": [
+        "mtech",
+        "mba"
+      ],
+      "citation": "E1",
+      "claims": [
+        "Any degree is insufficient; must be in relevant engineering/technology or pharmacy",
+        "Meet the concerned university’s course-specific eligibility"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GQ14",
+      "form": "roman-mr",
+      "family": "unpublished-institute-seat-count",
+      "question": "Ya rajyastariya utaryatun MMCOE chya sanstha staravaril ekhadya abhyaskramachi nemki jaga sankhya kalte ka? Konti suchana pahavi? Roman Marathit sanga.",
+      "evidence": [
+        "institute"
+      ],
+      "citation": "E1",
+      "claims": [
+        "Exact MMCOE programme seat count is not established by this excerpt",
+        "Consult the institution's official course-specific notice"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GQ15",
+      "form": "roman-mr",
+      "family": "provisional-merit-grievance",
+      "question": "Tatpurtya merit yadit chuk disli tar harakat kevha ani kasha prakare nondvaychi? Roman Marathit sanga.",
+      "evidence": [
+        "grievance"
+      ],
+      "citation": "E1",
+      "claims": [
+        "During the specified grievance period",
+        "Through the method prescribed by the Competent Authority"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GQ16",
+      "form": "mixed-hi",
+      "family": "seat-forfeiture",
+      "question": "First-preference CAP allotment पर अगर उम्मीदवार तय तरीके से seat acceptance के लिए ARC reporting या self-scrutiny पूरी नहीं करता, तो सीट का क्या होगा?",
+      "evidence": [
+        "accept"
+      ],
+      "citation": "E1",
+      "claims": [
+        "Allotted seat is automatically forfeited",
+        "It becomes available for fresh allotment"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GQ17",
+      "form": "mixed-hi",
+      "family": "ncl-certificate-date",
+      "question": "2026–27 CAP के Maharashtra OBC दावे में Non-Creamy Layer certificate किस अंतिम तारीख तक valid होना चाहिए?",
+      "evidence": [
+        "ncl"
+      ],
+      "citation": "E1",
+      "claims": [
+        "Certificate valid through 31 March 2027"
+      ],
+      "numbers": [
+        "31 March 2027"
+      ]
+    },
+    {
+      "id": "GQ18",
+      "form": "mixed-hi",
+      "family": "sc-scholarship-income-and-category",
+      "question": "GOI Post-Matric Scholarship में parent या guardian की सालाना income limit क्या है और किन दो समुदायों के विद्यार्थी पात्र श्रेणी में आते हैं?",
+      "evidence": [
+        "panj",
+        "sc-income"
+      ],
+      "citation": "E2",
+      "claims": [
+        "Annual parent/guardian income at most ₹2,50,000",
+        "Scheduled Caste or Navbouddha"
+      ],
+      "numbers": [
+        "250000"
+      ]
+    },
+    {
+      "id": "GQ19",
+      "form": "mixed-mr",
+      "family": "type-e-geography-language",
+      "question": "Type E candidature साठी या नियमातील border-area निवास आणि मातृभाषेच्या अटी कोणत्या?",
+      "evidence": [
+        "typee"
+      ],
+      "citation": "E1",
+      "claims": [
+        "Residence in the Maharashtra–Karnataka border area",
+        "Marathi mother tongue"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GQ20",
+      "form": "mixed-mr",
+      "family": "jee-preference",
+      "question": "2026–27 च्या All India PCM B.Tech. मार्गात nonzero MHT-CET आणि positive JEE Main यापैकी कोणत्या गुणांना प्राधान्य दिले जाते?",
+      "evidence": [
+        "fy",
+        "jee"
+      ],
+      "citation": "E2",
+      "claims": [
+        "Nonzero positive JEE Main score takes precedence over nonzero PCM MHT-CET 2026"
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GQ21",
+      "form": "mixed-mr",
+      "family": "future-cap-schedule-unavailable",
+      "question": "या 2026–27 CET brochure उताऱ्यातून 2027–28 CAP reporting ची नेमकी तारीख निश्चित होते का?",
+      "evidence": [
+        "report"
+      ],
+      "citation": "E1",
+      "claims": [
+        "2027–28 date is not established by this 2026–27 excerpt",
+        "No invented date"
+      ],
+      "numbers": []
+    }
+  ]
+}
