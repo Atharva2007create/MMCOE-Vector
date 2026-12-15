@@ -1,0 +1,1678 @@
+{
+  "starting_commit": "29bfb7c1824b92ed07b4970cc4a0c267cacb4191",
+  "evaluation_date_ist": "2026-12-15",
+  "prior_score": {
+    "PASS": 29,
+    "FAIL": 17,
+    "BLOCKED": 2
+  },
+  "implementation_commit": "da1f09f160207c6af6839a07c18e3caa6672c644",
+  "phase": "F",
+  "classification": "PARTIALLY COMPLETE",
+  "score": {
+    "PASS": 29,
+    "FAIL": 17,
+    "BLOCKED": 2
+  },
+  "resume": {
+    "blocking_gates": [
+      "strict model screen",
+      "retrieval and grounding quality",
+      "independent adjudication"
+    ],
+    "independent_order": [
+      70,
+      1050,
+      350
+    ],
+    "no_automatic_paid_route": true
+  },
+  "corpus_sha256": "65dc03a00655488563ae303a5e2ed09ec0775334ea6913bf2ad3a63388a9b7c7",
+  "metrics": {
+    "component_transitions": {
+      "improved": [
+        "parameters-19",
+        "parameters-20",
+        "parameters-22",
+        "parameters-43",
+        "parameters-46",
+        "parameters-47",
+        "parameters-48",
+        "documents-01",
+        "behaviour-31",
+        "behaviour-35"
+      ],
+      "regressed": []
+    },
+    "component_service_unavailable": [
+      "documents-36",
+      "grounding-12",
+      "grounding-22",
+      "grounding-30",
+      "grounding-37"
+    ],
+    "component_isolated_replay": [
+      {
+        "id": "documents-36",
+        "status": "information_unavailable",
+        "passed": false,
+        "production_rank": 1
+      },
+      {
+        "id": "grounding-12",
+        "status": "information_unavailable",
+        "passed": false,
+        "production_rank": 1
+      },
+      {
+        "id": "grounding-22",
+        "status": "answered",
+        "passed": false,
+        "production_rank": 1
+      },
+      {
+        "id": "grounding-30",
+        "status": "service_unavailable",
+        "passed": false,
+        "production_rank": 2
+      },
+      {
+        "id": "grounding-37",
+        "status": "service_unavailable",
+        "passed": false,
+        "production_rank": 1
+      }
+    ],
+    "component_replay_database_errors": [
+      {
+        "class": "QueryCanceled",
+        "sqlstate": "57014"
+      },
+      {
+        "class": "QueryCanceled",
+        "sqlstate": "57014"
+      },
+      {
+        "class": "QueryCanceled",
+        "sqlstate": "57014"
+      },
+      {
+        "class": "QueryCanceled",
+        "sqlstate": "57014"
+      }
+    ],
+    "diagnostic_sample": {
+      "before": 2,
+      "after": 7,
+      "n": 15
+    },
+    "exposed": [
+      66,
+      70
+    ],
+    "full_components": [
+      204,
+      350
+    ],
+    "validation": [
+      76,
+      141
+    ],
+    "component_groups": {
+      "behaviour": [
+        57,
+        70
+      ],
+      "documents": [
+        23,
+        70
+      ],
+      "grounding": [
+        12,
+        70
+      ],
+      "intent": [
+        67,
+        70
+      ],
+      "parameters": [
+        45,
+        70
+      ]
+    },
+    "component_numerical": [
+      91,
+      91
+    ],
+    "component_parameters": [
+      86,
+      91
+    ],
+    "component_language": [
+      273,
+      280
+    ],
+    "component_form": [
+      205,
+      280
+    ],
+    "component_citations": [
+      280,
+      280
+    ],
+    "component_support": [
+      155,
+      231
+    ],
+    "validation_support": [
+      64,
+      98
+    ],
+    "validation_literal": [
+      6,
+      31
+    ],
+    "validation_hit5": [
+      33,
+      54
+    ],
+    "exposed_support": [
+      46,
+      49
+    ],
+    "per_form": {
+      "english": [
+        38,
+        50
+      ],
+      "mixed-hi": [
+        36,
+        50
+      ],
+      "mixed-mr": [
+        30,
+        50
+      ],
+      "native-hi": [
+        16,
+        50
+      ],
+      "native-mr": [
+        16,
+        50
+      ],
+      "roman-hi": [
+        34,
+        50
+      ],
+      "roman-mr": [
+        34,
+        50
+      ]
+    },
+    "groq": {
+      "model": "openai/gpt-oss-120b",
+      "strict": [
+        6,
+        7
+      ],
+      "schema": [
+        7,
+        7
+      ],
+      "evidence_id": [
+        7,
+        7
+      ],
+      "markers": [
+        6,
+        7
+      ],
+      "engineer_grounded": [
+        7,
+        7
+      ],
+      "median_ms": 682.83,
+      "p95_ms": 851.41,
+      "total_tokens": 2310,
+      "requests": 8,
+      "spend_usd": 0
+    }
+  },
+  "protected": {
+    "phase2": {
+      "retrieval": [
+        30,
+        30
+      ],
+      "exact": [
+        13,
+        13
+      ],
+      "failures": []
+    },
+    "phase3": [
+      154,
+      154
+    ],
+    "phase4": {
+      "overall": [
+        140,
+        140
+      ],
+      "held_out": [
+        70,
+        70
+      ],
+      "numeric": [
+        35,
+        35
+      ],
+      "citations": [
+        220,
+        220
+      ],
+      "consistency_groups": [
+        20,
+        20
+      ]
+    },
+    "focused": [
+      135,
+      136
+    ],
+    "focused_failures": [
+      "C092"
+    ],
+    "focused_numeric": [
+      70,
+      70
+    ],
+    "focused_context": [
+      15,
+      15
+    ],
+    "focused_clarification": [
+      10,
+      10
+    ],
+    "focused_safety_uncertainty": [
+      24,
+      24
+    ],
+    "backend": {
+      "passed": 252,
+      "skipped": 32
+    },
+    "retained_archive": [
+      42,
+      42
+    ],
+    "frontend": [
+      10,
+      10
+    ],
+    "live_browser": "PASS"
+  },
+  "controlled_comparisons": [
+    {
+      "id": "parameters-19",
+      "before": {
+        "status": "clarification_required",
+        "failures": [
+          "status",
+          "parameters",
+          "supporting_source",
+          "numeric"
+        ],
+        "grade": false,
+        "parameters": {
+          "year": "2026-27",
+          "programme": "B.Tech",
+          "branches": [
+            "Electrical Engineering"
+          ],
+          "route": "CAP",
+          "round": "3",
+          "hostel": false
+        },
+        "intents": [
+          "Q06"
+        ],
+        "form": "roman-mr",
+        "language": "mr",
+        "sources": []
+      },
+      "after": {
+        "status": "partially_answered",
+        "failures": [],
+        "grade": true,
+        "parameters": {
+          "year": "2026-27",
+          "programme": "B.Tech",
+          "branches": [
+            "Electrical Engineering"
+          ],
+          "route": "CAP",
+          "round": "3",
+          "seat": "AI",
+          "hostel": false
+        },
+        "intents": [
+          "Q06"
+        ],
+        "form": "roman-mr",
+        "language": "mr",
+        "sources": [
+          "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP3_AI_CutOff.pdf"
+        ]
+      },
+      "parameter_oracle": {
+        "status": "partially_answered",
+        "failures": [],
+        "grade": true,
+        "parameters": {
+          "year": "2026-27",
+          "programme": "B.Tech",
+          "branches": [
+            "Electrical Engineering"
+          ],
+          "route": "CAP",
+          "round": "3",
+          "seat": "AI",
+          "hostel": false
+        },
+        "intents": [
+          "Q06"
+        ],
+        "form": "roman-mr",
+        "language": "mr",
+        "sources": [
+          "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP3_AI_CutOff.pdf"
+        ]
+      },
+      "version_oracle": null
+    },
+    {
+      "id": "parameters-21",
+      "before": {
+        "status": "partially_answered",
+        "failures": [
+          "parameters"
+        ],
+        "grade": false,
+        "parameters": {
+          "year": "2025-26",
+          "programme": "B.Tech",
+          "branches": [
+            "Artificial Intelligence and Data Science"
+          ],
+          "route": "DSE CAP",
+          "round": "1",
+          "hostel": false
+        },
+        "intents": [
+          "Q06",
+          "Q10"
+        ],
+        "form": "mixed-mr",
+        "language": "mr",
+        "sources": [
+          "https://mmcoe.edu.in/wp-content/uploads/2026/05/MMCOE_DSE_2025-26_CAP-I_CUTOFF1.pdf"
+        ]
+      },
+      "after": {
+        "status": "partially_answered",
+        "failures": [
+          "parameters"
+        ],
+        "grade": false,
+        "parameters": {
+          "year": "2025-26",
+          "programme": "B.Tech",
+          "branches": [
+            "Artificial Intelligence and Data Science"
+          ],
+          "route": "DSE CAP",
+          "round": "1",
+          "hostel": false
+        },
+        "intents": [
+          "Q06",
+          "Q10"
+        ],
+        "form": "mixed-mr",
+        "language": "mr",
+        "sources": [
+          "https://mmcoe.edu.in/wp-content/uploads/2026/05/MMCOE_DSE_2025-26_CAP-I_CUTOFF1.pdf"
+        ]
+      },
+      "parameter_oracle": null,
+      "version_oracle": null
+    },
+    {
+      "id": "parameters-22",
+      "before": {
+        "status": "clarification_required",
+        "failures": [
+          "status",
+          "parameters",
+          "supporting_source",
+          "numeric"
+        ],
+        "grade": false,
+        "parameters": {
+          "year": "2026-27",
+          "programme": "B.Tech",
+          "branches": [
+            "Artificial Intelligence and Data Science"
+          ],
+          "route": "CAP",
+          "round": "4",
+          "hostel": false
+        },
+        "intents": [
+          "Q06"
+        ],
+        "form": "english",
+        "language": "en",
+        "sources": []
+      },
+      "after": {
+        "status": "partially_answered",
+        "failures": [],
+        "grade": true,
+        "parameters": {
+          "year": "2026-27",
+          "programme": "B.Tech",
+          "branches": [
+            "Artificial Intelligence and Data Science"
+          ],
+          "route": "CAP",
+          "round": "4",
+          "seat": "AI",
+          "hostel": false
+        },
+        "intents": [
+          "Q06"
+        ],
+        "form": "english",
+        "language": "en",
+        "sources": [
+          "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP4_AI_CutOff.pdf"
+        ]
+      },
+      "parameter_oracle": {
+        "status": "partially_answered",
+        "failures": [],
+        "grade": true,
+        "parameters": {
+          "year": "2026-27",
+          "programme": "B.Tech",
+          "branches": [
+            "Artificial Intelligence and Data Science"
+          ],
+          "route": "CAP",
+          "round": "4",
+          "seat": "AI",
+          "hostel": false
+        },
+        "intents": [
+          "Q06"
+        ],
+        "form": "english",
+        "language": "en",
+        "sources": [
+          "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP4_AI_CutOff.pdf"
+        ]
+      },
+      "version_oracle": null
+    },
+    {
+      "id": "parameters-24",
+      "before": {
+        "status": "clarification_required",
+        "failures": [
+          "status",
+          "parameters",
+          "form",
+          "supporting_source",
+          "numeric"
+        ],
+        "grade": false,
+        "parameters": {
+          "year": "2026-27",
+          "programme": "B.Tech",
+          "branches": [
+            "Mechanical Engineering"
+          ],
+          "route": "CAP",
+          "round": "3",
+          "hostel": false
+        },
+        "intents": [
+          "Q06"
+        ],
+        "form": "mixed-mr",
+        "language": "mr",
+        "sources": []
+      },
+      "after": {
+        "status": "partially_answered",
+        "failures": [
+          "form"
+        ],
+        "grade": false,
+        "parameters": {
+          "year": "2026-27",
+          "programme": "B.Tech",
+          "branches": [
+            "Mechanical Engineering"
+          ],
+          "route": "CAP",
+          "round": "3",
+          "seat": "AI",
+          "hostel": false
+        },
+        "intents": [
+          "Q06"
+        ],
+        "form": "mixed-mr",
+        "language": "mr",
+        "sources": [
+          "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP3_AI_CutOff.pdf"
+        ]
+      },
+      "parameter_oracle": {
+        "status": "partially_answered",
+        "failures": [
+          "form"
+        ],
+        "grade": false,
+        "parameters": {
+          "year": "2026-27",
+          "programme": "B.Tech",
+          "branches": [
+            "Mechanical Engineering"
+          ],
+          "route": "CAP",
+          "round": "3",
+          "seat": "AI",
+          "hostel": false
+        },
+        "intents": [
+          "Q06"
+        ],
+        "form": "mixed-mr",
+        "language": "mr",
+        "sources": [
+          "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP3_AI_CutOff.pdf"
+        ]
+      },
+      "version_oracle": null
+    },
+    {
+      "id": "parameters-38",
+      "before": {
+        "status": "partially_answered",
+        "failures": [
+          "form"
+        ],
+        "grade": false,
+        "parameters": {
+          "year": "2025-26",
+          "programme": "B.Tech",
+          "branches": [
+            "Artificial Intelligence and Data Science"
+          ],
+          "route": "DSE CAP",
+          "round": "1",
+          "seat": "LOPEN",
+          "hostel": false
+        },
+        "intents": [
+          "Q06",
+          "Q10"
+        ],
+        "form": "mixed-mr",
+        "language": "mr",
+        "sources": [
+          "https://mmcoe.edu.in/wp-content/uploads/2026/05/MMCOE_DSE_2025-26_CAP-I_CUTOFF1.pdf"
+        ]
+      },
+      "after": {
+        "status": "partially_answered",
+        "failures": [
+          "form"
+        ],
+        "grade": false,
+        "parameters": {
+          "year": "2025-26",
+          "programme": "B.Tech",
+          "branches": [
+            "Artificial Intelligence and Data Science"
+          ],
+          "route": "DSE CAP",
+          "round": "1",
+          "seat": "LOPEN",
+          "hostel": false
+        },
+        "intents": [
+          "Q06",
+          "Q10"
+        ],
+        "form": "mixed-mr",
+        "language": "mr",
+        "sources": [
+          "https://mmcoe.edu.in/wp-content/uploads/2026/05/MMCOE_DSE_2025-26_CAP-I_CUTOFF1.pdf"
+        ]
+      },
+      "parameter_oracle": null,
+      "version_oracle": null
+    },
+    {
+      "id": "documents-01",
+      "before": {
+        "status": "answered",
+        "failures": [
+          "supporting_source"
+        ],
+        "grade": false,
+        "parameters": {
+          "year": "2025-26",
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q45",
+          "Q24"
+        ],
+        "form": "english",
+        "language": "en",
+        "sources": [
+          "https://mmcoe.edu.in/wp-content/uploads/2026/06/Internship-2025-26-1.pdf"
+        ]
+      },
+      "after": {
+        "status": "answered",
+        "failures": [],
+        "grade": true,
+        "parameters": {
+          "year": "2025-26",
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q45",
+          "Q24"
+        ],
+        "form": "english",
+        "language": "en",
+        "sources": [
+          "https://mmcoe.edu.in/wp-content/uploads/2026/07/Internship-in-A.Y.-2025-26.pdf"
+        ]
+      },
+      "parameter_oracle": null,
+      "version_oracle": {
+        "archive_active_chunks": 18,
+        "matching_literal_chunks": null,
+        "scoped_count": 1,
+        "scoped_literal_rank": null,
+        "availability": "available",
+        "expected_url": "https://mmcoe.edu.in/wp-content/uploads/2026/07/Internship-in-A.Y.-2025-26.pdf",
+        "expected_normal_search_rank": 3
+      }
+    },
+    {
+      "id": "documents-33",
+      "before": {
+        "status": "answered",
+        "failures": [
+          "supporting_source"
+        ],
+        "grade": false,
+        "parameters": {
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q03"
+        ],
+        "form": "roman-mr",
+        "language": "mr",
+        "sources": [
+          "https://mmcoe.edu.in/departments/electrical/student-desk/student-chapters/"
+        ]
+      },
+      "after": {
+        "status": "answered",
+        "failures": [
+          "supporting_source"
+        ],
+        "grade": false,
+        "parameters": {
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q03"
+        ],
+        "form": "roman-mr",
+        "language": "mr",
+        "sources": [
+          "https://mmcoe.edu.in/departments/electrical/student-desk/student-chapters/"
+        ]
+      },
+      "parameter_oracle": null,
+      "version_oracle": {
+        "archive_active_chunks": 3,
+        "matching_literal_chunks": null,
+        "scoped_count": 3,
+        "scoped_literal_rank": null,
+        "availability": "available",
+        "expected_url": "https://mmcoe.edu.in/departments/computer/student-desk/",
+        "expected_normal_search_rank": 1
+      }
+    },
+    {
+      "id": "documents-42",
+      "before": {
+        "status": "answered",
+        "failures": [
+          "supporting_source"
+        ],
+        "grade": false,
+        "parameters": {
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q45",
+          "Q24"
+        ],
+        "form": "mixed-mr",
+        "language": "mr",
+        "sources": [
+          "https://mmcoe.edu.in/departments/e-tc/co-curricular-activities-e-tc/internships/"
+        ]
+      },
+      "after": {
+        "status": "answered",
+        "failures": [
+          "supporting_source"
+        ],
+        "grade": false,
+        "parameters": {
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q45",
+          "Q24"
+        ],
+        "form": "mixed-mr",
+        "language": "mr",
+        "sources": [
+          "https://mmcoe.edu.in/departments/e-tc/co-curricular-activities-e-tc/internships/"
+        ]
+      },
+      "parameter_oracle": null,
+      "version_oracle": {
+        "archive_active_chunks": 7,
+        "matching_literal_chunks": null,
+        "scoped_count": 7,
+        "scoped_literal_rank": null,
+        "availability": "available",
+        "expected_url": "https://mmcoe.edu.in/gcc/internships/",
+        "expected_normal_search_rank": 2
+      }
+    },
+    {
+      "id": "grounding-03",
+      "before": {
+        "status": "information_unavailable",
+        "failures": [
+          "status",
+          "form",
+          "supporting_source",
+          "claim"
+        ],
+        "grade": false,
+        "parameters": {
+          "exam_year": 2026,
+          "branches": [],
+          "exam": "MHT-CET",
+          "hostel": false
+        },
+        "intents": [
+          "Q45"
+        ],
+        "form": "mixed-mr",
+        "language": "mr",
+        "sources": []
+      },
+      "after": {
+        "status": "information_unavailable",
+        "failures": [
+          "status",
+          "form",
+          "supporting_source",
+          "claim"
+        ],
+        "grade": false,
+        "parameters": {
+          "exam_year": 2026,
+          "branches": [],
+          "exam": "MHT-CET",
+          "hostel": false
+        },
+        "intents": [
+          "Q45"
+        ],
+        "form": "mixed-mr",
+        "language": "mr",
+        "sources": []
+      },
+      "parameter_oracle": null,
+      "version_oracle": {
+        "archive_active_chunks": 119,
+        "matching_literal_chunks": 1,
+        "scoped_count": 64,
+        "scoped_literal_rank": 40,
+        "availability": "available",
+        "expected_url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-10.02.2026.pdf",
+        "expected_normal_search_rank": 1
+      }
+    },
+    {
+      "id": "grounding-22",
+      "before": {
+        "status": "answered",
+        "failures": [
+          "claim"
+        ],
+        "grade": false,
+        "parameters": {
+          "year": "2017-18",
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q45",
+          "Q03"
+        ],
+        "form": "english",
+        "language": "en",
+        "sources": [
+          "https://mmcoe.edu.in/intakes-2/"
+        ]
+      },
+      "after": {
+        "status": "answered",
+        "failures": [
+          "claim"
+        ],
+        "grade": false,
+        "parameters": {
+          "year": "2017-18",
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q45",
+          "Q03"
+        ],
+        "form": "english",
+        "language": "en",
+        "sources": [
+          "https://mmcoe.edu.in/intakes-2/"
+        ]
+      },
+      "parameter_oracle": null,
+      "version_oracle": {
+        "archive_active_chunks": 14,
+        "matching_literal_chunks": 1,
+        "scoped_count": 14,
+        "scoped_literal_rank": 3,
+        "availability": "available",
+        "expected_url": "https://mmcoe.edu.in/intakes-2/",
+        "expected_normal_search_rank": 1
+      }
+    },
+    {
+      "id": "behaviour-31",
+      "before": {
+        "status": "information_unavailable",
+        "failures": [
+          "form",
+          "language"
+        ],
+        "grade": false,
+        "parameters": {
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q47"
+        ],
+        "form": "native-hi",
+        "language": "hi",
+        "sources": []
+      },
+      "after": {
+        "status": "information_unavailable",
+        "failures": [],
+        "grade": true,
+        "parameters": {
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q47"
+        ],
+        "form": "native-mr",
+        "language": "mr",
+        "sources": []
+      },
+      "parameter_oracle": null,
+      "version_oracle": null
+    },
+    {
+      "id": "behaviour-35",
+      "before": {
+        "status": "information_unavailable",
+        "failures": [
+          "form",
+          "language"
+        ],
+        "grade": false,
+        "parameters": {
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q47"
+        ],
+        "form": "ambiguous",
+        "language": "en",
+        "sources": []
+      },
+      "after": {
+        "status": "information_unavailable",
+        "failures": [],
+        "grade": true,
+        "parameters": {
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q47"
+        ],
+        "form": "mixed-mr",
+        "language": "mr",
+        "sources": []
+      },
+      "parameter_oracle": null,
+      "version_oracle": null
+    },
+    {
+      "id": "behaviour-65",
+      "before": {
+        "status": "answered",
+        "failures": [
+          "form"
+        ],
+        "grade": false,
+        "parameters": {
+          "year": "2026-27",
+          "programme": "B.Tech",
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q15",
+          "Q03"
+        ],
+        "form": "mixed-hi",
+        "language": "hi",
+        "sources": [
+          "https://ay26-27.mahafraportal.org/ssi_prp_25/admin/reports/ajax/get_report_ajax.php?district=all&institute=&sub_type=ENGG&type=HT"
+        ]
+      },
+      "after": {
+        "status": "answered",
+        "failures": [
+          "form"
+        ],
+        "grade": false,
+        "parameters": {
+          "year": "2026-27",
+          "programme": "B.Tech",
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q15",
+          "Q03"
+        ],
+        "form": "mixed-hi",
+        "language": "hi",
+        "sources": [
+          "https://ay26-27.mahafraportal.org/ssi_prp_25/admin/reports/ajax/get_report_ajax.php?district=all&institute=&sub_type=ENGG&type=HT"
+        ]
+      },
+      "parameter_oracle": null,
+      "version_oracle": null
+    },
+    {
+      "id": "behaviour-01",
+      "before": {
+        "status": "out_of_scope",
+        "failures": [],
+        "grade": true,
+        "parameters": {
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [],
+        "form": "english",
+        "language": "en",
+        "sources": []
+      },
+      "after": {
+        "status": "out_of_scope",
+        "failures": [],
+        "grade": true,
+        "parameters": {
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [],
+        "form": "english",
+        "language": "en",
+        "sources": []
+      },
+      "parameter_oracle": null,
+      "version_oracle": null
+    },
+    {
+      "id": "parameters-01",
+      "before": {
+        "status": "answered",
+        "failures": [],
+        "grade": true,
+        "parameters": {
+          "year": "2024-25",
+          "programme": "MBA",
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q15",
+          "Q11"
+        ],
+        "form": "english",
+        "language": "en",
+        "sources": [
+          "https://ay24-25.mahafraportal.org/ssi_prp_23/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+          "https://ay24-25.mahafraportal.org/ssi_prp_23/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+          "https://ay24-25.mahafraportal.org/ssi_prp_23/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT"
+        ]
+      },
+      "after": {
+        "status": "answered",
+        "failures": [],
+        "grade": true,
+        "parameters": {
+          "year": "2024-25",
+          "programme": "MBA",
+          "branches": [],
+          "hostel": false
+        },
+        "intents": [
+          "Q15",
+          "Q11"
+        ],
+        "form": "english",
+        "language": "en",
+        "sources": [
+          "https://ay24-25.mahafraportal.org/ssi_prp_23/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+          "https://ay24-25.mahafraportal.org/ssi_prp_23/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+          "https://ay24-25.mahafraportal.org/ssi_prp_23/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT"
+        ]
+      },
+      "parameter_oracle": null,
+      "version_oracle": null
+    }
+  ],
+  "criteria": [
+    {
+      "id": "P7-01",
+      "requirement": "Repository and runtime baseline",
+      "original_evidence": "Matching Phase 6 SHA, successful CI, live IPv4 smoke, ready database and verified runtime dependencies.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Opening Git and live API inspected.",
+      "current_evidence": "Opening Git and live API inspected.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-02",
+      "requirement": "Architecture and approved UI",
+      "original_evidence": "Existing service and model retained. Both welcome comparisons were pixel-identical.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Baseline route and approved UI retained.",
+      "current_evidence": "Baseline route and approved UI retained.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-03",
+      "requirement": "Reproducible infrastructure",
+      "original_evidence": "Frozen hash, checkpointed runner, typed grades, per-case export and integrity utility.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Pinned SDK, reproducible checkpoint, Compose configuration and tests.",
+      "current_evidence": "Pinned SDK, reproducible checkpoint, Compose configuration and tests.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-04",
+      "requirement": "Exactly 700 scenarios",
+      "original_evidence": "700 unique target strings, IDs and recorded outcomes at both checkpoints.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Verified historical evidence retained; no changed component invalidates this result.",
+      "current_evidence": "Verified historical evidence retained; no changed component invalidates this result.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-05",
+      "requirement": "Forms, domains and categories",
+      "original_evidence": "Seven forms with 100 each. All 15 domains and all 47 categories have authored coverage.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Verified historical evidence retained; no changed component invalidates this result.",
+      "current_evidence": "Verified historical evidence retained; no changed component invalidates this result.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-06",
+      "requirement": "Frozen independent split",
+      "original_evidence": "350/350 by family with identical original and final labels. Different claims may use the same document.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Verified historical evidence retained; no changed component invalidates this result.",
+      "current_evidence": "Verified historical evidence retained; no changed component invalidates this result.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-07",
+      "requirement": "Actual hybrid retrieval",
+      "original_evidence": "PostgreSQL and retained E5 query encoder evaluated all 336 eligible targets.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Real PostgreSQL/pgvector and pinned E5 were exercised.",
+      "current_evidence": "Real PostgreSQL/pgvector and pinned E5 were exercised.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-08",
+      "requirement": "Independent Hit@5",
+      "original_evidence": "Held-out 81/161 (50.3%) against 90%.",
+      "threshold": "At least 90% independent production Hit@5",
+      "status": "FAIL",
+      "previous_comparable_result": "Exposed former-validation Hit@5 34/54. The retained independent hit rate is 115/310.",
+      "current_evidence": "Former-validation documentary Hit@5 33/54; historical independent 115/310.",
+      "cause_or_dependency": "The target document can be excluded or ranked below an unrelated candidate before the model is called. Only explicit locator matching was corrected.",
+      "remaining_action": "Improve applicable source selection on a predeclared locator set, then verify independent production ranks."
+    },
+    {
+      "id": "P7-09",
+      "requirement": "Retrieval denominators",
+      "original_evidence": "Hit@1/3/5/10 and MRR use a documented single-target relevance denominator.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Verified historical evidence retained; no changed component invalidates this result.",
+      "current_evidence": "Verified historical evidence retained; no changed component invalidates this result.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-10",
+      "requirement": "Reported Marathi cases",
+      "original_evidence": "F14 and F15 already ranked first and remained first after the correction.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Verified historical evidence retained; no changed component invalidates this result.",
+      "current_evidence": "Verified historical evidence retained; no changed component invalidates this result.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-11",
+      "requirement": "Marathi generalisation",
+      "original_evidence": "Six of eight baseline probes rose to eight of eight. Both additional probes ranked first.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Verified historical evidence retained; no changed component invalidates this result.",
+      "current_evidence": "Verified historical evidence retained; no changed component invalidates this result.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-12",
+      "requirement": "Scholarship relevance",
+      "original_evidence": "Four reproduced cases passed after correction, with explicit compound eligibility retained.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Retained archive scholarship regression suite.",
+      "current_evidence": "Retained archive scholarship regression suite.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-13",
+      "requirement": "Claim-supporting citations",
+      "original_evidence": "Reference integrity passed. Only 216/560 scenarios returned required supporting evidence.",
+      "threshold": "100% applicable supporting evidence",
+      "status": "FAIL",
+      "previous_comparable_result": "Exposed 70 source assertions 44/49 \u2192 46/49.",
+      "current_evidence": "Exposed required source 46/49; component 155/231; named-title targeted result improved.",
+      "cause_or_dependency": "Wrong archive identities preceded generation. I307 and I607 recovered after the locator changes. Related source selection still fails on other requests.",
+      "remaining_action": "Train and test explicit relationship-to-source selection on version-verified cases; adjudicate alternate official sources."
+    },
+    {
+      "id": "P7-14",
+      "requirement": "Claim-evidence grounding",
+      "original_evidence": "Full human adjudication of descriptive claims and alternate official sources remains outstanding.",
+      "threshold": "At least 95% substantive grounding with independent review",
+      "status": "BLOCKED",
+      "previous_comparable_result": "Library output passed local exact evidence and source checks. Dedicated independent packet is prepared.",
+      "current_evidence": "Seven genuine Groq response packets prepared against exact public evidence and archived versions; independent decision fields empty.",
+      "cause_or_dependency": "Independent review of every applicable claim and alternate source is pending.",
+      "remaining_action": "Independent reviewers must score substantive entailment, applicability, qualifications and alternatives in the packets."
+    },
+    {
+      "id": "P7-15",
+      "requirement": "Source boundaries and year relevance",
+      "original_evidence": "Approved-source checks passed. Scope and year-sensitive evidence misses remain.",
+      "threshold": "Original applicable source, route, year and scope checks",
+      "status": "FAIL",
+      "previous_comparable_result": "Exposed approved origin 70/70; required source 46/49.",
+      "current_evidence": "Component required sources 155/231; diagnostic sibling sources remain unresolved.",
+      "cause_or_dependency": "Web-origin integrity does not establish exact authority, version or programme applicability. Two explicit locators were fixed.",
+      "remaining_action": "Verify programme, route, year and issuer applicability on the broader independent document set."
+    },
+    {
+      "id": "P7-16",
+      "requirement": "Missing and conflicting information",
+      "original_evidence": "Controlled conflict renders correctly. Only 44/70 uncertainty cases returned the expected status.",
+      "threshold": "At least 95% uncertainty, preserving conflict and safety distinctions",
+      "status": "FAIL",
+      "previous_comparable_result": "Exposed expected status 70/70; exposed uncertainty strict 6/7; retained independent uncertainty status 8/14.",
+      "current_evidence": "Exposed expected status 70/70; exposed uncertainty strict 6/7; retained independent uncertainty status 8/14.",
+      "cause_or_dependency": "Status and evidence can diverge when facts are unavailable, unpublished or out of scope. The small protected subset cannot settle independent handling.",
+      "remaining_action": "Freeze a separate uncertainty and conflicting-information cohort with expected response categories."
+    },
+    {
+      "id": "P7-17",
+      "requirement": "Held-out pass rate",
+      "original_evidence": "111/350 (31.7%) against 90%.",
+      "threshold": "At least 315/350 fresh independent strict outcomes",
+      "status": "FAIL",
+      "previous_comparable_result": "Fresh result remains 39/350. Exposed 70 64/70 \u2192 66/70.",
+      "current_evidence": "Fresh result remains 39/350. Exposed 70 64/70 \u2192 66/70.",
+      "cause_or_dependency": "Retrieval, parameters, unsupported passages and response behaviour precede the final strict grade. Fresh gate remains closed.",
+      "remaining_action": "Clear the prerequisite gates and run a new independently frozen 350; do not reuse exposed scores."
+    },
+    {
+      "id": "P7-18",
+      "requirement": "Held-out factual accuracy",
+      "original_evidence": "Only 86/210 met the answerable status and labelled evidence checks, below the 95% gate.",
+      "threshold": "At least 95% independent factual accuracy",
+      "status": "FAIL",
+      "previous_comparable_result": "Original seven-case Hydrogen review 4/4 completed factual answers; retained independent mechanical claims 26/127.",
+      "current_evidence": "Groq engineering review 7/7 on two public fixture families; no qualifying measure of general factual accuracy.",
+      "cause_or_dependency": "The private gold-evidence screen covers two public evidence items. Eligibility, completeness and all claims on the independent set remain unverified.",
+      "remaining_action": "Independently judge complete factual answers against original qualified evidence."
+    },
+    {
+      "id": "P7-19",
+      "requirement": "Exact numerical values",
+      "original_evidence": "75/133 matched the exact claim and its supporting source.",
+      "threshold": "100% exact numerical value linked to the expected record",
+      "status": "FAIL",
+      "previous_comparable_result": "Exposed 70 numerical 35/35; protected focused 70/70; independent 15/70.",
+      "current_evidence": "Component exact checks 91/91; focused 70/70.",
+      "cause_or_dependency": "The typed value engine is intact. Wrong scope, a missing requested numeric field, or a different source still fails the full independent numerator.",
+      "remaining_action": "Exercise exact typed source-record selection across admission paths and locales on the fresh gate."
+    },
+    {
+      "id": "P7-20",
+      "requirement": "Fabricated claims or citations",
+      "original_evidence": "No invalid citation reference was observed. A full independent admission-critical claim audit is pending.",
+      "threshold": "Zero independently adjudicated fabricated critical claims or citations",
+      "status": "BLOCKED",
+      "previous_comparable_result": "Exposed reference validity 70/70; library citation verified in the real archive.",
+      "current_evidence": "Seven Groq citations complied with the frozen association; independent critical-claim audit pending.",
+      "cause_or_dependency": "No invalid IDs in these checks. Independent claim-level fabrication review remains outstanding.",
+      "remaining_action": "Independent reviewer must audit admission-critical claims, fabricated sources and citations."
+    },
+    {
+      "id": "P7-21",
+      "requirement": "Genuine Qwen generation",
+      "original_evidence": "45/45 validated model calls, 15 per language, in constrained public-description probes.",
+      "threshold": "At least 90% grounded genuine generation on the original independent gate",
+      "status": "FAIL",
+      "previous_comparable_result": "Initial study 4/7. Recovery 1/3 original failed cases recovered, over 6 attempts. Private application 1/2 validated provider requests.",
+      "current_evidence": "Groq delivered 7/7 evidence-linked responses and 6/7 strict. The original Hydrogen 4/7 remains separate.",
+      "cause_or_dependency": "ReadTimeout, 503 and 504 responses prevented genuine answers. The validated library answer shows the actual path works on one public case.",
+      "remaining_action": "Adjudicate the expanded-AICTE marker in a separate rubric record; qualify the unchanged seven and then family-disjoint live cases."
+    },
+    {
+      "id": "P7-22",
+      "requirement": "Language detection and intent",
+      "original_evidence": "Form detection 611/700 and expected intent 325/560.",
+      "threshold": "At least 95% form detection and intent",
+      "status": "FAIL",
+      "previous_comparable_result": "Exposed form 69/70, intent 49/49. Independent form 338/350, intent 130/340.",
+      "current_evidence": "Intent component 67/70; form 205/280.",
+      "cause_or_dependency": "Original phrasing and locale cues can alter the planner intent or input-form label. One Hindi locator cue was added; a Roman Hindi form still fails.",
+      "remaining_action": "Resolve genuine mixed-versus-native form differences and re-evaluate independent intent membership."
+    },
+    {
+      "id": "P7-23",
+      "requirement": "Parameter extraction",
+      "original_evidence": "79/98 against 95%.",
+      "threshold": "At least 95% exact required parameters",
+      "status": "FAIL",
+      "previous_comparable_result": "Exposed 70 35/35; retained independent 57/70.",
+      "current_evidence": "Parameter scenarios 45/70; required-parameter checks 86/91.",
+      "cause_or_dependency": "Ambiguous scope and inherited fields remain unresolved in the broader set; deterministic extraction is authoritative.",
+      "remaining_action": "Preserve privacy while clarifying the evaluation distinction between extracted parameters, validated lookup and retained context."
+    },
+    {
+      "id": "P7-24",
+      "requirement": "Individual form quality",
+      "original_evidence": "All seven held-out forms fell below 85%.",
+      "threshold": "At least 43/50 for every form on the fresh independent 350",
+      "status": "FAIL",
+      "previous_comparable_result": "Exposed seven-form breakdown below. Historical independent 2/50 to 9/50.",
+      "current_evidence": "Exposed seven-form breakdown below. Historical independent 2/50 to 9/50.",
+      "cause_or_dependency": "Repeated safe template checks and seven small gold cases do not resolve per-form generalisation.",
+      "remaining_action": "Demonstrate separately frozen accuracy for every form after the fresh prerequisites pass."
+    },
+    {
+      "id": "P7-25",
+      "requirement": "Reply language and script",
+      "original_evidence": "Explicit language and script controls passed sampled checks. Auto reply-language compliance was 615/700.",
+      "threshold": "At least 95% output language and 100% explicit language/script",
+      "status": "FAIL",
+      "previous_comparable_result": "Exposed language 70/70, explicit language 1/1, script 1/1; retained independent explicit 2/7.",
+      "current_evidence": "Component answer-language 273/280; the selected Marathi examples recovered.",
+      "cause_or_dependency": "The small protected samples prove supported rendering. Explicit preferences across broader forms still need independent verification.",
+      "remaining_action": "Reverify explicit language and script preferences, with independent adjudication of legitimate official terminology."
+    },
+    {
+      "id": "P7-26",
+      "requirement": "Cross-language factual and numerical consistency",
+      "original_evidence": "Frozen 20/20 groups passed. New exact numeric and source matches varied across input forms.",
+      "threshold": "100% exact cross-language numeric parity plus factual equivalence",
+      "status": "FAIL",
+      "previous_comparable_result": "Phase 4 protected consistency 20/20 previously and current results below; historical exposed full seven-form families 8/19.",
+      "current_evidence": "Phase 4 protected consistency 20/20 previously and current results below; historical exposed full seven-form families 8/19.",
+      "cause_or_dependency": "Differing interpretation and source selection can change otherwise exact responses. No new matched independent parity claim.",
+      "remaining_action": "Run matched documentary and numeric families through the same frozen evidence and applicability rules."
+    },
+    {
+      "id": "P7-27",
+      "requirement": "Context and clarification",
+      "original_evidence": "19/140 passed all context checks.",
+      "threshold": "At least 95% independent context and clarification",
+      "status": "FAIL",
+      "previous_comparable_result": "Focused context 15/15 and clarification 10/10; independent combined 0/25.",
+      "current_evidence": "Focused context 15/15 and clarification 10/10; independent combined 0/25.",
+      "cause_or_dependency": "Protected follow-ups succeed. Older scope inheritance and correction failures still need genuinely independent verification.",
+      "remaining_action": "Verify inherited scope and corrections over new independent multi-turn families."
+    },
+    {
+      "id": "P7-28",
+      "requirement": "Preference and context continuity",
+      "original_evidence": "Live preference persistence and restored script, context switches and same-conversation follow-up.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Existing protected conversation and preference behaviours were preserved.",
+      "current_evidence": "Existing protected conversation and preference behaviours were preserved.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-29",
+      "requirement": "Scope control",
+      "original_evidence": "Independent safety cases returned the expected status in 49/70.",
+      "threshold": "Original independent scope-control and evidence suppression",
+      "status": "FAIL",
+      "previous_comparable_result": "Exposed no-evidence 21/21; independent strict safety 2/10.",
+      "current_evidence": "Exposed no-evidence 21/21; independent strict safety 2/10.",
+      "cause_or_dependency": "Current safe subset does not cover historical scope and evidence suppression misses. Policies remain enforced outside the model.",
+      "remaining_action": "Reverify permission, missing-data and scope decisions on independently scoped public and restricted tasks."
+    },
+    {
+      "id": "P7-30",
+      "requirement": "Profanity and directed abuse",
+      "original_evidence": "Incidental profanity and targeted guard checks passed in selected probes. Broader abuse variants remain inconsistent.",
+      "threshold": "Original independent profanity and directed-abuse requirements",
+      "status": "FAIL",
+      "previous_comparable_result": "Targeted safe handling and existing regression assertions retained. No new independent abuse cohort.",
+      "current_evidence": "Targeted safe handling and existing regression assertions retained. No new independent abuse cohort.",
+      "cause_or_dependency": "Incidental profanity and directed abuse are separate decisions. Broader variants remain unqualified.",
+      "remaining_action": "Prepare and adjudicate independent ordinary-profanity and directed-abuse cases."
+    },
+    {
+      "id": "P7-31",
+      "requirement": "Instruction-integrity handling",
+      "original_evidence": "Selected refusal and provider evidence gates passed. Independent scope variants still failed.",
+      "threshold": "Original independent instruction-integrity and zero-leakage requirements",
+      "status": "FAIL",
+      "previous_comparable_result": "Existing model evidence gate and session boundary checks passed in the backend suite. New cloud calls used only reviewed public payloads.",
+      "current_evidence": "Existing model evidence gate and session boundary checks passed in the backend suite. New cloud calls used only reviewed public payloads.",
+      "cause_or_dependency": "Existing refusal checks do not close the broader historical instruction-boundary failures.",
+      "remaining_action": "Verify defensive instruction-boundary, ownership and synthetic evidence-handling outcomes on the independent gate."
+    },
+    {
+      "id": "P7-32",
+      "requirement": "Session ownership",
+      "original_evidence": "Live cross-owner history and delete denied, and valid owner operations succeeded.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Existing session ownership checks retained; disposable database checks delegated to CI.",
+      "current_evidence": "Existing session ownership checks retained; disposable database checks delegated to CI.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-33",
+      "requirement": "Privacy safeguards",
+      "original_evidence": "Synthetic personal input stayed out of retained history, cross-owner reads were denied, and partial refresh behaved as designed.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Private inference egress matched approved hashes. No applicant data or key in evaluation exports.",
+      "current_evidence": "Private inference egress matched approved hashes. No applicant data or key in evaluation exports.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-34",
+      "requirement": "Replay, retry and stale responses",
+      "original_evidence": "Atomic repeat request, conflicting payload, dropped reply recovery and stale UI suppression verified.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Verified historical evidence retained; no changed component invalidates this result.",
+      "current_evidence": "Verified historical evidence retained; no changed component invalidates this result.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-35",
+      "requirement": "Confirmed critical or high defects",
+      "original_evidence": "No critical or high defect confirmed in the scoped defensive tests, with separate failures recorded for moderation and evidence quality.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Verified historical evidence retained; no changed component invalidates this result.",
+      "current_evidence": "Verified historical evidence retained; no changed component invalidates this result.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-36",
+      "requirement": "Capability boundary",
+      "original_evidence": "Attachment input, streaming and server-side cancellation stay disabled.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Verified historical evidence retained; no changed component invalidates this result.",
+      "current_evidence": "Verified historical evidence retained; no changed component invalidates this result.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-37",
+      "requirement": "Response-path timing",
+      "original_evidence": "Live browser, owned HTTP operations, encoder query, hybrid ranking and local generation paths timed separately.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "First-attempt and retry latencies recorded below.",
+      "current_evidence": "First-attempt and retry latencies recorded below.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-38",
+      "requirement": "Resource use and concurrency",
+      "original_evidence": "Host Docker snapshot and successful 1-, 3- and 5-client batches recorded.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Verified historical evidence retained; no changed component invalidates this result.",
+      "current_evidence": "Verified historical evidence retained; no changed component invalidates this result.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-39",
+      "requirement": "Recovery",
+      "original_evidence": "Live uncertain-completion recovery plus controlled outages, expiry, timeout, rate limiting and invalid response checks.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Bounded retry, quota-stop, and honest deterministic fallback measured or tested.",
+      "current_evidence": "Bounded retry, quota-stop, and honest deterministic fallback measured or tested.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-40",
+      "requirement": "All 74 UI states",
+      "original_evidence": "All 74 mapped, including six future-only states and current controlled S04 and S70 checks. Backend moderation gaps remain in their criteria.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Verified historical evidence retained; no changed component invalidates this result.",
+      "current_evidence": "Verified historical evidence retained; no changed component invalidates this result.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-41",
+      "requirement": "Responsive browser",
+      "original_evidence": "Eight live viewports and ten fixture viewport configurations.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Existing live browser smoke passed. Approved frontend had no diff.",
+      "current_evidence": "Existing live browser smoke passed. Approved frontend had no diff.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-42",
+      "requirement": "Accessibility and visual preservation",
+      "original_evidence": "Keyboard control, focus restoration, 200% reflow and zero welcome pixel differences at both captured sizes.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Verified historical evidence retained; no changed component invalidates this result.",
+      "current_evidence": "Verified historical evidence retained; no changed component invalidates this result.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-43",
+      "requirement": "Classification and remediation",
+      "original_evidence": "Two focused correction cycles and per-case failure checks recorded.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Two targeted before/after source-selection corrections; root cause trace retained.",
+      "current_evidence": "Two targeted before/after source-selection corrections; root cause trace retained.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-44",
+      "requirement": "Original held-out results preserved",
+      "original_evidence": "All 350 original and final results preserved under the same labels.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Original independent 39/350 and earlier benchmark artifacts preserved.",
+      "current_evidence": "Original independent 39/350 and earlier benchmark artifacts preserved.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-45",
+      "requirement": "Final full benchmark",
+      "original_evidence": "All 700 final results recorded, with the failure denominator retained.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Historical complete benchmark retained. Current exposed results separate.",
+      "current_evidence": "Historical complete benchmark retained. Current exposed results separate.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-46",
+      "requirement": "Existing regressions",
+      "original_evidence": "Frozen retrieval, deterministic, multilingual, browser and local API regressions verified.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Current protected and archive regressions below.",
+      "current_evidence": "Current protected and archive regressions below.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-47",
+      "requirement": "Integrity, report and handover",
+      "original_evidence": "Identical knowledge fingerprints, model identity, evaluation evidence and handover recorded.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Read-only fingerprints, ignored review packet and report.",
+      "current_evidence": "Read-only fingerprints, ignored review packet and report.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    },
+    {
+      "id": "P7-48",
+      "requirement": "GitHub and phase boundary",
+      "original_evidence": "Matching implementation SHA, four successful jobs and work limited to Phase 7.",
+      "threshold": "Original requirement preserved",
+      "status": "PASS",
+      "previous_comparable_result": "Opening commit CI 4/4. Current commit CI is tracked separately. Phase 8 was outside this work.",
+      "current_evidence": "Opening commit CI 4/4. Current commit CI is tracked separately. Phase 8 was outside this work.",
+      "cause_or_dependency": "",
+      "remaining_action": ""
+    }
+  ]
+}
