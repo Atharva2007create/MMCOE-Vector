@@ -13,7 +13,7 @@ from app.chat.published_guidance import (
     maintenance_amount,
     reimbursement,
 )
-from app.chat.query import SOURCE_LOCATION, parsed, safe_context, understand
+from app.chat.query import SOURCE_LOCATION, parsed, plan_query, safe_context, understand
 from app.chat.service import ChatService, official_url
 from app.core.settings import Settings
 from app.knowledge.__main__ import connect
@@ -315,3 +315,22 @@ def test_localised_document_identity_and_explicit_source_request():
 
     assert SOURCE_LOCATION.search("Placement announcements का स्रोत दिखाइए।")
     assert not SOURCE_LOCATION.search("Placement announcements और training का अंतर बताइए।")
+
+
+def test_round_scoped_ai_cutoff_is_a_seat_only_in_numeric_context():
+    plan = plan_query("B.Tech Electrical Engineering CAP Round 3 AI closing percentile", Context())
+    assert plan.context.parameters.seat == "AI"
+    assert "seat" not in plan.missing
+    assert plan_query("Show AI courses in B.Tech", Context()).context.parameters.seat is None
+
+
+@pytest.mark.integration
+def test_explicitly_named_archive_title_wins_over_similar_internship_document(archived_knowledge):
+    _, service = archived_knowledge
+    answer, _ = service.answer(
+        "Which official page has the published resource called Internship in A.Y. 2025-26?",
+        Context(),
+        uuid4(),
+    )
+    assert answer.status == "answered"
+    assert any(cite.url.endswith("/Internship-in-A.Y.-2025-26.pdf") for cite in answer.citations)

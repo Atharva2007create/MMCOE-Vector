@@ -394,6 +394,13 @@ def parsed(query, *, normalized=None):
             key == "seat"
             and match[0] == "ai"
             and not re.search(r"\b(?:seat|quota|all india|jee)\b", value)
+            and not (
+                fields.get("round")
+                and fields.get("route") == "CAP"
+                and re.match(
+                    r"\s+(?:closing\s+)?(?:percentile|rank|cutoff)\b", value[match.end() :]
+                )
+            )
         ):
             fields[key] = match[0].upper()
     if fields.get("quota") == "ALL INDIA" or (

@@ -22,7 +22,7 @@ SIGNALS = {
         r"\b(?:kitn[aiye]|kaise|kahan|kahaan|kab|ky[aa]+|chahiye|batao|bataye|mein|mera|mere|mujhe|hai|hain|hindi|poochna|poochho|dikhaiye|karein|kaunsa|agale|nashta|bataiye|karne ke liye|banao)\b"
     ),
     "mr": (
-        r"किती|कुठे|कधी|कसा|कशी|कोण|पाहिजे|सांगा|सांग|मला|माझ|आहे|आहेत|साठी|"
+        r"किती|कुठे|अर्ज केला|हमी (?:देता|मिळेल)|कधी|कसा|कशी|कोण|पाहिजे|सांगा|सांग|मला|माझ|आहे|आहेत|साठी|"
         r"ग्रंथालयातून|द्वितीय|सत्रांचे|शब्दकोश|त्याच|त्यावर|याचा|जागा|च्यासाठी|म्हणून|दाखव|मराठी|कागदपत्र|वसतिगृह|ग्रंथालय|शिष्यवृत्ती|खेळ|चौकशी|उत्पन्न|थेट|फेरी|संगणक|दाखवा|काय|एवढंच|अजून|एकीकडे|ग्राह्य|सोबत|"
         r"\b(?:kiti|kuthe|kadhi|kasa|kashi|kont[ei]|konte|pahije|sanga|mala|majh[aei]|aahe|ahe|ahet|sathi|baddal|chi|cha|chya|lagtat|marathi|kontya|kon|kay|yacha|adhikrut|dakhv\w*|vyayamshala|aani|ani|tyach|madhye|madhe|nakki|dya|liha|aahet|mahit[iy]|dhoran|karnyala|protsahan)\b|यादीत"
     ),

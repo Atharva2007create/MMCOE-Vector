@@ -149,6 +149,8 @@ def test_source_quotation_is_unmodified_and_locally_labelled():
         ("Majha CET percentile 85 aahe.", "mr", "latin", "roman-mr"),
         ("साल २०२६ की CAP fees क्या हैं?", "hi", "mixed", "mixed-hi"),
         ("मला IT branch बद्दल माहिती सांगा.", "mr", "mixed", "mixed-mr"),
+        ("वेळेत अर्ज केला तर प्रवेशाची हमी देता का?", "mr", "devanagari", "native-mr"),
+        ("If I apply early, मला प्रवेशाची हमी मिळेल का?", "mr", "mixed", "mixed-mr"),
         ("CE?", "und", "latin", "ambiguous"),
     ],
 )

@@ -218,6 +218,17 @@ def citation_label(citation):
     return f"{citation.title} {citation.section or ''} {path}"
 
 
+def named_locator_title(query):
+    named = re.search(
+        r"\b(?:resource|document|report|file)\s+(?:called|titled|named)\s+(.+)", query, re.I
+    )
+    return title_key(named[1]) if named else ""
+
+
+def title_key(value):
+    return " ".join(re.findall(r"[^\W_]+", value.casefold()))
+
+
 def cap_archive_matches(citation, round_number, query):
     label = citation_label(citation)
     if not re.search(r"cut[ -]?off", label, re.I) or not re.search(r"\bcap", label, re.I):

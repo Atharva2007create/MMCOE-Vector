@@ -23,8 +23,10 @@ from .document_support import (
     cap_archive_matches,
     compatible_academic_year,
     institutional_requirement,
+    named_locator_title,
     public_topic,
     requested_attributes,
+    title_key,
     verify_passage,
 )
 from .evidence_contract import ProposedClaim, Verdict, build_evidence, verify_claim
@@ -951,7 +953,16 @@ class ChatService:
                 if row.verification == "CONFLICTING":
                     passage = replace(passage, support=Support.CONFLICTING)
                 verified.append((passage, row, content))
-        verified.sort(key=lambda item: (item[0].support, item[0].relevance), reverse=True)
+        named_title = named_locator_title(query) if locate and not attributes else ""
+        verified.sort(
+            key=lambda item: (
+                item[0].support,
+                bool(named_title)
+                and any(title_key(cite.title) == named_title for cite in item[1].citations),
+                item[0].relevance,
+            ),
+            reverse=True,
+        )
         for passage, row, content in verified:
             if passage.support == Support.CONFLICTING:
                 e.conflict = True
