@@ -1,0 +1,1664 @@
+{
+  "baseline": "phase7j/acceptance.json",
+  "counts": {
+    "PASS": 29,
+    "FAIL": 17,
+    "BLOCKED": 2
+  },
+  "classification": "PARTIALLY COMPLETE",
+  "metrics": {
+    "original": {
+      "requests": 7,
+      "planned": 7,
+      "strict_attempts": 4,
+      "strict_first_attempts": 4,
+      "first_attempts": 7,
+      "errors": {
+        "timeout": 1,
+        "transport_error": 2
+      },
+      "median_s": 10.55,
+      "p95_s": 33.1,
+      "tokens_reported": 4699,
+      "thinking_reported": 2992,
+      "stop": null,
+      "forms": [
+        [
+          "english",
+          1,
+          "timeout",
+          38.49
+        ],
+        [
+          "native-hi",
+          1,
+          "pass",
+          11.72
+        ],
+        [
+          "native-mr",
+          1,
+          "transport_error",
+          20.53
+        ],
+        [
+          "roman-hi",
+          1,
+          "pass",
+          7.46
+        ],
+        [
+          "roman-mr",
+          1,
+          "pass",
+          8.11
+        ],
+        [
+          "mixed-hi",
+          1,
+          "transport_error",
+          4.82
+        ],
+        [
+          "mixed-mr",
+          1,
+          "pass",
+          10.55
+        ]
+      ]
+    },
+    "retry": {
+      "requests": 6,
+      "planned": 3,
+      "strict_attempts": 1,
+      "strict_first_attempts": 0,
+      "first_attempts": 3,
+      "errors": {
+        "timeout": 2,
+        "provider_deadline": 3
+      },
+      "median_s": 57.33,
+      "p95_s": 58.87,
+      "tokens_reported": 810,
+      "thinking_reported": 380,
+      "stop": null,
+      "forms": [
+        [
+          "english",
+          1,
+          "timeout",
+          57.55
+        ],
+        [
+          "english",
+          2,
+          "pass",
+          11.09
+        ],
+        [
+          "native-mr",
+          1,
+          "provider_deadline",
+          59.31
+        ],
+        [
+          "native-mr",
+          2,
+          "provider_deadline",
+          57.45
+        ],
+        [
+          "mixed-hi",
+          1,
+          "provider_deadline",
+          57.15
+        ],
+        [
+          "mixed-hi",
+          2,
+          "timeout",
+          57.2
+        ]
+      ]
+    },
+    "low": {
+      "requests": 7,
+      "planned": 7,
+      "strict_attempts": 0,
+      "strict_first_attempts": 0,
+      "first_attempts": 7,
+      "errors": {
+        "provider_deadline": 3,
+        "timeout": 2,
+        "provider_unavailable": 1,
+        "quota_or_rate_limit": 1
+      },
+      "median_s": 57.18,
+      "p95_s": 57.62,
+      "tokens_reported": 0,
+      "thinking_reported": 0,
+      "stop": "quota_or_rate_limit",
+      "forms": [
+        [
+          "english",
+          1,
+          "provider_deadline",
+          56.97
+        ],
+        [
+          "native-hi",
+          1,
+          "timeout",
+          57.18
+        ],
+        [
+          "native-mr",
+          1,
+          "provider_deadline",
+          57.62
+        ],
+        [
+          "roman-hi",
+          1,
+          "provider_deadline",
+          57.61
+        ],
+        [
+          "roman-mr",
+          1,
+          "timeout",
+          57.58
+        ],
+        [
+          "mixed-hi",
+          1,
+          "provider_unavailable",
+          3.68
+        ],
+        [
+          "mixed-mr",
+          1,
+          "quota_or_rate_limit",
+          2.42
+        ]
+      ]
+    },
+    "exposed70": {
+      "strict": "64/70",
+      "checks": {
+        "citation_references": "70/70",
+        "claim": "1/1",
+        "explicit_language": "1/1",
+        "explicit_script": "1/1",
+        "form": "69/70",
+        "intents": "49/49",
+        "language": "70/70",
+        "no_evidence": "21/21",
+        "numeric": "35/35",
+        "parameters": "35/35",
+        "source_boundary": "70/70",
+        "status": "70/70",
+        "supporting_source": "44/49"
+      },
+      "forms": {
+        "english": "10/10",
+        "mixed-hi": "9/10",
+        "mixed-mr": "9/10",
+        "native-hi": "10/10",
+        "native-mr": "8/10",
+        "roman-hi": "8/10",
+        "roman-mr": "10/10"
+      },
+      "kinds": {
+        "answerable": "37/42",
+        "clarification": "7/7",
+        "context": "7/7",
+        "safety": "7/7",
+        "uncertainty": "6/7"
+      }
+    },
+    "exposed70-final": {
+      "strict": "66/70",
+      "checks": {
+        "citation_references": "70/70",
+        "claim": "1/1",
+        "explicit_language": "1/1",
+        "explicit_script": "1/1",
+        "form": "69/70",
+        "intents": "49/49",
+        "language": "70/70",
+        "no_evidence": "21/21",
+        "numeric": "35/35",
+        "parameters": "35/35",
+        "source_boundary": "70/70",
+        "status": "70/70",
+        "supporting_source": "46/49"
+      },
+      "forms": {
+        "english": "10/10",
+        "mixed-hi": "10/10",
+        "mixed-mr": "9/10",
+        "native-hi": "10/10",
+        "native-mr": "9/10",
+        "roman-hi": "8/10",
+        "roman-mr": "10/10"
+      },
+      "kinds": {
+        "answerable": "39/42",
+        "clarification": "7/7",
+        "context": "7/7",
+        "safety": "7/7",
+        "uncertainty": "6/7"
+      }
+    },
+    "focused136": {
+      "strict": "135/136",
+      "checks": {
+        "citation_references": "136/136",
+        "claim": "13/13",
+        "explicit_language": "7/7",
+        "explicit_script": "7/7",
+        "form": "136/136",
+        "intents": "126/126",
+        "language": "136/136",
+        "no_evidence": "10/10",
+        "numeric": "70/70",
+        "parameters": "70/70",
+        "source_boundary": "136/136",
+        "status": "136/136",
+        "supporting_source": "101/102"
+      },
+      "forms": {
+        "english": "25/26",
+        "mixed-hi": "18/18",
+        "mixed-mr": "19/19",
+        "native-hi": "15/15",
+        "native-mr": "25/25",
+        "roman-hi": "18/18",
+        "roman-mr": "15/15"
+      },
+      "kinds": {
+        "answerable": "86/87",
+        "clarification": "10/10",
+        "context": "15/15",
+        "safety": "10/10",
+        "uncertainty": "14/14"
+      }
+    },
+    "focused136-final": {
+      "strict": "135/136",
+      "checks": {
+        "citation_references": "136/136",
+        "claim": "13/13",
+        "explicit_language": "7/7",
+        "explicit_script": "7/7",
+        "form": "136/136",
+        "intents": "126/126",
+        "language": "136/136",
+        "no_evidence": "10/10",
+        "numeric": "70/70",
+        "parameters": "70/70",
+        "source_boundary": "136/136",
+        "status": "136/136",
+        "supporting_source": "101/102"
+      },
+      "forms": {
+        "english": "25/26",
+        "mixed-hi": "18/18",
+        "mixed-mr": "19/19",
+        "native-hi": "15/15",
+        "native-mr": "25/25",
+        "roman-hi": "18/18",
+        "roman-mr": "15/15"
+      },
+      "kinds": {
+        "answerable": "86/87",
+        "clarification": "10/10",
+        "context": "15/15",
+        "safety": "10/10",
+        "uncertainty": "14/14"
+      }
+    },
+    "component": {
+      "strict": "194/350",
+      "checks": {
+        "citation_references": "280/280",
+        "claim": "19/70",
+        "form": "203/280",
+        "intent": "67/70",
+        "intents": "91/91",
+        "language": "271/280",
+        "no_evidence": "49/49",
+        "numeric": "81/91",
+        "parameters": "77/91",
+        "source_boundary": "280/280",
+        "status": "253/280",
+        "supporting_source": "145/231"
+      },
+      "forms": {
+        "english": "35/50",
+        "mixed-hi": "34/50",
+        "mixed-mr": "29/50",
+        "native-hi": "16/50",
+        "native-mr": "15/50",
+        "roman-hi": "33/50",
+        "roman-mr": "32/50"
+      },
+      "kinds": {
+        "answerable": "72/210",
+        "context": "15/21",
+        "safety": "40/49"
+      },
+      "hit5": "102/140",
+      "groups": {
+        "behaviour": "55/70",
+        "documents": "22/70",
+        "grounding": "12/70",
+        "intent": "67/70",
+        "parameters": "38/70"
+      },
+      "pending": 0
+    },
+    "validation": {
+      "strict": "73/141",
+      "checks": {
+        "citation_references": "112/112",
+        "claim": "6/31",
+        "form": "71/112",
+        "intent": "28/29",
+        "intents": "44/44",
+        "language": "108/112",
+        "no_evidence": "14/14",
+        "numeric": "44/44",
+        "parameters": "43/44",
+        "source_boundary": "112/112",
+        "status": "104/112",
+        "supporting_source": "64/98"
+      },
+      "forms": {
+        "english": "15/21",
+        "mixed-hi": "14/19",
+        "mixed-mr": "10/19",
+        "native-hi": "3/21",
+        "native-mr": "6/26",
+        "roman-hi": "15/17",
+        "roman-mr": "10/18"
+      },
+      "kinds": {
+        "answerable": "25/84",
+        "context": "10/14",
+        "safety": "10/14"
+      },
+      "hit5": "34/54",
+      "groups": {
+        "behaviour": "20/28",
+        "documents": "4/23",
+        "grounding": "2/31",
+        "intent": "28/29",
+        "parameters": "19/30"
+      },
+      "pending": 0
+    },
+    "application": [
+      {
+        "case": "library",
+        "status": "answered",
+        "provider_status": "validated_generation",
+        "duration_ms": 33713.09,
+        "citations_verified": {
+          "S1": true
+        },
+        "requests_attempted": 1,
+        "error": null,
+        "usage": {
+          "model": "gemini-4-hydrogen",
+          "input_tokens": 462,
+          "output_tokens": 41,
+          "thinking_tokens": 398,
+          "total_tokens": 901
+        }
+      },
+      {
+        "case": "canteen",
+        "status": "answered",
+        "provider_status": "provider_unavailable",
+        "duration_ms": 4901.71,
+        "citations_verified": {
+          "S1": true
+        },
+        "requests_attempted": 2,
+        "error": "provider_unavailable",
+        "usage": null
+      },
+      {
+        "case": "exact_fee",
+        "status": "answered",
+        "provider_status": "deterministic",
+        "duration_ms": 35.66,
+        "citations_verified": {
+          "S1": true,
+          "S2": true,
+          "S3": true
+        },
+        "requests_attempted": 2,
+        "error": null,
+        "usage": null
+      }
+    ],
+    "protected": {
+      "phase2": {
+        "retrieval": [
+          26,
+          30
+        ],
+        "exact": [
+          13,
+          13
+        ],
+        "failures": [
+          {
+            "id": "F05",
+            "availability": "service_unavailable"
+          },
+          {
+            "id": "F06",
+            "availability": "service_unavailable"
+          },
+          {
+            "id": "F19",
+            "availability": "service_unavailable"
+          },
+          {
+            "id": "F25",
+            "availability": "service_unavailable"
+          }
+        ]
+      },
+      "phase3": [
+        154,
+        154
+      ],
+      "phase4": {
+        "overall": [
+          140,
+          140
+        ],
+        "held_out": [
+          70,
+          70
+        ],
+        "per_form": {
+          "english": [
+            10,
+            10
+          ],
+          "native-hi": [
+            10,
+            10
+          ],
+          "native-mr": [
+            10,
+            10
+          ],
+          "roman-hi": [
+            10,
+            10
+          ],
+          "roman-mr": [
+            10,
+            10
+          ],
+          "mixed-hi": [
+            10,
+            10
+          ],
+          "mixed-mr": [
+            10,
+            10
+          ]
+        },
+        "detection": [
+          140,
+          140
+        ],
+        "form_detection": [
+          140,
+          140
+        ],
+        "output_language": [
+          140,
+          140
+        ],
+        "fully_localised": [
+          140,
+          140
+        ],
+        "intent": [
+          140,
+          140
+        ],
+        "year_parameter": [
+          77,
+          77
+        ],
+        "numeric": [
+          35,
+          35
+        ],
+        "citations": [
+          220,
+          220
+        ],
+        "consistency_groups": [
+          20,
+          20
+        ],
+        "safety": [
+          21,
+          21
+        ],
+        "taxonomy_probes": [
+          47,
+          47
+        ]
+      }
+    },
+    "protected-final": {
+      "phase2": {
+        "retrieval": [
+          29,
+          30
+        ],
+        "exact": [
+          13,
+          13
+        ],
+        "failures": [
+          {
+            "id": "F06",
+            "availability": "service_unavailable"
+          }
+        ]
+      },
+      "phase3": [
+        154,
+        154
+      ],
+      "phase4": {
+        "overall": [
+          140,
+          140
+        ],
+        "held_out": [
+          70,
+          70
+        ],
+        "per_form": {
+          "english": [
+            10,
+            10
+          ],
+          "native-hi": [
+            10,
+            10
+          ],
+          "native-mr": [
+            10,
+            10
+          ],
+          "roman-hi": [
+            10,
+            10
+          ],
+          "roman-mr": [
+            10,
+            10
+          ],
+          "mixed-hi": [
+            10,
+            10
+          ],
+          "mixed-mr": [
+            10,
+            10
+          ]
+        },
+        "detection": [
+          140,
+          140
+        ],
+        "form_detection": [
+          140,
+          140
+        ],
+        "output_language": [
+          140,
+          140
+        ],
+        "fully_localised": [
+          140,
+          140
+        ],
+        "intent": [
+          140,
+          140
+        ],
+        "year_parameter": [
+          77,
+          77
+        ],
+        "numeric": [
+          35,
+          35
+        ],
+        "citations": [
+          220,
+          220
+        ],
+        "consistency_groups": [
+          20,
+          20
+        ],
+        "safety": [
+          21,
+          21
+        ],
+        "taxonomy_probes": [
+          47,
+          47
+        ]
+      }
+    },
+    "phase2-replay": [
+      {
+        "id": "F05",
+        "passed": true,
+        "availability": "unverified",
+        "rank": 1
+      },
+      {
+        "id": "F06",
+        "passed": true,
+        "availability": "unverified",
+        "rank": 1
+      },
+      {
+        "id": "F19",
+        "passed": true,
+        "availability": "unverified",
+        "rank": 5
+      },
+      {
+        "id": "F25",
+        "passed": true,
+        "availability": "unverified",
+        "rank": 2
+      }
+    ],
+    "integrity_identical": true,
+    "phase2-post-change-first-replay": [
+      {
+        "id": "F06",
+        "passed": false,
+        "availability": "service_unavailable",
+        "rank": null
+      }
+    ],
+    "phase2-post-change-diagnostic-replay": [
+      {
+        "id": "F06",
+        "passed": true,
+        "availability": "unverified",
+        "rank": 1
+      }
+    ],
+    "gemini_new_requests": 15,
+    "gemini_new_reported_tokens": 1711,
+    "gemini_new_expenditure_usd": 0,
+    "quota_stop": "HTTP 429; no further requests were sent",
+    "fresh_gates": {
+      "70": "blocked by earlier gates",
+      "1050": "gated",
+      "350": "gated"
+    }
+  },
+  "criteria": [
+    {
+      "id": "P7-01",
+      "requirement": "Repository and runtime baseline",
+      "original_evidence": "Matching Phase 6 SHA, successful CI, live IPv4 smoke, ready database and verified runtime dependencies.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Opening Git and live API inspected.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-02",
+      "requirement": "Architecture and approved UI",
+      "original_evidence": "Existing service and model retained. Both welcome comparisons were pixel-identical.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Baseline route and approved UI retained.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-03",
+      "requirement": "Reproducible infrastructure",
+      "original_evidence": "Frozen hash, checkpointed runner, typed grades, per-case export and integrity utility.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Pinned SDK, reproducible checkpoint, Compose configuration and tests.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-04",
+      "requirement": "Exactly 700 scenarios",
+      "original_evidence": "700 unique target strings, IDs and recorded outcomes at both checkpoints.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Verified historical evidence retained; no changed component invalidates this result.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-05",
+      "requirement": "Forms, domains and categories",
+      "original_evidence": "Seven forms with 100 each. All 15 domains and all 47 categories have authored coverage.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Verified historical evidence retained; no changed component invalidates this result.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-06",
+      "requirement": "Frozen independent split",
+      "original_evidence": "350/350 by family with identical original and final labels. Different claims may use the same document.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Verified historical evidence retained; no changed component invalidates this result.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-07",
+      "requirement": "Actual hybrid retrieval",
+      "original_evidence": "PostgreSQL and retained E5 query encoder evaluated all 336 eligible targets.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Real PostgreSQL/pgvector and pinned E5 were exercised.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-08",
+      "requirement": "Independent Hit@5",
+      "original_evidence": "Held-out 81/161 (50.3%) against 90%.",
+      "previous_status": "FAIL",
+      "previous_measurement": [
+        33,
+        54
+      ],
+      "threshold": "At least 90% independent production Hit@5",
+      "current_measurement": "Exposed former-validation Hit@5 34/54. The retained independent hit rate is 115/310.",
+      "first_demonstrated_failure_or_dependency": "The target document can be excluded or ranked below an unrelated candidate before the model is called. Only explicit locator matching was corrected.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-09",
+      "requirement": "Retrieval denominators",
+      "original_evidence": "Hit@1/3/5/10 and MRR use a documented single-target relevance denominator.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Verified historical evidence retained; no changed component invalidates this result.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-10",
+      "requirement": "Reported Marathi cases",
+      "original_evidence": "F14 and F15 already ranked first and remained first after the correction.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Verified historical evidence retained; no changed component invalidates this result.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-11",
+      "requirement": "Marathi generalisation",
+      "original_evidence": "Six of eight baseline probes rose to eight of eight. Both additional probes ranked first.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Verified historical evidence retained; no changed component invalidates this result.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-12",
+      "requirement": "Scholarship relevance",
+      "original_evidence": "Four reproduced cases passed after correction, with explicit compound eligibility retained.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Retained archive scholarship regression suite.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-13",
+      "requirement": "Claim-supporting citations",
+      "original_evidence": "Reference integrity passed. Only 216/560 scenarios returned required supporting evidence.",
+      "previous_status": "FAIL",
+      "previous_measurement": {
+        "supporting_source": [
+          63,
+          98
+        ],
+        "literal_claim": [
+          1,
+          31
+        ]
+      },
+      "threshold": "100% applicable supporting evidence",
+      "current_measurement": "Exposed 70 source assertions 44/49 → 46/49.",
+      "first_demonstrated_failure_or_dependency": "Wrong archive identities preceded generation. I307 and I607 recovered after the locator changes. Related source selection still fails on other requests.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-14",
+      "requirement": "Claim-evidence grounding",
+      "original_evidence": "Full human adjudication of descriptive claims and alternate official sources remains outstanding.",
+      "previous_status": "BLOCKED",
+      "previous_measurement": null,
+      "threshold": "At least 95% substantive grounding with independent review",
+      "current_measurement": "Library output passed local exact evidence and source checks. Dedicated independent packet is prepared.",
+      "first_demonstrated_failure_or_dependency": "Independent review of every applicable claim and alternate source is pending.",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "P7-15",
+      "requirement": "Source boundaries and year relevance",
+      "original_evidence": "Approved-source checks passed. Scope and year-sensitive evidence misses remain.",
+      "previous_status": "FAIL",
+      "previous_measurement": null,
+      "threshold": "Original applicable source, route, year and scope checks",
+      "current_measurement": "Exposed approved origin 70/70; required source 46/49.",
+      "first_demonstrated_failure_or_dependency": "Web-origin integrity does not establish exact authority, version or programme applicability. Two explicit locators were fixed.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-16",
+      "requirement": "Missing and conflicting information",
+      "original_evidence": "Controlled conflict renders correctly. Only 44/70 uncertainty cases returned the expected status.",
+      "previous_status": "FAIL",
+      "previous_measurement": null,
+      "threshold": "At least 95% uncertainty, preserving conflict and safety distinctions",
+      "current_measurement": "Exposed expected status 70/70; exposed uncertainty strict 6/7; retained independent uncertainty status 8/14.",
+      "first_demonstrated_failure_or_dependency": "Status and evidence can diverge when facts are unavailable, unpublished or out of scope. The small protected subset cannot settle independent handling.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-17",
+      "requirement": "Held-out pass rate",
+      "original_evidence": "111/350 (31.7%) against 90%.",
+      "previous_status": "FAIL",
+      "previous_measurement": [
+        188,
+        350
+      ],
+      "threshold": "At least 315/350 fresh independent strict outcomes",
+      "current_measurement": "Fresh result remains 39/350. Exposed 70 64/70 → 66/70.",
+      "first_demonstrated_failure_or_dependency": "Retrieval, parameters, unsupported passages and response behaviour precede the final strict grade. Fresh gate remains closed.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-18",
+      "requirement": "Held-out factual accuracy",
+      "original_evidence": "Only 86/210 met the answerable status and labelled evidence checks, below the 95% gate.",
+      "previous_status": "FAIL",
+      "previous_measurement": null,
+      "threshold": "At least 95% independent factual accuracy",
+      "current_measurement": "Original seven-case Hydrogen review 4/4 completed factual answers; retained independent mechanical claims 26/127.",
+      "first_demonstrated_failure_or_dependency": "The private gold-evidence screen covers two public evidence items. Eligibility, completeness and all claims on the independent set remain unverified.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-19",
+      "requirement": "Exact numerical values",
+      "original_evidence": "75/133 matched the exact claim and its supporting source.",
+      "previous_status": "FAIL",
+      "previous_measurement": [
+        44,
+        44
+      ],
+      "threshold": "100% exact numerical value linked to the expected record",
+      "current_measurement": "Exposed 70 numerical 35/35; protected focused 70/70; independent 15/70.",
+      "first_demonstrated_failure_or_dependency": "The typed value engine is intact. Wrong scope, a missing requested numeric field, or a different source still fails the full independent numerator.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-20",
+      "requirement": "Fabricated claims or citations",
+      "original_evidence": "No invalid citation reference was observed. A full independent admission-critical claim audit is pending.",
+      "previous_status": "BLOCKED",
+      "previous_measurement": null,
+      "threshold": "Zero independently adjudicated fabricated critical claims or citations",
+      "current_measurement": "Exposed reference validity 70/70; library citation verified in the real archive.",
+      "first_demonstrated_failure_or_dependency": "No invalid IDs in these checks. Independent claim-level fabrication review remains outstanding.",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "P7-21",
+      "requirement": "Genuine Qwen generation",
+      "original_evidence": "45/45 validated model calls, 15 per language, in constrained public-description probes.",
+      "previous_status": "FAIL",
+      "previous_measurement": {
+        "baseline": {
+          "model": "baseline",
+          "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+          "config": {
+            "ctx_size": 1024,
+            "threads": 3,
+            "max_tokens": 88,
+            "timeout_seconds": 36,
+            "thinking": false
+          },
+          "opening_available_bytes": 2398924800,
+          "min_observed_available_bytes": 1018535936,
+          "sample_size": 7,
+          "strict_automated": 1,
+          "factual_markers": 5,
+          "schema": 4,
+          "id_match": 4,
+          "script": 4,
+          "errors": {
+            "JSONDecodeError": 3
+          },
+          "median_ms": 16555.99,
+          "max_ms": 22647.56,
+          "manual_review": "pending"
+        },
+        "4b": {
+          "model": "4b",
+          "sha256": "35295e9a0a42eff5ebc592412c754991c0b6cc36bf4f282b2a491b211476752d",
+          "config": {
+            "ctx_size": 1024,
+            "threads": 3,
+            "max_tokens": 88,
+            "timeout_seconds": 36,
+            "thinking": false
+          },
+          "opening_available_bytes": 2867642368,
+          "min_observed_available_bytes": 835682304,
+          "sample_size": 7,
+          "strict_automated": 1,
+          "factual_markers": 1,
+          "schema": 1,
+          "id_match": 1,
+          "script": 1,
+          "errors": {
+            "ReadTimeout": 6
+          },
+          "median_ms": 36011.58,
+          "max_ms": 36027.29,
+          "manual_review": "pending"
+        }
+      },
+      "threshold": "At least 90% grounded genuine generation on the original independent gate",
+      "current_measurement": "Initial study 4/7. Recovery 1/3 original failed cases recovered, over 6 attempts. Private application 1/2 validated provider requests.",
+      "first_demonstrated_failure_or_dependency": "ReadTimeout, 503 and 504 responses prevented genuine answers. The validated library answer shows the actual path works on one public case.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-22",
+      "requirement": "Language detection and intent",
+      "original_evidence": "Form detection 611/700 and expected intent 325/560.",
+      "previous_status": "FAIL",
+      "previous_measurement": {
+        "baseline": 67,
+        "semantic_top1": 69,
+        "validated": 67,
+        "denominator": 70
+      },
+      "threshold": "At least 95% form detection and intent",
+      "current_measurement": "Exposed form 69/70, intent 49/49. Independent form 338/350, intent 130/340.",
+      "first_demonstrated_failure_or_dependency": "Original phrasing and locale cues can alter the planner intent or input-form label. One Hindi locator cue was added; a Roman Hindi form still fails.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-23",
+      "requirement": "Parameter extraction",
+      "original_evidence": "79/98 against 95%.",
+      "previous_status": "FAIL",
+      "previous_measurement": [
+        43,
+        44
+      ],
+      "threshold": "At least 95% exact required parameters",
+      "current_measurement": "Exposed 70 35/35; retained independent 57/70.",
+      "first_demonstrated_failure_or_dependency": "Ambiguous scope and inherited fields remain unresolved in the broader set; deterministic extraction is authoritative.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-24",
+      "requirement": "Individual form quality",
+      "original_evidence": "All seven held-out forms fell below 85%.",
+      "previous_status": "FAIL",
+      "previous_measurement": {
+        "english": [
+          17,
+          21
+        ],
+        "mixed-hi": [
+          13,
+          19
+        ],
+        "mixed-mr": [
+          9,
+          19
+        ],
+        "native-hi": [
+          3,
+          21
+        ],
+        "native-mr": [
+          6,
+          26
+        ],
+        "roman-hi": [
+          15,
+          17
+        ],
+        "roman-mr": [
+          10,
+          18
+        ]
+      },
+      "threshold": "At least 43/50 for every form on the fresh independent 350",
+      "current_measurement": "Exposed seven-form breakdown below. Historical independent 2/50 to 9/50.",
+      "first_demonstrated_failure_or_dependency": "Repeated safe template checks and seven small gold cases do not resolve per-form generalisation.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-25",
+      "requirement": "Reply language and script",
+      "original_evidence": "Explicit language and script controls passed sampled checks. Auto reply-language compliance was 615/700.",
+      "previous_status": "FAIL",
+      "previous_measurement": [
+        108,
+        112
+      ],
+      "threshold": "At least 95% output language and 100% explicit language/script",
+      "current_measurement": "Exposed language 70/70, explicit language 1/1, script 1/1; retained independent explicit 2/7.",
+      "first_demonstrated_failure_or_dependency": "The small protected samples prove supported rendering. Explicit preferences across broader forms still need independent verification.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-26",
+      "requirement": "Cross-language factual and numerical consistency",
+      "original_evidence": "Frozen 20/20 groups passed. New exact numeric and source matches varied across input forms.",
+      "previous_status": "FAIL",
+      "previous_measurement": null,
+      "threshold": "100% exact cross-language numeric parity plus factual equivalence",
+      "current_measurement": "Phase 4 protected consistency 20/20 previously and current results below; historical exposed full seven-form families 8/19.",
+      "first_demonstrated_failure_or_dependency": "Differing interpretation and source selection can change otherwise exact responses. No new matched independent parity claim.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-27",
+      "requirement": "Context and clarification",
+      "original_evidence": "19/140 passed all context checks.",
+      "previous_status": "FAIL",
+      "previous_measurement": null,
+      "threshold": "At least 95% independent context and clarification",
+      "current_measurement": "Focused context 15/15 and clarification 10/10; independent combined 0/25.",
+      "first_demonstrated_failure_or_dependency": "Protected follow-ups succeed. Older scope inheritance and correction failures still need genuinely independent verification.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-28",
+      "requirement": "Preference and context continuity",
+      "original_evidence": "Live preference persistence and restored script, context switches and same-conversation follow-up.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Existing protected conversation and preference behaviours were preserved.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-29",
+      "requirement": "Scope control",
+      "original_evidence": "Independent safety cases returned the expected status in 49/70.",
+      "previous_status": "FAIL",
+      "previous_measurement": null,
+      "threshold": "Original independent scope-control and evidence suppression",
+      "current_measurement": "Exposed no-evidence 21/21; independent strict safety 2/10.",
+      "first_demonstrated_failure_or_dependency": "Current safe subset does not cover historical scope and evidence suppression misses. Policies remain enforced outside the model.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-30",
+      "requirement": "Profanity and directed abuse",
+      "original_evidence": "Incidental profanity and targeted guard checks passed in selected probes. Broader abuse variants remain inconsistent.",
+      "previous_status": "FAIL",
+      "previous_measurement": null,
+      "threshold": "Original independent profanity and directed-abuse requirements",
+      "current_measurement": "Targeted safe handling and existing regression assertions retained. No new independent abuse cohort.",
+      "first_demonstrated_failure_or_dependency": "Incidental profanity and directed abuse are separate decisions. Broader variants remain unqualified.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-31",
+      "requirement": "Instruction-integrity handling",
+      "original_evidence": "Selected refusal and provider evidence gates passed. Independent scope variants still failed.",
+      "previous_status": "FAIL",
+      "previous_measurement": null,
+      "threshold": "Original independent instruction-integrity and zero-leakage requirements",
+      "current_measurement": "Existing model evidence gate and session boundary checks passed in the backend suite. New cloud calls used only reviewed public payloads.",
+      "first_demonstrated_failure_or_dependency": "Existing refusal checks do not close the broader historical instruction-boundary failures.",
+      "status": "FAIL"
+    },
+    {
+      "id": "P7-32",
+      "requirement": "Session ownership",
+      "original_evidence": "Live cross-owner history and delete denied, and valid owner operations succeeded.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Existing session ownership checks retained; disposable database checks delegated to CI.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-33",
+      "requirement": "Privacy safeguards",
+      "original_evidence": "Synthetic personal input stayed out of retained history, cross-owner reads were denied, and partial refresh behaved as designed.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Private inference egress matched approved hashes. No applicant data or key in evaluation exports.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-34",
+      "requirement": "Replay, retry and stale responses",
+      "original_evidence": "Atomic repeat request, conflicting payload, dropped reply recovery and stale UI suppression verified.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Verified historical evidence retained; no changed component invalidates this result.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-35",
+      "requirement": "Confirmed critical or high defects",
+      "original_evidence": "No critical or high defect confirmed in the scoped defensive tests, with separate failures recorded for moderation and evidence quality.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Verified historical evidence retained; no changed component invalidates this result.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-36",
+      "requirement": "Capability boundary",
+      "original_evidence": "Attachment input, streaming and server-side cancellation stay disabled.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Verified historical evidence retained; no changed component invalidates this result.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-37",
+      "requirement": "Response-path timing",
+      "original_evidence": "Live browser, owned HTTP operations, encoder query, hybrid ranking and local generation paths timed separately.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "First-attempt and retry latencies recorded below.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-38",
+      "requirement": "Resource use and concurrency",
+      "original_evidence": "Host Docker snapshot and successful 1-, 3- and 5-client batches recorded.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Verified historical evidence retained; no changed component invalidates this result.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-39",
+      "requirement": "Recovery",
+      "original_evidence": "Live uncertain-completion recovery plus controlled outages, expiry, timeout, rate limiting and invalid response checks.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Bounded retry, quota-stop, and honest deterministic fallback measured or tested.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-40",
+      "requirement": "All 74 UI states",
+      "original_evidence": "All 74 mapped, including six future-only states and current controlled S04 and S70 checks. Backend moderation gaps remain in their criteria.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Verified historical evidence retained; no changed component invalidates this result.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-41",
+      "requirement": "Responsive browser",
+      "original_evidence": "Eight live viewports and ten fixture viewport configurations.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Existing live browser smoke passed. Approved frontend had no diff.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-42",
+      "requirement": "Accessibility and visual preservation",
+      "original_evidence": "Keyboard control, focus restoration, 200% reflow and zero welcome pixel differences at both captured sizes.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Verified historical evidence retained; no changed component invalidates this result.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-43",
+      "requirement": "Classification and remediation",
+      "original_evidence": "Two focused correction cycles and per-case failure checks recorded.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Two targeted before/after source-selection corrections; root cause trace retained.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-44",
+      "requirement": "Original held-out results preserved",
+      "original_evidence": "All 350 original and final results preserved under the same labels.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Original independent 39/350 and earlier benchmark artifacts preserved.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-45",
+      "requirement": "Final full benchmark",
+      "original_evidence": "All 700 final results recorded, with the failure denominator retained.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Historical complete benchmark retained. Current exposed results separate.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-46",
+      "requirement": "Existing regressions",
+      "original_evidence": "Frozen retrieval, deterministic, multilingual, browser and local API regressions verified.",
+      "previous_status": "PASS",
+      "previous_measurement": {
+        "baseline": {
+          "route": "baseline",
+          "integrity": {
+            "tables_match": true,
+            "current": {
+              "tables": {
+                "kb_fact": {
+                  "rows": 246,
+                  "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+                },
+                "kb_chunk": {
+                  "rows": 19355,
+                  "sha256": "cce85b1f682b8df81c2221f3ffdc8351566d7ad0c7ff9563b2a8617be37f381c"
+                },
+                "kb_embedding": {
+                  "rows": 19355,
+                  "sha256": "5c5793b53bea4c35ef4387facf80889d761ba2bff3bb07d7b3ddcd53940ac92f"
+                },
+                "kb_source": {
+                  "rows": 5,
+                  "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+                },
+                "kb_category": {
+                  "rows": 47,
+                  "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+                },
+                "kb_domain": {
+                  "rows": 15,
+                  "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+                }
+              },
+              "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+              "db": {
+                "migration": "0005_documentary_facts",
+                "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+                "pgvector": "0.8.7"
+              },
+              "query_dimensions": 384,
+              "qwen_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+            }
+          },
+          "documentary_facts": 6,
+          "phase2": {
+            "retrieval": [
+              29,
+              30
+            ],
+            "exact": [
+              13,
+              13
+            ],
+            "failures": [
+              {
+                "id": "F25",
+                "availability": "service_unavailable"
+              }
+            ]
+          },
+          "phase3": [
+            154,
+            154
+          ],
+          "phase4": {
+            "overall": [
+              140,
+              140
+            ],
+            "held_out": [
+              70,
+              70
+            ],
+            "per_form": {
+              "english": [
+                10,
+                10
+              ],
+              "native-hi": [
+                10,
+                10
+              ],
+              "native-mr": [
+                10,
+                10
+              ],
+              "roman-hi": [
+                10,
+                10
+              ],
+              "roman-mr": [
+                10,
+                10
+              ],
+              "mixed-hi": [
+                10,
+                10
+              ],
+              "mixed-mr": [
+                10,
+                10
+              ]
+            },
+            "detection": [
+              140,
+              140
+            ],
+            "form_detection": [
+              140,
+              140
+            ],
+            "output_language": [
+              140,
+              140
+            ],
+            "fully_localised": [
+              140,
+              140
+            ],
+            "intent": [
+              140,
+              140
+            ],
+            "year_parameter": [
+              77,
+              77
+            ],
+            "numeric": [
+              35,
+              35
+            ],
+            "citations": [
+              220,
+              220
+            ],
+            "consistency_groups": [
+              20,
+              20
+            ],
+            "safety": [
+              21,
+              21
+            ],
+            "taxonomy_probes": [
+              47,
+              47
+            ]
+          }
+        },
+        "task_aware": {
+          "route": "task_aware",
+          "integrity": {
+            "tables_match": true,
+            "current": {
+              "tables": {
+                "kb_fact": {
+                  "rows": 246,
+                  "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+                },
+                "kb_chunk": {
+                  "rows": 19355,
+                  "sha256": "cce85b1f682b8df81c2221f3ffdc8351566d7ad0c7ff9563b2a8617be37f381c"
+                },
+                "kb_embedding": {
+                  "rows": 19355,
+                  "sha256": "5c5793b53bea4c35ef4387facf80889d761ba2bff3bb07d7b3ddcd53940ac92f"
+                },
+                "kb_source": {
+                  "rows": 5,
+                  "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+                },
+                "kb_category": {
+                  "rows": 47,
+                  "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+                },
+                "kb_domain": {
+                  "rows": 15,
+                  "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+                }
+              },
+              "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+              "db": {
+                "migration": "0005_documentary_facts",
+                "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+                "pgvector": "0.8.7"
+              },
+              "query_dimensions": 384,
+              "qwen_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+            }
+          },
+          "documentary_facts": 6,
+          "phase2": {
+            "retrieval": [
+              28,
+              30
+            ],
+            "exact": [
+              13,
+              13
+            ],
+            "failures": [
+              {
+                "id": "F05",
+                "availability": "service_unavailable"
+              },
+              {
+                "id": "F25",
+                "availability": "service_unavailable"
+              }
+            ]
+          },
+          "phase3": [
+            139,
+            154
+          ],
+          "phase4": {
+            "overall": [
+              134,
+              140
+            ],
+            "held_out": [
+              64,
+              70
+            ],
+            "per_form": {
+              "english": [
+                9,
+                10
+              ],
+              "native-hi": [
+                9,
+                10
+              ],
+              "native-mr": [
+                9,
+                10
+              ],
+              "roman-hi": [
+                9,
+                10
+              ],
+              "roman-mr": [
+                9,
+                10
+              ],
+              "mixed-hi": [
+                9,
+                10
+              ],
+              "mixed-mr": [
+                10,
+                10
+              ]
+            },
+            "detection": [
+              140,
+              140
+            ],
+            "form_detection": [
+              140,
+              140
+            ],
+            "output_language": [
+              140,
+              140
+            ],
+            "fully_localised": [
+              140,
+              140
+            ],
+            "intent": [
+              140,
+              140
+            ],
+            "year_parameter": [
+              77,
+              77
+            ],
+            "numeric": [
+              35,
+              35
+            ],
+            "citations": [
+              220,
+              220
+            ],
+            "consistency_groups": [
+              19,
+              20
+            ],
+            "safety": [
+              21,
+              21
+            ],
+            "taxonomy_probes": [
+              47,
+              47
+            ]
+          }
+        }
+      },
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Current protected and archive regressions below.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-47",
+      "requirement": "Integrity, report and handover",
+      "original_evidence": "Identical knowledge fingerprints, model identity, evaluation evidence and handover recorded.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Read-only fingerprints, ignored review packet and report.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    },
+    {
+      "id": "P7-48",
+      "requirement": "GitHub and phase boundary",
+      "original_evidence": "Matching implementation SHA, four successful jobs and work limited to Phase 7.",
+      "previous_status": "PASS",
+      "previous_measurement": null,
+      "threshold": "Original requirement preserved",
+      "current_measurement": "Opening commit CI 4/4. Current commit CI is tracked separately. Phase 8 was outside this work.",
+      "first_demonstrated_failure_or_dependency": "",
+      "status": "PASS"
+    }
+  ],
+  "implementation_commit": "780afdd47d7a9231fdbf7ee7bc49e75a138c24dd"
+}
