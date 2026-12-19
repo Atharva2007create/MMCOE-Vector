@@ -1,4 +1,4 @@
-"""Inactive adapter for individually approved private Groq evaluation fixtures."""
+"""Groq adapter restricted to individually approved private evaluation fixtures."""
 
 import json
 from datetime import UTC, datetime
@@ -19,6 +19,8 @@ ENDPOINT = "https://api.groq.com/openai/v1/chat/completions"
 TOKEN_CAP = 1024
 TIMEOUT_SECONDS = 36
 MIN_START_INTERVAL = 21
+PRIVATE_START_INTERVAL = 31
+PRIVATE_ATTEMPT_TOKEN_LIMIT = 3000
 QUOTA_HEADERS = (
     "retry-after",
     "x-ratelimit-limit-requests",
@@ -31,7 +33,9 @@ QUOTA_HEADERS = (
 
 
 class GroqSettings(BaseSettings):
-    model_config = SettingsConfigDict(env_ignore_empty=True, hide_input_in_errors=True)
+    model_config = SettingsConfigDict(
+        env_ignore_empty=True, hide_input_in_errors=True, extra="ignore"
+    )
 
     groq_api_key: SecretStr | None = None
     groq_private_max_requests: int = Field(0, ge=0, le=12)
@@ -112,14 +116,19 @@ class GroqProvider(ExtractiveProvider):
         request = json.loads(context)
         identifiers = [item["id"] for item in request["evidence"]]
         language = {"hi": "Hindi", "mr": "Marathi"}.get(request.get("response_language"), "English")
-        script = request.get("response_script", "native")
+        script = (
+            "Latin"
+            if language == "English" or request.get("response_script") == "roman"
+            else "Devanagari"
+        )
         system = (
             f"{SUMMARY_PROMPT} Copy the approved {language} text in its supplied {script} script."
         )
         body = request_body(system, context, summary_schema(identifiers), "grounded_summary")
+        body.update(reasoning_effort="medium", temperature=0)
         # Reserve input bytes and framing as an upper-bound estimate plus the completion cap.
         reservation = len(json.dumps(body, ensure_ascii=False).encode()) + 256 + TOKEN_CAP
-        if reservation > 2600:
+        if reservation > PRIVATE_ATTEMPT_TOKEN_LIMIT:
             raise ProviderUnavailable("groq_input_limit")
         if not self.lock.acquire(blocking=False):
             raise ProviderUnavailable("groq_busy")
@@ -128,7 +137,7 @@ class GroqProvider(ExtractiveProvider):
                 raise ProviderUnavailable("groq_request_limit")
             if self.reserved_tokens + reservation > self.settings.groq_private_token_budget:
                 raise ProviderUnavailable("groq_token_limit")
-            if monotonic() - self.last_start < MIN_START_INTERVAL:
+            if monotonic() - self.last_start < PRIVATE_START_INTERVAL:
                 raise ProviderUnavailable("groq_cooldown")
             # A new session cannot reuse a ledger after an interruption or a quota stop.
             with self.ledger.open("a" if self.requests else "x", encoding="utf-8") as log:
@@ -144,6 +153,7 @@ class GroqProvider(ExtractiveProvider):
                 try:
                     return self._complete(body, identifiers, key, attempt)
                 finally:
+                    attempt["duration_ms"] = round((monotonic() - self.last_start) * 1000, 2)
                     log.write(json.dumps({**attempt, "state": "finished"}) + "\n")
         except OSError:
             self.stopped = True
@@ -190,12 +200,13 @@ class GroqProvider(ExtractiveProvider):
             if type(tokens) is not int or tokens < 0:
                 raise ValueError
             attempt["total_tokens"] = tokens
+            details = usage.get("completion_tokens_details")
             usage_fields = {
                 "prompt_tokens": usage.get("prompt_tokens"),
                 "completion_tokens": usage.get("completion_tokens"),
-                "reasoning_tokens": (usage.get("completion_tokens_details") or {}).get(
-                    "reasoning_tokens"
-                ),
+                "reasoning_tokens": details.get("reasoning_tokens")
+                if isinstance(details, dict)
+                else None,
             }
             attempt.update(
                 {name: count for name, count in usage_fields.items() if type(count) is int}

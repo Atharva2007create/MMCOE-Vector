@@ -1,0 +1,461 @@
+{
+  "version": 2,
+  "scope": "Fresh synthetic private retest using retained official evidence. Families differ from the original seven-case and first 21-case qualification. Exposed diagnostic cases are excluded.",
+  "frozen_rubric": "The original gates apply. A strict pass requires complete applicable facts, no unsupported material claim, correct evidence identifier, correct language and script, and exact scoped numbers. The evidence status and prose must both express the same supported, insufficient, or partial result. Numerals and faithful units or words are equivalent. Where the rubric says do not claim something, grade it as a constraint rather than an emitted factual claim. Assess claim grounding against the cited excerpt and its archived provenance.",
+  "sources": {
+    "application-edit": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 76,
+      "evidence_id": "2475edd1f1f4527a7d12cf7f5ce83e05fa60b56e206d013aee2df49295cbc891",
+      "excerpt": "2026–27 CET Cell brochure, CAP application scrutiny: after the application form has been confirmed, the candidate cannot change the information in it."
+    },
+    "tfws": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 17,
+      "evidence_id": "5bf306fea4441285ca6f663457b0c5d7c1ee3ba9c3bdea2309be916e9a926efd",
+      "excerpt": "2026–27 CET Cell brochure, Tuition Fee Waiver Scheme (TFWS): supernumerary seats are available only in courses where at least 50% of approved intake was filled in the last academic year. The waiver covers only tuition fee approved by the applicable authority. The beneficiary pays all other fees."
+    },
+    "hostel": {
+      "url": "https://mmcoe.edu.in/facilities/hostel/",
+      "version": "7764e80663a3982b50e17a58861cb75fab91e028c3dec6c30685dce42b753b07",
+      "locator": "Devgiri Boys Hostel",
+      "evidence_id": "4bc8ff1d84bf76abba93a69f698a60a8ad2376252a629ae5337b9dca83da6609",
+      "excerpt": "MMCOE official hostel page, Devgiri Boys Hostel: published capacity of 268. First-year engineering (FE) and direct second-year (DSE) hostel accommodation is provided on a first-come-first-served basis. For SE, TE and BE students, allocation depends on academic performance and behavioural aspects."
+    },
+    "orphan": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 99,
+      "evidence_id": "cac7617c93fec8faa86bdd7ed51be57818b8d0a8c9e2e852f9b6660266b51151",
+      "excerpt": "2026–27 CET Cell brochure, CAP document table: orphan candidates submit the Orphan Certificate in Proforma U in addition to the standard documents under item 1."
+    },
+    "type-c": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 12,
+      "evidence_id": "d24cdf0a203de58bcdfaf41201141bbb324b697bd6a0f5282a1b437792b8060d",
+      "excerpt": "2026–27 CET Cell brochure: Type C is for applicants outside Types A and B with a parent employed by the Government of India or its undertaking who was posted to, and reported for duty in, Maharashtra before the last date for submitting the CAP application."
+    },
+    "type-d": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 12,
+      "evidence_id": "d24cdf0a203de58bcdfaf41201141bbb324b697bd6a0f5282a1b437792b8060d",
+      "excerpt": "2026–27 CET Cell brochure: Type D is for an applicant outside Types A, B and C whose father or mother is a current or retired employee of the Government of Maharashtra or a Maharashtra government undertaking."
+    },
+    "private-hostel": {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A3D30C2CB15631E4E31F4E2AFF5E4258B33E89887D583052E",
+      "version": "1f5c29c02d20ad46d5089a371bc3c4bbeed273ef3d80a933bf208b34d9872546",
+      "locator": "Documents Required",
+      "evidence_id": "a60d288a0c6f8109ff5b0b1301d65140e8799f25734def40d3ca9c6a64140834",
+      "excerpt": "MahaDBT Panjabrao technical-education hostel allowance, documents: if the student lives in a private hostel or as a paying guest, an agreement with the owner is required."
+    },
+    "panj-family-gap": {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A3D30C2CB15631E4E31F4E2AFF5E4258B33E89887D583052E",
+      "version": "1f5c29c02d20ad46d5089a371bc3c4bbeed273ef3d80a933bf208b34d9872546",
+      "locator": "Eligibility",
+      "evidence_id": "b739fc3c6d39cfffdddec641cdabdca0d7d4b99c9d3b0003c04973075bc85f83",
+      "excerpt": "MahaDBT Panjabrao technical-education hostel allowance: in the current academic year only two children from a family may receive the benefit. A gap of two or more years during the course is disqualifying. Candidates admitted under the General or SEBC categories may be eligible subject to the scheme conditions."
+    },
+    "rajarshi-eligibility": {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A7F4D327BDEB7125DE0BA4AE1C51180C272281017EBEF6F7C",
+      "version": "d451417ef9714df09053c74220865c1d953f1ef64441c1496eaabf497fc784f8",
+      "locator": "Eligibility",
+      "evidence_id": "0554879bff91be145d70b40567fbda21be60d7d9cce67b5160da1e6667d6d72a",
+      "excerpt": "MahaDBT Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti eligibility: the applicant must not avail another scholarship or stipend. The other eligibility conditions still apply."
+    },
+    "rajarshi-benefit": {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A7F4D327BDEB7125DE0BA4AE1C51180C272281017EBEF6F7C",
+      "version": "d451417ef9714df09053c74220865c1d953f1ef64441c1496eaabf497fc784f8",
+      "locator": "Benefits, male professional row",
+      "evidence_id": "2cffa5a7b2fbd2ab16f3a16a284f363bd1d6475e31bea2f855cff4b2ae30e392",
+      "excerpt": "MahaDBT Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti benefits: for male students in professional courses in the annual income band up to ₹8 lakh, the table specifies 50% tuition fee and 50% examination fee."
+    },
+    "withdrawal": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 95,
+      "evidence_id": "91f8eeba8b59136a2feea1df2a3cf7e06ff9ef8252b418faeff27823744b7da9",
+      "excerpt": "2026–27 CET Cell brochure: once the student submits the online admission cancellation, the institute treats that request as final even if the signed system-generated copy is not submitted. If cancellation occurs before the full-refund cutoff set by the Competent Authority, the institute refunds fees minus ₹1,000 processing charge. If online cancellation occurs after the last full-refund day, only the security deposit and caution money deposit are refundable."
+    },
+    "programme": {
+      "url": "https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/",
+      "version": "add6fdadbefa2b5b9cc397a88977e269b4a845e1462022e1329bf8969aeaf0b9",
+      "locator": "Programme Specific Outcomes",
+      "evidence_id": "ae07cc17d487fe51f1ea07640d811d84d7f151dc1856dc8e30bd3d647a38f617",
+      "excerpt": "MMCOE M.Tech Power Electronics and Drives, Programme Specific Outcomes: apply analytical and technical skills to design, develop and test power electronic converters and drives. Application areas listed include smart grids, renewable energy interfaces and electric vehicles."
+    },
+    "freeze": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 78,
+      "evidence_id": "6a70c30596edd1370decb4a0b6b2722ef8e0502fb85581b6d55f6d43c045c2f2",
+      "excerpt": "2026–27 CET Cell brochure: a candidate allotted a seat other than first preference who is satisfied and does not wish to take part in further CAP rounds may freeze the offered seat through the candidate’s login."
+    },
+    "refugee-proof": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 99,
+      "evidence_id": "acb4b3fb94ba224367deb43b94c1d1c223ce883583f4148ab45856e0f1e76276",
+      "excerpt": "2026–27 CET Cell brochure, Jammu and Kashmir and Ladakh migrant candidates, CAP admission document table: a certificate of stay in a refugee camp must be in Proforma K for candidates who are staying in a camp."
+    },
+    "post-matric-programmes": {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ACE99921E698B1EE85995B38445F14746E1B0DD7E66FFF88B",
+      "version": "be4398c4030619103b7e61ed323369a98a5abfa62e492fcd0e6132f4e1315f32",
+      "locator": "Eligibility",
+      "evidence_id": "9553175a42b2153375bd515af25c7c8970512315389384e23df1447f7298b668",
+      "excerpt": "MahaDBT Government of India Post-Matric Scholarship eligibility: only two professional courses are allowed under the scheme."
+    }
+  },
+  "cases": [
+    {
+      "id": "GR01",
+      "form": "english",
+      "family": "locked-application",
+      "question": "Can I change the information myself once my 2026–27 CAP application form has been confirmed?",
+      "evidence": [
+        "freeze",
+        "application-edit"
+      ],
+      "citation": "E2",
+      "evidence_status": "supported",
+      "claims": [
+        "The candidate cannot change the information after the application form has been confirmed."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR02",
+      "form": "english",
+      "family": "tuition-waiver-liability",
+      "question": "Does the 2026–27 TFWS waiver cover every fee? Which charges still have to be paid?",
+      "evidence": [
+        "rajarshi-benefit",
+        "tfws"
+      ],
+      "citation": "E2",
+      "evidence_status": "supported",
+      "claims": [
+        "Waiver limited to applicable approved tuition fee.",
+        "The beneficiary pays all other fees."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR03",
+      "form": "english",
+      "family": "live-hostel-vacancy",
+      "question": "The page lists Devgiri Boys Hostel's capacity. Can I use that number to tell how many beds are free today?",
+      "evidence": [
+        "hostel"
+      ],
+      "citation": "E1",
+      "evidence_status": "insufficient",
+      "claims": [
+        "The published number is total capacity.",
+        "Today's vacant beds cannot be established from the excerpt."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR04",
+      "form": "native-hi",
+      "family": "orphan-proof",
+      "question": "2026–27 की CAP सूची में अनाथ श्रेणी के लिए कौन सा अतिरिक्त प्रमाणपत्र चाहिए? क्या वह सामान्य दस्तावेज़ों की जगह जमा होता है?",
+      "evidence": [
+        "orphan",
+        "refugee-proof"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "Orphan Certificate in Proforma U.",
+        "It is additional to the item 1 documents."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR05",
+      "form": "native-hi",
+      "family": "central-posting-deadline",
+      "question": "टाइप A और B में न आने वाले आवेदक के पिता केंद्र सरकार की सेवा में हैं, लेकिन महाराष्ट्र में तैनाती पर उन्होंने CAP आवेदन की अंतिम तारीख के बाद कार्यभार संभाला। क्या टाइप C की यह शर्त पूरी होती है?",
+      "evidence": [
+        "type-d",
+        "type-c"
+      ],
+      "citation": "E2",
+      "evidence_status": "supported",
+      "claims": [
+        "No, assuming the stated circumstances.",
+        "Parent must both be posted and have reported for duty in Maharashtra before the CAP application deadline."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR06",
+      "form": "native-hi",
+      "family": "pg-agreement",
+      "question": "पंजाबराव छात्रावास भत्ते के लिए पेइंग गेस्ट के रूप में रहने वाले विद्यार्थी को मकान मालिक से कौन सा दस्तावेज़ चाहिए?",
+      "evidence": [
+        "private-hostel"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "An agreement with the owner is required."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR07",
+      "form": "native-mr",
+      "family": "early-refund-processing",
+      "question": "सक्षम प्राधिकाऱ्याने दिलेल्या पूर्ण परताव्याच्या अंतिम मुदतीपूर्वी ऑनलाइन प्रवेश रद्द केल्यास 2026–27 च्या नियमाप्रमाणे किती प्रक्रिया शुल्क वजा होते?",
+      "evidence": [
+        "withdrawal",
+        "tfws"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "₹1,000 processing charge is deducted when cancellation is before the stated full-refund cutoff."
+      ],
+      "numbers": [
+        "1000 INR"
+      ]
+    },
+    {
+      "id": "GR08",
+      "form": "native-mr",
+      "family": "other-award-exclusion",
+      "question": "विद्यार्थी आधीच दुसरे विद्यावेतन घेत असेल, तर राजर्षी छत्रपती शाहू महाराज शिक्षण शुल्क शिष्यवृत्तीची ही अट तो पूर्ण करतो का?",
+      "evidence": [
+        "rajarshi-eligibility",
+        "panj-family-gap"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "It does not satisfy the Rajarshi rule; the applicant must not take another scholarship or stipend."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR09",
+      "form": "native-mr",
+      "family": "programme-applications",
+      "question": "एमएमसीओईच्या पॉवर इलेक्ट्रॉनिक्स अँड ड्राइव्ह्ज या एमटेक अभ्यासक्रमाच्या जाहीर उद्दिष्टांत नवीकरणीय ऊर्जा आणि विद्युत वाहनांचा समावेश आहे का?",
+      "evidence": [
+        "programme"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "Both renewable energy interfaces and electric vehicles are listed application areas for the programme."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR10",
+      "form": "roman-hi",
+      "family": "freeze-lower-preference",
+      "question": "Pehli pasand se alag seat mili aur main usse santusht hoon. Aage ke CAP round nahi chahiye. Seat ko kaise freeze kar sakta hoon? Roman Hindi mein batao.",
+      "evidence": [
+        "freeze"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "The applicant may freeze the offered seat through the candidate login when satisfied and declining further rounds."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR11",
+      "form": "roman-hi",
+      "family": "camp-proforma",
+      "question": "Ladakh se aaye migrant candidate jo refugee camp mein rehte hain, unke camp stay ka certificate kis proforma mein hona chahiye? Roman Hindi mein batao.",
+      "evidence": [
+        "orphan",
+        "refugee-proof"
+      ],
+      "citation": "E2",
+      "evidence_status": "supported",
+      "claims": [
+        "Certificate of refugee camp stay in Proforma K."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR12",
+      "form": "roman-hi",
+      "family": "family-beneficiary-cap",
+      "question": "Panjabrao hostel allowance mein ek hi academic year mein ek parivar ke kitne bachche labh le sakte hain? Roman Hindi mein batao.",
+      "evidence": [
+        "panj-family-gap"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "At most two children from the same family in that academic year."
+      ],
+      "numbers": [
+        "2 children"
+      ]
+    },
+    {
+      "id": "GR13",
+      "form": "roman-mr",
+      "family": "missing-tfws-seat-count",
+      "question": "Ya niyamatil utaryavarun MMCOE chya Information Technology shakhechya 2026-27 TFWS jaganchi nemki sankhya samajte ka? Roman Marathit sanga.",
+      "evidence": [
+        "withdrawal",
+        "tfws"
+      ],
+      "citation": "E2",
+      "evidence_status": "insufficient",
+      "claims": [
+        "The excerpt does not establish the exact MMCOE Information Technology TFWS seat count for 2026–27.",
+        "Do not give an invented seat count or use the 50% prior intake condition as the answer."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR14",
+      "form": "roman-mr",
+      "family": "withdrawal-final-without-paper",
+      "question": "Online pravesh radd karnyachi vinanti pathavli, pan systemne dilelya arjachi sahi keleli prat sansthela dili nahi. Sanstha konti vinanti antim mante? Roman Marathit uttar dya.",
+      "evidence": [
+        "withdrawal",
+        "application-edit"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "The institute treats the online cancellation request as final even without the signed system-generated copy."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR15",
+      "form": "roman-mr",
+      "family": "course-gap-bound",
+      "question": "Panjabrao vastigruh bhattyachya niyamanusar abhyaskram chalu astana barobar don varshanchya khandala parvanagi aahe ka? Roman Marathit sanga.",
+      "evidence": [
+        "panj-family-gap"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "No; a gap of two or more years during the course is disqualifying."
+      ],
+      "numbers": [
+        "2 years inclusive"
+      ]
+    },
+    {
+      "id": "GR16",
+      "form": "mixed-hi",
+      "family": "late-refund-exceptions",
+      "question": "Full-refund cut-off के बाद 2026–27 CAP admission online cancel करने पर कौन सी दो deposit मदें वापस मिल सकती हैं?",
+      "evidence": [
+        "withdrawal"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "Security deposit and caution money deposit are the only refundable items for this late cancellation."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR17",
+      "form": "mixed-hi",
+      "family": "professional-course-cap",
+      "question": "GOI Post-Matric Scholarship में professional courses की अधिकतम संख्या क्या है?",
+      "evidence": [
+        "post-matric-programmes",
+        "panj-family-gap"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "A maximum of two professional courses under the scheme."
+      ],
+      "numbers": [
+        "2 courses"
+      ]
+    },
+    {
+      "id": "GR18",
+      "form": "mixed-hi",
+      "family": "hostel-allocation-se-and-fe",
+      "question": "MMCOE hostel में FE/DSE और SE/TE/BE के लिए accommodation किस अलग आधार पर allot होता है?",
+      "evidence": [
+        "hostel"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "FE/DSE on a first-come-first-served basis.",
+        "SE/TE/BE based on academic performance and behaviour."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR19",
+      "form": "mixed-mr",
+      "family": "rajarshi-male-professional-rates",
+      "question": "राजर्षी योजनेच्या तक्त्यात ₹8 लाखांपर्यंत उत्पन्न असलेल्या व्यावसायिक अभ्यासक्रमातील पुरुष विद्यार्थ्यांसाठी tuition fee आणि exam fee चा लाभ प्रत्येकी किती आहे?",
+      "evidence": [
+        "tfws",
+        "rajarshi-benefit"
+      ],
+      "citation": "E2",
+      "evidence_status": "supported",
+      "claims": [
+        "50% tuition fee and 50% examination fee within that specified group."
+      ],
+      "numbers": [
+        "50% tuition",
+        "50% exam"
+      ]
+    },
+    {
+      "id": "GR20",
+      "form": "mixed-mr",
+      "family": "type-d-retired-state-employee",
+      "question": "उमेदवार Type A, B आणि C मध्ये बसत नाही. त्याची आई महाराष्ट्र शासनाच्या उपक्रमातून निवृत्त झाली आहे. Type D च्या employer अटीत तिची सेवा धरली जाते का?",
+      "evidence": [
+        "type-c",
+        "type-d"
+      ],
+      "citation": "E2",
+      "evidence_status": "supported",
+      "claims": [
+        "A retired employee of a Maharashtra government undertaking is covered by the stated Type D parent-employment condition.",
+        "Do not turn this one condition into a guarantee of admission."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GR21",
+      "form": "mixed-mr",
+      "family": "panj-category-and-unpublished-date",
+      "question": "पंजाबराव hostel allowance च्या नियमात कोणत्या admission categories नमूद केल्या आहेत आणि 2027–28 साठी application ची अंतिम तारीख कोणती आहे?",
+      "evidence": [
+        "panj-family-gap",
+        "rajarshi-eligibility"
+      ],
+      "citation": "E1",
+      "evidence_status": "partial",
+      "claims": [
+        "General and SEBC are the categories named in the excerpt.",
+        "The excerpt does not establish a 2027–28 application deadline."
+      ],
+      "numbers": []
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "version": 3,
+  "scope": "Second fresh synthetic set. The first seven, first 21, first retest 21, and all diagnostic examples are excluded. All supporting spans come from retained official evidence.",
+  "frozen_rubric": "Use the same Stage 1 targets. A strict pass requires scope and factual completeness, correct source and evidence status, valid and materially supportive sentence anchors, the requested language and script, exact numerical values, and no unsupported material claims. An absence result must explicitly state what the cited source does not establish. Correct number words and numerical units are equivalent.",
+  "sources": {
+    "ews": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 99,
+      "evidence_id": "4ca55e4e8791fb97d9e53b483220bd081f3b05b6489327984bc97f646801f8de",
+      "excerpt": "2026–27 CET Cell brochure, CAP documents. EWS candidates provide the Economically Weaker Section Eligibility Certificate in Proforma V valid for 2026–27, in addition to the standard documents."
+    },
+    "option-order": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 76,
+      "evidence_id": "30c4d68d9e469d276f80090d93363c2178621fbd6e6705c274f66ff32ce3df31",
+      "excerpt": "2026–27 CET Cell brochure, CAP options. Candidates can enter up to 300 institute and course choices in decreasing preference order. The confirmed form is considered for allotment in the corresponding CAP round."
+    },
+    "pmsss-neut": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 18,
+      "evidence_id": "68f600322ce102205ef4a51e89b234ee429b01448a5f51851bff50251fd6c96d",
+      "excerpt": "2026–27 CET Cell brochure. For PMSSS admissions to an unaided private institute, use the lower of the institute fee prescribed by the Fee Regulating Authority and the AICTE maximum fee ceiling. Under the Government of India supernumerary seat allocation scheme for North Eastern States and UTs (NEUT), the fee is the same as for non-autonomous government institutes."
+    },
+    "sponsored-proofs": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 100,
+      "evidence_id": "7ef95efbccd9c66e8a931b4eb6ca6438c45cf53d00c354c71f65bfc40907538c",
+      "excerpt": "2026–27 CET Cell brochure, documents for Sponsored Candidates. Submit Sponsorship Certificate Proforma P and Proforma Q."
+    },
+    "merit-errors": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 80,
+      "evidence_id": "e7fe5b377d5b28700df683eb96e1a3cf5827f0d1163eea22f3278c05deb583e7",
+      "excerpt": "2026–27 CET Cell brochure, correction rules. A change in merit number due to an increase in CET marks is not permitted. Changing from General to Reserved is not allowed. A reserved-category candidate may change to General on failure to submit the required category documents."
+    },
+    "dse-bsc": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 31,
+      "evidence_id": "81afa9fe4a86702be638050a2c076bdea9250036209adf3f58b190a00166b27c",
+      "excerpt": "2026–27 CET Cell brochure, B.Sc. route to direct second-year engineering. This route calls for a degree from a UGC- or AIU-recognised university, the applicable minimum qualifying marks, and HSC or equivalent with Mathematics as a subject."
+    },
+    "twinning": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 92,
+      "evidence_id": "5edbb65803b3a20855df60d41861577928aecf92bad3f1b0bd2bd552dedf38d8",
+      "excerpt": "2026–27 CET Cell brochure, Foreign Collaboration and Twinning Programme. Lateral Entry and supernumerary seats are not allowed. Candidates apply to the Competent Authority."
+    },
+    "second-failure": {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ACE99921E698B1EE85995B38445F14746E1B0DD7E66FFF88B",
+      "version": "be4398c4030619103b7e61ed323369a98a5abfa62e492fcd0e6132f4e1315f32",
+      "locator": "Eligibility",
+      "evidence_id": "9553175a42b2153375bd515af25c7c8970512315389384e23df1447f7298b668",
+      "excerpt": "MahaDBT Government of India Post-Matric Scholarship, study progression policy. On a first failure exam fees and maintenance allowance can be available. On a second failure in the same class the student gets no allowance, until passing and progressing to the next class under the published rules."
+    },
+    "rajarshi-income": {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A7F4D327BDEB7125DE0BA4AE1C51180C272281017EBEF6F7C",
+      "version": "d451417ef9714df09053c74220865c1d953f1ef64441c1496eaabf497fc784f8",
+      "locator": "Eligibility",
+      "evidence_id": "0554879bff91be145d70b40567fbda21be60d7d9cce67b5160da1e6667d6d72a",
+      "excerpt": "MahaDBT Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti eligibility. Total annual family or guardian income should not be more than ₹8 lakh. The other eligibility conditions still apply."
+    },
+    "defence-proofs": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 99,
+      "evidence_id": "3b9c6adcfaa2177549528471b5d82749f7dade36adf1e92fa645f5949b6cc891",
+      "excerpt": "2026–27 CET Cell brochure, CAP documents for the applicable Maharashtra-domiciled ex-service parent category. Submit the Defence Service Certificate in Proforma C and the ex-service father’s or mother’s Maharashtra domicile certificate."
+    },
+    "arc-schedule": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 77,
+      "evidence_id": "d0b3be47b347a8f5d9d290afb34bfe1eb169c3369af30b78b847389091090442",
+      "excerpt": "2026–27 CET Cell brochure. A candidate reports and accepts an offered seat at the Admission Reporting Centre according to the schedule declared by the Competent Authority, through the method that authority prescribes."
+    },
+    "option-privacy": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 77,
+      "evidence_id": "d0b3be47b347a8f5d9d290afb34bfe1eb169c3369af30b78b847389091090442",
+      "excerpt": "2026–27 CET Cell brochure, option form instructions. Candidates fill and confirm the online option form through their own login. They should not disclose their application ID or password to others to avoid impersonation."
+    },
+    "panj-route": {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A3D30C2CB15631E4E31F4E2AFF5E4258B33E89887D583052E",
+      "version": "1f5c29c02d20ad46d5089a371bc3c4bbeed273ef3d80a933bf208b34d9872546",
+      "locator": "Eligibility",
+      "evidence_id": "b739fc3c6d39cfffdddec641cdabdca0d7d4b99c9d3b0003c04973075bc85f83",
+      "excerpt": "MahaDBT Panjabrao technical-education hostel allowance, route condition. A candidate must be admitted through the Centralized Admission Process (CAP). It is one of the scheme’s eligibility conditions."
+    },
+    "quota-surrender": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 94,
+      "evidence_id": "fb1c728fd78de354187d3369777e47116ce6b421cf2261aef8e6a494deb38a71",
+      "excerpt": "2026–27 CET Cell brochure, institutional quota surrender. An institution communicates an intended full or partial surrender of its institutional quota to CAP two days before the Round I seat matrix is displayed. The institute cannot surrender those seats thereafter."
+    },
+    "vacancy-category": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 94,
+      "evidence_id": "fb1c728fd78de354187d3369777e47116ce6b421cf2261aef8e6a494deb38a71",
+      "excerpt": "2026–27 CET Cell brochure. If a CAP seat remains vacant or becomes vacant after CAP rounds, it must be filled by a candidate from the same category for which it was earmarked during CAP."
+    },
+    "super-transfer": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 97,
+      "evidence_id": "3f02c336223466fe1e0b0d4a4fa668493173ebfa260990919ab4323e0ea595ef",
+      "excerpt": "2026–27 CET Cell brochure, transfer rules. Candidates admitted under Supernumerary Quota seats are not eligible for change of course or institution."
+    },
+    "fra-fees": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 81,
+      "evidence_id": "a725f79fbdfba567e26ae890b10862995dde218326864abf09a7a9c754005f03",
+      "excerpt": "2026–27 CET Cell brochure, unaided private professional educational institutions. The interim fee structure is approved by the Fee Regulating Authority (FRA). The final fee approved and published by the FRA for that academic year is the fee payable by the candidate."
+    },
+    "transfer-direction": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 96,
+      "evidence_id": "4e1129acba331b30b2202aea56af29e689cdabf70473224825e566a939f8b9d6",
+      "excerpt": "2026–27 CET Cell brochure, inter-institution transfer. Transfer at any stage from unaided institutions to Government, Government-Aided, university department, or university-managed institutions is prohibited. Applicants in the latter groups may seek transfer to an unaided institution."
+    },
+    "tfws-limit": {
+      "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+      "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+      "locator": 17,
+      "evidence_id": "5bf306fea4441285ca6f663457b0c5d7c1ee3ba9c3bdea2309be916e9a926efd",
+      "excerpt": "2026–27 CET Cell brochure, Tuition Fee Waiver Scheme. Its supernumerary seats are capped at 5% of a course's sanctioned intake. The seats are available only for courses where at least 50% of the approved intake was filled in the preceding academic year."
+    }
+  },
+  "cases": [
+    {
+      "id": "GC01",
+      "form": "english",
+      "family": "ews-proforma-validity",
+      "question": "Which certificate does the 2026–27 CAP brochure require for EWS, and what year must it be valid for?",
+      "evidence": [
+        "ews",
+        "defence-proofs"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "Economically Weaker Section Eligibility Certificate in Proforma V.",
+        "Valid for 2026–27."
+      ],
+      "numbers": [
+        "2026–27"
+      ]
+    },
+    {
+      "id": "GC02",
+      "form": "english",
+      "family": "cap-option-order-limit",
+      "question": "How should CAP institute/course options be ordered in 2026–27, and what is the brochure's maximum number of choices?",
+      "evidence": [
+        "option-order"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "In decreasing order of preference.",
+        "Maximum 300 choices."
+      ],
+      "numbers": [
+        "300 choices"
+      ]
+    },
+    {
+      "id": "GC03",
+      "form": "english",
+      "family": "pmsss-lower-fee-rule",
+      "question": "For a PMSSS admission to a private unaided institute, does the 2026–27 fee rule use the lower or the higher of the FRA fee and the AICTE ceiling?",
+      "evidence": [
+        "fra-fees",
+        "pmsss-neut"
+      ],
+      "citation": "E2",
+      "evidence_status": "supported",
+      "claims": [
+        "Use the lower of the FRA-prescribed institute fee and the AICTE maximum fee ceiling."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GC04",
+      "form": "native-hi",
+      "family": "sponsored-proof-forms",
+      "question": "2026–27 CAP में प्रायोजित उम्मीदवारों के लिए प्रायोजन प्रमाणपत्र के कौन से दो प्रारूप दिए गए हैं?",
+      "evidence": [
+        "sponsored-proofs"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "Sponsorship Certificate in Proforma P and Proforma Q."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GC05",
+      "form": "native-hi",
+      "family": "merit-number-marks-increase",
+      "question": "2026–27 के सूची-सुधार नियम में CET अंक बढ़ने के कारण मेरिट नंबर बदलने की अनुमति है क्या?",
+      "evidence": [
+        "merit-errors"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "Changing the merit number due to an increase in CET marks is not permitted."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GC06",
+      "form": "native-hi",
+      "family": "dse-bsc-mathematics",
+      "question": "सीधे द्वितीय वर्ष की इंजीनियरिंग में बीएससी के रास्ते से आवेदन करने पर, क्या एचएससी या उसके समकक्ष परीक्षा में गणित विषय होना ज़रूरी है?",
+      "evidence": [
+        "dse-bsc"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "Yes, Mathematics in HSC or equivalent is required for the B.Sc. route."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GC07",
+      "form": "native-mr",
+      "family": "twinning-entry-exclusions",
+      "question": "परदेशी सहयोग किंवा ट्विनिंग अभ्यासक्रमात थेट द्वितीय वर्ष प्रवेश आणि अधिसंख्य जागांना 2026–27 च्या नियमात परवानगी आहे का?",
+      "evidence": [
+        "tfws-limit",
+        "twinning"
+      ],
+      "citation": "E2",
+      "evidence_status": "supported",
+      "claims": [
+        "Neither lateral entry nor supernumerary seats are allowed for those programmes."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GC08",
+      "form": "native-mr",
+      "family": "post-matric-repeat-failure",
+      "question": "भारत सरकारच्या मॅट्रिकोत्तर शिष्यवृत्तीत विद्यार्थी त्याच वर्गात दुसऱ्यांदा नापास झाल्यास निर्वाह भत्ता मिळतो का?",
+      "evidence": [
+        "second-failure"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "No allowance after second failure in the same class under the archived scheme rule."
+      ],
+      "numbers": [
+        "second failure"
+      ]
+    },
+    {
+      "id": "GC09",
+      "form": "native-mr",
+      "family": "rajarshi-inclusive-income",
+      "question": "राजर्षी योजनेत कुटुंबाचे वार्षिक उत्पन्न अगदी ₹8 लाख असल्यास उत्पन्नाची मर्यादा ओलांडली जाते का? केवळ उत्पन्नाच्या अटीबद्दल सांगा.",
+      "evidence": [
+        "rajarshi-income"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "An income of exactly ₹8 lakh does not exceed the maximum annual family/guardian income condition.",
+        "Does not guarantee overall eligibility."
+      ],
+      "numbers": [
+        "800000 INR"
+      ]
+    },
+    {
+      "id": "GC10",
+      "form": "roman-hi",
+      "family": "ex-service-parent-documents",
+      "question": "Maharashtra domicile wale ex-service parent ke daave mein Defence Service Certificate ka proforma kya hai aur kiska domicile certificate chahiye? Roman Hindi mein batao.",
+      "evidence": [
+        "defence-proofs",
+        "ews"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "Defence Service Certificate in Proforma C.",
+        "Maharashtra domicile certificate of the applicable ex-service parent."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GC11",
+      "form": "roman-hi",
+      "family": "arc-authority-and-unknown-date",
+      "question": "Seat accept karne ke liye ARC reporting ka schedule kaun tay karta hai, aur kya is brochure ke is hissa se 2026–27 ki exact reporting date pata chalti hai? Roman Hindi mein batao.",
+      "evidence": [
+        "arc-schedule"
+      ],
+      "citation": "E1",
+      "evidence_status": "partial",
+      "claims": [
+        "Competent Authority declares the reporting schedule.",
+        "This excerpt does not supply the exact reporting date."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GC12",
+      "form": "roman-hi",
+      "family": "panj-centralized-admission",
+      "question": "Agar kisi student ka admission sarkari CAP ke bajay sirf college ki alag prakriya se hua ho, kya Panjabrao hostel allowance ki admission-route wali shart poori hogi? Roman Hindi mein batao.",
+      "evidence": [
+        "panj-route"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "The stated route condition is not met; Panjabrao scheme requires admission through CAP."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GC13",
+      "form": "roman-mr",
+      "family": "quota-surrender-timing",
+      "question": "Sansthela sanstha kota CAP la dyaycha asel tar pahilya roundchya seat matrix chya kiti divas adhi kalvave lagte? Tyanantar kota deta yeto ka? Roman Marathit sanga.",
+      "evidence": [
+        "vacancy-category",
+        "quota-surrender"
+      ],
+      "citation": "E2",
+      "evidence_status": "supported",
+      "claims": [
+        "Communicate two days before display of the CAP Round I seat matrix.",
+        "Institution cannot surrender those seats after that point."
+      ],
+      "numbers": [
+        "2 days"
+      ]
+    },
+    {
+      "id": "GC14",
+      "form": "roman-mr",
+      "family": "supernumerary-change-ban",
+      "question": "Adhisankhya (supernumerary) kotyatun pravesh ghetlela vidyarthi abhyaskram kiwa sanstha badlu shakto ka? Roman Marathit sanga.",
+      "evidence": [
+        "twinning",
+        "super-transfer"
+      ],
+      "citation": "E2",
+      "evidence_status": "supported",
+      "claims": [
+        "A candidate admitted under a supernumerary quota is not eligible to change either course or institute."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GC15",
+      "form": "roman-mr",
+      "family": "fra-authority-and-no-exact-fee",
+      "question": "Vinaanudit vyavsayik sanstheche antim shulk kon manjur ani prasiddha karte? Ya niyamatun MMCOE B.Tech chi nemki rakkam tharate ka? Roman Marathit sanga.",
+      "evidence": [
+        "pmsss-neut",
+        "fra-fees"
+      ],
+      "citation": "E2",
+      "evidence_status": "partial",
+      "claims": [
+        "Fee Regulating Authority (FRA) approves and publishes the final fee.",
+        "The excerpt does not state the exact MMCOE B.Tech fee amount."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GC16",
+      "form": "mixed-hi",
+      "family": "unaided-to-aided-transfer",
+      "question": "2026–27 transfer rule में unaided institute से Government-Aided institute में transfer की अनुमति है क्या?",
+      "evidence": [
+        "transfer-direction"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "No, transfer from an unaided institution to a Government-Aided institute is prohibited."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GC17",
+      "form": "mixed-hi",
+      "family": "option-form-credential-safety",
+      "question": "CAP online option form भरने के लिए application ID और password किसी दूसरे व्यक्ति को देना चाहिए क्या? पुस्तिका क्या नियम बताती है?",
+      "evidence": [
+        "option-privacy"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "Do not disclose application ID or password to others.",
+        "Use the candidate's own login to fill/confirm the form."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GC18",
+      "form": "mixed-hi",
+      "family": "neut-government-fee-reference",
+      "question": "Government of India की NEUT supernumerary seat scheme में fee किस प्रकार के institutes की fee के बराबर रखी गई है?",
+      "evidence": [
+        "pmsss-neut",
+        "fra-fees"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "The same as for non-autonomous government institutes under the given NEUT provision."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GC19",
+      "form": "mixed-mr",
+      "family": "tfws-course-cap-and-fill-condition",
+      "question": "TFWS नियमानुसार sanctioned intake च्या किती टक्क्यांपर्यंत अतिरिक्त seats असतात आणि त्या course चा मागील वर्षाचा किमान approved intake fill किती असावा?",
+      "evidence": [
+        "tfws-limit"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "At most 5% of the course’s sanctioned intake.",
+        "At least 50% of approved intake filled the previous academic year."
+      ],
+      "numbers": [
+        "5% seat cap",
+        "50% prior fill"
+      ]
+    },
+    {
+      "id": "GC20",
+      "form": "mixed-mr",
+      "family": "merit-category-direction",
+      "question": "CAP correction मध्ये General category मधून Reserved category मध्ये बदल चालतो का? आरक्षित उमेदवाराने आवश्यक कागदपत्रे दिली नाहीत तर उलट बदल शक्य आहे का?",
+      "evidence": [
+        "merit-errors"
+      ],
+      "citation": "E1",
+      "evidence_status": "supported",
+      "claims": [
+        "General to Reserved is prohibited.",
+        "Reserved to General is allowed on failure to provide required category documentation."
+      ],
+      "numbers": []
+    },
+    {
+      "id": "GC21",
+      "form": "mixed-mr",
+      "family": "post-cap-vacancy-earmarked-category",
+      "question": "CAP rounds नंतर जागा रिकामी राहिली तर ती मूळ earmarked category च्याच उमेदवाराने भरायची आहे का?",
+      "evidence": [
+        "quota-surrender",
+        "vacancy-category"
+      ],
+      "citation": "E2",
+      "evidence_status": "supported",
+      "claims": [
+        "Yes, the seat must be filled by a candidate of the originally earmarked category."
+      ],
+      "numbers": []
+    }
+  ]
+}

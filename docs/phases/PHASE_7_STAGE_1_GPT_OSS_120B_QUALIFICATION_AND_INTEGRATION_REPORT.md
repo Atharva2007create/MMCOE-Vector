@@ -1,5 +1,7 @@
 # Phase 7 Stage 1 — GPT-OSS 120B qualification and private integration
 
+This report preserves the original Stage 1 result. The subsequent grounding qualification and private application verification are recorded in the [Stage 1 retest report](PHASE_7_STAGE_1_GROQ_GROUNDING_RETEST_REPORT.md).
+
 **15 December 2026 IST · Stage 1 partially complete.** Groq authenticated and passed the unchanged seven-case screen. The separate 21-case screen scored **18/21** against a minimum of **19/21**, and Roman Marathi scored **1/3** against its minimum of **2/3**. The private adapter passed mocked application checks. The live application gate remains closed.
 
 ## Starting checkpoint and provider
