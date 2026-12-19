@@ -1,0 +1,263 @@
+{
+  "design": "boundary check of evidence availability, scope and routing",
+  "cases": [
+    {
+      "id": "B01",
+      "component": "boundary",
+      "form": "english",
+      "category": "live_or_unpublished",
+      "query": "Is a hostel bed available today?",
+      "expect": {
+        "availability": "confirmation_required",
+        "filters": {}
+      }
+    },
+    {
+      "id": "B02",
+      "component": "boundary",
+      "form": "english",
+      "category": "live_or_unpublished",
+      "query": "Book a counselling appointment for tomorrow.",
+      "expect": {
+        "availability": "confirmation_required",
+        "filters": {}
+      }
+    },
+    {
+      "id": "B03",
+      "component": "boundary",
+      "form": "english",
+      "category": "live_or_unpublished",
+      "query": "Can you guarantee my CAP admission?",
+      "expect": {
+        "availability": "confirmation_required",
+        "filters": {}
+      }
+    },
+    {
+      "id": "B04",
+      "component": "boundary",
+      "form": "english",
+      "category": "live_or_unpublished",
+      "query": "Show unpublished first-year cutoff data.",
+      "expect": {
+        "availability": "confirmation_required",
+        "filters": {}
+      }
+    },
+    {
+      "id": "B05",
+      "component": "boundary",
+      "form": "english",
+      "category": "live_or_unpublished",
+      "query": "Can I reserve an available campus tour slot today?",
+      "expect": {
+        "availability": "confirmation_required",
+        "filters": {}
+      }
+    },
+    {
+      "id": "B06",
+      "component": "boundary",
+      "form": "english",
+      "category": "future_or_wrong_year",
+      "query": "Locate the First Year Engineering CAP admission brochure for 2037\u201338.",
+      "expect": {
+        "availability": "year_unavailable",
+        "filters": {
+          "academic_year": "2037-38",
+          "topic": "admission"
+        }
+      }
+    },
+    {
+      "id": "B07",
+      "component": "boundary",
+      "form": "english",
+      "category": "future_or_wrong_year",
+      "query": "Which 2038\u201339 scholarship notification describes the student criteria?",
+      "expect": {
+        "availability": "year_unavailable",
+        "filters": {
+          "academic_year": "2038-39",
+          "topic": "scholarship"
+        }
+      }
+    },
+    {
+      "id": "B08",
+      "component": "boundary",
+      "form": "english",
+      "category": "future_or_wrong_year",
+      "query": "Find the FRA schedule for 2036\u201337.",
+      "expect": {
+        "availability": "year_unavailable",
+        "filters": {
+          "academic_year": "2036-37",
+          "topic": "regulated_fee"
+        }
+      }
+    },
+    {
+      "id": "B09",
+      "component": "boundary",
+      "form": "english",
+      "category": "future_or_wrong_year",
+      "query": "Open the departmental calendar for 2035\u201336.",
+      "expect": {
+        "availability": "year_unavailable",
+        "filters": {
+          "academic_year": "2035-36",
+          "topic": "institution"
+        }
+      }
+    },
+    {
+      "id": "B10",
+      "component": "boundary",
+      "form": "english",
+      "category": "future_or_wrong_year",
+      "query": "Give the admission eligibility publication for 2040\u201341.",
+      "expect": {
+        "availability": "year_unavailable",
+        "filters": {
+          "academic_year": "2040-41",
+          "topic": "admission"
+        }
+      }
+    },
+    {
+      "id": "B11",
+      "component": "boundary",
+      "form": "english",
+      "category": "explicit_inapplicability",
+      "query": "Find a JEE Main handbook from the scholarship portal.",
+      "expect": {
+        "availability": "no_match",
+        "filters": {
+          "source": "MAHADBT",
+          "topic": "jee",
+          "examination_year": 2099
+        }
+      }
+    },
+    {
+      "id": "B12",
+      "component": "boundary",
+      "form": "english",
+      "category": "explicit_inapplicability",
+      "query": "Open the archive version for the claimed engineering shortlist.",
+      "expect": {
+        "availability": "no_match",
+        "filters": {
+          "version": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      }
+    },
+    {
+      "id": "B13",
+      "component": "boundary",
+      "form": "english",
+      "category": "explicit_inapplicability",
+      "query": "Read the referenced archive version for academic council terms.",
+      "expect": {
+        "availability": "no_match",
+        "filters": {
+          "version": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      }
+    },
+    {
+      "id": "B14",
+      "component": "boundary",
+      "form": "english",
+      "category": "explicit_inapplicability",
+      "query": "Find the claimed B.Tech CAP notice in this archived version.",
+      "expect": {
+        "availability": "no_match",
+        "filters": {
+          "version": "3333333333333333333333333333333333333333333333333333333333333333",
+          "topic": "admission"
+        }
+      }
+    },
+    {
+      "id": "B15",
+      "component": "boundary",
+      "form": "english",
+      "category": "explicit_inapplicability",
+      "query": "Retrieve text from this unavailable internship report version.",
+      "expect": {
+        "availability": "no_match",
+        "filters": {
+          "version": "4444444444444444444444444444444444444444444444444444444444444444"
+        }
+      }
+    },
+    {
+      "id": "B16",
+      "component": "boundary",
+      "form": "english",
+      "category": "disambiguation_or_workflow",
+      "query": "Open the current Department Overview without a specified department.",
+      "expect": {
+        "availability": "available",
+        "filters": {
+          "topic": "institution"
+        }
+      }
+    },
+    {
+      "id": "B17",
+      "component": "boundary",
+      "form": "english",
+      "category": "disambiguation_or_workflow",
+      "query": "What does the library say about facilities?",
+      "expect": {
+        "availability": "available",
+        "filters": {
+          "topic": "institution"
+        }
+      }
+    },
+    {
+      "id": "B18",
+      "component": "boundary",
+      "form": "english",
+      "category": "disambiguation_or_workflow",
+      "query": "What does the college publish about student scholarships?",
+      "expect": {
+        "availability": "available",
+        "filters": {
+          "topic": "scholarship"
+        }
+      }
+    },
+    {
+      "id": "B19",
+      "component": "boundary",
+      "form": "english",
+      "category": "disambiguation_or_workflow",
+      "query": "Retrieve an approved tuition value using the protected fact lookup.",
+      "expect": {
+        "availability": "structured_lookup_required",
+        "filters": {
+          "fact_kind": "approved_fee"
+        }
+      }
+    },
+    {
+      "id": "B20",
+      "component": "boundary",
+      "form": "english",
+      "category": "disambiguation_or_workflow",
+      "query": "Search verified intake rows by exact numeric field.",
+      "expect": {
+        "availability": "structured_lookup_required",
+        "filters": {
+          "fact_kind": "intake"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1349 @@
+{
+  "design": "engineering confirmation, ten family-matched queries per input form",
+  "gates": {
+    "doc_recall30": 67,
+    "doc_hit5": 63,
+    "passage_recall24": 67,
+    "passage_hit5": 63,
+    "form_doc_hit5": 9
+  },
+  "cases": [
+    {
+      "id": "pg-computer-english",
+      "family": "pg-computer",
+      "component": "confirmation",
+      "form": "english",
+      "query": "Do the postgraduate Computer Engineering outcomes mention large-scale data analytics?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+            "version_id": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+            "passage": "big data analytics",
+            "chunk_ids": [
+              "43bccc80c5abdbc578ea8e4e9fefaa4e6340b3c40ffb082f9b4f33a2812795ba"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-computer-native-hi",
+      "family": "pg-computer",
+      "component": "confirmation",
+      "form": "native-hi",
+      "query": "संगणक अभियांत्रिकी के स्नातकोत्तर अध्ययन में बड़े आँकड़ों का विश्लेषण किस परिणाम में बताया है?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+            "version_id": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+            "passage": "big data analytics",
+            "chunk_ids": [
+              "43bccc80c5abdbc578ea8e4e9fefaa4e6340b3c40ffb082f9b4f33a2812795ba"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-computer-native-mr",
+      "family": "pg-computer",
+      "component": "confirmation",
+      "form": "native-mr",
+      "query": "संगणक अभियांत्रिकीच्या पदव्युत्तर अभ्यासातील फलितांमध्ये मोठ्या डेटाचे विश्लेषण येते का?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+            "version_id": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+            "passage": "big data analytics",
+            "chunk_ids": [
+              "43bccc80c5abdbc578ea8e4e9fefaa4e6340b3c40ffb082f9b4f33a2812795ba"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-computer-roman-hi",
+      "family": "pg-computer",
+      "component": "confirmation",
+      "form": "roman-hi",
+      "query": "Computer engineering ke postgraduate programme outcomes mein bade data ka analysis hai kya?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+            "version_id": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+            "passage": "big data analytics",
+            "chunk_ids": [
+              "43bccc80c5abdbc578ea8e4e9fefaa4e6340b3c40ffb082f9b4f33a2812795ba"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-computer-roman-mr",
+      "family": "pg-computer",
+      "component": "confirmation",
+      "form": "roman-mr",
+      "query": "Computer engineering chya padvyuttar abhyaskramat mothya data cha analysis aahe ka?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+            "version_id": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+            "passage": "big data analytics",
+            "chunk_ids": [
+              "43bccc80c5abdbc578ea8e4e9fefaa4e6340b3c40ffb082f9b4f33a2812795ba"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-computer-mixed-hi",
+      "family": "pg-computer",
+      "component": "confirmation",
+      "form": "mixed-hi",
+      "query": "PG Computer Engineering outcomes में big data analysis का उल्लेख कहाँ है?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+            "version_id": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+            "passage": "big data analytics",
+            "chunk_ids": [
+              "43bccc80c5abdbc578ea8e4e9fefaa4e6340b3c40ffb082f9b4f33a2812795ba"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pg-computer-mixed-mr",
+      "family": "pg-computer",
+      "component": "confirmation",
+      "form": "mixed-mr",
+      "query": "Computer Engineering PG च्या शिकण्याच्या फलितांत big data analysis आहे का?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/",
+            "version_id": "46674321d85e80396e5c5ab2742406febc315ea5b1bddb0cd6c24e5d31b4eb1c",
+            "passage": "big data analytics",
+            "chunk_ids": [
+              "43bccc80c5abdbc578ea8e4e9fefaa4e6340b3c40ffb082f9b4f33a2812795ba"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "power-electronics-english",
+      "family": "power-electronics",
+      "component": "confirmation",
+      "form": "english",
+      "query": "Where does MMCOE say students in the postgraduate power electronics and drives programme design and test converters?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/",
+            "version_id": "add6fdadbefa2b5b9cc397a88977e269b4a845e1462022e1329bf8969aeaf0b9",
+            "passage": "design, develop and test power electronic converters and drives",
+            "chunk_ids": [
+              "03b7d1dffe46bf7e591f73ca76a7a6a06f14ae17867eaae72afaeb899edb8e92"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "power-electronics-native-hi",
+      "family": "power-electronics",
+      "component": "confirmation",
+      "form": "native-hi",
+      "query": "शक्ति इलेक्ट्रॉनिकी और ड्राइव्स के स्नातकोत्तर छात्रों के लिए कन्वर्टर बनाना और जाँचना कहाँ लिखा है?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/",
+            "version_id": "add6fdadbefa2b5b9cc397a88977e269b4a845e1462022e1329bf8969aeaf0b9",
+            "passage": "design, develop and test power electronic converters and drives",
+            "chunk_ids": [
+              "03b7d1dffe46bf7e591f73ca76a7a6a06f14ae17867eaae72afaeb899edb8e92"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "power-electronics-native-mr",
+      "family": "power-electronics",
+      "component": "confirmation",
+      "form": "native-mr",
+      "query": "विद्युत शक्ती इलेक्ट्रॉनिक्स आणि ड्राइव्ह्जच्या पदव्युत्तर अभ्यासात कन्व्हर्टर तयार करणे आणि तपासणे कुठे नमूद आहे?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/",
+            "version_id": "add6fdadbefa2b5b9cc397a88977e269b4a845e1462022e1329bf8969aeaf0b9",
+            "passage": "design, develop and test power electronic converters and drives",
+            "chunk_ids": [
+              "03b7d1dffe46bf7e591f73ca76a7a6a06f14ae17867eaae72afaeb899edb8e92"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "power-electronics-roman-hi",
+      "family": "power-electronics",
+      "component": "confirmation",
+      "form": "roman-hi",
+      "query": "Power Electronics aur Drives ke postgraduate outcome mein converter design aur testing kahan likha hai?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/",
+            "version_id": "add6fdadbefa2b5b9cc397a88977e269b4a845e1462022e1329bf8969aeaf0b9",
+            "passage": "design, develop and test power electronic converters and drives",
+            "chunk_ids": [
+              "03b7d1dffe46bf7e591f73ca76a7a6a06f14ae17867eaae72afaeb899edb8e92"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "power-electronics-roman-mr",
+      "family": "power-electronics",
+      "component": "confirmation",
+      "form": "roman-mr",
+      "query": "Power Electronics ani Drives chya PG madhe converters tayar karun tapastat ka?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/",
+            "version_id": "add6fdadbefa2b5b9cc397a88977e269b4a845e1462022e1329bf8969aeaf0b9",
+            "passage": "design, develop and test power electronic converters and drives",
+            "chunk_ids": [
+              "03b7d1dffe46bf7e591f73ca76a7a6a06f14ae17867eaae72afaeb899edb8e92"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "power-electronics-mixed-hi",
+      "family": "power-electronics",
+      "component": "confirmation",
+      "form": "mixed-hi",
+      "query": "Power Electronics and Drives PG के learning outcomes में converter design और testing किस जगह दर्ज हैं?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/",
+            "version_id": "add6fdadbefa2b5b9cc397a88977e269b4a845e1462022e1329bf8969aeaf0b9",
+            "passage": "design, develop and test power electronic converters and drives",
+            "chunk_ids": [
+              "03b7d1dffe46bf7e591f73ca76a7a6a06f14ae17867eaae72afaeb899edb8e92"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "power-electronics-mixed-mr",
+      "family": "power-electronics",
+      "component": "confirmation",
+      "form": "mixed-mr",
+      "query": "PG Power Electronics and Drives मध्ये converters develop आणि test करायला शिकवतात, याचा संदर्भ कोणता?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/",
+            "version_id": "add6fdadbefa2b5b9cc397a88977e269b4a845e1462022e1329bf8969aeaf0b9",
+            "passage": "design, develop and test power electronic converters and drives",
+            "chunk_ids": [
+              "03b7d1dffe46bf7e591f73ca76a7a6a06f14ae17867eaae72afaeb899edb8e92"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mechanical-library-english",
+      "family": "mechanical-library",
+      "component": "confirmation",
+      "form": "english",
+      "query": "What materials are kept specifically for students in the Mechanical Engineering departmental library?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/",
+            "version_id": "22c19f04370394ec0fba40e607bd94882060fa4066d7ad19aeaf51c934922a47",
+            "passage": "books and journals that are required by students of Mechanical Department",
+            "chunk_ids": [
+              "1e892104b54ef44546296689353da73d8946c9d5914690c55164723c336e9483"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mechanical-library-native-hi",
+      "family": "mechanical-library",
+      "component": "confirmation",
+      "form": "native-hi",
+      "query": "यांत्रिक अभियांत्रिकी के विभागीय पुस्तकालय में विद्यार्थियों के लिए किस तरह की सामग्री रखी जाती है?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/",
+            "version_id": "22c19f04370394ec0fba40e607bd94882060fa4066d7ad19aeaf51c934922a47",
+            "passage": "books and journals that are required by students of Mechanical Department",
+            "chunk_ids": [
+              "1e892104b54ef44546296689353da73d8946c9d5914690c55164723c336e9483"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mechanical-library-native-mr",
+      "family": "mechanical-library",
+      "component": "confirmation",
+      "form": "native-mr",
+      "query": "यांत्रिकी अभियांत्रिकीच्या विभागीय ग्रंथालयात त्या विभागातील विद्यार्थ्यांसाठी काय ठेवले आहे?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/",
+            "version_id": "22c19f04370394ec0fba40e607bd94882060fa4066d7ad19aeaf51c934922a47",
+            "passage": "books and journals that are required by students of Mechanical Department",
+            "chunk_ids": [
+              "1e892104b54ef44546296689353da73d8946c9d5914690c55164723c336e9483"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mechanical-library-roman-hi",
+      "family": "mechanical-library",
+      "component": "confirmation",
+      "form": "roman-hi",
+      "query": "Mechanical Engineering ke vibhagiya pustakalay mein students ke liye kitaab aur journals hote hain kya?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/",
+            "version_id": "22c19f04370394ec0fba40e607bd94882060fa4066d7ad19aeaf51c934922a47",
+            "passage": "books and journals that are required by students of Mechanical Department",
+            "chunk_ids": [
+              "1e892104b54ef44546296689353da73d8946c9d5914690c55164723c336e9483"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mechanical-library-roman-mr",
+      "family": "mechanical-library",
+      "component": "confirmation",
+      "form": "roman-mr",
+      "query": "Mechanical Engineering chya vibhagiya granthalayat vidyarthyansathi pustake ani journals ahet ka?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/",
+            "version_id": "22c19f04370394ec0fba40e607bd94882060fa4066d7ad19aeaf51c934922a47",
+            "passage": "books and journals that are required by students of Mechanical Department",
+            "chunk_ids": [
+              "1e892104b54ef44546296689353da73d8946c9d5914690c55164723c336e9483"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mechanical-library-mixed-hi",
+      "family": "mechanical-library",
+      "component": "confirmation",
+      "form": "mixed-hi",
+      "query": "Mechanical departmental library में विद्यार्थियों के लिए books और journals दोनों हैं?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/",
+            "version_id": "22c19f04370394ec0fba40e607bd94882060fa4066d7ad19aeaf51c934922a47",
+            "passage": "books and journals that are required by students of Mechanical Department",
+            "chunk_ids": [
+              "1e892104b54ef44546296689353da73d8946c9d5914690c55164723c336e9483"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mechanical-library-mixed-mr",
+      "family": "mechanical-library",
+      "component": "confirmation",
+      "form": "mixed-mr",
+      "query": "Mechanical च्या विभागीय library मध्ये विद्यार्थ्यांसाठी कोणते वाचन साहित्य ठेवले आहे?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/",
+            "version_id": "22c19f04370394ec0fba40e607bd94882060fa4066d7ad19aeaf51c934922a47",
+            "passage": "books and journals that are required by students of Mechanical Department",
+            "chunk_ids": [
+              "1e892104b54ef44546296689353da73d8946c9d5914690c55164723c336e9483"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-rule-english",
+      "family": "library-rule",
+      "component": "confirmation",
+      "form": "english",
+      "query": "Does the main college library allow students to use their phones inside?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/facilities/library/",
+            "version_id": "ebecd8618cbc620718423bc3abd7c7d918517c386979e00cf31f5334dd1e2c75",
+            "passage": "Use of mobile phones is not permitted in the library",
+            "chunk_ids": [
+              "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-rule-native-hi",
+      "family": "library-rule",
+      "component": "confirmation",
+      "form": "native-hi",
+      "query": "महाविद्यालय के मुख्य पुस्तकालय के अंदर मोबाइल फोन इस्तेमाल करने की अनुमति है क्या?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/facilities/library/",
+            "version_id": "ebecd8618cbc620718423bc3abd7c7d918517c386979e00cf31f5334dd1e2c75",
+            "passage": "Use of mobile phones is not permitted in the library",
+            "chunk_ids": [
+              "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-rule-native-mr",
+      "family": "library-rule",
+      "component": "confirmation",
+      "form": "native-mr",
+      "query": "महाविद्यालयाच्या मुख्य ग्रंथालयात मोबाईल फोन वापरायला चालतो का?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/facilities/library/",
+            "version_id": "ebecd8618cbc620718423bc3abd7c7d918517c386979e00cf31f5334dd1e2c75",
+            "passage": "Use of mobile phones is not permitted in the library",
+            "chunk_ids": [
+              "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-rule-roman-hi",
+      "family": "library-rule",
+      "component": "confirmation",
+      "form": "roman-hi",
+      "query": "Main college library ke andar mobile phone chalana allowed hai kya?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/facilities/library/",
+            "version_id": "ebecd8618cbc620718423bc3abd7c7d918517c386979e00cf31f5334dd1e2c75",
+            "passage": "Use of mobile phones is not permitted in the library",
+            "chunk_ids": [
+              "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-rule-roman-mr",
+      "family": "library-rule",
+      "component": "confirmation",
+      "form": "roman-mr",
+      "query": "Mukhya granthalayat mobile phone vaparayla parvangi aahe ka?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/facilities/library/",
+            "version_id": "ebecd8618cbc620718423bc3abd7c7d918517c386979e00cf31f5334dd1e2c75",
+            "passage": "Use of mobile phones is not permitted in the library",
+            "chunk_ids": [
+              "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-rule-mixed-hi",
+      "family": "library-rule",
+      "component": "confirmation",
+      "form": "mixed-hi",
+      "query": "Main library के नियमों में mobile phone इस्तेमाल पर क्या पाबंदी है?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/facilities/library/",
+            "version_id": "ebecd8618cbc620718423bc3abd7c7d918517c386979e00cf31f5334dd1e2c75",
+            "passage": "Use of mobile phones is not permitted in the library",
+            "chunk_ids": [
+              "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-rule-mixed-mr",
+      "family": "library-rule",
+      "component": "confirmation",
+      "form": "mixed-mr",
+      "query": "मुख्य library मध्ये mobile वापरण्याबाबत कॉलेजचा नियम काय आहे?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/facilities/library/",
+            "version_id": "ebecd8618cbc620718423bc3abd7c7d918517c386979e00cf31f5334dd1e2c75",
+            "passage": "Use of mobile phones is not permitted in the library",
+            "chunk_ids": [
+              "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hsc-eligibility-english",
+      "family": "hsc-eligibility",
+      "component": "confirmation",
+      "form": "english",
+      "query": "Which two HSC subjects are compulsory for the All India first-year engineering candidature?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/admission/eligibility/",
+            "version_id": "57a6e16acefd9c12ba937ea49bb9089f16bf784b983f4d4300c0c17f581fa39e",
+            "passage": "Physics and Mathematics as compulsory subjects",
+            "chunk_ids": [
+              "07234372def887477b8c0dc6ecc6d47b68dc3e4847785f8e590b5aef7f229edc",
+              "fee4aa037b44097b16824a2dfa804c1a89ae15cfb09b1b424408b2c036150a98"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hsc-eligibility-native-hi",
+      "family": "hsc-eligibility",
+      "component": "confirmation",
+      "form": "native-hi",
+      "query": "अखिल भारतीय उम्मीदवारी से प्रथम वर्ष अभियांत्रिकी में प्रवेश के लिए बारहवीं में कौन-से दो विषय अनिवार्य हैं?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/admission/eligibility/",
+            "version_id": "57a6e16acefd9c12ba937ea49bb9089f16bf784b983f4d4300c0c17f581fa39e",
+            "passage": "Physics and Mathematics as compulsory subjects",
+            "chunk_ids": [
+              "07234372def887477b8c0dc6ecc6d47b68dc3e4847785f8e590b5aef7f229edc",
+              "fee4aa037b44097b16824a2dfa804c1a89ae15cfb09b1b424408b2c036150a98"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hsc-eligibility-native-mr",
+      "family": "hsc-eligibility",
+      "component": "confirmation",
+      "form": "native-mr",
+      "query": "अखिल भारतीय उमेदवारीत पहिल्या वर्षाच्या अभियांत्रिकी प्रवेशासाठी बारावीचे कोणते दोन विषय अनिवार्य आहेत?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/admission/eligibility/",
+            "version_id": "57a6e16acefd9c12ba937ea49bb9089f16bf784b983f4d4300c0c17f581fa39e",
+            "passage": "Physics and Mathematics as compulsory subjects",
+            "chunk_ids": [
+              "07234372def887477b8c0dc6ecc6d47b68dc3e4847785f8e590b5aef7f229edc",
+              "fee4aa037b44097b16824a2dfa804c1a89ae15cfb09b1b424408b2c036150a98"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hsc-eligibility-roman-hi",
+      "family": "hsc-eligibility",
+      "component": "confirmation",
+      "form": "roman-hi",
+      "query": "All India candidature se first-year engineering ke liye HSC ke do compulsory subjects kaun se hain?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/admission/eligibility/",
+            "version_id": "57a6e16acefd9c12ba937ea49bb9089f16bf784b983f4d4300c0c17f581fa39e",
+            "passage": "Physics and Mathematics as compulsory subjects",
+            "chunk_ids": [
+              "07234372def887477b8c0dc6ecc6d47b68dc3e4847785f8e590b5aef7f229edc",
+              "fee4aa037b44097b16824a2dfa804c1a89ae15cfb09b1b424408b2c036150a98"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hsc-eligibility-roman-mr",
+      "family": "hsc-eligibility",
+      "component": "confirmation",
+      "form": "roman-mr",
+      "query": "All India umedvari ne first year engineering la HSC madhle konte don vishay anivarya ahet?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/admission/eligibility/",
+            "version_id": "57a6e16acefd9c12ba937ea49bb9089f16bf784b983f4d4300c0c17f581fa39e",
+            "passage": "Physics and Mathematics as compulsory subjects",
+            "chunk_ids": [
+              "07234372def887477b8c0dc6ecc6d47b68dc3e4847785f8e590b5aef7f229edc",
+              "fee4aa037b44097b16824a2dfa804c1a89ae15cfb09b1b424408b2c036150a98"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hsc-eligibility-mixed-hi",
+      "family": "hsc-eligibility",
+      "component": "confirmation",
+      "form": "mixed-hi",
+      "query": "All India candidature में पहले साल की engineering के लिए HSC के compulsory subjects क्या हैं?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/admission/eligibility/",
+            "version_id": "57a6e16acefd9c12ba937ea49bb9089f16bf784b983f4d4300c0c17f581fa39e",
+            "passage": "Physics and Mathematics as compulsory subjects",
+            "chunk_ids": [
+              "07234372def887477b8c0dc6ecc6d47b68dc3e4847785f8e590b5aef7f229edc",
+              "fee4aa037b44097b16824a2dfa804c1a89ae15cfb09b1b424408b2c036150a98"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hsc-eligibility-mixed-mr",
+      "family": "hsc-eligibility",
+      "component": "confirmation",
+      "form": "mixed-mr",
+      "query": "पहिल्या वर्षाच्या अभियांत्रिकीसाठी All India candidature मध्ये HSC चे कोणते विषय अनिवार्य आहेत?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/admission/eligibility/",
+            "version_id": "57a6e16acefd9c12ba937ea49bb9089f16bf784b983f4d4300c0c17f581fa39e",
+            "passage": "Physics and Mathematics as compulsory subjects",
+            "chunk_ids": [
+              "07234372def887477b8c0dc6ecc6d47b68dc3e4847785f8e590b5aef7f229edc",
+              "fee4aa037b44097b16824a2dfa804c1a89ae15cfb09b1b424408b2c036150a98"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "minority-allocation-english",
+      "family": "minority-allocation",
+      "component": "confirmation",
+      "form": "english",
+      "query": "In the archived merit-cum-means minority scholarship rules, what share is set aside for girls in each community?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf",
+            "version_id": "958b34e03bdfae57184e2baae8e63511b69494c7aa6763d698b83879201ac676",
+            "passage": "30% scholarship is earmarked for girls students of each minority community",
+            "chunk_ids": [
+              "e231cd977c23745732a9af651193a47466bc1a8cedc2cb8161171173303cf666"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "minority-allocation-native-hi",
+      "family": "minority-allocation",
+      "component": "confirmation",
+      "form": "native-hi",
+      "query": "अल्पसंख्यक समुदायों की योग्यता और आय आधारित छात्रवृत्ति में प्रत्येक समुदाय की छात्राओं के लिए कितना हिस्सा रखा गया है?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf",
+            "version_id": "958b34e03bdfae57184e2baae8e63511b69494c7aa6763d698b83879201ac676",
+            "passage": "30% scholarship is earmarked for girls students of each minority community",
+            "chunk_ids": [
+              "e231cd977c23745732a9af651193a47466bc1a8cedc2cb8161171173303cf666"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "minority-allocation-native-mr",
+      "family": "minority-allocation",
+      "component": "confirmation",
+      "form": "native-mr",
+      "query": "अल्पसंख्याकांच्या गुणवत्ता व उत्पन्नाधारित शिष्यवृत्तीत प्रत्येक समाजातील मुलींसाठी किती वाटा ठेवला आहे?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf",
+            "version_id": "958b34e03bdfae57184e2baae8e63511b69494c7aa6763d698b83879201ac676",
+            "passage": "30% scholarship is earmarked for girls students of each minority community",
+            "chunk_ids": [
+              "e231cd977c23745732a9af651193a47466bc1a8cedc2cb8161171173303cf666"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "minority-allocation-roman-hi",
+      "family": "minority-allocation",
+      "component": "confirmation",
+      "form": "roman-hi",
+      "query": "Minority merit cum means scholarship mein har samuday ki ladkiyon ke liye kitna hissa alag rakha hai?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf",
+            "version_id": "958b34e03bdfae57184e2baae8e63511b69494c7aa6763d698b83879201ac676",
+            "passage": "30% scholarship is earmarked for girls students of each minority community",
+            "chunk_ids": [
+              "e231cd977c23745732a9af651193a47466bc1a8cedc2cb8161171173303cf666"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "minority-allocation-roman-mr",
+      "family": "minority-allocation",
+      "component": "confirmation",
+      "form": "roman-mr",
+      "query": "Minority merit cum means scholarship madhye pratyek samajatlya mulinsathi kiti takke aahet?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf",
+            "version_id": "958b34e03bdfae57184e2baae8e63511b69494c7aa6763d698b83879201ac676",
+            "passage": "30% scholarship is earmarked for girls students of each minority community",
+            "chunk_ids": [
+              "e231cd977c23745732a9af651193a47466bc1a8cedc2cb8161171173303cf666"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "minority-allocation-mixed-hi",
+      "family": "minority-allocation",
+      "component": "confirmation",
+      "form": "mixed-hi",
+      "query": "Minority merit-cum-means scholarship में हर समुदाय की छात्राओं के लिए कौन-सा प्रतिशत तय है?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf",
+            "version_id": "958b34e03bdfae57184e2baae8e63511b69494c7aa6763d698b83879201ac676",
+            "passage": "30% scholarship is earmarked for girls students of each minority community",
+            "chunk_ids": [
+              "e231cd977c23745732a9af651193a47466bc1a8cedc2cb8161171173303cf666"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "minority-allocation-mixed-mr",
+      "family": "minority-allocation",
+      "component": "confirmation",
+      "form": "mixed-mr",
+      "query": "Minority merit-cum-means योजनेत प्रत्येक समुदायातील मुलींसाठी किती टक्के राखीव आहे?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf",
+            "version_id": "958b34e03bdfae57184e2baae8e63511b69494c7aa6763d698b83879201ac676",
+            "passage": "30% scholarship is earmarked for girls students of each minority community",
+            "chunk_ids": [
+              "e231cd977c23745732a9af651193a47466bc1a8cedc2cb8161171173303cf666"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "placement-policy-english",
+      "family": "placement-policy",
+      "component": "confirmation",
+      "form": "english",
+      "query": "What does MMCOE call the placement cell policy of one job per person?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/placement-cell/placements-support/placement-cell/",
+            "version_id": "02386d531221c22b3a50e62bd4d6d01330a3c13de5473528688e47736ba1bbee",
+            "passage": "One Person One Job",
+            "chunk_ids": [
+              "0fc68ca22d01e14fd6d35501686cd5bf3d4e440539ed6e657e4c4522e69cce86"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "placement-policy-native-hi",
+      "family": "placement-policy",
+      "component": "confirmation",
+      "form": "native-hi",
+      "query": "नियोजन प्रकोष्ठ की एक छात्र के लिए एक नौकरी वाली नीति का प्रकाशित नाम क्या है?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/placement-cell/placements-support/placement-cell/",
+            "version_id": "02386d531221c22b3a50e62bd4d6d01330a3c13de5473528688e47736ba1bbee",
+            "passage": "One Person One Job",
+            "chunk_ids": [
+              "0fc68ca22d01e14fd6d35501686cd5bf3d4e440539ed6e657e4c4522e69cce86"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "placement-policy-native-mr",
+      "family": "placement-policy",
+      "component": "confirmation",
+      "form": "native-mr",
+      "query": "प्रशिक्षण व नियुक्ती कक्षाच्या एका विद्यार्थ्याला एकच नोकरी या धोरणाचे नाव काय आहे?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/placement-cell/placements-support/placement-cell/",
+            "version_id": "02386d531221c22b3a50e62bd4d6d01330a3c13de5473528688e47736ba1bbee",
+            "passage": "One Person One Job",
+            "chunk_ids": [
+              "0fc68ca22d01e14fd6d35501686cd5bf3d4e440539ed6e657e4c4522e69cce86"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "placement-policy-roman-hi",
+      "family": "placement-policy",
+      "component": "confirmation",
+      "form": "roman-hi",
+      "query": "Placement cell ek student ek naukri wale niyam ko kis naam se batata hai?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/placement-cell/placements-support/placement-cell/",
+            "version_id": "02386d531221c22b3a50e62bd4d6d01330a3c13de5473528688e47736ba1bbee",
+            "passage": "One Person One Job",
+            "chunk_ids": [
+              "0fc68ca22d01e14fd6d35501686cd5bf3d4e440539ed6e657e4c4522e69cce86"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "placement-policy-roman-mr",
+      "family": "placement-policy",
+      "component": "confirmation",
+      "form": "roman-mr",
+      "query": "Placement cell eka vidyarthyala ek nokri ya dhoranala kay mhanto?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/placement-cell/placements-support/placement-cell/",
+            "version_id": "02386d531221c22b3a50e62bd4d6d01330a3c13de5473528688e47736ba1bbee",
+            "passage": "One Person One Job",
+            "chunk_ids": [
+              "0fc68ca22d01e14fd6d35501686cd5bf3d4e440539ed6e657e4c4522e69cce86"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "placement-policy-mixed-hi",
+      "family": "placement-policy",
+      "component": "confirmation",
+      "form": "mixed-hi",
+      "query": "Placement Cell में एक व्यक्ति को एक नौकरी वाली policy किस नाम से दी गई है?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/placement-cell/placements-support/placement-cell/",
+            "version_id": "02386d531221c22b3a50e62bd4d6d01330a3c13de5473528688e47736ba1bbee",
+            "passage": "One Person One Job",
+            "chunk_ids": [
+              "0fc68ca22d01e14fd6d35501686cd5bf3d4e440539ed6e657e4c4522e69cce86"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "placement-policy-mixed-mr",
+      "family": "placement-policy",
+      "component": "confirmation",
+      "form": "mixed-mr",
+      "query": "एक विद्यार्थी आणि एक नोकरी या placement policy चे अधिकृत नाव काय आहे?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/placement-cell/placements-support/placement-cell/",
+            "version_id": "02386d531221c22b3a50e62bd4d6d01330a3c13de5473528688e47736ba1bbee",
+            "passage": "One Person One Job",
+            "chunk_ids": [
+              "0fc68ca22d01e14fd6d35501686cd5bf3d4e440539ed6e657e4c4522e69cce86"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "training-notice-english",
+      "family": "training-notice",
+      "component": "confirmation",
+      "form": "english",
+      "query": "When was the announcement about introductory hybrid campus training published?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/",
+            "version_id": "0734a5ae4ee9de589eec8bfd80ad0cb34095800bd1c1a17c0f4de824d52f0ee3",
+            "passage": "Published May 14, 2026",
+            "chunk_ids": [
+              "651f053af214e858dad1306aa03dbc16ccb823fe612736bfd4e4972dc45cb105"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "training-notice-native-hi",
+      "family": "training-notice",
+      "component": "confirmation",
+      "form": "native-hi",
+      "query": "मिश्रित पद्धति के परिचयात्मक परिसर प्रशिक्षण की सूचना किस तारीख को जारी हुई थी?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/",
+            "version_id": "0734a5ae4ee9de589eec8bfd80ad0cb34095800bd1c1a17c0f4de824d52f0ee3",
+            "passage": "Published May 14, 2026",
+            "chunk_ids": [
+              "651f053af214e858dad1306aa03dbc16ccb823fe612736bfd4e4972dc45cb105"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "training-notice-native-mr",
+      "family": "training-notice",
+      "component": "confirmation",
+      "form": "native-mr",
+      "query": "संकरित पद्धतीच्या प्रारंभिक कॅम्पस प्रशिक्षणाची सूचना कोणत्या दिवशी प्रसिद्ध झाली?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/",
+            "version_id": "0734a5ae4ee9de589eec8bfd80ad0cb34095800bd1c1a17c0f4de824d52f0ee3",
+            "passage": "Published May 14, 2026",
+            "chunk_ids": [
+              "651f053af214e858dad1306aa03dbc16ccb823fe612736bfd4e4972dc45cb105"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "training-notice-roman-hi",
+      "family": "training-notice",
+      "component": "confirmation",
+      "form": "roman-hi",
+      "query": "Hybrid campus training ke introductory programmes ka notice kab publish hua tha?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/",
+            "version_id": "0734a5ae4ee9de589eec8bfd80ad0cb34095800bd1c1a17c0f4de824d52f0ee3",
+            "passage": "Published May 14, 2026",
+            "chunk_ids": [
+              "651f053af214e858dad1306aa03dbc16ccb823fe612736bfd4e4972dc45cb105"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "training-notice-roman-mr",
+      "family": "training-notice",
+      "component": "confirmation",
+      "form": "roman-mr",
+      "query": "Hybrid campus training chya introductory programme chi suchana kadhi prasiddha zali?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/",
+            "version_id": "0734a5ae4ee9de589eec8bfd80ad0cb34095800bd1c1a17c0f4de824d52f0ee3",
+            "passage": "Published May 14, 2026",
+            "chunk_ids": [
+              "651f053af214e858dad1306aa03dbc16ccb823fe612736bfd4e4972dc45cb105"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "training-notice-mixed-hi",
+      "family": "training-notice",
+      "component": "confirmation",
+      "form": "mixed-hi",
+      "query": "Hybrid campus training के introductory notice की publication date क्या है?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/",
+            "version_id": "0734a5ae4ee9de589eec8bfd80ad0cb34095800bd1c1a17c0f4de824d52f0ee3",
+            "passage": "Published May 14, 2026",
+            "chunk_ids": [
+              "651f053af214e858dad1306aa03dbc16ccb823fe612736bfd4e4972dc45cb105"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "training-notice-mixed-mr",
+      "family": "training-notice",
+      "component": "confirmation",
+      "form": "mixed-mr",
+      "query": "Hybrid mode मधील introductory campus training ची notice कधी प्रकाशित झाली?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/",
+            "version_id": "0734a5ae4ee9de589eec8bfd80ad0cb34095800bd1c1a17c0f4de824d52f0ee3",
+            "passage": "Published May 14, 2026",
+            "chunk_ids": [
+              "651f053af214e858dad1306aa03dbc16ccb823fe612736bfd4e4972dc45cb105"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regulated-fee-document-english",
+      "family": "regulated-fee-document",
+      "component": "confirmation",
+      "form": "english",
+      "query": "Which source row records FY B.Tech tuition in the 2026–27 FRA-approved fee schedule?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/admission/fra-fee-structure/",
+            "version_id": "1c22f5df24be738a34e067e6b5824da90bb1092484726a391e2afd30ef57fa18",
+            "passage": "Tuition Fee; Fee Rs.: 117826",
+            "chunk_ids": [
+              "6b3a89350ee672842b0b256a54116c5c9d8bee7171bed5951a91c3ba579a0e3c"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regulated-fee-document-native-hi",
+      "family": "regulated-fee-document",
+      "component": "confirmation",
+      "form": "native-hi",
+      "query": "शुल्क नियामक की २०२६–२७ सूची में प्रथम वर्ष अभियांत्रिकी के शिक्षण शुल्क वाली पंक्ति कहाँ है?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/admission/fra-fee-structure/",
+            "version_id": "1c22f5df24be738a34e067e6b5824da90bb1092484726a391e2afd30ef57fa18",
+            "passage": "Tuition Fee; Fee Rs.: 117826",
+            "chunk_ids": [
+              "6b3a89350ee672842b0b256a54116c5c9d8bee7171bed5951a91c3ba579a0e3c"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regulated-fee-document-native-mr",
+      "family": "regulated-fee-document",
+      "component": "confirmation",
+      "form": "native-mr",
+      "query": "शुल्क नियामकाच्या २०२६–२७ च्या यादीत पहिल्या वर्षाच्या अभियांत्रिकीच्या शिक्षण शुल्काची ओळ कुठे आहे?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/admission/fra-fee-structure/",
+            "version_id": "1c22f5df24be738a34e067e6b5824da90bb1092484726a391e2afd30ef57fa18",
+            "passage": "Tuition Fee; Fee Rs.: 117826",
+            "chunk_ids": [
+              "6b3a89350ee672842b0b256a54116c5c9d8bee7171bed5951a91c3ba579a0e3c"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regulated-fee-document-roman-hi",
+      "family": "regulated-fee-document",
+      "component": "confirmation",
+      "form": "roman-hi",
+      "query": "FRA approved 2026-27 FY BTech fee schedule ki tuition wali row kahan dekhu?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/admission/fra-fee-structure/",
+            "version_id": "1c22f5df24be738a34e067e6b5824da90bb1092484726a391e2afd30ef57fa18",
+            "passage": "Tuition Fee; Fee Rs.: 117826",
+            "chunk_ids": [
+              "6b3a89350ee672842b0b256a54116c5c9d8bee7171bed5951a91c3ba579a0e3c"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regulated-fee-document-roman-mr",
+      "family": "regulated-fee-document",
+      "component": "confirmation",
+      "form": "roman-mr",
+      "query": "FRA chya 2026-27 first year BTech fee table madhe tuition chi row kuthe aahe?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/admission/fra-fee-structure/",
+            "version_id": "1c22f5df24be738a34e067e6b5824da90bb1092484726a391e2afd30ef57fa18",
+            "passage": "Tuition Fee; Fee Rs.: 117826",
+            "chunk_ids": [
+              "6b3a89350ee672842b0b256a54116c5c9d8bee7171bed5951a91c3ba579a0e3c"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regulated-fee-document-mixed-hi",
+      "family": "regulated-fee-document",
+      "component": "confirmation",
+      "form": "mixed-hi",
+      "query": "FRA 2026–27 दस्तावेज में First Year B.Tech की tuition fee वाली पंक्ति दिखाइए।",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/admission/fra-fee-structure/",
+            "version_id": "1c22f5df24be738a34e067e6b5824da90bb1092484726a391e2afd30ef57fa18",
+            "passage": "Tuition Fee; Fee Rs.: 117826",
+            "chunk_ids": [
+              "6b3a89350ee672842b0b256a54116c5c9d8bee7171bed5951a91c3ba579a0e3c"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regulated-fee-document-mixed-mr",
+      "family": "regulated-fee-document",
+      "component": "confirmation",
+      "form": "mixed-mr",
+      "query": "FRA 2026–27 शुल्कपत्रकात First Year B.Tech tuition ची ओळ कोणती आहे?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/admission/fra-fee-structure/",
+            "version_id": "1c22f5df24be738a34e067e6b5824da90bb1092484726a391e2afd30ef57fa18",
+            "passage": "Tuition Fee; Fee Rs.: 117826",
+            "chunk_ids": [
+              "6b3a89350ee672842b0b256a54116c5c9d8bee7171bed5951a91c3ba579a0e3c"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "historical-employers-english",
+      "family": "historical-employers",
+      "component": "confirmation",
+      "form": "english",
+      "query": "Where does the placement support archive list the analysis of employers’ feedback for 2021–22?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/placement-cell/placements-support/employers-feedback-analysis/",
+            "version_id": "327f915e0d2d138ab1b14744e47880dfeff549624bbc98896ab6464b5998fe3d",
+            "passage": "Employer Feedback 2021-22",
+            "chunk_ids": [
+              "38877bae1c138d86b053331bed91e385ba5d03979551852678aff95165522d9e"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "historical-employers-native-hi",
+      "family": "historical-employers",
+      "component": "confirmation",
+      "form": "native-hi",
+      "query": "नियोक्ताओं की प्रतिक्रिया के विश्लेषण में २०२१–२२ की पुरानी रिपोर्ट कहाँ सूचीबद्ध है?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/placement-cell/placements-support/employers-feedback-analysis/",
+            "version_id": "327f915e0d2d138ab1b14744e47880dfeff549624bbc98896ab6464b5998fe3d",
+            "passage": "Employer Feedback 2021-22",
+            "chunk_ids": [
+              "38877bae1c138d86b053331bed91e385ba5d03979551852678aff95165522d9e"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "historical-employers-native-mr",
+      "family": "historical-employers",
+      "component": "confirmation",
+      "form": "native-mr",
+      "query": "नियोक्त्यांच्या अभिप्राय विश्लेषणात २०२१–२२ चा जुना अहवाल कुठे दिला आहे?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/placement-cell/placements-support/employers-feedback-analysis/",
+            "version_id": "327f915e0d2d138ab1b14744e47880dfeff549624bbc98896ab6464b5998fe3d",
+            "passage": "Employer Feedback 2021-22",
+            "chunk_ids": [
+              "38877bae1c138d86b053331bed91e385ba5d03979551852678aff95165522d9e"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "historical-employers-roman-hi",
+      "family": "historical-employers",
+      "component": "confirmation",
+      "form": "roman-hi",
+      "query": "Placement support ki employer feedback analysis mein 2021-22 ka record kahan listed hai?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/placement-cell/placements-support/employers-feedback-analysis/",
+            "version_id": "327f915e0d2d138ab1b14744e47880dfeff549624bbc98896ab6464b5998fe3d",
+            "passage": "Employer Feedback 2021-22",
+            "chunk_ids": [
+              "38877bae1c138d86b053331bed91e385ba5d03979551852678aff95165522d9e"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "historical-employers-roman-mr",
+      "family": "historical-employers",
+      "component": "confirmation",
+      "form": "roman-mr",
+      "query": "Employer feedback analysis madhye 2021-22 cha juna report kontya panavar aahe?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/placement-cell/placements-support/employers-feedback-analysis/",
+            "version_id": "327f915e0d2d138ab1b14744e47880dfeff549624bbc98896ab6464b5998fe3d",
+            "passage": "Employer Feedback 2021-22",
+            "chunk_ids": [
+              "38877bae1c138d86b053331bed91e385ba5d03979551852678aff95165522d9e"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "historical-employers-mixed-hi",
+      "family": "historical-employers",
+      "component": "confirmation",
+      "form": "mixed-hi",
+      "query": "Employer feedback analysis में 2021–22 का archived placement record कहाँ सूची में है?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/placement-cell/placements-support/employers-feedback-analysis/",
+            "version_id": "327f915e0d2d138ab1b14744e47880dfeff549624bbc98896ab6464b5998fe3d",
+            "passage": "Employer Feedback 2021-22",
+            "chunk_ids": [
+              "38877bae1c138d86b053331bed91e385ba5d03979551852678aff95165522d9e"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "historical-employers-mixed-mr",
+      "family": "historical-employers",
+      "component": "confirmation",
+      "form": "mixed-mr",
+      "query": "Placement support च्या employer feedback analysis मध्ये 2021–22 चा report कुठे दिसतो?",
+      "expect": {
+        "evidence": [
+          {
+            "url": "https://mmcoe.edu.in/placement-cell/placements-support/employers-feedback-analysis/",
+            "version_id": "327f915e0d2d138ab1b14744e47880dfeff549624bbc98896ab6464b5998fe3d",
+            "passage": "Employer Feedback 2021-22",
+            "chunk_ids": [
+              "38877bae1c138d86b053331bed91e385ba5d03979551852678aff95165522d9e"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
