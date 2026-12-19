@@ -4,6 +4,7 @@ import argparse
 import json
 import re
 from collections import Counter
+from contextlib import nullcontext
 from hashlib import sha256
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -390,38 +391,32 @@ def document_rank(results, url):
     )
 
 
-def evaluate(engine, rows, checkpoint, digest):
-    output = {"dataset_sha256": digest, "pending": [r["id"] for r in rows], "results": []}
-    if checkpoint.exists():
-        output = json.loads(checkpoint.read_bytes())
-        if output["dataset_sha256"] != digest:
-            raise ValueError("Component checkpoint dataset differs")
-    s = ProductionTrace(SearchTrace(engine), Settings())
-    for row in rows:
-        if row["id"] not in output["pending"]:
-            continue
-        s.knowledge.calls.clear()
-        if row["component"] == "intent":
-            plan = plan_query(row["query"], Context())
-            result = {"checks": {"intent": row["category"] in plan.context.intents}}
-        else:
-            # Keep the extra wide-pool experiment separate from the normal answer call.
-            base = {
-                **row,
-                "expect": {k: v for k, v in row["expect"].items() if k != "retrieval_topic"},
-            }
-            result = evaluate_case(base, s, engine)
-            result["answer"] = s.last_answer
-            result["effective_context"] = s.last_context
-            result.update(score(row, result, engine))
-            if topic := row["expect"].get("retrieval_topic"):
-                url = row["expect"]["evidence"][0]["url"]
-                ranks = [
-                    document_rank([x["sources"] for x in call["results"]], url)
-                    for call in s.production_calls
-                    if call["mode"] == "hybrid"
-                ]
-                result["production_rank"] = min((rank for rank in ranks if rank), default=0)
+def evaluate_row(row, s, engine, *, diagnostic_window=nullcontext):
+    s.knowledge.calls.clear()
+    if row["component"] == "intent":
+        plan = plan_query(row["query"], Context())
+        result = {"checks": {"intent": row["category"] in plan.context.intents}}
+    else:
+        # Keep the extra wide-pool experiment separate from the normal answer call.
+        base = {
+            **row,
+            "expect": {
+                k: v for k, v in row["expect"].items() if k != "retrieval_topic"
+            },
+        }
+        result = evaluate_case(base, s, engine)
+        result["answer"] = s.last_answer
+        result["effective_context"] = s.last_context
+        result.update(score(row, result, engine))
+        if topic := row["expect"].get("retrieval_topic"):
+            url = row["expect"]["evidence"][0]["url"]
+            ranks = [
+                document_rank([x["sources"] for x in call["results"]], url)
+                for call in s.production_calls
+                if call["mode"] == "hybrid"
+            ]
+            result["production_rank"] = min((rank for rank in ranks if rank), default=0)
+            with diagnostic_window():
                 broad = s.knowledge.search(
                     SearchRequest(
                         mode="hybrid",
@@ -432,20 +427,50 @@ def evaluate(engine, rows, checkpoint, digest):
                         document_first=True,
                     )
                 )
-                result["diagnostic_top30_rank"] = document_rank(
-                    [[c.url for c in item.citations] for item in broad.results], url
-                )
-        result.update(
-            id=row["id"],
-            component=row["component"],
-            partition=row["split"],
-            form=row["form"],
-            domain=row["domain"],
-            passed=all(v is not False for v in result["checks"].values()),
-        )
+            result["diagnostic_top30_rank"] = document_rank(
+                [[c.url for c in item.citations] for item in broad.results], url
+            )
+    result.update(
+        id=row["id"],
+        component=row["component"],
+        partition=row["split"],
+        form=row["form"],
+        domain=row["domain"],
+        passed=all(v is not False for v in result["checks"].values()),
+    )
+    return result
+
+
+def evaluate(
+    engine, rows, checkpoint, digest, *, case_scope=None, run_id=None,
+    diagnostic_window=nullcontext,
+):
+    output = {
+        "dataset_sha256": digest,
+        "pending": [r["id"] for r in rows],
+        "results": [],
+    }
+    if checkpoint.exists():
+        output = json.loads(checkpoint.read_bytes())
+        if output["dataset_sha256"] != digest or output.get("run_id") != run_id:
+            raise ValueError(
+                "Component checkpoint differs in dataset or execution configuration"
+            )
+    elif run_id is not None:
+        output["run_id"] = run_id
+    s = ProductionTrace(SearchTrace(engine), Settings())
+    for row in rows:
+        if row["id"] not in output["pending"]:
+            continue
+        if case_scope is None:
+            result = evaluate_row(row, s, engine)
+        else:
+            with case_scope() as diagnostic:
+                result = evaluate_row(row, s, engine, diagnostic_window=diagnostic_window)
+            result["execution"] = diagnostic
         output["results"].append(result)
         output["pending"].remove(row["id"])
-        if len(output["results"]) % 5 == 0:
+        if case_scope or len(output["results"]) % 5 == 0:
             save(checkpoint, output)
         if len(output["results"]) % 35 == 0:
             print(len(output["results"]), len(rows), flush=True)

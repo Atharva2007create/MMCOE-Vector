@@ -5,6 +5,10 @@ from sqlalchemy.orm import sessionmaker
 
 from app.core.settings import Settings
 
+CONNECT_TIMEOUT_SECONDS = 2
+STATEMENT_TIMEOUT_MS = 2000
+POOL_SIZE = 6
+
 
 def create_database_engine(settings: Settings) -> Engine | None:
     url = settings.db_url()
@@ -14,9 +18,14 @@ def create_database_engine(settings: Settings) -> Engine | None:
         url = url.update_query_dict({"sslmode": "verify-full"})
     return create_engine(
         url,
-        connect_args={"connect_timeout": 2, "options": "-c statement_timeout=2000"},
+        connect_args={
+            "connect_timeout": CONNECT_TIMEOUT_SECONDS,
+            "options": f"-c statement_timeout={STATEMENT_TIMEOUT_MS}",
+        },
         pool_pre_ping=True,
         pool_timeout=2,
+        pool_size=POOL_SIZE,
+        max_overflow=0,
         hide_parameters=True,
     )
 

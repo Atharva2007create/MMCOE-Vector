@@ -13,6 +13,7 @@ from app.api.status import router, v1_router
 from app.chat.service import ChatService
 from app.core.settings import Settings
 from app.db.session import create_database_engine
+from app.knowledge.execution import request_window
 from app.knowledge.retrieval import KnowledgeService
 
 logger = logging.getLogger("mmcoe")
@@ -30,6 +31,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @asynccontextmanager
     async def lifespan(application: FastAPI):
         logger.setLevel(settings.log_level)
+        handler = None
+        if not logger.hasHandlers():
+            handler = logging.StreamHandler()
+            logger.addHandler(handler)
         application.state.engine = create_database_engine(settings)
         application.state.knowledge = (
             KnowledgeService(application.state.engine)
@@ -45,6 +50,9 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             if application.state.engine is not None:
                 application.state.engine.dispose()
             logger.info(json.dumps({"event": "application_stopped"}))
+            if handler is not None:
+                logger.removeHandler(handler)
+                handler.close()
 
     local = settings.app_env != "production"
     application = FastAPI(
@@ -65,7 +73,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
 
     async def safe_errors(request: Request, call_next):
         try:
-            response = await call_next(request)
+            with request_window():
+                response = await call_next(request)
         except Exception:
             logger.error(json.dumps({"event": "unhandled_request_error"}))
             response = error(500, "internal_error", "Internal server error")

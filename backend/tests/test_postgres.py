@@ -1,3 +1,5 @@
+import json
+import logging
 import os
 from pathlib import Path
 
@@ -5,14 +7,73 @@ import pytest
 from alembic import command
 from alembic.config import Config
 from fastapi.testclient import TestClient
-from sqlalchemy import text
+from sqlalchemy import create_engine, text
 from sqlalchemy.exc import IntegrityError
 
 from app.core.settings import Settings
 from app.knowledge.embeddings import DIMENSIONS, MODEL_ID, vector_literal
-from app.knowledge.retrieval import KnowledgeService, SearchFilters, SearchRequest
+from app.knowledge.execution import borrow_chat_connection, execute_read
+from app.knowledge.retrieval import KnowledgeService, SearchFilters, SearchRequest, SearchResponse
 from app.knowledge.store import record_conflicts
 from app.main import create_app
+
+
+@pytest.mark.integration
+def test_retrieval_recovers_after_cancellation_and_disconnect(caplog):
+    url = os.environ.get("TEST_DATABASE_URL")
+    if not url:
+        pytest.skip("TEST_DATABASE_URL must target a disposable PostgreSQL test database")
+    engine = create_engine(url, pool_size=1, max_overflow=0, pool_timeout=0.1, pool_pre_ping=True)
+    control_engine = create_engine(url)
+    unavailable = SearchResponse(availability="service_unavailable")
+    empty = SearchResponse(availability="no_match")
+    failed_pid = None
+
+    def cancel(read):
+        read.execute(text("SET LOCAL statement_timeout='25ms'"), {})
+        read.execute(text("SELECT pg_sleep(0.25)"), {})
+
+    def lookup(read):
+        assert read.execute(text("SELECT 1"), {}).scalar_one() == 1
+        return empty
+
+    def interrupt_once(read):
+        nonlocal failed_pid
+        if failed_pid is None:
+            failed_pid = read.execute(text("SELECT pg_backend_pid()"), {}).scalar_one()
+            with control_engine.connect() as control:
+                assert control.scalar(
+                    text("SELECT pg_terminate_backend(:pid)"), {"pid": failed_pid}
+                )
+        else:
+            assert read.execute(text("SELECT pg_backend_pid()"), {}).scalar_one() != failed_pid
+        return lookup(read)
+
+    try:
+        with caplog.at_level(logging.INFO, logger="mmcoe.retrieval"):
+            with engine.begin() as outer, borrow_chat_connection(outer):
+                assert execute_read(engine, "keyword", cancel, unavailable) == unavailable
+                assert outer.scalar(text("SELECT 1")) == 1
+                assert outer.scalar(text("SHOW statement_timeout")) != "25ms"
+                assert execute_read(engine, "keyword", lookup, unavailable) == empty
+            assert engine.pool.checkedout() == 0
+            assert execute_read(engine, "hybrid", interrupt_once, unavailable) == empty
+            assert engine.pool.checkedout() == 0
+        events = [
+            json.loads(row.message) for row in caplog.records if row.name == "mmcoe.retrieval"
+        ]
+        cancelled, missing, recovered = events
+        assert cancelled["attempts"][0]["category"] == "statement_timeout"
+        assert cancelled["attempts"][0]["sqlstate"] == "57014"
+        assert cancelled["retry_count"] == missing["retry_count"] == 0
+        assert missing["status"] == "no_match"
+        assert recovered["retry_count"] == 1
+        assert recovered["attempts"][0]["category"] == "connection_failure"
+        assert recovered["status"] == "no_match"
+        assert "pg_sleep" not in caplog.text and "pg_backend_pid" not in caplog.text
+    finally:
+        engine.dispose()
+        control_engine.dispose()
 
 
 @pytest.mark.integration

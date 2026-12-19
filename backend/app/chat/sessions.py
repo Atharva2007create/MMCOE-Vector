@@ -7,6 +7,8 @@ from uuid import uuid4
 from fastapi import HTTPException
 from sqlalchemy import text
 
+from app.knowledge.execution import borrow_chat_connection
+
 from .contracts import Answer, Context, LanguagePreference, Session
 from .published_guidance import PROFILE_FIELD
 from .query import parsed
@@ -88,14 +90,15 @@ class SessionStore:
                     if previous.response is None:
                         raise HTTPException(410)
                     return Answer.model_validate(previous.response)
-            answer, updated = service.answer(
-                message.message,
-                context,
-                identifier,
-                message.language,
-                message.response_language,
-                message.response_script,
-            )
+            with borrow_chat_connection(conn):
+                answer, updated = service.answer(
+                    message.message,
+                    context,
+                    identifier,
+                    message.language,
+                    message.response_language,
+                    message.response_script,
+                )
             if request is not None and answer.status == "service_unavailable":
                 # A failed retrieval can be retried without committing context or a result.
                 return answer

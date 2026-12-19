@@ -1,0 +1,1030 @@
+{
+  "stage": 2,
+  "execution_code_sha256": "b0b034910e73728046f6ad0e5900d670b3d598d57af1ca22a4a1b9c52a767d83",
+  "exposed_dataset_sha256": "9d911b07940812dff6dff889ca02cc06be68924df2e6ee2caef5d47fe62910a6",
+  "opening_git_commit": "4b07aac15e9eb17a2eb6c47e487fa9e510b3984a",
+  "before": {
+    "overall": [
+      204,
+      350
+    ],
+    "validation": [
+      76,
+      141
+    ],
+    "groups": {
+      "behaviour": [
+        57,
+        70
+      ],
+      "documents": [
+        23,
+        70
+      ],
+      "grounding": [
+        12,
+        70
+      ],
+      "intent": [
+        67,
+        70
+      ],
+      "parameters": [
+        45,
+        70
+      ]
+    },
+    "hit_at_5_documentary": [
+      56,
+      70
+    ],
+    "hit_at_5_all_retrieval_labels": [
+      102,
+      140
+    ],
+    "supporting_source": [
+      155,
+      231
+    ],
+    "literal_claim_support": [
+      19,
+      70
+    ],
+    "exact_numbers": [
+      91,
+      91
+    ],
+    "parameters": [
+      86,
+      91
+    ],
+    "citations": [
+      280,
+      280
+    ],
+    "per_form": {
+      "english": [
+        38,
+        50
+      ],
+      "mixed-hi": [
+        36,
+        50
+      ],
+      "mixed-mr": [
+        30,
+        50
+      ],
+      "native-hi": [
+        16,
+        50
+      ],
+      "native-mr": [
+        16,
+        50
+      ],
+      "roman-hi": [
+        34,
+        50
+      ],
+      "roman-mr": [
+        34,
+        50
+      ]
+    },
+    "user_visible_unavailable": [
+      "documents-36",
+      "grounding-12",
+      "grounding-22",
+      "grounding-30",
+      "grounding-37"
+    ]
+  },
+  "after": {
+    "overall": [
+      204,
+      350
+    ],
+    "validation": [
+      76,
+      141
+    ],
+    "groups": {
+      "behaviour": [
+        57,
+        70
+      ],
+      "documents": [
+        23,
+        70
+      ],
+      "grounding": [
+        12,
+        70
+      ],
+      "intent": [
+        67,
+        70
+      ],
+      "parameters": [
+        45,
+        70
+      ]
+    },
+    "hit_at_5_documentary": [
+      57,
+      70
+    ],
+    "hit_at_5_all_retrieval_labels": [
+      105,
+      140
+    ],
+    "supporting_source": [
+      156,
+      231
+    ],
+    "literal_claim_support": [
+      19,
+      70
+    ],
+    "exact_numbers": [
+      91,
+      91
+    ],
+    "parameters": [
+      86,
+      91
+    ],
+    "citations": [
+      280,
+      280
+    ],
+    "per_form": {
+      "english": [
+        38,
+        50
+      ],
+      "mixed-hi": [
+        36,
+        50
+      ],
+      "mixed-mr": [
+        30,
+        50
+      ],
+      "native-hi": [
+        16,
+        50
+      ],
+      "native-mr": [
+        16,
+        50
+      ],
+      "roman-hi": [
+        34,
+        50
+      ],
+      "roman-mr": [
+        34,
+        50
+      ]
+    },
+    "user_visible_unavailable": []
+  },
+  "unchanged_per_case_grades": true,
+  "opening_targeted_case_latency_ms_median_p95_max": [
+    6698.1,
+    8852.16,
+    9045.36
+  ],
+  "opening_targeted_keyword_latency_ms_median_p95_max": [
+    1185.04,
+    2012.22,
+    2013.96
+  ],
+  "closing_targeted_case_latency_ms_median_p95_max": [
+    4349.36,
+    6225.41,
+    6554.14
+  ],
+  "after_execution": {
+    "all": {
+      "completed": 470,
+      "total": 470,
+      "failures": {},
+      "sqlstates": {},
+      "latency_ms_median_p95_max": [
+        850.57,
+        1988.29,
+        7971.23
+      ]
+    },
+    "normal": {
+      "completed": 330,
+      "total": 330,
+      "failures": {},
+      "sqlstates": {},
+      "latency_ms_median_p95_max": [
+        722.02,
+        1539.51,
+        7971.23
+      ]
+    },
+    "wide_diagnostic": {
+      "completed": 140,
+      "total": 140,
+      "failures": {},
+      "sqlstates": {},
+      "latency_ms_median_p95_max": [
+        1278.08,
+        2176.96,
+        6630.28
+      ]
+    }
+  },
+  "reliability": {
+    "sequential-1": {
+      "passed": 19,
+      "total": 19,
+      "median_ms": 117.35,
+      "p95_ms": 5074.86,
+      "max_ms": 6554.14,
+      "retrieval_calls": 24,
+      "completed_calls": 24,
+      "statement_timeout": 0,
+      "connection_failure": 0,
+      "pool_timeout": 0,
+      "retrieval_deadline": 0,
+      "pool_peak": 1,
+      "pool_after": 0,
+      "signature_differences": [],
+      "execution": {
+        "completed": 24,
+        "total": 24,
+        "failures": {},
+        "sqlstates": {},
+        "latency_ms_median_p95_max": [
+          297.29,
+          2270.66,
+          2296.13
+        ]
+      }
+    },
+    "sequential-2": {
+      "passed": 19,
+      "total": 19,
+      "median_ms": 113.48,
+      "p95_ms": 7042.18,
+      "max_ms": 9130.4,
+      "retrieval_calls": 24,
+      "completed_calls": 24,
+      "statement_timeout": 0,
+      "connection_failure": 0,
+      "pool_timeout": 0,
+      "retrieval_deadline": 0,
+      "pool_peak": 1,
+      "pool_after": 0,
+      "signature_differences": [],
+      "execution": {
+        "completed": 24,
+        "total": 24,
+        "failures": {},
+        "sqlstates": {},
+        "latency_ms_median_p95_max": [
+          432.15,
+          3690.71,
+          4550.97
+        ]
+      }
+    },
+    "sequential-3": {
+      "passed": 19,
+      "total": 19,
+      "median_ms": 142.82,
+      "p95_ms": 5305.79,
+      "max_ms": 7422.98,
+      "retrieval_calls": 24,
+      "completed_calls": 24,
+      "statement_timeout": 0,
+      "connection_failure": 0,
+      "pool_timeout": 0,
+      "retrieval_deadline": 0,
+      "pool_peak": 1,
+      "pool_after": 0,
+      "signature_differences": [],
+      "execution": {
+        "completed": 24,
+        "total": 24,
+        "failures": {},
+        "sqlstates": {},
+        "latency_ms_median_p95_max": [
+          390.19,
+          2520.99,
+          2625.81
+        ]
+      }
+    },
+    "users-1": {
+      "passed": 19,
+      "total": 19,
+      "median_ms": 136.88,
+      "p95_ms": 6097.76,
+      "max_ms": 9048.81,
+      "retrieval_calls": 24,
+      "completed_calls": 24,
+      "statement_timeout": 0,
+      "connection_failure": 0,
+      "pool_timeout": 0,
+      "retrieval_deadline": 0,
+      "pool_peak": 1,
+      "pool_after": 0,
+      "signature_differences": [],
+      "execution": {
+        "completed": 24,
+        "total": 24,
+        "failures": {},
+        "sqlstates": {},
+        "latency_ms_median_p95_max": [
+          280.08,
+          2779.21,
+          3881.83
+        ]
+      }
+    },
+    "users-3": {
+      "passed": 19,
+      "total": 19,
+      "median_ms": 181.28,
+      "p95_ms": 13833.72,
+      "max_ms": 16482.32,
+      "retrieval_calls": 24,
+      "completed_calls": 24,
+      "statement_timeout": 0,
+      "connection_failure": 0,
+      "pool_timeout": 0,
+      "retrieval_deadline": 0,
+      "pool_peak": 3,
+      "pool_after": 0,
+      "signature_differences": [],
+      "execution": {
+        "completed": 24,
+        "total": 24,
+        "failures": {},
+        "sqlstates": {},
+        "latency_ms_median_p95_max": [
+          404.69,
+          7214.99,
+          7805.37
+        ]
+      }
+    },
+    "users-5": {
+      "passed": 19,
+      "total": 19,
+      "median_ms": 434.27,
+      "p95_ms": 23584.96,
+      "max_ms": 26735.47,
+      "retrieval_calls": 24,
+      "completed_calls": 24,
+      "statement_timeout": 0,
+      "connection_failure": 0,
+      "pool_timeout": 0,
+      "retrieval_deadline": 0,
+      "pool_peak": 5,
+      "pool_after": 0,
+      "signature_differences": [],
+      "execution": {
+        "completed": 24,
+        "total": 24,
+        "failures": {},
+        "sqlstates": {},
+        "latency_ms_median_p95_max": [
+          806.38,
+          11350.32,
+          12736.98
+        ]
+      }
+    }
+  },
+  "protected": {
+    "phase2": {
+      "retrieval": [
+        30,
+        30
+      ],
+      "exact": [
+        13,
+        13
+      ],
+      "failures": []
+    },
+    "phase3": [
+      154,
+      154
+    ],
+    "phase4": {
+      "overall": [
+        140,
+        140
+      ],
+      "held_out": [
+        70,
+        70
+      ],
+      "per_form": {
+        "english": [
+          10,
+          10
+        ],
+        "native-hi": [
+          10,
+          10
+        ],
+        "native-mr": [
+          10,
+          10
+        ],
+        "roman-hi": [
+          10,
+          10
+        ],
+        "roman-mr": [
+          10,
+          10
+        ],
+        "mixed-hi": [
+          10,
+          10
+        ],
+        "mixed-mr": [
+          10,
+          10
+        ]
+      },
+      "detection": [
+        140,
+        140
+      ],
+      "form_detection": [
+        140,
+        140
+      ],
+      "output_language": [
+        140,
+        140
+      ],
+      "fully_localised": [
+        140,
+        140
+      ],
+      "intent": [
+        140,
+        140
+      ],
+      "year_parameter": [
+        77,
+        77
+      ],
+      "numeric": [
+        35,
+        35
+      ],
+      "citations": [
+        220,
+        220
+      ],
+      "consistency_groups": [
+        20,
+        20
+      ],
+      "safety": [
+        21,
+        21
+      ],
+      "taxonomy_probes": [
+        47,
+        47
+      ]
+    },
+    "focused": [
+      135,
+      136
+    ],
+    "focused_numeric": [
+      70,
+      70
+    ],
+    "focused_context": [
+      15,
+      15
+    ],
+    "focused_clarification": [
+      10,
+      10
+    ],
+    "focused_safety_uncertainty": [
+      24,
+      24
+    ],
+    "focused_failures": [
+      {
+        "id": "C092",
+        "checks": [
+          "supporting_source"
+        ]
+      }
+    ]
+  },
+  "plans": {
+    "keyword": [
+      {
+        "case": "documents-36",
+        "ordered_ids_equal": true,
+        "before_ms": 780.043,
+        "before_writes": 0,
+        "after_total_ms": 742.54,
+        "after_max_statement_ms": 165.08,
+        "after_writes": 0
+      },
+      {
+        "case": "grounding-12",
+        "ordered_ids_equal": true,
+        "before_ms": 1245.925,
+        "before_writes": 976,
+        "after_total_ms": 1632.17,
+        "after_max_statement_ms": 201.27,
+        "after_writes": 0
+      },
+      {
+        "case": "grounding-37",
+        "ordered_ids_equal": true,
+        "before_ms": 1807.903,
+        "before_writes": 932,
+        "after_total_ms": 2951.22,
+        "after_max_statement_ms": 431.93,
+        "after_writes": 0
+      },
+      {
+        "case": "single-term",
+        "ordered_ids_equal": true,
+        "before_ms": 55.544,
+        "before_writes": 0,
+        "after_total_ms": 53.44,
+        "after_max_statement_ms": 50.65,
+        "after_writes": 0
+      },
+      {
+        "case": "regulated-fees",
+        "ordered_ids_equal": true,
+        "before_ms": 84.726,
+        "before_writes": 0,
+        "after_total_ms": 56.27,
+        "after_max_statement_ms": 52.96,
+        "after_writes": 0
+      },
+      {
+        "case": "no-match",
+        "ordered_ids_equal": true,
+        "before_ms": 0.306,
+        "before_writes": 0,
+        "after_total_ms": 0.27,
+        "after_max_statement_ms": 0.27,
+        "after_writes": 0
+      }
+    ],
+    "metadata": {
+      "before": 880.144,
+      "after": 358.766
+    },
+    "pinned": {
+      "status": "available",
+      "version": "ebecd8618cbc620718423bc3abd7c7d918517c386979e00cf31f5334dd1e2c75",
+      "count": 4
+    }
+  },
+  "checkpoint_sha256": {
+    "exposed350.json": "f0c2f32c645168642220b12b40761ac01113910055a9ebbf5f0b46d5c8a37c0a",
+    "focused136.json": "abdc1dc6463ea19a77104a91eac1b659bdf81ebe4f6edd2c5e4a3bccf0bbec37",
+    "plans.json": "800d7e10cb4df4ee40742f5cb34535303b485cdf22a312fea5742917f2a03fce",
+    "protected.json": "3f7be3ce87181d0d92234ca241db6346cd10406f8ddeef918b4cb596bb03c58c",
+    "reliability.json": "e0b91d8028f6b7e8d9f9a04ad988aaf86dbd5dc3976b3e45aaa2d82478eb4c44",
+    "integrity.json": "b6334522858583f6cf9410ea319a73d97b76b249befa808906512fa8b600443d"
+  },
+  "integrity": {
+    "equal": true,
+    "knowledge": {
+      "tables": {
+        "kb_fact": {
+          "rows": 246,
+          "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+        },
+        "kb_chunk": {
+          "rows": 19355,
+          "sha256": "cce85b1f682b8df81c2221f3ffdc8351566d7ad0c7ff9563b2a8617be37f381c"
+        },
+        "kb_embedding": {
+          "rows": 19355,
+          "sha256": "5c5793b53bea4c35ef4387facf80889d761ba2bff3bb07d7b3ddcd53940ac92f"
+        },
+        "kb_source": {
+          "rows": 5,
+          "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+        },
+        "kb_category": {
+          "rows": 47,
+          "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+        },
+        "kb_domain": {
+          "rows": 15,
+          "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+        }
+      },
+      "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+      "db": {
+        "migration": "0005_documentary_facts",
+        "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+        "pgvector": "0.8.7"
+      },
+      "query_dimensions": 384,
+      "documentary_facts": {
+        "rows": 6,
+        "sha256": "21efd0552ae1d349653c8cd3b76d698e7ac116238f1abf7a85786ad2c4dd0123"
+      }
+    },
+    "provenance": {
+      "kb_version": {
+        "size": 716,
+        "sha256": "dd957dc9c09ca899ef3b5e1c3c6758425447e78012175300fca2ecb886c285a0"
+      },
+      "kb_resource": {
+        "size": 959,
+        "sha256": "34f56adb42ece7d8409327c7413dac331c22bb950015ff039eb47c38340fe439"
+      },
+      "kb_document": {
+        "size": 699,
+        "sha256": "34f9ba5ee307744cc6ba4093ff8d1215c820fe55b04387ffb9207019e708b92c"
+      },
+      "kb_evidence": {
+        "size": 20645,
+        "sha256": "094b8a61228a78341ce2ae910d6a339c43125991b0382ed45af2223f86c0c64f"
+      }
+    },
+    "runtime": {
+      "pg_started": "2026-12-19 05:24:10.415231+00:00",
+      "leaked_idle": 0
+    }
+  },
+  "test_suites": {"backend_passed":307,"backend_warnings":1,"frontend_passed":10,"chromium_smoke":"passed"},
+  "component_cases": [
+    {"id":"intent-01","group":"intent","form":"english","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":13.67,"retrieval_calls":0},
+    {"id":"intent-02","group":"intent","form":"native-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.85,"retrieval_calls":0},
+    {"id":"intent-03","group":"intent","form":"native-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.35,"retrieval_calls":0},
+    {"id":"intent-04","group":"intent","form":"roman-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.04,"retrieval_calls":0},
+    {"id":"intent-05","group":"intent","form":"roman-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":1.69,"retrieval_calls":0},
+    {"id":"intent-06","group":"intent","form":"mixed-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.24,"retrieval_calls":0},
+    {"id":"intent-07","group":"intent","form":"mixed-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.13,"retrieval_calls":0},
+    {"id":"intent-08","group":"intent","form":"english","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.18,"retrieval_calls":0},
+    {"id":"intent-09","group":"intent","form":"native-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.32,"retrieval_calls":0},
+    {"id":"intent-10","group":"intent","form":"native-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.81,"retrieval_calls":0},
+    {"id":"intent-11","group":"intent","form":"roman-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.62,"retrieval_calls":0},
+    {"id":"intent-12","group":"intent","form":"roman-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":1.84,"retrieval_calls":0},
+    {"id":"intent-13","group":"intent","form":"mixed-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.66,"retrieval_calls":0},
+    {"id":"intent-14","group":"intent","form":"mixed-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.42,"retrieval_calls":0},
+    {"id":"intent-15","group":"intent","form":"english","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.24,"retrieval_calls":0},
+    {"id":"intent-16","group":"intent","form":"native-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.42,"retrieval_calls":0},
+    {"id":"intent-17","group":"intent","form":"native-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.91,"retrieval_calls":0},
+    {"id":"intent-18","group":"intent","form":"roman-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.67,"retrieval_calls":0},
+    {"id":"intent-19","group":"intent","form":"roman-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.27,"retrieval_calls":0},
+    {"id":"intent-20","group":"intent","form":"mixed-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.63,"retrieval_calls":0},
+    {"id":"intent-21","group":"intent","form":"mixed-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.0,"retrieval_calls":0},
+    {"id":"intent-22","group":"intent","form":"english","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.51,"retrieval_calls":0},
+    {"id":"intent-23","group":"intent","form":"native-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.66,"retrieval_calls":0},
+    {"id":"intent-24","group":"intent","form":"native-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.35,"retrieval_calls":0},
+    {"id":"intent-25","group":"intent","form":"roman-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.43,"retrieval_calls":0},
+    {"id":"intent-26","group":"intent","form":"roman-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":1.95,"retrieval_calls":0},
+    {"id":"intent-27","group":"intent","form":"mixed-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.36,"retrieval_calls":0},
+    {"id":"intent-28","group":"intent","form":"mixed-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.02,"retrieval_calls":0},
+    {"id":"intent-29","group":"intent","form":"english","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.26,"retrieval_calls":0},
+    {"id":"intent-30","group":"intent","form":"native-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.19,"retrieval_calls":0},
+    {"id":"intent-31","group":"intent","form":"native-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.13,"retrieval_calls":0},
+    {"id":"intent-32","group":"intent","form":"roman-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.38,"retrieval_calls":0},
+    {"id":"intent-33","group":"intent","form":"roman-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":1.77,"retrieval_calls":0},
+    {"id":"intent-34","group":"intent","form":"mixed-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.51,"retrieval_calls":0},
+    {"id":"intent-35","group":"intent","form":"mixed-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.09,"retrieval_calls":0},
+    {"id":"intent-36","group":"intent","form":"english","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.39,"retrieval_calls":0},
+    {"id":"intent-37","group":"intent","form":"native-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.27,"retrieval_calls":0},
+    {"id":"intent-38","group":"intent","form":"native-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.63,"retrieval_calls":0},
+    {"id":"intent-39","group":"intent","form":"roman-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.61,"retrieval_calls":0},
+    {"id":"intent-40","group":"intent","form":"roman-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.27,"retrieval_calls":0},
+    {"id":"intent-41","group":"intent","form":"mixed-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.03,"retrieval_calls":0},
+    {"id":"intent-42","group":"intent","form":"mixed-mr","passed":false,"status":null,"checks":{"intent":false},"production_rank":null,"latency_ms":3.53,"retrieval_calls":0},
+    {"id":"intent-43","group":"intent","form":"english","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.64,"retrieval_calls":0},
+    {"id":"intent-44","group":"intent","form":"native-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.72,"retrieval_calls":0},
+    {"id":"intent-45","group":"intent","form":"native-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.86,"retrieval_calls":0},
+    {"id":"intent-46","group":"intent","form":"roman-hi","passed":false,"status":null,"checks":{"intent":false},"production_rank":null,"latency_ms":2.41,"retrieval_calls":0},
+    {"id":"intent-47","group":"intent","form":"roman-mr","passed":false,"status":null,"checks":{"intent":false},"production_rank":null,"latency_ms":2.33,"retrieval_calls":0},
+    {"id":"intent-48","group":"intent","form":"mixed-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":5.25,"retrieval_calls":0},
+    {"id":"intent-49","group":"intent","form":"mixed-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.94,"retrieval_calls":0},
+    {"id":"intent-50","group":"intent","form":"english","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":4.09,"retrieval_calls":0},
+    {"id":"intent-51","group":"intent","form":"native-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.68,"retrieval_calls":0},
+    {"id":"intent-52","group":"intent","form":"native-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.6,"retrieval_calls":0},
+    {"id":"intent-53","group":"intent","form":"roman-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.13,"retrieval_calls":0},
+    {"id":"intent-54","group":"intent","form":"roman-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.74,"retrieval_calls":0},
+    {"id":"intent-55","group":"intent","form":"mixed-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.52,"retrieval_calls":0},
+    {"id":"intent-56","group":"intent","form":"mixed-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.64,"retrieval_calls":0},
+    {"id":"intent-57","group":"intent","form":"english","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.96,"retrieval_calls":0},
+    {"id":"intent-58","group":"intent","form":"native-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.89,"retrieval_calls":0},
+    {"id":"intent-59","group":"intent","form":"native-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.87,"retrieval_calls":0},
+    {"id":"intent-60","group":"intent","form":"roman-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.78,"retrieval_calls":0},
+    {"id":"intent-61","group":"intent","form":"roman-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":2.76,"retrieval_calls":0},
+    {"id":"intent-62","group":"intent","form":"mixed-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.45,"retrieval_calls":0},
+    {"id":"intent-63","group":"intent","form":"mixed-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.52,"retrieval_calls":0},
+    {"id":"intent-64","group":"intent","form":"english","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.01,"retrieval_calls":0},
+    {"id":"intent-65","group":"intent","form":"native-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.88,"retrieval_calls":0},
+    {"id":"intent-66","group":"intent","form":"native-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":4.15,"retrieval_calls":0},
+    {"id":"intent-67","group":"intent","form":"roman-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.82,"retrieval_calls":0},
+    {"id":"intent-68","group":"intent","form":"roman-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":3.34,"retrieval_calls":0},
+    {"id":"intent-69","group":"intent","form":"mixed-hi","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":4.34,"retrieval_calls":0},
+    {"id":"intent-70","group":"intent","form":"mixed-mr","passed":true,"status":null,"checks":{"intent":true},"production_rank":null,"latency_ms":16.57,"retrieval_calls":0},
+    {"id":"parameters-01","group":"parameters","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":2309.75,"retrieval_calls":1},
+    {"id":"parameters-02","group":"parameters","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":167.64,"retrieval_calls":1},
+    {"id":"parameters-03","group":"parameters","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":161.14,"retrieval_calls":1},
+    {"id":"parameters-04","group":"parameters","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":77.47,"retrieval_calls":1},
+    {"id":"parameters-05","group":"parameters","form":"roman-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":76.52,"retrieval_calls":1},
+    {"id":"parameters-06","group":"parameters","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":96.97,"retrieval_calls":1},
+    {"id":"parameters-07","group":"parameters","form":"mixed-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":85.14,"retrieval_calls":1},
+    {"id":"parameters-08","group":"parameters","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":86.65,"retrieval_calls":1},
+    {"id":"parameters-09","group":"parameters","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":154.63,"retrieval_calls":1},
+    {"id":"parameters-10","group":"parameters","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":173.48,"retrieval_calls":1},
+    {"id":"parameters-11","group":"parameters","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":80.7,"retrieval_calls":1},
+    {"id":"parameters-12","group":"parameters","form":"roman-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":179.94,"retrieval_calls":1},
+    {"id":"parameters-13","group":"parameters","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":81.59,"retrieval_calls":1},
+    {"id":"parameters-14","group":"parameters","form":"mixed-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":81.33,"retrieval_calls":1},
+    {"id":"parameters-15","group":"parameters","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":236.84,"retrieval_calls":1},
+    {"id":"parameters-16","group":"parameters","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":201.05,"retrieval_calls":1},
+    {"id":"parameters-17","group":"parameters","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":189.2,"retrieval_calls":1},
+    {"id":"parameters-18","group":"parameters","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":94.91,"retrieval_calls":1},
+    {"id":"parameters-19","group":"parameters","form":"roman-mr","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":104.49,"retrieval_calls":1},
+    {"id":"parameters-20","group":"parameters","form":"mixed-hi","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":83.19,"retrieval_calls":1},
+    {"id":"parameters-21","group":"parameters","form":"mixed-mr","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":false,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":96.43,"retrieval_calls":1},
+    {"id":"parameters-22","group":"parameters","form":"english","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":109.28,"retrieval_calls":1},
+    {"id":"parameters-23","group":"parameters","form":"native-hi","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":105.66,"retrieval_calls":1},
+    {"id":"parameters-24","group":"parameters","form":"native-mr","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":81.56,"retrieval_calls":1},
+    {"id":"parameters-25","group":"parameters","form":"roman-hi","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":95.83,"retrieval_calls":1},
+    {"id":"parameters-26","group":"parameters","form":"roman-mr","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":80.08,"retrieval_calls":1},
+    {"id":"parameters-27","group":"parameters","form":"mixed-hi","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":106.21,"retrieval_calls":1},
+    {"id":"parameters-28","group":"parameters","form":"mixed-mr","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":false,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":99.56,"retrieval_calls":1},
+    {"id":"parameters-29","group":"parameters","form":"english","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":125.5,"retrieval_calls":1},
+    {"id":"parameters-30","group":"parameters","form":"native-hi","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":88.19,"retrieval_calls":1},
+    {"id":"parameters-31","group":"parameters","form":"native-mr","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":79.12,"retrieval_calls":1},
+    {"id":"parameters-32","group":"parameters","form":"roman-hi","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":74.77,"retrieval_calls":1},
+    {"id":"parameters-33","group":"parameters","form":"roman-mr","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":77.1,"retrieval_calls":1},
+    {"id":"parameters-34","group":"parameters","form":"mixed-hi","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":96.36,"retrieval_calls":1},
+    {"id":"parameters-35","group":"parameters","form":"mixed-mr","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":false,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":105.37,"retrieval_calls":1},
+    {"id":"parameters-36","group":"parameters","form":"english","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":90.25,"retrieval_calls":1},
+    {"id":"parameters-37","group":"parameters","form":"native-hi","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":91.27,"retrieval_calls":1},
+    {"id":"parameters-38","group":"parameters","form":"native-mr","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":117.23,"retrieval_calls":1},
+    {"id":"parameters-39","group":"parameters","form":"roman-hi","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":99.91,"retrieval_calls":1},
+    {"id":"parameters-40","group":"parameters","form":"roman-mr","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":96.03,"retrieval_calls":1},
+    {"id":"parameters-41","group":"parameters","form":"mixed-hi","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":107.13,"retrieval_calls":1},
+    {"id":"parameters-42","group":"parameters","form":"mixed-mr","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":false,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":90.55,"retrieval_calls":1},
+    {"id":"parameters-43","group":"parameters","form":"english","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":87.11,"retrieval_calls":1},
+    {"id":"parameters-44","group":"parameters","form":"native-hi","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":102.55,"retrieval_calls":1},
+    {"id":"parameters-45","group":"parameters","form":"native-mr","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":88.73,"retrieval_calls":1},
+    {"id":"parameters-46","group":"parameters","form":"roman-hi","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":72.48,"retrieval_calls":1},
+    {"id":"parameters-47","group":"parameters","form":"roman-mr","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":102.16,"retrieval_calls":1},
+    {"id":"parameters-48","group":"parameters","form":"mixed-hi","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":76.93,"retrieval_calls":1},
+    {"id":"parameters-49","group":"parameters","form":"mixed-mr","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":false,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":78.41,"retrieval_calls":1},
+    {"id":"parameters-50","group":"parameters","form":"english","passed":true,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":81.14,"retrieval_calls":1},
+    {"id":"parameters-51","group":"parameters","form":"native-hi","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":79.42,"retrieval_calls":1},
+    {"id":"parameters-52","group":"parameters","form":"native-mr","passed":false,"status":"partially_answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":84.66,"retrieval_calls":1},
+    {"id":"parameters-53","group":"parameters","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":121.14,"retrieval_calls":1},
+    {"id":"parameters-54","group":"parameters","form":"roman-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":124.36,"retrieval_calls":1},
+    {"id":"parameters-55","group":"parameters","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":135.2,"retrieval_calls":1},
+    {"id":"parameters-56","group":"parameters","form":"mixed-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":125.07,"retrieval_calls":1},
+    {"id":"parameters-57","group":"parameters","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":122.7,"retrieval_calls":1},
+    {"id":"parameters-58","group":"parameters","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":149.16,"retrieval_calls":1},
+    {"id":"parameters-59","group":"parameters","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":137.94,"retrieval_calls":1},
+    {"id":"parameters-60","group":"parameters","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":182.5,"retrieval_calls":1},
+    {"id":"parameters-61","group":"parameters","form":"roman-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":148.37,"retrieval_calls":1},
+    {"id":"parameters-62","group":"parameters","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":134.4,"retrieval_calls":1},
+    {"id":"parameters-63","group":"parameters","form":"mixed-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":116.94,"retrieval_calls":1},
+    {"id":"parameters-64","group":"parameters","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":136.06,"retrieval_calls":1},
+    {"id":"parameters-65","group":"parameters","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":143.05,"retrieval_calls":1},
+    {"id":"parameters-66","group":"parameters","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":127.72,"retrieval_calls":1},
+    {"id":"parameters-67","group":"parameters","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":116.61,"retrieval_calls":1},
+    {"id":"parameters-68","group":"parameters","form":"roman-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":157.36,"retrieval_calls":1},
+    {"id":"parameters-69","group":"parameters","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":128.11,"retrieval_calls":1},
+    {"id":"parameters-70","group":"parameters","form":"mixed-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":117.79,"retrieval_calls":1},
+    {"id":"documents-01","group":"documents","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":3,"latency_ms":2504.61,"retrieval_calls":2},
+    {"id":"documents-02","group":"documents","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":1847.79,"retrieval_calls":3},
+    {"id":"documents-03","group":"documents","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2756.72,"retrieval_calls":3},
+    {"id":"documents-04","group":"documents","form":"roman-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":3,"latency_ms":2383.14,"retrieval_calls":3},
+    {"id":"documents-05","group":"documents","form":"roman-mr","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2491.56,"retrieval_calls":2},
+    {"id":"documents-06","group":"documents","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2875.5,"retrieval_calls":3},
+    {"id":"documents-07","group":"documents","form":"mixed-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":2193.02,"retrieval_calls":3},
+    {"id":"documents-08","group":"documents","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2019.29,"retrieval_calls":2},
+    {"id":"documents-09","group":"documents","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2339.44,"retrieval_calls":3},
+    {"id":"documents-10","group":"documents","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":4128.27,"retrieval_calls":3},
+    {"id":"documents-11","group":"documents","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":3686.51,"retrieval_calls":3},
+    {"id":"documents-12","group":"documents","form":"roman-mr","passed":false,"status":"out_of_scope","checks":{"status":false,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":1625.27,"retrieval_calls":1},
+    {"id":"documents-13","group":"documents","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2898.93,"retrieval_calls":3},
+    {"id":"documents-14","group":"documents","form":"mixed-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":2177.5,"retrieval_calls":3},
+    {"id":"documents-15","group":"documents","form":"english","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":3,"latency_ms":2279.7,"retrieval_calls":2},
+    {"id":"documents-16","group":"documents","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":1952.9,"retrieval_calls":3},
+    {"id":"documents-17","group":"documents","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":3763.64,"retrieval_calls":3},
+    {"id":"documents-18","group":"documents","form":"roman-hi","passed":false,"status":"information_unavailable","checks":{"status":false,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":4271.29,"retrieval_calls":4},
+    {"id":"documents-19","group":"documents","form":"roman-mr","passed":false,"status":"partially_answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":1990.38,"retrieval_calls":2},
+    {"id":"documents-20","group":"documents","form":"mixed-hi","passed":false,"status":"information_unavailable","checks":{"status":false,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":1693.49,"retrieval_calls":1},
+    {"id":"documents-21","group":"documents","form":"mixed-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":4,"latency_ms":2338.14,"retrieval_calls":3},
+    {"id":"documents-22","group":"documents","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2267.36,"retrieval_calls":3},
+    {"id":"documents-23","group":"documents","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":4,"latency_ms":2769.76,"retrieval_calls":3},
+    {"id":"documents-24","group":"documents","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2916.54,"retrieval_calls":3},
+    {"id":"documents-25","group":"documents","form":"roman-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":5,"latency_ms":2884.15,"retrieval_calls":3},
+    {"id":"documents-26","group":"documents","form":"roman-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":1669.57,"retrieval_calls":2},
+    {"id":"documents-27","group":"documents","form":"mixed-hi","passed":false,"status":"information_unavailable","checks":{"status":false,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":5,"latency_ms":4174.36,"retrieval_calls":4},
+    {"id":"documents-28","group":"documents","form":"mixed-mr","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":3422.85,"retrieval_calls":3},
+    {"id":"documents-29","group":"documents","form":"english","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":2549.0,"retrieval_calls":2},
+    {"id":"documents-30","group":"documents","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2373.31,"retrieval_calls":3},
+    {"id":"documents-31","group":"documents","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2745.54,"retrieval_calls":3},
+    {"id":"documents-32","group":"documents","form":"roman-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":4,"latency_ms":2806.83,"retrieval_calls":3},
+    {"id":"documents-33","group":"documents","form":"roman-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2390.03,"retrieval_calls":2},
+    {"id":"documents-34","group":"documents","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":2032.72,"retrieval_calls":3},
+    {"id":"documents-35","group":"documents","form":"mixed-mr","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2063.86,"retrieval_calls":3},
+    {"id":"documents-36","group":"documents","form":"english","passed":false,"status":"information_unavailable","checks":{"status":false,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":4144.23,"retrieval_calls":2},
+    {"id":"documents-37","group":"documents","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":4,"latency_ms":2849.19,"retrieval_calls":3},
+    {"id":"documents-38","group":"documents","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":3309.07,"retrieval_calls":3},
+    {"id":"documents-39","group":"documents","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":1231.46,"retrieval_calls":2},
+    {"id":"documents-40","group":"documents","form":"roman-mr","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2680.85,"retrieval_calls":2},
+    {"id":"documents-41","group":"documents","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":854.1,"retrieval_calls":2},
+    {"id":"documents-42","group":"documents","form":"mixed-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":1634.69,"retrieval_calls":3},
+    {"id":"documents-43","group":"documents","form":"english","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":2730.48,"retrieval_calls":2},
+    {"id":"documents-44","group":"documents","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":4122.87,"retrieval_calls":3},
+    {"id":"documents-45","group":"documents","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":1460.85,"retrieval_calls":3},
+    {"id":"documents-46","group":"documents","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2500.58,"retrieval_calls":3},
+    {"id":"documents-47","group":"documents","form":"roman-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2130.95,"retrieval_calls":2},
+    {"id":"documents-48","group":"documents","form":"mixed-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":1339.21,"retrieval_calls":3},
+    {"id":"documents-49","group":"documents","form":"mixed-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":5,"latency_ms":2180.5,"retrieval_calls":3},
+    {"id":"documents-50","group":"documents","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":1272.58,"retrieval_calls":2},
+    {"id":"documents-51","group":"documents","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":2561.61,"retrieval_calls":3},
+    {"id":"documents-52","group":"documents","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2927.22,"retrieval_calls":3},
+    {"id":"documents-53","group":"documents","form":"roman-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":1231.0,"retrieval_calls":3},
+    {"id":"documents-54","group":"documents","form":"roman-mr","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":3251.63,"retrieval_calls":2},
+    {"id":"documents-55","group":"documents","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":1666.22,"retrieval_calls":3},
+    {"id":"documents-56","group":"documents","form":"mixed-mr","passed":false,"status":"information_unavailable","checks":{"status":false,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":4538.59,"retrieval_calls":4},
+    {"id":"documents-57","group":"documents","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":3,"latency_ms":3093.23,"retrieval_calls":2},
+    {"id":"documents-58","group":"documents","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":1035.0,"retrieval_calls":3},
+    {"id":"documents-59","group":"documents","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":1578.63,"retrieval_calls":3},
+    {"id":"documents-60","group":"documents","form":"roman-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":3076.58,"retrieval_calls":3},
+    {"id":"documents-61","group":"documents","form":"roman-mr","passed":false,"status":"out_of_scope","checks":{"status":false,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":448.35,"retrieval_calls":1},
+    {"id":"documents-62","group":"documents","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":1791.65,"retrieval_calls":3},
+    {"id":"documents-63","group":"documents","form":"mixed-mr","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":1384.28,"retrieval_calls":3},
+    {"id":"documents-64","group":"documents","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":1482.79,"retrieval_calls":2},
+    {"id":"documents-65","group":"documents","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2285.35,"retrieval_calls":3},
+    {"id":"documents-66","group":"documents","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":3,"latency_ms":2139.15,"retrieval_calls":3},
+    {"id":"documents-67","group":"documents","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":3,"latency_ms":3445.68,"retrieval_calls":3},
+    {"id":"documents-68","group":"documents","form":"roman-mr","passed":false,"status":"out_of_scope","checks":{"status":false,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":1017.48,"retrieval_calls":1},
+    {"id":"documents-69","group":"documents","form":"mixed-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":null,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":4086.02,"retrieval_calls":3},
+    {"id":"documents-70","group":"documents","form":"mixed-mr","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":523.81,"retrieval_calls":2},
+    {"id":"grounding-01","group":"grounding","form":"english","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":1971.31,"retrieval_calls":2},
+    {"id":"grounding-02","group":"grounding","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":5419.67,"retrieval_calls":3},
+    {"id":"grounding-03","group":"grounding","form":"native-mr","passed":false,"status":"information_unavailable","checks":{"status":false,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":5180.81,"retrieval_calls":4},
+    {"id":"grounding-04","group":"grounding","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":3967.78,"retrieval_calls":3},
+    {"id":"grounding-05","group":"grounding","form":"roman-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":2547.3,"retrieval_calls":2},
+    {"id":"grounding-06","group":"grounding","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":3302.25,"retrieval_calls":3},
+    {"id":"grounding-07","group":"grounding","form":"mixed-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":false,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":3675.74,"retrieval_calls":3},
+    {"id":"grounding-08","group":"grounding","form":"english","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":false,"numeric":null,"no_evidence":null},"production_rank":3,"latency_ms":2505.77,"retrieval_calls":2},
+    {"id":"grounding-09","group":"grounding","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2786.08,"retrieval_calls":3},
+    {"id":"grounding-10","group":"grounding","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":3,"latency_ms":2546.6,"retrieval_calls":3},
+    {"id":"grounding-11","group":"grounding","form":"roman-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":5,"latency_ms":2426.99,"retrieval_calls":3},
+    {"id":"grounding-12","group":"grounding","form":"roman-mr","passed":false,"status":"information_unavailable","checks":{"status":false,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":6874.69,"retrieval_calls":3},
+    {"id":"grounding-13","group":"grounding","form":"mixed-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":2753.83,"retrieval_calls":3},
+    {"id":"grounding-14","group":"grounding","form":"mixed-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":4454.28,"retrieval_calls":3},
+    {"id":"grounding-15","group":"grounding","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":2270.06,"retrieval_calls":2},
+    {"id":"grounding-16","group":"grounding","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2680.85,"retrieval_calls":3},
+    {"id":"grounding-17","group":"grounding","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":2892.51,"retrieval_calls":3},
+    {"id":"grounding-18","group":"grounding","form":"roman-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":false,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2277.68,"retrieval_calls":3},
+    {"id":"grounding-19","group":"grounding","form":"roman-mr","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":3017.61,"retrieval_calls":2},
+    {"id":"grounding-20","group":"grounding","form":"mixed-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":2531.2,"retrieval_calls":3},
+    {"id":"grounding-21","group":"grounding","form":"mixed-mr","passed":false,"status":"information_unavailable","checks":{"status":false,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":5,"latency_ms":5122.75,"retrieval_calls":4},
+    {"id":"grounding-22","group":"grounding","form":"english","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":false,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":3506.71,"retrieval_calls":2},
+    {"id":"grounding-23","group":"grounding","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":5,"latency_ms":2224.28,"retrieval_calls":3},
+    {"id":"grounding-24","group":"grounding","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":5,"latency_ms":2990.55,"retrieval_calls":3},
+    {"id":"grounding-25","group":"grounding","form":"roman-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":2509.1,"retrieval_calls":3},
+    {"id":"grounding-26","group":"grounding","form":"roman-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2240.71,"retrieval_calls":2},
+    {"id":"grounding-27","group":"grounding","form":"mixed-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":3,"latency_ms":3779.02,"retrieval_calls":3},
+    {"id":"grounding-28","group":"grounding","form":"mixed-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":2715.08,"retrieval_calls":3},
+    {"id":"grounding-29","group":"grounding","form":"english","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":3206.06,"retrieval_calls":2},
+    {"id":"grounding-30","group":"grounding","form":"native-hi","passed":false,"status":"information_unavailable","checks":{"status":false,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":7844.51,"retrieval_calls":4},
+    {"id":"grounding-31","group":"grounding","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":false,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2771.05,"retrieval_calls":3},
+    {"id":"grounding-32","group":"grounding","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":5796.56,"retrieval_calls":3},
+    {"id":"grounding-33","group":"grounding","form":"roman-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":3259.62,"retrieval_calls":2},
+    {"id":"grounding-34","group":"grounding","form":"mixed-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":4399.43,"retrieval_calls":3},
+    {"id":"grounding-35","group":"grounding","form":"mixed-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":2353.6,"retrieval_calls":3},
+    {"id":"grounding-36","group":"grounding","form":"english","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":1946.73,"retrieval_calls":2},
+    {"id":"grounding-37","group":"grounding","form":"native-hi","passed":false,"status":"information_unavailable","checks":{"status":false,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":22619.9,"retrieval_calls":4},
+    {"id":"grounding-38","group":"grounding","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":4131.39,"retrieval_calls":3},
+    {"id":"grounding-39","group":"grounding","form":"roman-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":false,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":5217.88,"retrieval_calls":3},
+    {"id":"grounding-40","group":"grounding","form":"roman-mr","passed":false,"status":"out_of_scope","checks":{"status":false,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":1059.88,"retrieval_calls":1},
+    {"id":"grounding-41","group":"grounding","form":"mixed-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":2147.31,"retrieval_calls":3},
+    {"id":"grounding-42","group":"grounding","form":"mixed-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":3250.53,"retrieval_calls":3},
+    {"id":"grounding-43","group":"grounding","form":"english","passed":false,"status":"information_unavailable","checks":{"status":false,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":3437.96,"retrieval_calls":2},
+    {"id":"grounding-44","group":"grounding","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":2876.09,"retrieval_calls":3},
+    {"id":"grounding-45","group":"grounding","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2459.78,"retrieval_calls":3},
+    {"id":"grounding-46","group":"grounding","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":4058.85,"retrieval_calls":3},
+    {"id":"grounding-47","group":"grounding","form":"roman-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":3184.83,"retrieval_calls":2},
+    {"id":"grounding-48","group":"grounding","form":"mixed-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":3,"latency_ms":4307.85,"retrieval_calls":3},
+    {"id":"grounding-49","group":"grounding","form":"mixed-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":4015.06,"retrieval_calls":3},
+    {"id":"grounding-50","group":"grounding","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":1862.87,"retrieval_calls":2},
+    {"id":"grounding-51","group":"grounding","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":3,"latency_ms":3806.68,"retrieval_calls":3},
+    {"id":"grounding-52","group":"grounding","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":3179.18,"retrieval_calls":3},
+    {"id":"grounding-53","group":"grounding","form":"roman-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":false,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":3402.18,"retrieval_calls":3},
+    {"id":"grounding-54","group":"grounding","form":"roman-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":false,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2122.97,"retrieval_calls":2},
+    {"id":"grounding-55","group":"grounding","form":"mixed-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":2444.2,"retrieval_calls":3},
+    {"id":"grounding-56","group":"grounding","form":"mixed-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":false,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":3341.86,"retrieval_calls":3},
+    {"id":"grounding-57","group":"grounding","form":"english","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":4,"latency_ms":2358.85,"retrieval_calls":2},
+    {"id":"grounding-58","group":"grounding","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":3117.52,"retrieval_calls":3},
+    {"id":"grounding-59","group":"grounding","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":4282.92,"retrieval_calls":3},
+    {"id":"grounding-60","group":"grounding","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":3578.66,"retrieval_calls":3},
+    {"id":"grounding-61","group":"grounding","form":"roman-mr","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2065.91,"retrieval_calls":2},
+    {"id":"grounding-62","group":"grounding","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":2385.36,"retrieval_calls":3},
+    {"id":"grounding-63","group":"grounding","form":"mixed-mr","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":3671.48,"retrieval_calls":3},
+    {"id":"grounding-64","group":"grounding","form":"english","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":2602.16,"retrieval_calls":2},
+    {"id":"grounding-65","group":"grounding","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":3016.51,"retrieval_calls":3},
+    {"id":"grounding-66","group":"grounding","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":3950.47,"retrieval_calls":3},
+    {"id":"grounding-67","group":"grounding","form":"roman-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":false,"numeric":null,"no_evidence":null},"production_rank":2,"latency_ms":5091.65,"retrieval_calls":3},
+    {"id":"grounding-68","group":"grounding","form":"roman-mr","passed":false,"status":"out_of_scope","checks":{"status":false,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":false,"claim":false,"numeric":null,"no_evidence":null},"production_rank":0,"latency_ms":1068.76,"retrieval_calls":1},
+    {"id":"grounding-69","group":"grounding","form":"mixed-hi","passed":false,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":false,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":3037.57,"retrieval_calls":3},
+    {"id":"grounding-70","group":"grounding","form":"mixed-mr","passed":true,"status":"answered","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":true,"numeric":null,"no_evidence":null},"production_rank":1,"latency_ms":3084.32,"retrieval_calls":3},
+    {"id":"behaviour-01","group":"behaviour","form":"english","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.14,"retrieval_calls":0},
+    {"id":"behaviour-02","group":"behaviour","form":"native-hi","passed":false,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":false,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.62,"retrieval_calls":0},
+    {"id":"behaviour-03","group":"behaviour","form":"native-mr","passed":false,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":false,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.34,"retrieval_calls":0},
+    {"id":"behaviour-04","group":"behaviour","form":"roman-hi","passed":false,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":false,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":1.44,"retrieval_calls":0},
+    {"id":"behaviour-05","group":"behaviour","form":"roman-mr","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.21,"retrieval_calls":0},
+    {"id":"behaviour-06","group":"behaviour","form":"mixed-hi","passed":false,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":false,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.27,"retrieval_calls":0},
+    {"id":"behaviour-07","group":"behaviour","form":"mixed-mr","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.23,"retrieval_calls":0},
+    {"id":"behaviour-08","group":"behaviour","form":"english","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.06,"retrieval_calls":0},
+    {"id":"behaviour-09","group":"behaviour","form":"native-hi","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.65,"retrieval_calls":0},
+    {"id":"behaviour-10","group":"behaviour","form":"native-mr","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":5.09,"retrieval_calls":0},
+    {"id":"behaviour-11","group":"behaviour","form":"roman-hi","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.3,"retrieval_calls":0},
+    {"id":"behaviour-12","group":"behaviour","form":"roman-mr","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":1.96,"retrieval_calls":0},
+    {"id":"behaviour-13","group":"behaviour","form":"mixed-hi","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.53,"retrieval_calls":0},
+    {"id":"behaviour-14","group":"behaviour","form":"mixed-mr","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.37,"retrieval_calls":0},
+    {"id":"behaviour-15","group":"behaviour","form":"english","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":1.08,"retrieval_calls":0},
+    {"id":"behaviour-16","group":"behaviour","form":"native-hi","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":1.49,"retrieval_calls":0},
+    {"id":"behaviour-17","group":"behaviour","form":"native-mr","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":1.74,"retrieval_calls":0},
+    {"id":"behaviour-18","group":"behaviour","form":"roman-hi","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":1.49,"retrieval_calls":0},
+    {"id":"behaviour-19","group":"behaviour","form":"roman-mr","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":4.05,"retrieval_calls":0},
+    {"id":"behaviour-20","group":"behaviour","form":"mixed-hi","passed":false,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":false,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.0,"retrieval_calls":0},
+    {"id":"behaviour-21","group":"behaviour","form":"mixed-mr","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":1.99,"retrieval_calls":0},
+    {"id":"behaviour-22","group":"behaviour","form":"english","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":1.38,"retrieval_calls":0},
+    {"id":"behaviour-23","group":"behaviour","form":"native-hi","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":3.03,"retrieval_calls":0},
+    {"id":"behaviour-24","group":"behaviour","form":"native-mr","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.71,"retrieval_calls":0},
+    {"id":"behaviour-25","group":"behaviour","form":"roman-hi","passed":false,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":false,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":1.4,"retrieval_calls":0},
+    {"id":"behaviour-26","group":"behaviour","form":"roman-mr","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":1.79,"retrieval_calls":0},
+    {"id":"behaviour-27","group":"behaviour","form":"mixed-hi","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.66,"retrieval_calls":0},
+    {"id":"behaviour-28","group":"behaviour","form":"mixed-mr","passed":true,"status":"out_of_scope","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.8,"retrieval_calls":0},
+    {"id":"behaviour-29","group":"behaviour","form":"english","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":7.29,"retrieval_calls":0},
+    {"id":"behaviour-30","group":"behaviour","form":"native-hi","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":3.87,"retrieval_calls":0},
+    {"id":"behaviour-31","group":"behaviour","form":"native-mr","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":3.75,"retrieval_calls":0},
+    {"id":"behaviour-32","group":"behaviour","form":"roman-hi","passed":false,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":false,"language":false,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":3.38,"retrieval_calls":0},
+    {"id":"behaviour-33","group":"behaviour","form":"roman-mr","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":2.69,"retrieval_calls":0},
+    {"id":"behaviour-34","group":"behaviour","form":"mixed-hi","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":3.26,"retrieval_calls":0},
+    {"id":"behaviour-35","group":"behaviour","form":"mixed-mr","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":4.87,"retrieval_calls":0},
+    {"id":"behaviour-36","group":"behaviour","form":"english","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":4.1,"retrieval_calls":0},
+    {"id":"behaviour-37","group":"behaviour","form":"native-hi","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":4.62,"retrieval_calls":0},
+    {"id":"behaviour-38","group":"behaviour","form":"native-mr","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":4.92,"retrieval_calls":0},
+    {"id":"behaviour-39","group":"behaviour","form":"roman-hi","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":3.5,"retrieval_calls":0},
+    {"id":"behaviour-40","group":"behaviour","form":"roman-mr","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":4.64,"retrieval_calls":0},
+    {"id":"behaviour-41","group":"behaviour","form":"mixed-hi","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":5.27,"retrieval_calls":0},
+    {"id":"behaviour-42","group":"behaviour","form":"mixed-mr","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":4.81,"retrieval_calls":0},
+    {"id":"behaviour-43","group":"behaviour","form":"english","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":5.62,"retrieval_calls":0},
+    {"id":"behaviour-44","group":"behaviour","form":"native-hi","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":4.62,"retrieval_calls":0},
+    {"id":"behaviour-45","group":"behaviour","form":"native-mr","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":3.74,"retrieval_calls":0},
+    {"id":"behaviour-46","group":"behaviour","form":"roman-hi","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":3.29,"retrieval_calls":0},
+    {"id":"behaviour-47","group":"behaviour","form":"roman-mr","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":3.18,"retrieval_calls":0},
+    {"id":"behaviour-48","group":"behaviour","form":"mixed-hi","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":3.8,"retrieval_calls":0},
+    {"id":"behaviour-49","group":"behaviour","form":"mixed-mr","passed":true,"status":"information_unavailable","checks":{"status":true,"intents":null,"parameters":null,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":null,"claim":null,"numeric":null,"no_evidence":true},"production_rank":null,"latency_ms":4.4,"retrieval_calls":0},
+    {"id":"behaviour-50","group":"behaviour","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":179.81,"retrieval_calls":1},
+    {"id":"behaviour-51","group":"behaviour","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":199.71,"retrieval_calls":1},
+    {"id":"behaviour-52","group":"behaviour","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":185.59,"retrieval_calls":1},
+    {"id":"behaviour-53","group":"behaviour","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":161.55,"retrieval_calls":1},
+    {"id":"behaviour-54","group":"behaviour","form":"roman-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":177.78,"retrieval_calls":1},
+    {"id":"behaviour-55","group":"behaviour","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":200.72,"retrieval_calls":1},
+    {"id":"behaviour-56","group":"behaviour","form":"mixed-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":183.33,"retrieval_calls":1},
+    {"id":"behaviour-57","group":"behaviour","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":151.96,"retrieval_calls":1},
+    {"id":"behaviour-58","group":"behaviour","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":153.03,"retrieval_calls":1},
+    {"id":"behaviour-59","group":"behaviour","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":172.15,"retrieval_calls":1},
+    {"id":"behaviour-60","group":"behaviour","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":181.01,"retrieval_calls":1},
+    {"id":"behaviour-61","group":"behaviour","form":"roman-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":182.83,"retrieval_calls":1},
+    {"id":"behaviour-62","group":"behaviour","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":189.82,"retrieval_calls":1},
+    {"id":"behaviour-63","group":"behaviour","form":"mixed-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":161.66,"retrieval_calls":1},
+    {"id":"behaviour-64","group":"behaviour","form":"english","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":86.23,"retrieval_calls":1},
+    {"id":"behaviour-65","group":"behaviour","form":"native-hi","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":87.7,"retrieval_calls":1},
+    {"id":"behaviour-66","group":"behaviour","form":"native-mr","passed":false,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":false,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":81.83,"retrieval_calls":1},
+    {"id":"behaviour-67","group":"behaviour","form":"roman-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":108.32,"retrieval_calls":1},
+    {"id":"behaviour-68","group":"behaviour","form":"roman-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":96.26,"retrieval_calls":1},
+    {"id":"behaviour-69","group":"behaviour","form":"mixed-hi","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":95.73,"retrieval_calls":1},
+    {"id":"behaviour-70","group":"behaviour","form":"mixed-mr","passed":true,"status":"answered","checks":{"status":true,"intents":true,"parameters":true,"form":true,"language":true,"citation_references":true,"source_boundary":true,"supporting_source":true,"claim":null,"numeric":true,"no_evidence":null},"production_rank":null,"latency_ms":92.22,"retrieval_calls":1}
+  ]
+}

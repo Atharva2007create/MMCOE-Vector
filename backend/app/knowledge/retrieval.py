@@ -9,10 +9,10 @@ from urllib.parse import unquote, urlsplit
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 from sqlalchemy import text
-from sqlalchemy.exc import SQLAlchemyError
 
 from .common import search_form
 from .disclosure import restricted_passage
+from .execution import ReadConnection, execute_read
 from .terminology import aliases_for, requires_confirmation
 
 Mode = Literal["keyword", "semantic", "hybrid", "structured"]
@@ -281,6 +281,61 @@ def document_keywords(query, topic):
     return keywords, identifiers
 
 
+KEYWORD_BATCH_SIZE = 1024
+KEYWORD_TERMS = """SELECT plainto_tsquery('simple', :lexical) AS all_words,
+                         to_tsquery('simple', string_agg(quote_literal(term), ' | ')) AS any_words
+                  FROM unnest(tsvector_to_array(to_tsvector('simple', :lexical))) term"""
+
+
+def rank_broad_keywords(connection, eligible, active, params):
+    # Use GIN for membership and carry only IDs through the eligibility join.
+    matches = connection.execute(
+        text(f"""WITH terms AS MATERIALIZED ({KEYWORD_TERMS}), all_hits AS MATERIALIZED (
+            SELECT c.id FROM kb_chunk c CROSS JOIN terms
+            WHERE {active} AND c.search_vector @@ terms.all_words
+        ), any_hits AS MATERIALIZED (
+            SELECT c.id FROM kb_chunk c CROSS JOIN terms
+            WHERE {active} AND c.search_vector @@ terms.any_words
+        )
+        SELECT hits.id, (all_hits.id IS NOT NULL) AS exact FROM any_hits hits
+        JOIN ({eligible}) allowed ON allowed.chunk_id=hits.id
+        LEFT JOIN all_hits ON all_hits.id=hits.id"""),
+        params,
+    )
+    exact_ids, other_ids = [], []
+    for identifier, exact in matches:
+        (exact_ids if exact else other_ids).append(identifier)
+
+    # Every exact match outranks every partial match. Skip partial ranking once
+    # exact matches fill the limit. Only the best N from each batch can place in
+    # the global best N. PostgreSQL uses the original rank and collation throughout.
+    limit = params["candidate"]
+    if len(exact_ids) >= limit:
+        other_ids = []
+    ranked = []
+    for exact, identifiers in ((True, exact_ids), (False, other_ids)):
+        for start in range(0, len(identifiers), KEYWORD_BATCH_SIZE):
+            rows = connection.execute(
+                text(f"""WITH terms AS MATERIALIZED ({KEYWORD_TERMS})
+                    SELECT c.id, ts_rank_cd(c.search_vector, terms.any_words) AS rank
+                    FROM kb_chunk c CROSS JOIN terms WHERE c.id=ANY(CAST(:ids AS text[]))
+                    ORDER BY rank DESC, c.id LIMIT :candidate"""),
+                {**params, "ids": identifiers[start : start + KEYWORD_BATCH_SIZE]},
+            )
+            ranked.extend((identifier, rank, exact) for identifier, rank in rows)
+    if not ranked:
+        return []
+    ids, ranks, exact = zip(*ranked, strict=True)
+    return list(
+        connection.scalars(
+            text("""SELECT id FROM unnest(CAST(:ids AS text[]), CAST(:ranks AS real[]),
+                    CAST(:exact AS boolean[])) AS hits(id, rank, exact)
+                ORDER BY exact DESC, rank DESC, id LIMIT :candidate"""),
+            {"ids": list(ids), "ranks": list(ranks), "exact": list(exact), "candidate": limit},
+        )
+    )
+
+
 def fact_condition(field):
     if field == "branch":
         # PDF table cells can retain line breaks within the verified branch label.
@@ -440,11 +495,10 @@ class KnowledgeService:
         if not versions:
             return SearchResponse(availability="no_match")
         where, params = query_conditions(filters)
-        try:
-            with self.engine.connect() as connection:
-                rows = list(
-                    connection.execute(
-                        text(f"""WITH terms AS MATERIALIZED (
+
+        def read(connection):
+            rows = connection.execute(
+                text(f"""WITH terms AS MATERIALIZED (
                         SELECT to_tsquery('simple', string_agg(quote_literal(term), ' | ')) AS query
                         FROM unnest(tsvector_to_array(to_tsvector('simple', :query))) term
                     ), scoped AS (
@@ -457,24 +511,25 @@ class KnowledgeService:
                         CROSS JOIN terms
                         WHERE {where} AND c.active AND v.id=ANY(:versions)
                     ) SELECT * FROM scoped WHERE position<=64 ORDER BY position, version"""),
-                        {**params, "versions": list(versions), "query": query[:320]},
-                    ).mappings()
+                {**params, "versions": list(versions), "query": query[:320]},
+            ).mappings()
+            items = [
+                EvidenceResult(
+                    id=row["id"],
+                    type="chunk",
+                    verification=row["review_status"],
+                    academic_year=row["academic_year"],
+                    content=row["body"],
+                    citations=[Citation.model_validate(row)],
                 )
-        except SQLAlchemyError:
-            return SearchResponse(availability="service_unavailable")
-        items = [
-            EvidenceResult(
-                id=row["id"],
-                type="chunk",
-                verification=row["review_status"],
-                academic_year=row["academic_year"],
-                content=row["body"],
-                citations=[Citation.model_validate(row)],
-            )
-            for row in rows
-            if not restricted_passage(row["body"], row["url"])
-        ]
-        return SearchResponse(availability="available" if items else "no_match", results=items)
+                for row in rows
+                if not restricted_passage(row["body"], row["url"])
+            ]
+            return SearchResponse(availability="available" if items else "no_match", results=items)
+
+        return execute_read(
+            self.engine, "pinned_passages", read, SearchResponse(availability="service_unavailable")
+        )
 
     def search(self, request: SearchRequest) -> SearchResponse:
         filters = request.filters
@@ -488,17 +543,26 @@ class KnowledgeService:
                 availability="confirmation_required",
                 reason="The archive has no live inventory or booking service and cannot establish a personal commitment or an unverified standalone charge.",
             )
-        try:
-            with self.engine.connect() as connection:
-                results = (
-                    self.structured(connection, request)
-                    if exact
-                    else self.documents(connection, request)
-                )
-        except (SQLAlchemyError, OSError, ValueError, ImportError, RuntimeError):
-            return SearchResponse(
-                availability="service_unavailable", requested_year=filters.academic_year
+
+        def read(connection):
+            results = (
+                self.structured(connection, request)
+                if exact
+                else self.documents(connection, request)
             )
+            return self.search_response(results, filters)
+
+        return execute_read(
+            self.engine,
+            "structured" if exact else request.mode,
+            read,
+            SearchResponse(
+                availability="service_unavailable", requested_year=filters.academic_year
+            ),
+        )
+
+    @staticmethod
+    def search_response(results, filters):
         years = sorted({row.academic_year for row in results if row.academic_year})
         if not results:
             availability = "year_unavailable" if filters.academic_year else "no_match"
@@ -596,6 +660,7 @@ class KnowledgeService:
                 "(v.academic_year = :year OR (v.academic_year IS NULL "
                 "AND (v.title ~ :title_year OR split_part(r.url,'?',1) ~ :title_year)))",
             )
+        broad_scope = not params and not filters.latest_available
         params["candidate"] = request.candidates
         keywords, identifiers = document_keywords(request.query, filters.topic)
         params.update(lexical=keywords, identifiers=identifiers)
@@ -607,26 +672,28 @@ class KnowledgeService:
         ranked = {}
         similarities = {}
         if request.mode in {"keyword", "hybrid"} and keywords:
-            keyword_sql = f"""SELECT c.id FROM kb_chunk c {chunk_join},
-                plainto_tsquery('simple', :lexical) AS all_words,
-                (SELECT to_tsquery('simple', string_agg(quote_literal(term), ' | ')) AS tokens
-                 FROM unnest(tsvector_to_array(to_tsvector('simple', :lexical))) term) AS any_words
-                WHERE {active} AND c.search_vector @@ any_words.tokens
-                ORDER BY (c.search_vector @@ all_words) DESC, ts_rank_cd(c.search_vector, any_words.tokens) DESC, c.id LIMIT :candidate"""
-            # Fee-notice searches benefited from materialization in the archive replay.
-            # Retain the existing planner path on other topics, where it had a lower tail.
-            if filters.topic == "regulated_fee":
-                keyword_sql = f"""WITH search_terms AS MATERIALIZED (
-                    SELECT plainto_tsquery('simple', :lexical) AS all_words,
-                           to_tsquery('simple', string_agg(quote_literal(term), ' | ')) AS any_words
-                    FROM unnest(tsvector_to_array(to_tsvector('simple', :lexical))) term
-                )
-                SELECT c.id FROM kb_chunk c {chunk_join} CROSS JOIN search_terms
-                WHERE {active} AND c.search_vector @@ search_terms.any_words
-                ORDER BY (c.search_vector @@ search_terms.all_words) DESC,
-                         ts_rank_cd(c.search_vector, search_terms.any_words) DESC,
-                         c.id LIMIT :candidate"""
-            ranked["keyword"] = list(connection.scalars(text(keyword_sql), params))
+            if broad_scope:
+                ranked["keyword"] = rank_broad_keywords(connection, eligible, active, params)
+            else:
+                keyword_sql = f"""SELECT c.id FROM kb_chunk c {chunk_join},
+                    plainto_tsquery('simple', :lexical) AS all_words,
+                    (SELECT to_tsquery('simple', string_agg(quote_literal(term), ' | ')) AS tokens
+                     FROM unnest(tsvector_to_array(to_tsvector('simple', :lexical))) term) AS any_words
+                    WHERE {active} AND c.search_vector @@ any_words.tokens
+                    ORDER BY (c.search_vector @@ all_words) DESC, ts_rank_cd(c.search_vector, any_words.tokens) DESC, c.id LIMIT :candidate"""
+                if filters.topic == "regulated_fee":
+                    # Retain the measured, index-driven search for scoped fee notices.
+                    keyword_sql = f"""WITH search_terms AS MATERIALIZED (
+                        SELECT plainto_tsquery('simple', :lexical) AS all_words,
+                               to_tsquery('simple', string_agg(quote_literal(term), ' | ')) AS any_words
+                        FROM unnest(tsvector_to_array(to_tsvector('simple', :lexical))) term
+                    )
+                    SELECT c.id FROM kb_chunk c {chunk_join} CROSS JOIN search_terms
+                    WHERE {active} AND c.search_vector @@ search_terms.any_words
+                    ORDER BY (c.search_vector @@ search_terms.all_words) DESC,
+                             ts_rank_cd(c.search_vector, search_terms.any_words) DESC,
+                             c.id LIMIT :candidate"""
+                ranked["keyword"] = list(connection.scalars(text(keyword_sql), params))
         if request.mode in {"keyword", "hybrid"} and identifiers:
             ranked["identifier"] = list(
                 connection.scalars(
@@ -657,28 +724,39 @@ class KnowledgeService:
             if params["metadata_terms"]:
                 ranked["metadata"] = list(
                     connection.scalars(
-                        text(f"""WITH labels AS (
+                        text(f"""WITH labels AS MATERIALIZED (
                     SELECT v.id, lower(v.title) AS title,
                       replace(lower(regexp_replace(split_part(r.url,'?',1), '^https?://[^/]+', '')), 'e-tc', 'electronics telecommunication') AS path
                     FROM kb_version v JOIN kb_resource r ON r.id=v.resource_id
+                ), terms AS MATERIALIZED (
+                    SELECT term, '(^|[^[:alnum:]])' || term || '([^[:alnum:]]|$)' AS pattern
+                        FROM unnest(CAST(:metadata_terms AS text[])) term
                 ), token_matches AS (
-                    SELECT l.id, term, (l.title ~ pattern)::int AS title_match, (l.path ~ pattern)::int AS path_match
-                    FROM labels l
-                    CROSS JOIN unnest(CAST(:metadata_terms AS text[])) term
-                    CROSS JOIN LATERAL (SELECT '(^|[^[:alnum:]])' || term || '([^[:alnum:]]|$)' AS pattern) p
-                    WHERE l.title ~ pattern OR l.path ~ pattern
+                    SELECT hits.id, terms.term, hits.title_match::int, hits.path_match::int
+                    FROM terms CROSS JOIN LATERAL (
+                        SELECT l.id, l.title ~ terms.pattern AS title_match, l.path ~ terms.pattern AS path_match
+                        FROM labels l OFFSET 0
+                    ) hits
+                    WHERE hits.title_match OR hits.path_match
                 ), weighted AS (
                     SELECT id, (2 * title_match + 2 * path_match) * ln(1.0 + 100.0 / count(*) OVER (PARTITION BY term)) AS weight
                     FROM token_matches
                 ), matched AS (
                     SELECT id, sum(weight) AS score FROM weighted GROUP BY id
-                ), chosen AS (
-                    SELECT DISTINCT ON (v.document_id) c.id, v.document_id,
+                ), scoped AS MATERIALIZED (
+                    SELECT v.document_id, c.id, e.page, e.row_no, e.section,
                         m.score * CASE WHEN r.source_id=CAST(:authority AS text) THEN 1.24 ELSE 1 END AS title_score
                     FROM matched m JOIN kb_evidence e ON e.version_id=m.id
                     JOIN kb_chunk c ON c.id=e.chunk_id {EVIDENCE_JOIN}
                     WHERE {where_metadata} AND {active}
-                    ORDER BY v.document_id, title_score DESC,
+                ), top_documents AS (
+                    SELECT document_id, max(title_score) AS title_score FROM scoped
+                    GROUP BY document_id ORDER BY title_score DESC, document_id LIMIT :candidate
+                ), chosen AS (
+                    SELECT DISTINCT ON (t.document_id) c.id, t.document_id, t.title_score
+                    FROM top_documents t JOIN scoped e USING (document_id, title_score)
+                    JOIN kb_chunk c ON c.id=e.id
+                    ORDER BY t.document_id,
                       ts_rank_cd(c.search_vector || setweight(to_tsvector('simple', coalesce(e.section,'')), 'A'),
                         websearch_to_tsquery('simple', array_to_string(CAST(:metadata_terms AS text[]), ' OR '))) DESC,
                       e.page NULLS FIRST, e.row_no NULLS FIRST, c.id
@@ -703,6 +781,8 @@ class KnowledgeService:
             similarities = {key: score for key, score in rows if score >= 0.80}
             ranked["semantic"] = list(similarities)
         ids = sorted({identifier for identifiers in ranked.values() for identifier in identifiers})
+        if isinstance(connection, ReadConnection):
+            connection.candidate_count = len(ids)
         if not ids:
             return []
         params["ids"] = ids
