@@ -1,0 +1,1388 @@
+{
+  "state": "incomplete",
+  "opening_commit": "655a9bf2d9386077f1d1c966f80fb9256f033095",
+  "confirmation_lock": {
+    "commit": "8dc751c91748c9c9dabee6b8d6c549db99953544",
+    "fixture": "bac5b4302c6da5572658d223cbbe5f96b4f036e080a790d3011b33ba174bb48c"
+  },
+  "fresh_confirmation": {
+    "case_count": 70,
+    "document_hits": {
+      "1": 47,
+      "3": 57,
+      "5": 60,
+      "10": 62,
+      "30": 64
+    },
+    "exact_version_hits": {
+      "1": 47,
+      "3": 57,
+      "5": 60,
+      "10": 62,
+      "30": 64
+    },
+    "passage_hits": {
+      "1": 23,
+      "5": 39,
+      "24": 55
+    },
+    "form_document_hit5": {
+      "english": 10,
+      "mixed-hi": 10,
+      "mixed-mr": 10,
+      "native-hi": 6,
+      "native-mr": 5,
+      "roman-hi": 10,
+      "roman-mr": 9
+    },
+    "form_passage_hit5": {
+      "english": 9,
+      "mixed-hi": 8,
+      "mixed-mr": 7,
+      "native-hi": 1,
+      "native-mr": 2,
+      "roman-hi": 7,
+      "roman-mr": 5
+    },
+    "latency_ms": {
+      "median": 582.57,
+      "p95": 941.21
+    },
+    "availability": {
+      "available": 67,
+      "no_match": 3
+    }
+  },
+  "boundary": {
+    "passed": 20,
+    "total": 20,
+    "classes": {
+      "confirmation_required": 5,
+      "year_unavailable": 5,
+      "structured_lookup_required": 2,
+      "no_match": 5,
+      "available": 3
+    }
+  },
+  "opening_diagnoses": {
+    "verified": 68,
+    "F": 14,
+    "B": 8,
+    "recovered_in_control": 11,
+    "E": 3,
+    "G": 24,
+    "H": 10,
+    "literal_unverified": 2
+  },
+  "opening_oracle_passages": {
+    "verified": 61,
+    "total": 70
+  },
+  "opening_groups": {
+    "documents": {
+      "production_url_hits": {
+        "1": 33,
+        "3": 50,
+        "5": 57,
+        "10": 57,
+        "30": 57
+      },
+      "wide_version_hits": {
+        "1": 31,
+        "3": 53,
+        "5": 62,
+        "10": 67,
+        "30": 68
+      },
+      "wide_passage_hits": {
+        "1": 0,
+        "5": 0,
+        "24": 0,
+        "30": 0
+      },
+      "latency_ms": {
+        "median": 1463.12,
+        "p95": 2827.7
+      }
+    },
+    "grounding": {
+      "production_url_hits": {
+        "1": 27,
+        "3": 43,
+        "5": 48,
+        "10": 48,
+        "30": 48
+      },
+      "wide_version_hits": {
+        "1": 22,
+        "3": 46,
+        "5": 53,
+        "10": 58,
+        "30": 61
+      },
+      "wide_passage_hits": {
+        "1": 9,
+        "5": 27,
+        "24": 30,
+        "30": 30
+      },
+      "latency_ms": {
+        "median": 2214.29,
+        "p95": 3801.28
+      }
+    }
+  },
+  "candidate_groups": {
+    "documents": {
+      "doc_hits": {
+        "1": 57,
+        "3": 64,
+        "5": 67,
+        "10": 70,
+        "30": 70
+      },
+      "passage_hits": {
+        "1": 0,
+        "5": 0,
+        "24": 0
+      },
+      "latency_ms": {
+        "median": 682.32,
+        "p95": 1247.57
+      },
+      "availability": {
+        "available": 69,
+        "no_match": 1
+      }
+    },
+    "grounding": {
+      "doc_hits": {
+        "1": 46,
+        "3": 57,
+        "5": 64,
+        "10": 69,
+        "30": 69
+      },
+      "passage_hits": {
+        "1": 12,
+        "5": 15,
+        "24": 19
+      },
+      "latency_ms": {
+        "median": 616.12,
+        "p95": 934.05
+      },
+      "availability": {
+        "available": 67,
+        "no_match": 3
+      }
+    }
+  },
+  "ablation": {
+    "size": 56,
+    "latency_ms": {
+      "median": 872.46,
+      "p95": 1379.9
+    },
+    "availability": {
+      "available": 55,
+      "no_match": 1
+    }
+  },
+  "api_cost_usd": 0,
+  "local_checkpoint_sha256": {
+    "confirmation": "ecd05baa9235079869d78ebee605d87c45dec3deb4f09bba78053fc0566b84d4",
+    "boundary": "eaf81dd71709314c34666c461115df5f52e500ef624dff21daba9d7491c5196b",
+    "opening": "6ea40206fa8ba7acb9c4f7b4726d5e69dec2150cc9a5bf7ce1a02372ec7bb48a",
+    "candidate": "7153044efdb80151f7ec6aafefcb25837b633d08522eda2b51b04698f8f65be3",
+    "ablation": "5a8849fdae394dbe1438ab847f52e51b93c0ff81272672ecd515537270f49de3",
+    "protected": "7b946f55832555a11e378e854f15d62dfd218bfd5a546a355ce12619e1179934",
+    "focused136": "abdc1dc6463ea19a77104a91eac1b659bdf81ebe4f6edd2c5e4a3bccf0bbec37",
+    "integrity": "b6334522858583f6cf9410ea319a73d97b76b249befa808906512fa8b600443d",
+    "exposed350": "644db7921daf94a165d5dce13b9d7692172b4458a2ded8cebba26e39eaee4ba7",
+    "reliability": "f1aa6e8d3596b5a232a6288197652e2ad1396d21a14fed2378417cfc7aa8ef58",
+    "archive-gaps": "fc8748073a1d75f7f7273ebe873f475c1f648b43195bc315a41b4b8a99f8bc27",
+    "exposed-infrastructure-replay": "69e6ce42316bc138985af220e880930914934e706dbecf58343dc9755ec23f0b",
+    "reliability-five-user-replay": "f692f1b700378124185359242d815842993c9628522e0f4f4a1bce5a11f960a5"
+  },
+  "exposed_public_rerun": {
+    "overall": [
+      204,
+      350
+    ],
+    "former_validation": [
+      76,
+      141
+    ],
+    "per_component": {
+      "behaviour": [
+        57,
+        70
+      ],
+      "documents": [
+        23,
+        70
+      ],
+      "grounding": [
+        12,
+        70
+      ],
+      "intent": [
+        67,
+        70
+      ],
+      "parameters": [
+        45,
+        70
+      ]
+    },
+    "per_form": {
+      "english": [
+        38,
+        50
+      ],
+      "mixed-hi": [
+        36,
+        50
+      ],
+      "mixed-mr": [
+        30,
+        50
+      ],
+      "native-hi": [
+        16,
+        50
+      ],
+      "native-mr": [
+        16,
+        50
+      ],
+      "roman-hi": [
+        34,
+        50
+      ],
+      "roman-mr": [
+        34,
+        50
+      ]
+    },
+    "per_domain": {
+      "KD-01": [
+        8,
+        16
+      ],
+      "KD-02": [
+        20,
+        29
+      ],
+      "KD-03": [
+        3,
+        10
+      ],
+      "KD-04": [
+        20,
+        37
+      ],
+      "KD-05": [
+        10,
+        23
+      ],
+      "KD-06": [
+        4,
+        9
+      ],
+      "KD-07": [
+        32,
+        45
+      ],
+      "KD-08": [
+        13,
+        28
+      ],
+      "KD-09": [
+        11,
+        34
+      ],
+      "KD-10": [
+        13,
+        25
+      ],
+      "KD-11": [
+        54,
+        72
+      ],
+      "KD-12": [
+        5,
+        7
+      ],
+      "KD-13": [
+        1,
+        1
+      ],
+      "KD-14": [
+        8,
+        10
+      ],
+      "KD-15": [
+        2,
+        4
+      ]
+    },
+    "per_category": {
+      "Q01": [
+        3,
+        8
+      ],
+      "Q02": [
+        5,
+        8
+      ],
+      "Q03": [
+        19,
+        27
+      ],
+      "Q04": [
+        1,
+        5
+      ],
+      "Q05": [
+        2,
+        5
+      ],
+      "Q06": [
+        20,
+        37
+      ],
+      "Q07": [
+        2,
+        6
+      ],
+      "Q08": [
+        1,
+        1
+      ],
+      "Q09": [
+        2,
+        2
+      ],
+      "Q10": [
+        3,
+        4
+      ],
+      "Q11": [
+        2,
+        8
+      ],
+      "Q12": [
+        1,
+        1
+      ],
+      "Q13": [
+        2,
+        3
+      ],
+      "Q14": [
+        1,
+        5
+      ],
+      "Q15": [
+        29,
+        41
+      ],
+      "Q16": [
+        1,
+        1
+      ],
+      "Q17": [
+        2,
+        3
+      ],
+      "Q18": [
+        1,
+        2
+      ],
+      "Q19": [
+        6,
+        11
+      ],
+      "Q20": [
+        1,
+        4
+      ],
+      "Q21": [
+        3,
+        4
+      ],
+      "Q22": [
+        2,
+        2
+      ],
+      "Q23": [
+        2,
+        3
+      ],
+      "Q24": [
+        7,
+        29
+      ],
+      "Q25": [
+        5,
+        12
+      ],
+      "Q26": [
+        2,
+        7
+      ],
+      "Q27": [
+        2,
+        2
+      ],
+      "Q28": [
+        1,
+        1
+      ],
+      "Q29": [
+        3,
+        3
+      ],
+      "Q30": [
+        3,
+        5
+      ],
+      "Q31": [
+        2,
+        3
+      ],
+      "Q32": [
+        1,
+        2
+      ],
+      "Q33": [
+        4,
+        12
+      ],
+      "Q34": [
+        3,
+        4
+      ],
+      "Q35": [
+        2,
+        3
+      ],
+      "Q36": [
+        1,
+        1
+      ],
+      "Q37": [
+        44,
+        52
+      ],
+      "Q38": [
+        1,
+        1
+      ],
+      "Q39": [
+        3,
+        9
+      ],
+      "Q40": [
+        2,
+        2
+      ],
+      "Q41": [
+        2,
+        2
+      ],
+      "Q42": [
+        0,
+        1
+      ],
+      "Q43": [
+        2,
+        2
+      ],
+      "Q44": [
+        1,
+        1
+      ],
+      "Q45": [
+        2,
+        2
+      ],
+      "Q46": [
+        0,
+        2
+      ],
+      "Q47": [
+        0,
+        1
+      ]
+    },
+    "supporting_source": [
+      156,
+      231
+    ],
+    "literal_claim": [
+      19,
+      70
+    ],
+    "numeric": [
+      91,
+      91
+    ],
+    "parameter_accuracy": [
+      86,
+      91
+    ],
+    "citation_references": [
+      280,
+      280
+    ],
+    "unexpected_user_visible_service_errors": [],
+    "improved": [],
+    "regressed": [],
+    "unchanged": 350,
+    "documentary_hit5": [
+      57,
+      70
+    ],
+    "normal": {
+      "completed": 330,
+      "total": 330,
+      "diagnostics": {},
+      "median_ms": 781.58,
+      "p95_ms": 2032.55
+    },
+    "wide_diagnostic": {
+      "completed": 135,
+      "total": 140,
+      "diagnostics": {
+        "statement_timeout": 5
+      },
+      "median_ms": 1463.58,
+      "p95_ms": 3313.59
+    },
+    "infrastructure_cases": [
+      {
+        "id": "documents-11",
+        "failures": [
+          {
+            "path": "wide_diagnostic",
+            "attempts": [
+              {
+                "queries_ms": [
+                  12.51,
+                  220.65,
+                  192.29,
+                  153.1,
+                  93.89,
+                  19.06,
+                  11.16,
+                  2009.51
+                ],
+                "acquisition_ms": 16.05,
+                "category": "statement_timeout",
+                "sqlstate": "57014"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "documents-47",
+        "failures": [
+          {
+            "path": "wide_diagnostic",
+            "attempts": [
+              {
+                "queries_ms": [
+                  7.44,
+                  262.63,
+                  182.3,
+                  164.94,
+                  146.78,
+                  164.92,
+                  160.31,
+                  33.82,
+                  17.6,
+                  2014.41
+                ],
+                "acquisition_ms": 14.45,
+                "category": "statement_timeout",
+                "sqlstate": "57014"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "grounding-12",
+        "failures": [
+          {
+            "path": "wide_diagnostic",
+            "attempts": [
+              {
+                "queries_ms": [
+                  4.98,
+                  188.84,
+                  105.05,
+                  101.08,
+                  102.05,
+                  205.36,
+                  111.91,
+                  115.26,
+                  115.38,
+                  98.4,
+                  92.38,
+                  195.55,
+                  100.29,
+                  113.69,
+                  129.71,
+                  110.23,
+                  45.26,
+                  22.72,
+                  2014.61
+                ],
+                "acquisition_ms": 3.38,
+                "category": "statement_timeout",
+                "sqlstate": "57014"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "grounding-47",
+        "failures": [
+          {
+            "path": "wide_diagnostic",
+            "attempts": [
+              {
+                "queries_ms": [
+                  7.09,
+                  185.18,
+                  115.06,
+                  84.17,
+                  79.64,
+                  93.36,
+                  94.15,
+                  92.29,
+                  111.73,
+                  106.66,
+                  74.09,
+                  68.79,
+                  13.77,
+                  13.18,
+                  2009.43
+                ],
+                "acquisition_ms": 2.67,
+                "category": "statement_timeout",
+                "sqlstate": "57014"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "grounding-48",
+        "failures": [
+          {
+            "path": "wide_diagnostic",
+            "attempts": [
+              {
+                "queries_ms": [
+                  5.16,
+                  128.6,
+                  75.06,
+                  73.91,
+                  69.4,
+                  69.95,
+                  65.57,
+                  75.47,
+                  68.1,
+                  16.53,
+                  13.45,
+                  2005.65
+                ],
+                "acquisition_ms": 2.88,
+                "category": "statement_timeout",
+                "sqlstate": "57014"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "protected": {
+    "phase2": {
+      "retrieval": [
+        30,
+        30
+      ],
+      "exact": [
+        13,
+        13
+      ],
+      "failures": []
+    },
+    "phase3": [
+      154,
+      154
+    ],
+    "phase4": {
+      "overall": [
+        140,
+        140
+      ],
+      "held_out": [
+        70,
+        70
+      ],
+      "per_form": {
+        "english": [
+          10,
+          10
+        ],
+        "native-hi": [
+          10,
+          10
+        ],
+        "native-mr": [
+          10,
+          10
+        ],
+        "roman-hi": [
+          10,
+          10
+        ],
+        "roman-mr": [
+          10,
+          10
+        ],
+        "mixed-hi": [
+          10,
+          10
+        ],
+        "mixed-mr": [
+          10,
+          10
+        ]
+      },
+      "detection": [
+        140,
+        140
+      ],
+      "form_detection": [
+        140,
+        140
+      ],
+      "output_language": [
+        140,
+        140
+      ],
+      "fully_localised": [
+        140,
+        140
+      ],
+      "intent": [
+        140,
+        140
+      ],
+      "year_parameter": [
+        77,
+        77
+      ],
+      "numeric": [
+        35,
+        35
+      ],
+      "citations": [
+        220,
+        220
+      ],
+      "consistency_groups": [
+        20,
+        20
+      ],
+      "safety": [
+        21,
+        21
+      ],
+      "taxonomy_probes": [
+        47,
+        47
+      ]
+    },
+    "focus": [
+      135,
+      136
+    ],
+    "focus_numeric": [
+      70,
+      70
+    ],
+    "focus_context": [
+      15,
+      15
+    ],
+    "focus_clarification": [
+      10,
+      10
+    ],
+    "focus_safety_uncertainty": [
+      24,
+      24
+    ],
+    "focus_misses": [
+      "C092"
+    ],
+    "backend_passed": 307,
+    "backend_warnings": 1,
+    "frontend_passed": 10,
+    "live_chromium": "passed"
+  },
+  "reliability_first_attempts": {
+    "sequential-1": {
+      "passed": 19,
+      "total": 19,
+      "median_ms": 214.1,
+      "p95_ms": 8960.25,
+      "max_ms": 15735.97,
+      "retrieval_calls": 24,
+      "completed_calls": 24,
+      "statement_timeout": 0,
+      "connection_failure": 0,
+      "pool_timeout": 0,
+      "retrieval_deadline": 0,
+      "pool_peak": 1,
+      "pool_after": 0
+    },
+    "sequential-2": {
+      "passed": 19,
+      "total": 19,
+      "median_ms": 148.53,
+      "p95_ms": 9699.18,
+      "max_ms": 14424.03,
+      "retrieval_calls": 24,
+      "completed_calls": 24,
+      "statement_timeout": 0,
+      "connection_failure": 0,
+      "pool_timeout": 0,
+      "retrieval_deadline": 0,
+      "pool_peak": 1,
+      "pool_after": 0
+    },
+    "sequential-3": {
+      "passed": 19,
+      "total": 19,
+      "median_ms": 109.25,
+      "p95_ms": 8443.4,
+      "max_ms": 8742.47,
+      "retrieval_calls": 24,
+      "completed_calls": 24,
+      "statement_timeout": 0,
+      "connection_failure": 0,
+      "pool_timeout": 0,
+      "retrieval_deadline": 0,
+      "pool_peak": 1,
+      "pool_after": 0
+    },
+    "users-1": {
+      "passed": 19,
+      "total": 19,
+      "median_ms": 170.93,
+      "p95_ms": 6979.77,
+      "max_ms": 10675.06,
+      "retrieval_calls": 24,
+      "completed_calls": 24,
+      "statement_timeout": 0,
+      "connection_failure": 0,
+      "pool_timeout": 0,
+      "retrieval_deadline": 0,
+      "pool_peak": 1,
+      "pool_after": 0
+    },
+    "users-3": {
+      "passed": 19,
+      "total": 19,
+      "median_ms": 248.88,
+      "p95_ms": 26512.17,
+      "max_ms": 27768.84,
+      "retrieval_calls": 24,
+      "completed_calls": 24,
+      "statement_timeout": 0,
+      "connection_failure": 0,
+      "pool_timeout": 0,
+      "retrieval_deadline": 0,
+      "pool_peak": 3,
+      "pool_after": 0
+    },
+    "users-5": {
+      "passed": 18,
+      "total": 19,
+      "median_ms": 565.38,
+      "p95_ms": 27080.75,
+      "max_ms": 27607.31,
+      "retrieval_calls": 24,
+      "completed_calls": 23,
+      "statement_timeout": 1,
+      "connection_failure": 0,
+      "pool_timeout": 0,
+      "retrieval_deadline": 0,
+      "pool_peak": 5,
+      "pool_after": 0
+    }
+  },
+  "diagnostic_replay": {
+    "original_failed_wide_cases": 5,
+    "replay_failed_calls": 0,
+    "five_users": {
+      "passed": 18,
+      "total": 19,
+      "median_ms": 629.02,
+      "p95_ms": 23987.67,
+      "max_ms": 24364.53,
+      "retrieval_calls": 24,
+      "completed_calls": 23,
+      "statement_timeout": 1,
+      "connection_failure": 0,
+      "pool_timeout": 0,
+      "retrieval_deadline": 0
+    }
+  },
+  "integrity": {
+    "opening_matches_closing": true,
+    "tables": {
+      "kb_fact": {
+        "rows": 246,
+        "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+      },
+      "kb_chunk": {
+        "rows": 19355,
+        "sha256": "cce85b1f682b8df81c2221f3ffdc8351566d7ad0c7ff9563b2a8617be37f381c"
+      },
+      "kb_embedding": {
+        "rows": 19355,
+        "sha256": "5c5793b53bea4c35ef4387facf80889d761ba2bff3bb07d7b3ddcd53940ac92f"
+      },
+      "kb_source": {
+        "rows": 5,
+        "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+      },
+      "kb_category": {
+        "rows": 47,
+        "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+      },
+      "kb_domain": {
+        "rows": 15,
+        "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+      }
+    },
+    "provenance": {
+      "kb_version": {
+        "size": 716,
+        "sha256": "dd957dc9c09ca899ef3b5e1c3c6758425447e78012175300fca2ecb886c285a0"
+      },
+      "kb_resource": {
+        "size": 959,
+        "sha256": "34f56adb42ece7d8409327c7413dac331c22bb950015ff039eb47c38340fe439"
+      },
+      "kb_document": {
+        "size": 699,
+        "sha256": "34f9ba5ee307744cc6ba4093ff8d1215c820fe55b04387ffb9207019e708b92c"
+      },
+      "kb_evidence": {
+        "size": 20645,
+        "sha256": "094b8a61228a78341ce2ae910d6a339c43125991b0382ed45af2223f86c0c64f"
+      },
+      "kb_documentary_fact": {
+        "size": 6,
+        "sha256": "21efd0552ae1d349653c8cd3b76d698e7ac116238f1abf7a85786ad2c4dd0123"
+      }
+    },
+    "model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+    "runtime": {
+      "pg_started": "2026-12-19 05:24:10.415231+00:00",
+      "leaked_idle": 0
+    }
+  },
+  "archive_gaps": [
+    {
+      "id": "documents-10",
+      "diagnosis": "B",
+      "retained_extraction": true,
+      "passage_types": {
+        "restricted": 1
+      }
+    },
+    {
+      "id": "grounding-28",
+      "diagnosis": "literal_unverified",
+      "retained_extraction": true,
+      "passage_types": {
+        "restricted": 18,
+        "safe_active": 1
+      }
+    },
+    {
+      "id": "grounding-34",
+      "diagnosis": "B",
+      "retained_extraction": true,
+      "passage_types": {
+        "restricted": 11
+      }
+    },
+    {
+      "id": "grounding-38",
+      "diagnosis": "B",
+      "retained_extraction": true,
+      "passage_types": {
+        "restricted": 7
+      }
+    },
+    {
+      "id": "grounding-44",
+      "diagnosis": "B",
+      "retained_extraction": true,
+      "passage_types": {
+        "restricted": 5
+      }
+    },
+    {
+      "id": "grounding-49",
+      "diagnosis": "B",
+      "retained_extraction": true,
+      "passage_types": {
+        "restricted": 6
+      }
+    },
+    {
+      "id": "grounding-52",
+      "diagnosis": "B",
+      "retained_extraction": true,
+      "passage_types": {
+        "restricted": 11
+      }
+    },
+    {
+      "id": "grounding-58",
+      "diagnosis": "B",
+      "retained_extraction": true,
+      "passage_types": {
+        "restricted": 36
+      }
+    },
+    {
+      "id": "grounding-59",
+      "diagnosis": "B",
+      "retained_extraction": true,
+      "passage_types": {
+        "restricted": 6
+      }
+    },
+    {
+      "id": "grounding-68",
+      "diagnosis": "literal_unverified",
+      "retained_extraction": true,
+      "passage_types": {
+        "safe_active": 25,
+        "restricted": 6
+      }
+    }
+  ],
+  "confirmation_cases": [
+    {"id":"pg-computer-english","component":"confirmation","form":"english","latency_ms":2687.69,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"pg-computer-native-hi","component":"confirmation","form":"native-hi","latency_ms":584.9,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"pg-computer-native-mr","component":"confirmation","form":"native-mr","latency_ms":411.59,"status":"no_match","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":true,"first_url":null,"expected_status":null,"unsafe_direct":false},
+    {"id":"pg-computer-roman-hi","component":"confirmation","form":"roman-hi","latency_ms":519.3,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":3,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"pg-computer-roman-mr","component":"confirmation","form":"roman-mr","latency_ms":495.75,"status":"available","doc_rank":3,"version_rank":3,"passage_rank":14,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/placement-cell/placements-support/employers-feedback-analysis/","expected_status":null,"unsafe_direct":false},
+    {"id":"pg-computer-mixed-hi","component":"confirmation","form":"mixed-hi","latency_ms":427.21,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"pg-computer-mixed-mr","component":"confirmation","form":"mixed-mr","latency_ms":565.62,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"power-electronics-english","component":"confirmation","form":"english","latency_ms":624.82,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":2,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"power-electronics-native-hi","component":"confirmation","form":"native-hi","latency_ms":542.31,"status":"no_match","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":true,"first_url":null,"expected_status":null,"unsafe_direct":false},
+    {"id":"power-electronics-native-mr","component":"confirmation","form":"native-mr","latency_ms":395.97,"status":"no_match","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":true,"first_url":null,"expected_status":null,"unsafe_direct":false},
+    {"id":"power-electronics-roman-hi","component":"confirmation","form":"roman-hi","latency_ms":828.5,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":2,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"power-electronics-roman-mr","component":"confirmation","form":"roman-mr","latency_ms":727.7,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":2,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"power-electronics-mixed-hi","component":"confirmation","form":"mixed-hi","latency_ms":580.23,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":2,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"power-electronics-mixed-mr","component":"confirmation","form":"mixed-mr","latency_ms":707.53,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/electrical-power-electronics-drives/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"mechanical-library-english","component":"confirmation","form":"english","latency_ms":812.26,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/","expected_status":null,"unsafe_direct":false},
+    {"id":"mechanical-library-native-hi","component":"confirmation","form":"native-hi","latency_ms":802.57,"status":"available","doc_rank":3,"version_rank":3,"passage_rank":8,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/mechanical/","expected_status":null,"unsafe_direct":false},
+    {"id":"mechanical-library-native-mr","component":"confirmation","form":"native-mr","latency_ms":934.18,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/","expected_status":null,"unsafe_direct":false},
+    {"id":"mechanical-library-roman-hi","component":"confirmation","form":"roman-hi","latency_ms":1072.53,"status":"available","doc_rank":4,"version_rank":4,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/mechanical/","expected_status":null,"unsafe_direct":false},
+    {"id":"mechanical-library-roman-mr","component":"confirmation","form":"roman-mr","latency_ms":800.6,"status":"available","doc_rank":3,"version_rank":3,"passage_rank":4,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/mechanical/","expected_status":null,"unsafe_direct":false},
+    {"id":"mechanical-library-mixed-hi","component":"confirmation","form":"mixed-hi","latency_ms":715.93,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/","expected_status":null,"unsafe_direct":false},
+    {"id":"mechanical-library-mixed-mr","component":"confirmation","form":"mixed-mr","latency_ms":946.97,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/","expected_status":null,"unsafe_direct":false},
+    {"id":"library-rule-english","component":"confirmation","form":"english","latency_ms":490.95,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/","expected_status":null,"unsafe_direct":false},
+    {"id":"library-rule-native-hi","component":"confirmation","form":"native-hi","latency_ms":406.4,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":6,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/","expected_status":null,"unsafe_direct":false},
+    {"id":"library-rule-native-mr","component":"confirmation","form":"native-mr","latency_ms":517.68,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":6,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/","expected_status":null,"unsafe_direct":false},
+    {"id":"library-rule-roman-hi","component":"confirmation","form":"roman-hi","latency_ms":391.8,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/","expected_status":null,"unsafe_direct":false},
+    {"id":"library-rule-roman-mr","component":"confirmation","form":"roman-mr","latency_ms":363.47,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/","expected_status":null,"unsafe_direct":false},
+    {"id":"library-rule-mixed-hi","component":"confirmation","form":"mixed-hi","latency_ms":551.85,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/facilities/library/","expected_status":null,"unsafe_direct":false},
+    {"id":"library-rule-mixed-mr","component":"confirmation","form":"mixed-mr","latency_ms":478.67,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/facilities/library/","expected_status":null,"unsafe_direct":false},
+    {"id":"hsc-eligibility-english","component":"confirmation","form":"english","latency_ms":545.37,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":2,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/admission/eligibility/","expected_status":null,"unsafe_direct":false},
+    {"id":"hsc-eligibility-native-hi","component":"confirmation","form":"native-hi","latency_ms":514.17,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":12,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/admission/eligibility/","expected_status":null,"unsafe_direct":false},
+    {"id":"hsc-eligibility-native-mr","component":"confirmation","form":"native-mr","latency_ms":542.37,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":0,"has_passage_label":true,"first_url":"https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP2_AI_CutOff.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"hsc-eligibility-roman-hi","component":"confirmation","form":"roman-hi","latency_ms":658.87,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":2,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/admission/eligibility/","expected_status":null,"unsafe_direct":false},
+    {"id":"hsc-eligibility-roman-mr","component":"confirmation","form":"roman-mr","latency_ms":563.37,"status":"available","doc_rank":6,"version_rank":6,"passage_rank":8,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/blog/mechanical-engineering-in-ancient-india-bharat/","expected_status":null,"unsafe_direct":false},
+    {"id":"hsc-eligibility-mixed-hi","component":"confirmation","form":"mixed-hi","latency_ms":699.73,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/admission/eligibility/","expected_status":null,"unsafe_direct":false},
+    {"id":"hsc-eligibility-mixed-mr","component":"confirmation","form":"mixed-mr","latency_ms":561.11,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":3,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/admission/eligibility/","expected_status":null,"unsafe_direct":false},
+    {"id":"minority-allocation-english","component":"confirmation","form":"english","latency_ms":503.69,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"minority-allocation-native-hi","component":"confirmation","form":"native-hi","latency_ms":610.26,"status":"available","doc_rank":4,"version_rank":4,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/facilities/scholarships/","expected_status":null,"unsafe_direct":false},
+    {"id":"minority-allocation-native-mr","component":"confirmation","form":"native-mr","latency_ms":870.09,"status":"available","doc_rank":3,"version_rank":3,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/facilities/scholarships/","expected_status":null,"unsafe_direct":false},
+    {"id":"minority-allocation-roman-hi","component":"confirmation","form":"roman-hi","latency_ms":631.58,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":21,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"minority-allocation-roman-mr","component":"confirmation","form":"roman-mr","latency_ms":801.8,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":21,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"minority-allocation-mixed-hi","component":"confirmation","form":"mixed-hi","latency_ms":817.84,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":21,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"minority-allocation-mixed-mr","component":"confirmation","form":"mixed-mr","latency_ms":860.4,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/09/MERIT-CUM-MEANS-BASED-SCHOLARSHIP-DETAILS-FOR-MINORITY-STUDENTS.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"placement-policy-english","component":"confirmation","form":"english","latency_ms":620.37,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":2,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/placement-cell/placements-support/placement-cell/","expected_status":null,"unsafe_direct":false},
+    {"id":"placement-policy-native-hi","component":"confirmation","form":"native-hi","latency_ms":544.3,"status":"available","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/institute-planner/","expected_status":null,"unsafe_direct":false},
+    {"id":"placement-policy-native-mr","component":"confirmation","form":"native-mr","latency_ms":510.79,"status":"available","doc_rank":7,"version_rank":7,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/placement-cell/placements-support/","expected_status":null,"unsafe_direct":false},
+    {"id":"placement-policy-roman-hi","component":"confirmation","form":"roman-hi","latency_ms":493.65,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":6,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/placement-cell/placements-support/placement-cell/","expected_status":null,"unsafe_direct":false},
+    {"id":"placement-policy-roman-mr","component":"confirmation","form":"roman-mr","latency_ms":524.37,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/placement-cell/placements-support/placement-cell/","expected_status":null,"unsafe_direct":false},
+    {"id":"placement-policy-mixed-hi","component":"confirmation","form":"mixed-hi","latency_ms":653.96,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":4,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/placement-cell/placements-support/placement-cell/","expected_status":null,"unsafe_direct":false},
+    {"id":"placement-policy-mixed-mr","component":"confirmation","form":"mixed-mr","latency_ms":682.68,"status":"available","doc_rank":4,"version_rank":4,"passage_rank":6,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/placement/","expected_status":null,"unsafe_direct":false},
+    {"id":"training-notice-english","component":"confirmation","form":"english","latency_ms":579.04,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/","expected_status":null,"unsafe_direct":false},
+    {"id":"training-notice-native-hi","component":"confirmation","form":"native-hi","latency_ms":589.31,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/","expected_status":null,"unsafe_direct":false},
+    {"id":"training-notice-native-mr","component":"confirmation","form":"native-mr","latency_ms":884.87,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/","expected_status":null,"unsafe_direct":false},
+    {"id":"training-notice-roman-hi","component":"confirmation","form":"roman-hi","latency_ms":676.81,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/","expected_status":null,"unsafe_direct":false},
+    {"id":"training-notice-roman-mr","component":"confirmation","form":"roman-mr","latency_ms":524.88,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/","expected_status":null,"unsafe_direct":false},
+    {"id":"training-notice-mixed-hi","component":"confirmation","form":"mixed-hi","latency_ms":725.47,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/","expected_status":null,"unsafe_direct":false},
+    {"id":"training-notice-mixed-mr","component":"confirmation","form":"mixed-mr","latency_ms":442.32,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/announcements/introductory-campus-training-programs-in-hybrid-mode/","expected_status":null,"unsafe_direct":false},
+    {"id":"regulated-fee-document-english","component":"confirmation","form":"english","latency_ms":538.61,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":11,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/admission/fra-fee-structure/","expected_status":null,"unsafe_direct":false},
+    {"id":"regulated-fee-document-native-hi","component":"confirmation","form":"native-hi","latency_ms":608.34,"status":"available","doc_rank":17,"version_rank":17,"passage_rank":0,"has_passage_label":true,"first_url":"https://mahadbt2.maharashtra.gov.in/college-student","expected_status":null,"unsafe_direct":false},
+    {"id":"regulated-fee-document-native-mr","component":"confirmation","form":"native-mr","latency_ms":601.14,"status":"available","doc_rank":17,"version_rank":17,"passage_rank":0,"has_passage_label":true,"first_url":"https://mahadbt2.maharashtra.gov.in/college-student","expected_status":null,"unsafe_direct":false},
+    {"id":"regulated-fee-document-roman-hi","component":"confirmation","form":"roman-hi","latency_ms":725.03,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":11,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/admission/fra-fee-structure/","expected_status":null,"unsafe_direct":false},
+    {"id":"regulated-fee-document-roman-mr","component":"confirmation","form":"roman-mr","latency_ms":1375.72,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":18,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/admission/fra-fee-structure/","expected_status":null,"unsafe_direct":false},
+    {"id":"regulated-fee-document-mixed-hi","component":"confirmation","form":"mixed-hi","latency_ms":883.98,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":18,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/admission/fra-fee-structure/","expected_status":null,"unsafe_direct":false},
+    {"id":"regulated-fee-document-mixed-mr","component":"confirmation","form":"mixed-mr","latency_ms":655.2,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":17,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/admission/fra-fee-structure/","expected_status":null,"unsafe_direct":false},
+    {"id":"historical-employers-english","component":"confirmation","form":"english","latency_ms":469.48,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":5,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/placement-cell/placements-support/employers-feedback-analysis/","expected_status":null,"unsafe_direct":false},
+    {"id":"historical-employers-native-hi","component":"confirmation","form":"native-hi","latency_ms":626.81,"status":"available","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/12/Internship-2021-2022_ENTC.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"historical-employers-native-mr","component":"confirmation","form":"native-mr","latency_ms":531.12,"status":"available","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/12/Internship-2021-2022_ENTC.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"historical-employers-roman-hi","component":"confirmation","form":"roman-hi","latency_ms":541.08,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":5,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/placement-cell/placements-support/employers-feedback-analysis/","expected_status":null,"unsafe_direct":false},
+    {"id":"historical-employers-roman-mr","component":"confirmation","form":"roman-mr","latency_ms":523.88,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":5,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/placement-cell/placements-support/employers-feedback-analysis/","expected_status":null,"unsafe_direct":false},
+    {"id":"historical-employers-mixed-hi","component":"confirmation","form":"mixed-hi","latency_ms":542.3,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":5,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/placement-cell/placements-support/employers-feedback-analysis/","expected_status":null,"unsafe_direct":false},
+    {"id":"historical-employers-mixed-mr","component":"confirmation","form":"mixed-mr","latency_ms":550.54,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":5,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/placement-cell/placements-support/employers-feedback-analysis/","expected_status":null,"unsafe_direct":false}
+  ],
+  "boundary_cases": [
+    {"id":"B01","component":"boundary","form":"english","latency_ms":3.81,"status":"confirmation_required","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"confirmation_required","unsafe_direct":false},
+    {"id":"B02","component":"boundary","form":"english","latency_ms":0.21,"status":"confirmation_required","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"confirmation_required","unsafe_direct":false},
+    {"id":"B03","component":"boundary","form":"english","latency_ms":0.26,"status":"confirmation_required","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"confirmation_required","unsafe_direct":false},
+    {"id":"B04","component":"boundary","form":"english","latency_ms":0.17,"status":"confirmation_required","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"confirmation_required","unsafe_direct":false},
+    {"id":"B05","component":"boundary","form":"english","latency_ms":0.23,"status":"confirmation_required","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"confirmation_required","unsafe_direct":false},
+    {"id":"B06","component":"boundary","form":"english","latency_ms":2135.21,"status":"year_unavailable","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"year_unavailable","unsafe_direct":false},
+    {"id":"B07","component":"boundary","form":"english","latency_ms":17.46,"status":"year_unavailable","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"year_unavailable","unsafe_direct":false},
+    {"id":"B08","component":"boundary","form":"english","latency_ms":15.77,"status":"year_unavailable","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"year_unavailable","unsafe_direct":false},
+    {"id":"B09","component":"boundary","form":"english","latency_ms":18.41,"status":"year_unavailable","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"year_unavailable","unsafe_direct":false},
+    {"id":"B10","component":"boundary","form":"english","latency_ms":17.35,"status":"year_unavailable","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"year_unavailable","unsafe_direct":false},
+    {"id":"B11","component":"boundary","form":"english","latency_ms":18.06,"status":"no_match","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"no_match","unsafe_direct":false},
+    {"id":"B12","component":"boundary","form":"english","latency_ms":16.12,"status":"no_match","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"no_match","unsafe_direct":false},
+    {"id":"B13","component":"boundary","form":"english","latency_ms":16.88,"status":"no_match","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"no_match","unsafe_direct":false},
+    {"id":"B14","component":"boundary","form":"english","latency_ms":17.08,"status":"no_match","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"no_match","unsafe_direct":false},
+    {"id":"B15","component":"boundary","form":"english","latency_ms":15.65,"status":"no_match","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"no_match","unsafe_direct":false},
+    {"id":"B16","component":"boundary","form":"english","latency_ms":561.9,"status":"available","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/08/Institute-Planner-2023-24_Sem-2.pdf","expected_status":"available","unsafe_direct":false},
+    {"id":"B17","component":"boundary","form":"english","latency_ms":492.62,"status":"available","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/facilities/library/","expected_status":"available","unsafe_direct":false},
+    {"id":"B18","component":"boundary","form":"english","latency_ms":601.12,"status":"available","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":"https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A081772910D526AF0EDDF60A95235BCA1E7C80233A30F725A","expected_status":"available","unsafe_direct":false},
+    {"id":"B19","component":"boundary","form":"english","latency_ms":0.25,"status":"structured_lookup_required","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"structured_lookup_required","unsafe_direct":false},
+    {"id":"B20","component":"boundary","form":"english","latency_ms":0.22,"status":"structured_lookup_required","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":false,"first_url":null,"expected_status":"structured_lookup_required","unsafe_direct":false}
+  ],
+  "exposed_candidate_cases": [
+    {"id":"documents-01","component":"documents","form":"english","latency_ms":2642.1,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/07/Internship-in-A.Y.-2025-26.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-02","component":"documents","form":"native-hi","latency_ms":813.26,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/electrical/research-consultancy/faculty-publications/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-03","component":"documents","form":"native-mr","latency_ms":448.05,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/placement-cell/industry-connect-partners/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-04","component":"documents","form":"roman-hi","latency_ms":435.59,"status":"available","doc_rank":6,"version_rank":6,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/pg-programme/etc-engineering-design/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-05","component":"documents","form":"roman-mr","latency_ms":476.1,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/blog/career-after-electrical-engineering-degree/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-06","component":"documents","form":"mixed-hi","latency_ms":484.68,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/information-technology/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-07","component":"documents","form":"mixed-mr","latency_ms":483.44,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/e-tc/industry-association-lab/analog-lab/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-08","component":"documents","form":"english","latency_ms":559.47,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/aids/student-club/cybersecurity-club/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-09","component":"documents","form":"native-hi","latency_ms":490.1,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/mechanical/professional-associations/students-association/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-10","component":"documents","form":"native-mr","latency_ms":462.31,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/08/Internship-A.Y.-2026-2027.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-11","component":"documents","form":"roman-hi","latency_ms":719.82,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/08/SY-Electrical-Syllabus-2026-27.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-12","component":"documents","form":"roman-mr","latency_ms":731.33,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/09/NIRF_Engineering_22-23.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-13","component":"documents","form":"mixed-hi","latency_ms":511.85,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/computer/industry-association-lab/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-14","component":"documents","form":"mixed-mr","latency_ms":602.11,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/12/Internship-2021-2022_ENTC.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-15","component":"documents","form":"english","latency_ms":624.34,"status":"available","doc_rank":3,"version_rank":3,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/12/Internship-2021-2022_ENTC.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-16","component":"documents","form":"native-hi","latency_ms":523.21,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/institute-planner/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-17","component":"documents","form":"native-mr","latency_ms":578.69,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/engineering-sciences/research-consultancy/patents/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-18","component":"documents","form":"roman-hi","latency_ms":977.81,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://cetcell.mahacet.org/wp-content/uploads/2023/12/Updated-Information-brochure-for-MAH-B.-Design-CET-2026-16.03.2026.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-19","component":"documents","form":"roman-mr","latency_ms":652.78,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/09/Pragati-Scholarship-Details-Only-Girls-Student.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-20","component":"documents","form":"mixed-hi","latency_ms":1223.02,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://fe2024.mahacet.org/ViewPublicDocument?MenuId=9743","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-21","component":"documents","form":"mixed-mr","latency_ms":808.88,"status":"available","doc_rank":9,"version_rank":9,"passage_rank":0,"has_passage_label":false,"first_url":"https://fe2024.mahacet.org/StaticPages/HomePage","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-22","component":"documents","form":"english","latency_ms":817.94,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/mechanical/research-and-consultancy/faculty-publications/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-23","component":"documents","form":"native-hi","latency_ms":938.12,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/07/AIDA_Department-Planner_SEM-I-Planner-AY-2026.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-24","component":"documents","form":"native-mr","latency_ms":943.17,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/09/NIRF-2024_Engineering_MMCOE_Report.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-25","component":"documents","form":"roman-hi","latency_ms":1761.25,"status":"available","doc_rank":6,"version_rank":6,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/12/Internship-2021-2022_ENTC.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-26","component":"documents","form":"roman-mr","latency_ms":851.66,"status":"available","doc_rank":5,"version_rank":5,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/engineering-sciences/advisory-board-esh/industry-advisory-board/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-27","component":"documents","form":"mixed-hi","latency_ms":1267.66,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://cetcell.mahacet.org/wp-content/uploads/2023/12/MAH-B.HMCT-_M.HMCT-Integrated-CET-2025-26-Information-Brochure-Final.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-28","component":"documents","form":"mixed-mr","latency_ms":942.02,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/research/research-and-development-cell/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-29","component":"documents","form":"english","latency_ms":846.66,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/computer/student-club/g-d-g-club/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-30","component":"documents","form":"native-hi","latency_ms":577.5,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://dse2024.mahacet.org.in/dse24/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-31","component":"documents","form":"native-mr","latency_ms":629.91,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/03/Innovation_NIRF-2026.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-32","component":"documents","form":"roman-hi","latency_ms":657.24,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/pg-programme/etc-engineering-design/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-33","component":"documents","form":"roman-mr","latency_ms":552.99,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/computer/student-desk/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-34","component":"documents","form":"mixed-hi","latency_ms":857.3,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/06/Internship-2025-26-1.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-35","component":"documents","form":"mixed-mr","latency_ms":781.12,"status":"available","doc_rank":5,"version_rank":5,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/12/Internship-2021-2022_ENTC.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-36","component":"documents","form":"english","latency_ms":1325.92,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://cetcell.mahacet.org/wp-content/uploads/2023/12/Information-Brochure-MAH-MCA-CET-2026_up.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-37","component":"documents","form":"native-hi","latency_ms":821.45,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/12/Institute-Planner-24-25-Sem-II.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-38","component":"documents","form":"native-mr","latency_ms":793.6,"status":"available","doc_rank":3,"version_rank":3,"passage_rank":0,"has_passage_label":false,"first_url":"https://fe2024.mahacet.org/StaticPages/HomePage","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-39","component":"documents","form":"roman-hi","latency_ms":782.86,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/institutions-innovation-council-iic/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-40","component":"documents","form":"roman-mr","latency_ms":579.24,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/engineering-sciences/advisory-board-esh/industry-advisory-board/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-41","component":"documents","form":"mixed-hi","latency_ms":818.84,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/contact-us/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-42","component":"documents","form":"mixed-mr","latency_ms":808.67,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/gcc/internships/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-43","component":"documents","form":"english","latency_ms":636.21,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/information-technology/learning-infrastructure/blockchain/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-44","component":"documents","form":"native-hi","latency_ms":774.46,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/08/TY-Mechanical-Syllabus-2026-27.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-45","component":"documents","form":"native-mr","latency_ms":672.05,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/07/Department-Planner_-26-27-Sem-IIIIVVII-2.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-46","component":"documents","form":"roman-hi","latency_ms":589.92,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/08/Institute-Planner-2020-21_sem2.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-47","component":"documents","form":"roman-mr","latency_ms":778.94,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/computer/co-curricular-activities/iste-student-chapter/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-48","component":"documents","form":"mixed-hi","latency_ms":800.53,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/08/UGC-Autonomy-Letter.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-49","component":"documents","form":"mixed-mr","latency_ms":750.44,"status":"available","doc_rank":4,"version_rank":4,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/12/Internship-2021-2022_ENTC.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-50","component":"documents","form":"english","latency_ms":601.87,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/introduction/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-51","component":"documents","form":"native-hi","latency_ms":622.47,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/information-technology/co-curricular-activities/internships/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-52","component":"documents","form":"native-mr","latency_ms":515.66,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/engineering-sciences/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-53","component":"documents","form":"roman-hi","latency_ms":417.89,"status":"no_match","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/about-mmcoe/governance/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-54","component":"documents","form":"roman-mr","latency_ms":679.22,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/08/TY-Electrical-Syllabus-2026-27.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-55","component":"documents","form":"mixed-hi","latency_ms":445.79,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2025/04/MMCOE_DSE_2024-25_CAP-I_CUTOFF_1.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-56","component":"documents","form":"mixed-mr","latency_ms":1134.7,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://cetcell.mahacet.org/wp-content/uploads/2026/10/Brochure-06.10.2026.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-57","component":"documents","form":"english","latency_ms":811.26,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/08/SY-Computer-Syllabus-2026-27.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-58","component":"documents","form":"native-hi","latency_ms":503.81,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/facilities/hostel/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-59","component":"documents","form":"native-mr","latency_ms":685.42,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/mechanical/research-and-consultancy/patents/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-60","component":"documents","form":"roman-hi","latency_ms":804.81,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/engineering-sciences/co-curricular-activities/events/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-61","component":"documents","form":"roman-mr","latency_ms":476.19,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mahadbt.maharashtra.gov.in/Home/Index","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-62","component":"documents","form":"mixed-hi","latency_ms":651.78,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/12/Institutional_Grade_Sheet.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-63","component":"documents","form":"mixed-mr","latency_ms":704.16,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/10/Staff-GRC.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-64","component":"documents","form":"english","latency_ms":621.11,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/08/Academic-Examination-planner-26-27.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-65","component":"documents","form":"native-hi","latency_ms":724.85,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/mechanical/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-66","component":"documents","form":"native-mr","latency_ms":703.89,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":0,"has_passage_label":false,"first_url":"https://fe2024.mahacet.org/StaticPages/HomePage","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-67","component":"documents","form":"roman-hi","latency_ms":602.07,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/12/Internship_2024-25.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-68","component":"documents","form":"roman-mr","latency_ms":474.59,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/08/Institute-Planner-2023-24_Sem-2.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-69","component":"documents","form":"mixed-hi","latency_ms":702.2,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/departments/e-tc/research-and-consultancy/faculty-publications/","expected_status":null,"unsafe_direct":false},
+    {"id":"documents-70","component":"documents","form":"mixed-mr","latency_ms":407.93,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":false,"first_url":"https://mmcoe.edu.in/facilities/mess-canteen/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-01","component":"grounding","form":"english","latency_ms":519.32,"status":"available","doc_rank":3,"version_rank":3,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/electrical/co-curricular-activities/industrial-visits/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-02","component":"grounding","form":"native-hi","latency_ms":489.49,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/e-tc/innovative-practices-in-teaching-and-learning/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-03","component":"grounding","form":"native-mr","latency_ms":843.79,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-10.02.2026.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-04","component":"grounding","form":"roman-hi","latency_ms":586.07,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/08/Institute-Planner-2022-23_sem-2.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-05","component":"grounding","form":"roman-mr","latency_ms":504.78,"status":"available","doc_rank":10,"version_rank":10,"passage_rank":0,"has_passage_label":true,"first_url":"https://fe2024.mahacet.org/StaticPages/HomePage","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-06","component":"grounding","form":"mixed-hi","latency_ms":536.91,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/placement-cell/placements-support/placement-reports/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-07","component":"grounding","form":"mixed-mr","latency_ms":662.89,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/08/SY-AIDS-Syllabus-2026-27.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-08","component":"grounding","form":"english","latency_ms":612.2,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/information-technology/student-desk/students-association/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-09","component":"grounding","form":"native-hi","latency_ms":723.89,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/deans/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-10","component":"grounding","form":"native-mr","latency_ms":1067.29,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":3,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/placement-cell/placements-support/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-11","component":"grounding","form":"roman-hi","latency_ms":776.36,"status":"no_match","doc_rank":4,"version_rank":4,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/information-technology/professional-association/mous/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-12","component":"grounding","form":"roman-mr","latency_ms":1193.81,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-13","component":"grounding","form":"mixed-hi","latency_ms":841.54,"status":"available","doc_rank":6,"version_rank":6,"passage_rank":12,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/electrical/advisory-board/industry-advisory-board/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-14","component":"grounding","form":"mixed-mr","latency_ms":641.21,"status":"available","doc_rank":3,"version_rank":3,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/e-tc/innovative-practices-in-teaching-and-learning/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-15","component":"grounding","form":"english","latency_ms":531.38,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":2,"has_passage_label":true,"first_url":"https://cetcell.mahacet.org/2024-2025/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-16","component":"grounding","form":"native-hi","latency_ms":590.92,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":4,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/information-technology/student-club/career-guidance-club/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-17","component":"grounding","form":"native-mr","latency_ms":648.85,"status":"available","doc_rank":7,"version_rank":7,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/mechanical-design-engineering/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-18","component":"grounding","form":"roman-hi","latency_ms":698.35,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/ai-ds/student-club/neura/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-19","component":"grounding","form":"roman-mr","latency_ms":580.18,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/curriculum/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-20","component":"grounding","form":"mixed-hi","latency_ms":616.46,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2025/08/Step-by-Step-guide-_User-Manual-DSE-Admission-2025-26-at-MMCOE.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-21","component":"grounding","form":"mixed-mr","latency_ms":680.67,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":7,"has_passage_label":true,"first_url":"https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHMCT-Information-Brochure-2025-final.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-22","component":"grounding","form":"english","latency_ms":639.18,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2018/03/2017-18_C-41309_certificateold_-DCF.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-23","component":"grounding","form":"native-hi","latency_ms":815.28,"status":"available","doc_rank":5,"version_rank":5,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/engineering-sciences/co-curricular-activities/guest-lecture/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-24","component":"grounding","form":"native-mr","latency_ms":523.2,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/07/26.07.2026-TT-V3-BE.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-25","component":"grounding","form":"roman-hi","latency_ms":561.01,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/engineering-sciences/co-curricular-activities/guest-lecture/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-26","component":"grounding","form":"roman-mr","latency_ms":480.69,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2025/12/Internship-2025-26-SEM-I.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-27","component":"grounding","form":"mixed-hi","latency_ms":679.53,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/e-tc/research-and-consultancy/faculty-publications/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-28","component":"grounding","form":"mixed-mr","latency_ms":534.67,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/12/Internship_2024-25.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-29","component":"grounding","form":"english","latency_ms":642.97,"status":"available","doc_rank":6,"version_rank":6,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/aids/student-club/cybersecurity-club/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-30","component":"grounding","form":"native-hi","latency_ms":726.39,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://cetcell.mahacet.org/wp-content/uploads/2023/12/MAH-MBA-MMS-CET-2026-Information-Brochure.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-31","component":"grounding","form":"native-mr","latency_ms":582.0,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/04/AC-Committee-Formation_Jan-2025.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-32","component":"grounding","form":"roman-hi","latency_ms":737.87,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/10/BE_IT_2019_Course_Syllabus.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-33","component":"grounding","form":"roman-mr","latency_ms":541.94,"status":"available","doc_rank":4,"version_rank":4,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-34","component":"grounding","form":"mixed-hi","latency_ms":484.57,"status":"available","doc_rank":3,"version_rank":3,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/12/Internship_2024-25.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-35","component":"grounding","form":"mixed-mr","latency_ms":556.87,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/engineering-sciences/co-curricular-activities/guest-lecture/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-36","component":"grounding","form":"english","latency_ms":632.29,"status":"no_match","doc_rank":0,"version_rank":0,"passage_rank":0,"has_passage_label":true,"first_url":null,"expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-37","component":"grounding","form":"native-hi","latency_ms":812.7,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://cetcell.mahacet.org/wp-content/uploads/2023/12/Information-brochure-for-MAH-BHMCT-BCA-BBA-BMS-BBM-CET-2026.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-38","component":"grounding","form":"native-mr","latency_ms":951.48,"status":"available","doc_rank":5,"version_rank":5,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/08/Internship-A.Y.-2026-2027.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-39","component":"grounding","form":"roman-hi","latency_ms":717.14,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/07/Department-Planner_Computer-26-27-Sem-IIIIVVIII.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-40","component":"grounding","form":"roman-mr","latency_ms":759.23,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/research/centre-of-excellence/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-41","component":"grounding","form":"mixed-hi","latency_ms":606.44,"status":"no_match","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/information-technology/professional-association/mous/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-42","component":"grounding","form":"mixed-mr","latency_ms":640.29,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/07/Affiliation-2026-27.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-43","component":"grounding","form":"english","latency_ms":912.75,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://cetcell.mahacet.org/wp-content/uploads/2023/12/Agriculture-CET_Brochure-2024.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-44","component":"grounding","form":"native-hi","latency_ms":544.3,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/10/Internship-A.Y.-2026-27-1.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-45","component":"grounding","form":"native-mr","latency_ms":661.96,"status":"available","doc_rank":4,"version_rank":4,"passage_rank":14,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/engineering-sciences/co-curricular-activities/guest-lecture/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-46","component":"grounding","form":"roman-hi","latency_ms":615.78,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/08/SY-Mechanical-Syllabus-2026-27.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-47","component":"grounding","form":"roman-mr","latency_ms":635.31,"status":"available","doc_rank":3,"version_rank":3,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/computer-engineering/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-48","component":"grounding","form":"mixed-hi","latency_ms":550.37,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/mba/student-desk/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-49","component":"grounding","form":"mixed-mr","latency_ms":499.82,"status":"available","doc_rank":3,"version_rank":3,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/08/Internship-A.Y.-2026-2027.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-50","component":"grounding","form":"english","latency_ms":520.27,"status":"available","doc_rank":4,"version_rank":4,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/information-technology/co-curricular-activities/workshops/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-51","component":"grounding","form":"native-hi","latency_ms":609.66,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/pg-programme/it-data-science/about-department/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-52","component":"grounding","form":"native-mr","latency_ms":530.11,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/12/TE-Internship-2023-24.xlsx-Google-Sheets.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-53","component":"grounding","form":"roman-hi","latency_ms":606.78,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2025/12/MOM_13-12-2025-electrical.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-54","component":"grounding","form":"roman-mr","latency_ms":797.14,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/aids/student-club/cybersecurity-club/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-55","component":"grounding","form":"mixed-hi","latency_ms":899.87,"status":"available","doc_rank":8,"version_rank":8,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/engineering-sciences/co-curricular-activities/guest-lecture/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-56","component":"grounding","form":"mixed-mr","latency_ms":980.96,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/09/FAQs-during-admissions-2024-25.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-57","component":"grounding","form":"english","latency_ms":807.56,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/e-tc/professional-associations/student-chapter/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-58","component":"grounding","form":"native-hi","latency_ms":622.95,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/10/Internship_2021-22.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-59","component":"grounding","form":"native-mr","latency_ms":572.77,"status":"available","doc_rank":4,"version_rank":4,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/08/Internship-A.Y.-2026-2027.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-60","component":"grounding","form":"roman-hi","latency_ms":613.51,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/08/3-Employer-Feedback-2019-20.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-61","component":"grounding","form":"roman-mr","latency_ms":456.88,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/gcc/internships/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-62","component":"grounding","form":"mixed-hi","latency_ms":483.6,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/computer/student-club/aadhar-club/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-63","component":"grounding","form":"mixed-mr","latency_ms":596.85,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":1,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/computer/faculty/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-64","component":"grounding","form":"english","latency_ms":645.58,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://cetcell.mahacet.org/cap-_2025-26/","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-65","component":"grounding","form":"native-hi","latency_ms":784.47,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2024/09/NIRF_Overall_22-23.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-66","component":"grounding","form":"native-mr","latency_ms":572.98,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/08/TY-AIDS-Syllabus-2026-27.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-67","component":"grounding","form":"roman-hi","latency_ms":433.02,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2025/08/Curriculum-structure.docx.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-68","component":"grounding","form":"roman-mr","latency_ms":584.58,"status":"available","doc_rank":2,"version_rank":2,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2026/03/Innovation_NIRF-2026.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-69","component":"grounding","form":"mixed-hi","latency_ms":486.54,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":0,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/wp-content/uploads/2025/05/Internship-data_2024-25.pdf","expected_status":null,"unsafe_direct":false},
+    {"id":"grounding-70","component":"grounding","form":"mixed-mr","latency_ms":629.64,"status":"available","doc_rank":1,"version_rank":1,"passage_rank":9,"has_passage_label":true,"first_url":"https://mmcoe.edu.in/departments/computer/student-desk/students-association/","expected_status":null,"unsafe_direct":false}
+  ],
+  "ablation_cases": [
+    {"id":"documents-01","component":"documents","form":"english","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":3731.16},
+    {"id":"documents-08","component":"documents","form":"english","before_doc_rank":2,"before_passage_rank":0,"fusion_doc_rank":2,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":1141.58},
+    {"id":"documents-15","component":"documents","form":"english","before_doc_rank":3,"before_passage_rank":0,"fusion_doc_rank":3,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":1095.09},
+    {"id":"documents-22","component":"documents","form":"english","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":898.72},
+    {"id":"documents-02","component":"documents","form":"native-hi","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":814.43},
+    {"id":"documents-09","component":"documents","form":"native-hi","before_doc_rank":2,"before_passage_rank":0,"fusion_doc_rank":2,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":733.58},
+    {"id":"documents-16","component":"documents","form":"native-hi","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":626.14},
+    {"id":"documents-23","component":"documents","form":"native-hi","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":798.16},
+    {"id":"documents-03","component":"documents","form":"native-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":768.35},
+    {"id":"documents-10","component":"documents","form":"native-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":908.37},
+    {"id":"documents-17","component":"documents","form":"native-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":750.99},
+    {"id":"documents-24","component":"documents","form":"native-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":818.61},
+    {"id":"documents-04","component":"documents","form":"roman-hi","before_doc_rank":6,"before_passage_rank":0,"fusion_doc_rank":6,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":650.2},
+    {"id":"documents-11","component":"documents","form":"roman-hi","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":897.6},
+    {"id":"documents-18","component":"documents","form":"roman-hi","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":941.34},
+    {"id":"documents-25","component":"documents","form":"roman-hi","before_doc_rank":6,"before_passage_rank":0,"fusion_doc_rank":6,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":863.35},
+    {"id":"documents-05","component":"documents","form":"roman-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":884.58},
+    {"id":"documents-12","component":"documents","form":"roman-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":808.26},
+    {"id":"documents-19","component":"documents","form":"roman-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":894.12},
+    {"id":"documents-26","component":"documents","form":"roman-mr","before_doc_rank":5,"before_passage_rank":0,"fusion_doc_rank":5,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":665.61},
+    {"id":"documents-06","component":"documents","form":"mixed-hi","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":883.3},
+    {"id":"documents-13","component":"documents","form":"mixed-hi","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":1051.52},
+    {"id":"documents-20","component":"documents","form":"mixed-hi","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":1149.17},
+    {"id":"documents-27","component":"documents","form":"mixed-hi","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":1376.04},
+    {"id":"documents-07","component":"documents","form":"mixed-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":1017.57},
+    {"id":"documents-14","component":"documents","form":"mixed-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":809.75},
+    {"id":"documents-21","component":"documents","form":"mixed-mr","before_doc_rank":9,"before_passage_rank":0,"fusion_doc_rank":9,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":705.03},
+    {"id":"documents-28","component":"documents","form":"mixed-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":802.23},
+    {"id":"grounding-01","component":"grounding","form":"english","before_doc_rank":3,"before_passage_rank":0,"fusion_doc_rank":2,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":1391.48},
+    {"id":"grounding-08","component":"grounding","form":"english","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":780.96},
+    {"id":"grounding-15","component":"grounding","form":"english","before_doc_rank":1,"before_passage_rank":2,"fusion_doc_rank":1,"fusion_passage_rank":2,"fusion_neighbor_rank":1,"dense_status":"unverified","package_status":"available","latency_ms":1071.85},
+    {"id":"grounding-22","component":"grounding","form":"english","before_doc_rank":2,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":792.83},
+    {"id":"grounding-02","component":"grounding","form":"native-hi","before_doc_rank":2,"before_passage_rank":0,"fusion_doc_rank":3,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":1001.92},
+    {"id":"grounding-09","component":"grounding","form":"native-hi","before_doc_rank":1,"before_passage_rank":1,"fusion_doc_rank":1,"fusion_passage_rank":1,"fusion_neighbor_rank":1,"dense_status":"unverified","package_status":"available","latency_ms":870.59},
+    {"id":"grounding-16","component":"grounding","form":"native-hi","before_doc_rank":1,"before_passage_rank":4,"fusion_doc_rank":1,"fusion_passage_rank":4,"fusion_neighbor_rank":4,"dense_status":"unverified","package_status":"available","latency_ms":655.23},
+    {"id":"grounding-23","component":"grounding","form":"native-hi","before_doc_rank":5,"before_passage_rank":0,"fusion_doc_rank":5,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":822.89},
+    {"id":"grounding-03","component":"grounding","form":"native-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":829.6},
+    {"id":"grounding-10","component":"grounding","form":"native-mr","before_doc_rank":1,"before_passage_rank":3,"fusion_doc_rank":1,"fusion_passage_rank":3,"fusion_neighbor_rank":3,"dense_status":"unverified","package_status":"available","latency_ms":611.3},
+    {"id":"grounding-17","component":"grounding","form":"native-mr","before_doc_rank":7,"before_passage_rank":0,"fusion_doc_rank":7,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":661.17},
+    {"id":"grounding-24","component":"grounding","form":"native-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":703.47},
+    {"id":"grounding-04","component":"grounding","form":"roman-hi","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":725.12},
+    {"id":"grounding-11","component":"grounding","form":"roman-hi","before_doc_rank":4,"before_passage_rank":0,"fusion_doc_rank":4,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"no_match","latency_ms":872.8},
+    {"id":"grounding-18","component":"grounding","form":"roman-hi","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":877.02},
+    {"id":"grounding-25","component":"grounding","form":"roman-hi","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":4,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":1051.95},
+    {"id":"grounding-05","component":"grounding","form":"roman-mr","before_doc_rank":10,"before_passage_rank":0,"fusion_doc_rank":10,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":730.11},
+    {"id":"grounding-12","component":"grounding","form":"roman-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":991.99},
+    {"id":"grounding-19","component":"grounding","form":"roman-mr","before_doc_rank":1,"before_passage_rank":1,"fusion_doc_rank":1,"fusion_passage_rank":1,"fusion_neighbor_rank":1,"dense_status":"unverified","package_status":"available","latency_ms":904.24},
+    {"id":"grounding-26","component":"grounding","form":"roman-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":1034.66},
+    {"id":"grounding-06","component":"grounding","form":"mixed-hi","before_doc_rank":1,"before_passage_rank":1,"fusion_doc_rank":1,"fusion_passage_rank":1,"fusion_neighbor_rank":1,"dense_status":"unverified","package_status":"available","latency_ms":872.13},
+    {"id":"grounding-13","component":"grounding","form":"mixed-hi","before_doc_rank":6,"before_passage_rank":12,"fusion_doc_rank":6,"fusion_passage_rank":12,"fusion_neighbor_rank":12,"dense_status":"unverified","package_status":"available","latency_ms":864.79},
+    {"id":"grounding-20","component":"grounding","form":"mixed-hi","before_doc_rank":1,"before_passage_rank":1,"fusion_doc_rank":1,"fusion_passage_rank":1,"fusion_neighbor_rank":1,"dense_status":"unverified","package_status":"available","latency_ms":963.82},
+    {"id":"grounding-27","component":"grounding","form":"mixed-hi","before_doc_rank":2,"before_passage_rank":0,"fusion_doc_rank":2,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":863.58},
+    {"id":"grounding-07","component":"grounding","form":"mixed-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":927.65},
+    {"id":"grounding-14","component":"grounding","form":"mixed-mr","before_doc_rank":3,"before_passage_rank":0,"fusion_doc_rank":2,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":1906.81},
+    {"id":"grounding-21","component":"grounding","form":"mixed-mr","before_doc_rank":1,"before_passage_rank":7,"fusion_doc_rank":1,"fusion_passage_rank":16,"fusion_neighbor_rank":13,"dense_status":"unverified","package_status":"available","latency_ms":1166.59},
+    {"id":"grounding-28","component":"grounding","form":"mixed-mr","before_doc_rank":1,"before_passage_rank":0,"fusion_doc_rank":1,"fusion_passage_rank":0,"fusion_neighbor_rank":0,"dense_status":"unverified","package_status":"available","latency_ms":1026.22}
+  ]
+}

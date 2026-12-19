@@ -66,7 +66,6 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("checkpoint", type=Path)
     parser.add_argument("--fixture", type=Path)
-    parser.add_argument("--limit", type=int)
     args = parser.parse_args()
     if args.fixture:
         source = args.fixture.read_bytes()
@@ -75,8 +74,6 @@ def main():
     else:
         cases = frozen()
         fixture_id = "exposed"
-    if args.limit:
-        cases = cases[: args.limit]
     checkpoint = args.checkpoint
     payload = (
         json.loads(checkpoint.read_bytes())
