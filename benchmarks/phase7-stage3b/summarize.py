@@ -16,6 +16,10 @@ def main():
     for name in (
         "passage-loss",
         "opening-integrity",
+        "confirmation-lock",
+        "metadata-pruning-probe",
+        "final-verification",
+        "final-backend-integrity",
         "closing-integrity",
         "metadata-parity",
         "reliability-control-opening",
@@ -58,6 +62,8 @@ def main():
             stages[name] = {"metrics": result["metrics"], "pending": result["pending"]}
             measurements[name] = result["rows"]
         else:
+            if name == "final-backend-integrity":
+                result["knowledge"].pop("qwen_sha256", None)
             stages[name] = result
     prepared = (HERE / "confirmation.json").read_bytes()
     fixture = json.loads(prepared)
@@ -74,6 +80,21 @@ def main():
         },
         "stages": stages,
         "local_checkpoint_sha256": checkpoint_hashes,
+    }
+    confirmation = measurements.get("confirmation-result", [])
+    result["confirmation_breakdown"] = {
+        field: {
+            key: {
+                "cases": len(group),
+                "doc30": sum(0 < row["document_rank"] <= 30 for row in group),
+                "doc5": sum(0 < row["document_rank"] <= 5 for row in group),
+                "passage24": sum(0 < row["passage_rank"] <= 24 for row in group),
+                "passage5": sum(0 < row["passage_rank"] <= 5 for row in group),
+            }
+            for key in sorted({row[field] for row in confirmation})
+            if (group := [row for row in confirmation if row[field] == key])
+        }
+        for field in ("form", "authority")
     }
     parts = [json.dumps(result, ensure_ascii=False, indent=2).removesuffix("\n}")]
     for name, rows in measurements.items():
