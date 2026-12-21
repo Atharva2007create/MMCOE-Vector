@@ -1,0 +1,939 @@
+{
+  "status": "exposed_development",
+  "parent_fixture_sha256": "e8f19c8c6b7c8fc93b26a12919dbcedb6f2c7ad1f4faf2553b671ffa3d591a2c",
+  "cohort_sha256": "c34414f384f3d718d426d9f87e492de2c30255538d7f8ea5c00de832771e910f",
+  "thresholds": {
+    "document_30": 40,
+    "document_5": 38,
+    "passage_24": 40,
+    "passage_5": 36
+  },
+  "excluded_out_of_cohort": [
+    "cet-examination-scheme-section-native-hi",
+    "cet-examination-scheme-section-roman-mr",
+    "nta-information-bulletin-vision-native-mr",
+    "nta-information-bulletin-vision-mixed-hi",
+    "dbt-bank-seeding-guidance-mixed-mr",
+    "dbt-bank-seeding-guidance-native-mr",
+    "dbt-bank-capacity-guidance-english",
+    "dbt-bank-capacity-guidance-roman-hi"
+  ],
+  "family_count": 31,
+  "by_authority": {
+    "MMCOE": 12,
+    "MAHA_FRA": 8,
+    "MAHA_CET": 8,
+    "NTA_JEE": 7,
+    "MAHADBT": 7
+  },
+  "cases": [
+    {
+      "id": "incubation-centre-english",
+      "family": "incubation-centre",
+      "authority": "MMCOE",
+      "form": "english",
+      "query": "Which centre does the college's incubation facilities page link to?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "0b27285c5b430ca11f462df07eb62c656611a09f68512f61f36c9c02fb20fd30",
+            "url": "https://mmcoe.edu.in/research/incubation-facilities/",
+            "passage": "FMCIII",
+            "chunk_id": "31bb80d412a7ca9540c121fc699a981bae77338a803052b442f0795d7b748798",
+            "page": null,
+            "section": "Incubation Facilities",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "fra-mba-2026-mixed-hi",
+      "family": "fra-mba-2026",
+      "authority": "MAHA_FRA",
+      "form": "mixed-hi",
+      "query": "FRA के 2026–27 MBA fee report में MMCOE की official approval row कहाँ है?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "675c96e4da764c7cebdc49a260d5e9722b5042822aaa14f38a5a19f1e449dbd7",
+            "url": "https://ay26-27.mahafraportal.org/ssi_prp_25/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+            "passage": "Approved 25-05-2026 36087 5413 41500",
+            "evidence_id": "216f4ff6b4c0cb42c98322120ffbec0c20bb1aa27dc3e988439841c59fe54994",
+            "table": 1,
+            "row": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "cet-mba-lateral-helpdesk-mixed-mr",
+      "family": "cet-mba-lateral-helpdesk",
+      "authority": "MAHA_CET",
+      "form": "mixed-mr",
+      "query": "2025–26 CET Cell च्या CAP helpdesk मध्ये MBA lateral second year साठी वेगळी नोंद आहे का?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "441ed2738a46a3a69f154144dd56b282c0429408c64031127c6a2b8e0b83c272",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CAP-2025-26-Helpdesk-Details.pdf",
+            "passage": "MBA Second Year( Lateral Entry)",
+            "chunk_id": "6b16a55277f08e38e86aae7b77f4cd9ef8cbc7652edf4ed26ce28a223bc2978b",
+            "page": 1,
+            "section": null,
+            "table": 1,
+            "row": 31
+          }
+        ]
+      }
+    },
+    {
+      "id": "nta-oci-registration-native-hi",
+      "family": "nta-oci-registration",
+      "authority": "NTA_JEE",
+      "form": "native-hi",
+      "query": "राष्ट्रीय परीक्षा एजेंसी के २०२७ के संयुक्त प्रवेश परीक्षा प्रश्नोत्तर में भारत के प्रवासी नागरिक कार्डधारकों को पंजीकरण की अनुमति है क्या?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "236ca59e5f79d995659d31b510c862be1b8301c7956429a5f9d190ded9493519",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201718701424.pdf",
+            "passage": "Overseas Citizen of India (OCI) Cardholders may register",
+            "chunk_id": "9350bc73825211e4371c381e1cb9f0de5b5cc55a36cd14577a84a6e6722d3c62",
+            "page": 1,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "fra-engineering-2026-native-mr",
+      "family": "fra-engineering-2026",
+      "authority": "MAHA_FRA",
+      "form": "native-mr",
+      "query": "२०२६–२७ च्या शुल्क नियामकाच्या अधिकृत अभियांत्रिकी अहवालात पहिल्या वर्षाच्या महाविद्यालयाच्या मंजुरीची ओळ कुठे आहे?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "b35297876bf1aeb7f607b144b61f586d72dd3813a68da11dbe3ca3446d50851c",
+            "url": "https://ay26-27.mahafraportal.org/ssi_prp_25/admin/reports/ajax/get_report_ajax.php?district=all&institute=&sub_type=ENGG&type=HT",
+            "passage": "Approved 25-05-2026 117826 17674 135500",
+            "evidence_id": "b454294a39dea9eeeebbb63cbae8748dcabcd2158d63010014c6b5dbf8c79ff0",
+            "table": 1,
+            "row": 208
+          }
+        ]
+      }
+    },
+    {
+      "id": "dbt-popup-guidance-roman-hi",
+      "family": "dbt-popup-guidance",
+      "authority": "MAHADBT",
+      "form": "roman-hi",
+      "query": "MahaDBT ke Marathi citizen manual mein pop-up rokne wale browser option ke liye kaunsi guide hai?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "3c3d2e0b669399997f5edeffebca6ffba01d8ffe3c79fa2ffdd5e2f9c7196e19",
+            "url": "https://mahadbt2.maharashtra.gov.in/",
+            "passage": "पॉप-अप ब्लॉकर मार्गदर्शन",
+            "chunk_id": "84225a9e263ef17b7226d56f649e4bbe2ba73a45caa347f1ddc4b2a5b55de4ec",
+            "page": null,
+            "section": "वापरकर्ता पुस्तिका",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "dbt-course-label-support-roman-mr",
+      "family": "dbt-course-label-support",
+      "authority": "MAHADBT",
+      "form": "roman-mr",
+      "query": "Aaple Sarkar DBT chya course disat naslyachya help madhe abhyaskramache naav chukiche asne hi samasya lihili aahe ka?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "3f3bf517d8564998900262765df770c19fcdd01639a01071681f86891534406e",
+            "url": "https://mahadbt.maharashtra.gov.in/Home/Index",
+            "passage": "incorrect nomenclature of the course",
+            "chunk_id": "951ec6eb3fe61c4fe37ab53fcc49296fb562f9aa4bb56264c3fcc35f46995bb9",
+            "page": null,
+            "section": null,
+            "table": 2,
+            "row": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "engineering-chapter-event-english",
+      "family": "engineering-chapter-event",
+      "authority": "MMCOE",
+      "form": "english",
+      "query": "How many teams and participants did the Computer department's ISTE chapter record for its October 2021 Hacksprint v3?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "0a7a925413d2f3b3229dacb0ae5d941c28bcc64174ca314208c589703b76d142",
+            "url": "https://mmcoe.edu.in/departments/computer/co-curricular-activities/iste-student-chapter/",
+            "passage": "43 teams and 158 participants",
+            "chunk_id": "675d4ec404bc1185cc71d68ba059282ca3aba9e22d8d17da10005059c5e105cc",
+            "page": null,
+            "section": null,
+            "table": 4,
+            "row": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "nta-2026-archive-bulletin-mixed-hi",
+      "family": "nta-2026-archive-bulletin",
+      "authority": "NTA_JEE",
+      "form": "mixed-hi",
+      "query": "NTA के 2026 JEE Main archive में information bulletin किस link entry में दिया है?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "09741c85e6ccba5b25427750cc662078adbe0a7e0af63f1523743de765e2ee49",
+            "url": "https://jeemain.nta.nic.in/2026-archive/",
+            "passage": "2 Information Bulletin View PDF",
+            "chunk_id": "3b22c0891c46fb7bb901112a623060982afaea8a02b4d88ed7ab1cd22ce1429c",
+            "page": null,
+            "section": "2026",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "cet-extension-date-mixed-mr",
+      "family": "cet-extension-date",
+      "authority": "MAHA_CET",
+      "form": "mixed-mr",
+      "query": "Institute-level registration extension in 2024–25 च्या नोटिशीत ऑक्टोबरमधली अंतिम तारीख कोणती होती?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "25c06897e27650a88f7fa811d0132e6043b50bba9f042f71fc5a6c9c8d12fe21",
+            "url": "https://fe2024.mahacet.org/ViewPublicDocument?MenuId=7671",
+            "passage": "२१.१०.२०२४",
+            "chunk_id": "90dc2c1af72d8f1e0e15fb4fa8a034697443f68342e8881ceb1edebbbe216deb",
+            "page": 1,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "dbt-ebc-processing-guide-native-hi",
+      "family": "dbt-ebc-processing-guide",
+      "authority": "MAHADBT",
+      "form": "native-hi",
+      "query": "महाडीबीटी के महाविद्यालयीन विद्यार्थी पटल पर राजर्षि छत्रपति शाहू महाराज शिक्षण शुल्क योजना की आवेदन समयसीमा कितने कार्य दिवस है?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "9948d46ba305896652d4e18bf6ed1b814aed8ef3e98e32cd7b74dac537ea79b7",
+            "url": "https://mahadbt2.maharashtra.gov.in/college-student",
+            "passage": "अर्ज कालमर्यादा 21 कामाचे दिवस",
+            "chunk_id": "2dc32e5f48bc8f8e0766351274c644ffbc21ee6131df361234eb2c6cb5d89533",
+            "page": null,
+            "section": "योजनेचा तपशील",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "cet-technical-courses-coverage-native-mr",
+      "family": "cet-technical-courses-coverage",
+      "authority": "MAHA_CET",
+      "form": "native-mr",
+      "query": "२०२६–२७ च्या महाराष्ट्र तांत्रिक प्रवेश पुस्तिकेत औषधनिर्माणशास्त्राच्या थेट द्वितीय वर्षाचा समावेश आहे का?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+            "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+            "passage": "Direct Second Year of Pharmacy (B.Pharm.)",
+            "chunk_id": "421b8981396d008abf6eaf6ce9ed57e8406af8ce1332fc6aa383f863f27eec57",
+            "page": 1,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "reliance-scholarship-link-roman-hi",
+      "family": "reliance-scholarship-link",
+      "authority": "MMCOE",
+      "form": "roman-hi",
+      "query": "MMCOE ki scholarship portal links wali suchi mein Reliance ki foundation scholarship ka zikr hai?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "10018d7e7a5d180edb85835cdb318e2ad7618ce75d907429676eee81af4826f4",
+            "url": "https://mmcoe.edu.in/facilities/scholarships/",
+            "passage": "Reliance Foundation Scholarship",
+            "chunk_id": "48fc27db42c4b92deb9e20492a8852d5eb1e90956f9a4bb7eb7312c31580c425",
+            "page": null,
+            "section": "Scholarship Portal Links",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "nta-2025-syllabus-accessible-roman-mr",
+      "family": "nta-2025-syllabus-accessible",
+      "authority": "NTA_JEE",
+      "form": "roman-mr",
+      "query": "2025 JEE Main abhyaskramachya NTA panavar sulabh avrutti kiti megabytes chi dava dakhavte?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "4577c57840f194a80492f8abd4cad8dbc91c46b97119057d4a623740752a0e48",
+            "url": "https://jeemain.nta.nic.in/document/syllabus-for-jee-main-2025/",
+            "passage": "Accessible Version : View(1 MB)",
+            "chunk_id": "60d5d68d279ef81888855d7898d2f9c7112e5fc2ec748dc2f18e49bbec8d9cf0",
+            "page": null,
+            "section": null,
+            "table": 1,
+            "row": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "fra-mtech-2025-english",
+      "family": "fra-mtech-2025",
+      "authority": "MAHA_FRA",
+      "form": "english",
+      "query": "Which official FRA report row records MMCOE’s M.Tech approval for 2025–26?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "188b65bb9e2f80c47cb3336334729c3e41819e0a4729ac1e53ad33c7c5fa47ce",
+            "url": "https://ay25-26.mahafraportal.org/ssi_prp_24/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=ME&type=HT",
+            "passage": "Approved 03-04-2025 69565 10435 80000",
+            "evidence_id": "a915d52e7dabeabf88ea1ef9addefc3b92932299e56b69ea57ee6f704a9fc171",
+            "table": 1,
+            "row": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "computing-student-chapter-history-mixed-hi",
+      "family": "computing-student-chapter-history",
+      "authority": "MMCOE",
+      "form": "mixed-hi",
+      "query": "Computer Society of India की MMCOE student chapter कब स्थापित हुई?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "bdba1c0af2055307c89c154cf6eff2635c0021e4797d0c098c0868378e04d222",
+            "url": "https://mmcoe.edu.in/departments/electrical/student-desk/student-chapters/",
+            "passage": "CSI student chapter for MMCOE is established in the year 2015",
+            "chunk_id": "904e6f29361ad5a805edd3414428a30df76a730a2279e715edd55d4772a0ac06",
+            "page": null,
+            "section": "Computer Society of India",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "fra-mba-2024-mixed-mr",
+      "family": "fra-mba-2024",
+      "authority": "MAHA_FRA",
+      "form": "mixed-mr",
+      "query": "2024–25 MBA शुल्कासाठी FRA report मधील MMCOE ची अधिकृत row कुठे मिळेल?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "4c7c9c66eca697dd18f555b0dfbed30a5ad8b75277abe0325f744b6950f81f96",
+            "url": "https://ay24-25.mahafraportal.org/ssi_prp_23/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+            "passage": "Approved 27-02-2025 78261 11739 90000",
+            "evidence_id": "3fea6091dc6718edb9bf32f7695f9e5ebd87235e846db3a1c72bfc9d1623a442",
+            "table": 1,
+            "row": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "cet-cap-ii-all-india-native-hi",
+      "family": "cet-cap-ii-all-india",
+      "authority": "MAHA_CET",
+      "form": "native-hi",
+      "query": "महाराष्ट्र राज्य प्रवेश परीक्षा कक्ष की २०२६–२७ की केंद्रीकृत प्रवेश प्रक्रिया के दूसरे फेरे की अखिल भारतीय सीटों की कटऑफ सूची कहाँ है?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "3cac881c1f36d2da35a93786d44485f38718f3aa8a78c9977b731eea6f3b4313",
+            "url": "https://cappublicdocs2026.blob.core.windows.net/documents/2026ENGG_CAP2_AI_CutOff.pdf",
+            "passage": "cut off list for all india seats of cap round - ii",
+            "chunk_id": "ad425157b910725d8be962b0bd68715e0f63fe0c3d545ba353e0fabea3fd43b7",
+            "page": 82,
+            "section": "Published All India CAP Round II cutoff list heading",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "nta-general-helpdesk-native-mr",
+      "family": "nta-general-helpdesk",
+      "authority": "NTA_JEE",
+      "form": "native-mr",
+      "query": "संयुक्त प्रवेश परीक्षेच्या संपर्क पृष्ठावर राष्ट्रीय परीक्षा संस्थेचा सर्वसाधारण मदत कक्ष कोणत्या मथळ्याखाली दिला आहे?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "94ebc58f10723857166a46803361b2ca3b950cca0f3fda646e067cafbebf7322",
+            "url": "https://jeemain.nta.nic.in/contact-us/",
+            "passage": "NTA Helpdesk Sr.No.",
+            "chunk_id": "6eda5cedc56a402993e63ce90eb0114dbcccd051069a954a28318f3de6cb7ee0",
+            "page": null,
+            "section": "Contact Us",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "cet-dse-archive-matrix-roman-hi",
+      "family": "cet-dse-archive-matrix",
+      "authority": "MAHA_CET",
+      "form": "roman-hi",
+      "query": "Maharashtra ke purane 2024 direct second year engineering portal par provisional seat matrix kis academic year ki hai?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "925c91479d6c9d3e78cc3a27f7821a6adeab8a30226204248090da60946d4955",
+            "url": "https://dse2024.mahacet.org.in/dse24/",
+            "passage": "Provisional Seat Matrix for the Academic Year 2023-24",
+            "chunk_id": "6316229c2a05f3edebeb0e80a18767f4c71c7687653d39e2452115a90b97c312",
+            "page": null,
+            "section": "Online System",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "it-education-objective-roman-mr",
+      "family": "it-education-objective",
+      "authority": "MMCOE",
+      "form": "roman-mr",
+      "query": "Mahiti tantradnyan vibhagachya pahilya shikshan uddishtat kontya vyavsayik kshamatecha ullekh aahe?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "e343c57aaf38495dcf48fc28508dc62910fe122a2a302cd5b240fbd6966fad7d",
+            "url": "https://mmcoe.edu.in/departments/information-technology/about-department",
+            "passage": "capabilities to excel as IT professionals",
+            "chunk_id": "f51b69900ebc7bb8ca44313bd99052d04b50a30ca40bae5b2209a3ff61c7271e",
+            "page": null,
+            "section": "Program Educational Objectives (PEOs)",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "nta-binomial-content-english",
+      "family": "nta-binomial-content",
+      "authority": "NTA_JEE",
+      "form": "english",
+      "query": "Does the NTA’s 2027 engineering entrance mathematics syllabus specify a positive integral index for the binomial theorem?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "bae43e0762e8f1346d32a4e92033aed7334afd9a21a6f4fe51683671e7878e09",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+            "passage": "Binomial theorem for a positiveintegral index",
+            "chunk_id": "ee0f56f9b719e9882d32c858cfc40ddbf42117050048ceb92abcd58c43518606",
+            "page": 1,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "dbt-mandatory-field-guide-mixed-hi",
+      "family": "dbt-mandatory-field-guide",
+      "authority": "MAHADBT",
+      "form": "mixed-hi",
+      "query": "MahaDBT के Find Eligible Schemes पृष्ठ में asterisk वाले form fields का क्या मतलब है?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "44c4fcaecdb39a928c2e4748198a0faa18459da3ec3e615ddaeed4415fd1f1d8",
+            "url": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/FindEligibleSchemes",
+            "passage": "All * marks fields are mandatory",
+            "chunk_id": "6d1a416be48fff63191469860fad6fdb549eaabf848693c7026b2d4d2ebab94e",
+            "page": null,
+            "section": "Find Eligible Schemes",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "staff-grievance-governance-mixed-mr",
+      "family": "staff-grievance-governance",
+      "authority": "MMCOE",
+      "form": "mixed-mr",
+      "query": "कर्मचारी तक्रार निवारण आदेशाने कोणत्या काळच्या AICTE approval handbookचा उल्लेख केला आहे?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "3ec7268db6d9953e19b1b428b15ef8531ecf3c8a1f16518c8ed3b3c66388d90f",
+            "url": "https://mmcoe.edu.in/wp-content/uploads/2026/10/Staff-GRC.pdf",
+            "passage": "AICTE Approval Process Handbook 2024-27",
+            "chunk_id": "a199edb17bb2948521eb145fa905067ff59ae74ff07f8ae82bf414cd0915786c",
+            "page": 1,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "campus-training-audience-native-hi",
+      "family": "campus-training-audience",
+      "authority": "MMCOE",
+      "form": "native-hi",
+      "query": "महाविद्यालय के परिसर प्रशिक्षण की सूचना में परिचयात्मक संगोष्ठी किन दो वर्ष के विद्यार्थियों के लिए थी?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "d4ad4b6cb29e7ae3d468cf5d3f7771af9ed3a2bde5fa75cd3f5ed098a5600f65",
+            "url": "https://mmcoe.edu.in/announcements/seminars-for-first-year-second-year-students-to-understand-the-importance-of-campus-training/",
+            "passage": "Seminars for First Year & Second Year Students",
+            "chunk_id": "16363d49d07720e4fe00a8558a11219e5c60b52541ae10fd56d104415f77b634",
+            "page": null,
+            "section": "Official announcement title",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "fra-engineering-2023-native-mr",
+      "family": "fra-engineering-2023",
+      "authority": "MAHA_FRA",
+      "form": "native-mr",
+      "query": "२०२३–२४ साठी पहिल्या वर्षाच्या अभियांत्रिकीचा शुल्कनिर्णय शुल्क नियामकाच्या कोणत्या अधिकृत अहवालातील महाविद्यालयाच्या ओळीत आहे?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "95d710834bb303cead4c4d91f03e7c02df415fa669c03406e1238042c0ebc39d",
+            "url": "https://ay23-24.mahafraportal.org/ssi_prp_22/admin/reports/ajax/get_report_ajax.php?district=all&institute=&sub_type=ENGG&type=HT",
+            "passage": "Approved 19-07-2023 69869 10131 80000",
+            "evidence_id": "c2bc69347aef9007342fa913f4da654afa1bd7e2dd8dc499e1e19056dac24634",
+            "table": 1,
+            "row": 196
+          }
+        ]
+      }
+    },
+    {
+      "id": "nta-binomial-content-roman-hi",
+      "family": "nta-binomial-content",
+      "authority": "NTA_JEE",
+      "form": "roman-hi",
+      "query": "2027 ki engineering entrance ki NTA maths syllabus mein binomial theorem ke liye positive integer index hai kya?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "bae43e0762e8f1346d32a4e92033aed7334afd9a21a6f4fe51683671e7878e09",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+            "passage": "Binomial theorem for a positiveintegral index",
+            "chunk_id": "ee0f56f9b719e9882d32c858cfc40ddbf42117050048ceb92abcd58c43518606",
+            "page": 1,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "udaan-exhibition-roman-mr",
+      "family": "udaan-exhibition",
+      "authority": "MMCOE",
+      "form": "roman-mr",
+      "query": "Udaan prakalp pradarshanat kiti prakalp mandale hote ani tyapaiki kiti nivadle?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "609629dbcacba09422afadf4b77dea8455e19f2baaab8c6af537bad9b59dfd79",
+            "url": "https://mmcoe.edu.in/news/mmcoe-hosts-grand-project-exhibition-udaan-showcasing-innovation-and-patent-ready-ideas/",
+            "passage": "featuring 120 projects, with 44 shortlisted",
+            "chunk_id": "5dc5daeab987428ec4608a98fdf3fcbe40a1134b726b7dcc8ea631c61a3d7fce",
+            "page": null,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "industry-employability-partners-english",
+      "family": "industry-employability-partners",
+      "authority": "MMCOE",
+      "form": "english",
+      "query": "Which associations partnered with Barclays for the MMCOE Youth Employability Initiative?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "892a5a4ff5a2616a792f802338a01e0885c3bcf6d6d20cd4ffc583df36671394",
+            "url": "https://mmcoe.edu.in/industry-institute-interaction/",
+            "passage": "Barclays in association with NASSCOM, NSDC",
+            "chunk_id": "41a61e71e2c1c8309dad990bbe9497229c04afde267de1a0209018407fdc05b4",
+            "page": null,
+            "section": "Various Special Expert Sessions /workshop / Guest Lectures for TE & BE all dept, MBA, MCA students are regularly organized on topics like :",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "data-science-chapter-history-mixed-hi",
+      "family": "data-science-chapter-history",
+      "authority": "MMCOE",
+      "form": "mixed-hi",
+      "query": "AI and Data Science के student chapter की स्थापना का academic year क्या था?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "dc3bbd1428a2d01289e074e0ada305f24d77fabe37ea72dc1f1586b0dfc3f02a",
+            "url": "https://mmcoe.edu.in/departments/ai-ds/professional-associations/student-chapters/",
+            "passage": "student chapter was established in 2023-24",
+            "chunk_id": "400ea9318d7b7899427661c04439fdac31a40fbded9da0075986e3c3b30e81ea",
+            "page": null,
+            "section": "S4DS (Society for Data Science)",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "innovation-council-functions-mixed-mr",
+      "family": "innovation-council-functions",
+      "authority": "MMCOE",
+      "form": "mixed-mr",
+      "query": "Institution's Innovation Council च्या कामात entrepreneurship आणि नवे उद्योग वाढवणे नमूद आहे का?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "e94ff4fe2db06168ec746db62499988bc5ca03d27f26361b9f2c11a9f8b0be56",
+            "url": "https://mmcoe.edu.in/institutions-innovation-council-iic/",
+            "passage": "entrepreneurship, and start-up development within the institution",
+            "chunk_id": "207c307b38fcf79032caebbe3bbc014deaff4c021ce2e54d3d7a631dfec1d8d7",
+            "page": null,
+            "section": "Functions of the Institution’s Innovation Council",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "dbt-mandatory-field-guide-native-hi",
+      "family": "dbt-mandatory-field-guide",
+      "authority": "MAHADBT",
+      "form": "native-hi",
+      "query": "महाडीबीटी पर पात्र योजनाएँ खोजने के फ़ॉर्म में तारक चिह्न लगे खानों के बारे में क्या निर्देश है?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "44c4fcaecdb39a928c2e4748198a0faa18459da3ec3e615ddaeed4415fd1f1d8",
+            "url": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/FindEligibleSchemes",
+            "passage": "All * marks fields are mandatory",
+            "chunk_id": "6d1a416be48fff63191469860fad6fdb549eaabf848693c7026b2d4d2ebab94e",
+            "page": null,
+            "section": "Find Eligible Schemes",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "pragati-entry-year-native-mr",
+      "family": "pragati-entry-year",
+      "authority": "MMCOE",
+      "form": "native-mr",
+      "query": "मुलींसाठीच्या प्रगती शिष्यवृत्तीच्या पदवी मार्गदर्शक सूचनांनुसार प्रवेश कोणकोणत्या वर्षात असू शकतो?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "e5f271de2b9b6f5f78c8a6ad60b8b9cfd12e9ac0bab80e940e7a5e052675b96c",
+            "url": "https://mmcoe.edu.in/wp-content/uploads/2024/09/Pragati-Scholarship-Details-Only-Girls-Student.pdf",
+            "passage": "admitted to first year of degree level course or second year of degree",
+            "chunk_id": "4ad9e8049ec01d7b29593c2445014efa4fe996283d45f895d149c8ed4f3d7afc",
+            "page": 2,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "cet-mba-lateral-helpdesk-roman-hi",
+      "family": "cet-mba-lateral-helpdesk",
+      "authority": "MAHA_CET",
+      "form": "roman-hi",
+      "query": "Maharashtra CET ke 2025-26 CAP helpdesk ka alag entry MBA lateral second year ke liye hai kya?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "441ed2738a46a3a69f154144dd56b282c0429408c64031127c6a2b8e0b83c272",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CAP-2025-26-Helpdesk-Details.pdf",
+            "passage": "MBA Second Year( Lateral Entry)",
+            "chunk_id": "6b16a55277f08e38e86aae7b77f4cd9ef8cbc7652edf4ed26ce28a223bc2978b",
+            "page": 1,
+            "section": null,
+            "table": 1,
+            "row": 31
+          }
+        ]
+      }
+    },
+    {
+      "id": "fra-mtech-2025-roman-mr",
+      "family": "fra-mtech-2025",
+      "authority": "MAHA_FRA",
+      "form": "roman-mr",
+      "query": "2025-26 chya M.Tech sathi FRA report madhli approved fee chi official row kuthe aahe?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "188b65bb9e2f80c47cb3336334729c3e41819e0a4729ac1e53ad33c7c5fa47ce",
+            "url": "https://ay25-26.mahafraportal.org/ssi_prp_24/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=ME&type=HT",
+            "passage": "Approved 03-04-2025 69565 10435 80000",
+            "evidence_id": "a915d52e7dabeabf88ea1ef9addefc3b92932299e56b69ea57ee6f704a9fc171",
+            "table": 1,
+            "row": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "dbt-course-label-support-english",
+      "family": "dbt-course-label-support",
+      "authority": "MAHADBT",
+      "form": "english",
+      "query": "Where does Aaple Sarkar DBT mention a wrongly named course in the guidance for courses that are missing?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "3f3bf517d8564998900262765df770c19fcdd01639a01071681f86891534406e",
+            "url": "https://mahadbt.maharashtra.gov.in/Home/Index",
+            "passage": "incorrect nomenclature of the course",
+            "chunk_id": "951ec6eb3fe61c4fe37ab53fcc49296fb562f9aa4bb56264c3fcc35f46995bb9",
+            "page": null,
+            "section": null,
+            "table": 2,
+            "row": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "cet-technical-courses-coverage-mixed-hi",
+      "family": "cet-technical-courses-coverage",
+      "authority": "MAHA_CET",
+      "form": "mixed-hi",
+      "query": "Maharashtra technical admissions 2026–27 की पुस्तिका में B.Pharm direct second year शामिल है?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+            "url": "https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf",
+            "passage": "Direct Second Year of Pharmacy (B.Pharm.)",
+            "chunk_id": "421b8981396d008abf6eaf6ce9ed57e8406af8ce1332fc6aa383f863f27eec57",
+            "page": 1,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "dbt-popup-guidance-mixed-mr",
+      "family": "dbt-popup-guidance",
+      "authority": "MAHADBT",
+      "form": "mixed-mr",
+      "query": "महाडीबीटीच्या वापरकर्ता पुस्तिका विभागात browser pop-ups अडवले जात असतील तर कोणते मार्गदर्शन आहे?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "3c3d2e0b669399997f5edeffebca6ffba01d8ffe3c79fa2ffdd5e2f9c7196e19",
+            "url": "https://mahadbt2.maharashtra.gov.in/",
+            "passage": "पॉप-अप ब्लॉकर मार्गदर्शन",
+            "chunk_id": "84225a9e263ef17b7226d56f649e4bbe2ba73a45caa347f1ddc4b2a5b55de4ec",
+            "page": null,
+            "section": "वापरकर्ता पुस्तिका",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "fra-mba-2026-native-hi",
+      "family": "fra-mba-2026",
+      "authority": "MAHA_FRA",
+      "form": "native-hi",
+      "query": "२०२६–२७ के प्रबंधन स्नातकोत्तर शुल्क के लिए शुल्क नियामक की अधिकृत सूची में महाविद्यालय की कौन-सी पंक्ति है?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "675c96e4da764c7cebdc49a260d5e9722b5042822aaa14f38a5a19f1e449dbd7",
+            "url": "https://ay26-27.mahafraportal.org/ssi_prp_25/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+            "passage": "Approved 25-05-2026 36087 5413 41500",
+            "evidence_id": "216f4ff6b4c0cb42c98322120ffbec0c20bb1aa27dc3e988439841c59fe54994",
+            "table": 1,
+            "row": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "cet-extension-date-native-mr",
+      "family": "cet-extension-date",
+      "authority": "MAHA_CET",
+      "form": "native-mr",
+      "query": "२०२४–२५ च्या संस्थास्तर प्रवेश मुदतवाढीच्या सूचनेनुसार ऑक्टोबरमधील अंतिम तारीख कोणती होती?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "25c06897e27650a88f7fa811d0132e6043b50bba9f042f71fc5a6c9c8d12fe21",
+            "url": "https://fe2024.mahacet.org/ViewPublicDocument?MenuId=7671",
+            "passage": "२१.१०.२०२४",
+            "chunk_id": "90dc2c1af72d8f1e0e15fb4fa8a034697443f68342e8881ceb1edebbbe216deb",
+            "page": 1,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "fra-mba-2024-roman-hi",
+      "family": "fra-mba-2024",
+      "authority": "MAHA_FRA",
+      "form": "roman-hi",
+      "query": "FRA ke 2024-25 MBA official report ki EN6156 wali row kahan dekhun?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "4c7c9c66eca697dd18f555b0dfbed30a5ad8b75277abe0325f744b6950f81f96",
+            "url": "https://ay24-25.mahafraportal.org/ssi_prp_23/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+            "passage": "Approved 27-02-2025 78261 11739 90000",
+            "evidence_id": "3fea6091dc6718edb9bf32f7695f9e5ebd87235e846db3a1c72bfc9d1623a442",
+            "table": 1,
+            "row": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "nta-oci-registration-roman-mr",
+      "family": "nta-oci-registration",
+      "authority": "NTA_JEE",
+      "form": "roman-mr",
+      "query": "NTA chya 2027 JEE Main prashnottaramadhe Overseas Citizen of India cardholders nondani karu shaktat ka?",
+      "component": "confirmation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "236ca59e5f79d995659d31b510c862be1b8301c7956429a5f9d190ded9493519",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201718701424.pdf",
+            "passage": "Overseas Citizen of India (OCI) Cardholders may register",
+            "chunk_id": "9350bc73825211e4371c381e1cb9f0de5b5cc55a36cd14577a84a6e6722d3c62",
+            "page": 1,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    }
+  ]
+}

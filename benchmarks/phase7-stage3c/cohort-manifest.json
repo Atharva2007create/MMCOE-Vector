@@ -1,0 +1,29 @@
+{
+  "schema": "stage3c-archive-section-v1",
+  "caps_per_version": {
+    "MMCOE": 8,
+    "MAHA_CET": 28,
+    "MAHADBT": 26,
+    "NTA_JEE": 28
+  },
+  "parents": 4388,
+  "versions": 476,
+  "by_authority": {
+    "MAHA_CET": 872,
+    "MAHADBT": 1530,
+    "MMCOE": 1758,
+    "NTA_JEE": 228
+  },
+  "removed": {
+    "privacy_or_empty": 349,
+    "identical_parent_in_version": 958,
+    "repeated_navigation": 1002
+  },
+  "original_vector_bytes": 6739968,
+  "scheme_headings": 13,
+  "derived_units": 7610,
+  "sha256": "c34414f384f3d718d426d9f87e492de2c30255538d7f8ea5c00de832771e910f",
+  "fee_versions": 12,
+  "build_seconds": 19.964,
+  "cpu_seconds": 14.547
+}
