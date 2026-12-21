@@ -722,47 +722,10 @@ class KnowledgeService:
             )
             params["authority"] = TOPIC_FAMILY.get(filters.topic)
             if params["metadata_terms"]:
-                ranked["metadata"] = list(
-                    connection.scalars(
-                        text(f"""WITH labels AS MATERIALIZED (
-                    SELECT v.id, lower(v.title) AS title,
-                      replace(lower(regexp_replace(split_part(r.url,'?',1), '^https?://[^/]+', '')), 'e-tc', 'electronics telecommunication') AS path
-                    FROM kb_version v JOIN kb_resource r ON r.id=v.resource_id
-                ), terms AS MATERIALIZED (
-                    SELECT term, '(^|[^[:alnum:]])' || term || '([^[:alnum:]]|$)' AS pattern
-                        FROM unnest(CAST(:metadata_terms AS text[])) term
-                ), token_matches AS (
-                    SELECT hits.id, terms.term, hits.title_match::int, hits.path_match::int
-                    FROM terms CROSS JOIN LATERAL (
-                        SELECT l.id, l.title ~ terms.pattern AS title_match, l.path ~ terms.pattern AS path_match
-                        FROM labels l OFFSET 0
-                    ) hits
-                    WHERE hits.title_match OR hits.path_match
-                ), weighted AS (
-                    SELECT id, (2 * title_match + 2 * path_match) * ln(1.0 + 100.0 / count(*) OVER (PARTITION BY term)) AS weight
-                    FROM token_matches
-                ), matched AS (
-                    SELECT id, sum(weight) AS score FROM weighted GROUP BY id
-                ), scoped AS MATERIALIZED (
-                    SELECT v.document_id, c.id, e.page, e.row_no, e.section,
-                        m.score * CASE WHEN r.source_id=CAST(:authority AS text) THEN 1.24 ELSE 1 END AS title_score
-                    FROM matched m JOIN kb_evidence e ON e.version_id=m.id
-                    JOIN kb_chunk c ON c.id=e.chunk_id {EVIDENCE_JOIN}
-                    WHERE {where_metadata} AND {active}
-                ), top_documents AS (
-                    SELECT document_id, max(title_score) AS title_score FROM scoped
-                    GROUP BY document_id ORDER BY title_score DESC, document_id LIMIT :candidate
-                ), chosen AS (
-                    SELECT DISTINCT ON (t.document_id) c.id, t.document_id, t.title_score
-                    FROM top_documents t JOIN scoped e USING (document_id, title_score)
-                    JOIN kb_chunk c ON c.id=e.id
-                    ORDER BY t.document_id,
-                      ts_rank_cd(c.search_vector || setweight(to_tsvector('simple', coalesce(e.section,'')), 'A'),
-                        websearch_to_tsquery('simple', array_to_string(CAST(:metadata_terms AS text[]), ' OR '))) DESC,
-                      e.page NULLS FIRST, e.row_no NULLS FIRST, c.id
-                ) SELECT id FROM chosen ORDER BY title_score DESC, document_id LIMIT :candidate"""),
-                        params,
-                    )
+                from .metadata_rank import rank_metadata
+
+                ranked["metadata"] = rank_metadata(
+                    connection, params, where_metadata, EVIDENCE_JOIN, active
                 )
         if request.mode in {"semantic", "hybrid"}:
             if self.encoder is None:
