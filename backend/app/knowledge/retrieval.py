@@ -282,6 +282,10 @@ def document_keywords(query, topic):
 
 
 KEYWORD_BATCH_SIZE = 1024
+# Cover-density ranking scales with both document length and query complexity.
+# Bound the work per statement for long document titles, keeping the same
+# PostgreSQL ordering (including ties) in the subsequent top-N merge.
+LONG_QUERY_BATCH_SIZE = 256
 KEYWORD_TERMS = """SELECT plainto_tsquery('simple', :lexical) AS all_words,
                          to_tsquery('simple', string_agg(quote_literal(term), ' | ')) AS any_words
                   FROM unnest(tsvector_to_array(to_tsvector('simple', :lexical))) term"""
@@ -313,14 +317,19 @@ def rank_broad_keywords(connection, eligible, active, params):
     if len(exact_ids) >= limit:
         other_ids = []
     ranked = []
+    batch_size = (
+        LONG_QUERY_BATCH_SIZE
+        if len(set(METADATA_WORD.findall(params["lexical"]))) >= 10
+        else KEYWORD_BATCH_SIZE
+    )
     for exact, identifiers in ((True, exact_ids), (False, other_ids)):
-        for start in range(0, len(identifiers), KEYWORD_BATCH_SIZE):
+        for start in range(0, len(identifiers), batch_size):
             rows = connection.execute(
                 text(f"""WITH terms AS MATERIALIZED ({KEYWORD_TERMS})
                     SELECT c.id, ts_rank_cd(c.search_vector, terms.any_words) AS rank
                     FROM kb_chunk c CROSS JOIN terms WHERE c.id=ANY(CAST(:ids AS text[]))
                     ORDER BY rank DESC, c.id LIMIT :candidate"""),
-                {**params, "ids": identifiers[start : start + KEYWORD_BATCH_SIZE]},
+                {**params, "ids": identifiers[start : start + batch_size]},
             )
             ranked.extend((identifier, rank, exact) for identifier, rank in rows)
     if not ranked:

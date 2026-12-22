@@ -1,0 +1,137 @@
+{
+  "counts": [
+    {
+      "batch": 1024,
+      "matched": 9540,
+      "statements": 12,
+      "plan": [
+        [
+          "Limit",
+          null,
+          30,
+          3434,
+          0
+        ],
+        [
+          "Aggregate",
+          null,
+          1,
+          0,
+          0
+        ],
+        [
+          "Function Scan",
+          null,
+          27,
+          0,
+          0
+        ],
+        [
+          "Sort",
+          null,
+          30,
+          3434,
+          0
+        ],
+        [
+          "Nested Loop",
+          null,
+          1024,
+          3434,
+          0
+        ],
+        [
+          "CTE Scan",
+          null,
+          1,
+          0,
+          0
+        ],
+        [
+          "Bitmap Heap Scan",
+          null,
+          1024,
+          1704,
+          0
+        ],
+        [
+          "Bitmap Index Scan",
+          "kb_chunk_pkey",
+          1024,
+          838,
+          0
+        ]
+      ],
+      "batch_ms": 150.353,
+      "same_order": true,
+      "top": 30
+    },
+    {
+      "batch": 256,
+      "matched": 9540,
+      "statements": 40,
+      "plan": [
+        [
+          "Limit",
+          null,
+          30,
+          1159,
+          0
+        ],
+        [
+          "Aggregate",
+          null,
+          1,
+          0,
+          0
+        ],
+        [
+          "Function Scan",
+          null,
+          27,
+          0,
+          0
+        ],
+        [
+          "Sort",
+          null,
+          30,
+          1159,
+          0
+        ],
+        [
+          "Nested Loop",
+          null,
+          256,
+          1159,
+          0
+        ],
+        [
+          "CTE Scan",
+          null,
+          1,
+          0,
+          0
+        ],
+        [
+          "Bitmap Heap Scan",
+          null,
+          256,
+          726,
+          0
+        ],
+        [
+          "Bitmap Index Scan",
+          "kb_chunk_pkey",
+          256,
+          486,
+          0
+        ]
+      ],
+      "batch_ms": 63.104,
+      "same_order": true,
+      "top": 30
+    }
+  ],
+  "timeout": "2s"
+}

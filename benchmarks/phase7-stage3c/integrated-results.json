@@ -1,0 +1,5832 @@
+{
+  "code": "07ea793197bb0e0e875bce3e26167394f6e4761bcb502e587c56c7fe2069e8b0",
+  "active": 23589,
+  "clean": {
+    "entries": [
+      {
+        "position": 1395,
+        "version": "d8dd7c4b17eb4be3ee0d15c84124d40a0c48aac3e24c5993b390e05a7581982c",
+        "parent": "421b8981396d008abf6eaf6ce9ed57e8406af8ce1332fc6aa383f863f27eec57",
+        "start": 191,
+        "end": 662,
+        "representation": "68c3f98e8e1f5971a7f2b419b48bfbc11dbe3e99e2a74201e6b8ab23dda32796",
+        "original": "6a312b1b68e3bbe6c01b93b210931361db8427dc7af5a921da35418fe95a4dec"
+      },
+      {
+        "position": 4893,
+        "version": "3ec7268db6d9953e19b1b428b15ef8531ecf3c8a1f16518c8ed3b3c66388d90f",
+        "parent": "a199edb17bb2948521eb145fa905067ff59ae74ff07f8ae82bf414cd0915786c",
+        "start": 311,
+        "end": 735,
+        "representation": "ff9db60dbd04a0a731af6138eedc2333dbc103f9a67ab0a66dbd7bb2a9e94a5d",
+        "original": "e0f7b80499edfcfc8059f85b6a6bcbbeb981835033b33507a02c77d5f25ad637"
+      },
+      {
+        "position": 7332,
+        "version": "94ebc58f10723857166a46803361b2ca3b950cca0f3fda646e067cafbebf7322",
+        "parent": "6eda5cedc56a402993e63ce90eb0114dbcccd051069a954a28318f3de6cb7ee0",
+        "start": 0,
+        "end": 19,
+        "representation": "d8b57a3d5961d7e9fab4d0e9f979b39908cb7c203ad3ca7647b170cfaab70b41",
+        "original": "5e46bfc2425ba570461f15225adc4935ad882db0d8b1d44d2cd96230c0684ded"
+      },
+      {
+        "position": 29777,
+        "version": "236ca59e5f79d995659d31b510c862be1b8301c7956429a5f9d190ded9493519",
+        "parent": "4a8481669cdc205a2885e56bbda03faf77c589f84bff248fc341913233cd7c41",
+        "start": 0,
+        "end": 354,
+        "representation": "bec1bec24ebb45abb1b7e49fa793f42b7356483a6efeed4974ef5eed33502548",
+        "original": "2bd6ede656e5014530ba8c1e399f7ee642d54fed1f46f245435dc17b5d2bdafc"
+      }
+    ],
+    "model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+    "matrix": "80c653630c9492c6388b04c4ed37708c90dc728577f9b62ce54ceb05e6d762f8"
+  },
+  "restored": 44,
+  "cost": 0,
+  "pilot": {
+    "total": {
+      "doc30": 41,
+      "doc5": 41,
+      "package": 41,
+      "p1": 33,
+      "p5": 41,
+      "cases": 42,
+      "pool": 41,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "authority": {
+      "MAHADBT": {
+        "doc30": 7,
+        "doc5": 7,
+        "package": 7,
+        "p1": 5,
+        "p5": 7,
+        "cases": 7,
+        "pool": 7,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "MAHA_CET": {
+        "doc30": 8,
+        "doc5": 8,
+        "package": 8,
+        "p1": 6,
+        "p5": 8,
+        "cases": 8,
+        "pool": 8,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "MAHA_FRA": {
+        "doc30": 8,
+        "doc5": 8,
+        "package": 8,
+        "p1": 8,
+        "p5": 8,
+        "cases": 8,
+        "pool": 8,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "MMCOE": {
+        "doc30": 11,
+        "doc5": 11,
+        "package": 11,
+        "p1": 8,
+        "p5": 11,
+        "cases": 12,
+        "pool": 11,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "NTA_JEE": {
+        "doc30": 7,
+        "doc5": 7,
+        "package": 7,
+        "p1": 6,
+        "p5": 7,
+        "cases": 7,
+        "pool": 7,
+        "privacy": 0,
+        "source_conflicts": 0
+      }
+    },
+    "form": {
+      "english": {
+        "doc30": 6,
+        "doc5": 6,
+        "package": 6,
+        "p1": 5,
+        "p5": 6,
+        "cases": 6,
+        "pool": 6,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "mixed-hi": {
+        "doc30": 5,
+        "doc5": 5,
+        "package": 5,
+        "p1": 4,
+        "p5": 5,
+        "cases": 6,
+        "pool": 5,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "mixed-mr": {
+        "doc30": 6,
+        "doc5": 6,
+        "package": 6,
+        "p1": 5,
+        "p5": 6,
+        "cases": 6,
+        "pool": 6,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "native-hi": {
+        "doc30": 6,
+        "doc5": 6,
+        "package": 6,
+        "p1": 5,
+        "p5": 6,
+        "cases": 6,
+        "pool": 6,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "native-mr": {
+        "doc30": 6,
+        "doc5": 6,
+        "package": 6,
+        "p1": 5,
+        "p5": 6,
+        "cases": 6,
+        "pool": 6,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "roman-hi": {
+        "doc30": 6,
+        "doc5": 6,
+        "package": 6,
+        "p1": 4,
+        "p5": 6,
+        "cases": 6,
+        "pool": 6,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "roman-mr": {
+        "doc30": 6,
+        "doc5": 6,
+        "package": 6,
+        "p1": 5,
+        "p5": 6,
+        "cases": 6,
+        "pool": 6,
+        "privacy": 0,
+        "source_conflicts": 0
+      }
+    },
+    "gates": {
+      "doc30": true,
+      "doc5": true,
+      "pool": true,
+      "package": true,
+      "p5": true,
+      "scope_and_privacy": true,
+      "no_errors": true,
+      "p95": true
+    },
+    "ms": {
+      "median": 158.82,
+      "p95": 749.35
+    },
+    "rows": [
+      {
+        "id": "incubation-centre-english",
+        "authority": "MMCOE",
+        "form": "english",
+        "document_rank": 3,
+        "passage_rank": 3,
+        "pool_rank": 3,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 204.18,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "fra-mba-2026-mixed-hi",
+        "authority": "MAHA_FRA",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 29.22,
+        "client_cpu_ms": 15.62,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "cet-mba-lateral-helpdesk-mixed-mr",
+        "authority": "MAHA_CET",
+        "form": "mixed-mr",
+        "document_rank": 2,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 132.26,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "nta-oci-registration-native-hi",
+        "authority": "NTA_JEE",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 195.39,
+        "client_cpu_ms": 328.12,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "fra-engineering-2026-native-mr",
+        "authority": "MAHA_FRA",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 28.66,
+        "client_cpu_ms": 15.62,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "dbt-popup-guidance-roman-hi",
+        "authority": "MAHADBT",
+        "form": "roman-hi",
+        "document_rank": 2,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 224.17,
+        "client_cpu_ms": 390.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "dbt-course-label-support-roman-mr",
+        "authority": "MAHADBT",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 189.74,
+        "client_cpu_ms": 359.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "engineering-chapter-event-english",
+        "authority": "MMCOE",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 146.0,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "nta-2026-archive-bulletin-mixed-hi",
+        "authority": "NTA_JEE",
+        "form": "mixed-hi",
+        "document_rank": 2,
+        "passage_rank": 3,
+        "pool_rank": 3,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 925.63,
+        "client_cpu_ms": 1031.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "cet-extension-date-mixed-mr",
+        "authority": "MAHA_CET",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 615.96,
+        "client_cpu_ms": 718.75,
+        "trace": {
+          "decision": "clarify_programme"
+        }
+      },
+      {
+        "id": "dbt-ebc-processing-guide-native-hi",
+        "authority": "MAHADBT",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 263.04,
+        "client_cpu_ms": 390.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "cet-technical-courses-coverage-native-mr",
+        "authority": "MAHA_CET",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 171.11,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "reliance-scholarship-link-roman-hi",
+        "authority": "MMCOE",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 1206.7,
+        "client_cpu_ms": 1281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "nta-2025-syllabus-accessible-roman-mr",
+        "authority": "NTA_JEE",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 159.01,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "fra-mtech-2025-english",
+        "authority": "MAHA_FRA",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 23.03,
+        "client_cpu_ms": 0.0,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "computing-student-chapter-history-mixed-hi",
+        "authority": "MMCOE",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 140.3,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "fra-mba-2024-mixed-mr",
+        "authority": "MAHA_FRA",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 20.21,
+        "client_cpu_ms": 0.0,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "cet-cap-ii-all-india-native-hi",
+        "authority": "MAHA_CET",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 155.83,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "nta-general-helpdesk-native-mr",
+        "authority": "NTA_JEE",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 137.67,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "cet-dse-archive-matrix-roman-hi",
+        "authority": "MAHA_CET",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 411.07,
+        "client_cpu_ms": 500.0,
+        "trace": {
+          "decision": "portal_candidate"
+        }
+      },
+      {
+        "id": "it-education-objective-roman-mr",
+        "authority": "MMCOE",
+        "form": "roman-mr",
+        "document_rank": 2,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 751.34,
+        "client_cpu_ms": 875.0,
+        "trace": {
+          "decision": "section_candidate"
+        }
+      },
+      {
+        "id": "nta-binomial-content-english",
+        "authority": "NTA_JEE",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 184.03,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "dbt-mandatory-field-guide-mixed-hi",
+        "authority": "MAHADBT",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 179.5,
+        "client_cpu_ms": 312.5,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "staff-grievance-governance-mixed-mr",
+        "authority": "MMCOE",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 142.81,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "campus-training-audience-native-hi",
+        "authority": "MMCOE",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 166.5,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "fra-engineering-2023-native-mr",
+        "authority": "MAHA_FRA",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 22.35,
+        "client_cpu_ms": 15.62,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "nta-binomial-content-roman-hi",
+        "authority": "NTA_JEE",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 163.17,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "udaan-exhibition-roman-mr",
+        "authority": "MMCOE",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 190.78,
+        "client_cpu_ms": 328.12,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "industry-employability-partners-english",
+        "authority": "MMCOE",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 124.66,
+        "client_cpu_ms": 218.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "data-science-chapter-history-mixed-hi",
+        "authority": "MMCOE",
+        "form": "mixed-hi",
+        "document_rank": 0,
+        "passage_rank": 0,
+        "pool_rank": 0,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 128.48,
+        "client_cpu_ms": 234.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "innovation-council-functions-mixed-mr",
+        "authority": "MMCOE",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 135.89,
+        "client_cpu_ms": 234.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "dbt-mandatory-field-guide-native-hi",
+        "authority": "MAHADBT",
+        "form": "native-hi",
+        "document_rank": 2,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 169.55,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "pragati-entry-year-native-mr",
+        "authority": "MMCOE",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 4,
+        "pool_rank": 4,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 167.56,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "cet-mba-lateral-helpdesk-roman-hi",
+        "authority": "MAHA_CET",
+        "form": "roman-hi",
+        "document_rank": 2,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 122.93,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "fra-mtech-2025-roman-mr",
+        "authority": "MAHA_FRA",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 22.17,
+        "client_cpu_ms": 15.62,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "dbt-course-label-support-english",
+        "authority": "MAHADBT",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 155.22,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "cet-technical-courses-coverage-mixed-hi",
+        "authority": "MAHA_CET",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 158.63,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "dbt-popup-guidance-mixed-mr",
+        "authority": "MAHADBT",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 142.08,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "fra-mba-2026-native-hi",
+        "authority": "MAHA_FRA",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 20.38,
+        "client_cpu_ms": 0.0,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "cet-extension-date-native-mr",
+        "authority": "MAHA_CET",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 711.47,
+        "client_cpu_ms": 828.12,
+        "trace": {
+          "decision": "clarify_programme"
+        }
+      },
+      {
+        "id": "fra-mba-2024-roman-hi",
+        "authority": "MAHA_FRA",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 21.8,
+        "client_cpu_ms": 0.0,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "nta-oci-registration-roman-mr",
+        "authority": "NTA_JEE",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 176.62,
+        "client_cpu_ms": 328.12,
+        "trace": {
+          "decision": "candidate"
+        }
+      }
+    ],
+    "changes": {
+      "document_rank-5": {
+        "gained": [
+          "dbt-mandatory-field-guide-native-hi"
+        ],
+        "lost": []
+      },
+      "passage_rank-24": {
+        "gained": [],
+        "lost": []
+      },
+      "passage_rank-5": {
+        "gained": [
+          "dbt-course-label-support-roman-mr",
+          "cet-cap-ii-all-india-native-hi",
+          "innovation-council-functions-mixed-mr",
+          "dbt-mandatory-field-guide-native-hi"
+        ],
+        "lost": []
+      },
+      "pool_rank-100000": {
+        "gained": [],
+        "lost": []
+      }
+    }
+  },
+  "exposed": {
+    "total": {
+      "doc30": 70,
+      "doc5": 70,
+      "package": 70,
+      "p1": 49,
+      "p5": 68,
+      "cases": 70,
+      "pool": 70,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "authority": {
+      "MAHADBT": {
+        "doc30": 14,
+        "doc5": 14,
+        "package": 14,
+        "p1": 9,
+        "p5": 13,
+        "cases": 14,
+        "pool": 14,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "MAHA_CET": {
+        "doc30": 14,
+        "doc5": 14,
+        "package": 14,
+        "p1": 6,
+        "p5": 13,
+        "cases": 14,
+        "pool": 14,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "MAHA_FRA": {
+        "doc30": 10,
+        "doc5": 10,
+        "package": 10,
+        "p1": 10,
+        "p5": 10,
+        "cases": 10,
+        "pool": 10,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "MMCOE": {
+        "doc30": 20,
+        "doc5": 20,
+        "package": 20,
+        "p1": 18,
+        "p5": 20,
+        "cases": 20,
+        "pool": 20,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "NTA_JEE": {
+        "doc30": 12,
+        "doc5": 12,
+        "package": 12,
+        "p1": 6,
+        "p5": 12,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      }
+    },
+    "form": {
+      "english": {
+        "doc30": 10,
+        "doc5": 10,
+        "package": 10,
+        "p1": 8,
+        "p5": 10,
+        "cases": 10,
+        "pool": 10,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "mixed-hi": {
+        "doc30": 10,
+        "doc5": 10,
+        "package": 10,
+        "p1": 8,
+        "p5": 10,
+        "cases": 10,
+        "pool": 10,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "mixed-mr": {
+        "doc30": 10,
+        "doc5": 10,
+        "package": 10,
+        "p1": 6,
+        "p5": 10,
+        "cases": 10,
+        "pool": 10,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "native-hi": {
+        "doc30": 10,
+        "doc5": 10,
+        "package": 10,
+        "p1": 7,
+        "p5": 9,
+        "cases": 10,
+        "pool": 10,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "native-mr": {
+        "doc30": 10,
+        "doc5": 10,
+        "package": 10,
+        "p1": 6,
+        "p5": 10,
+        "cases": 10,
+        "pool": 10,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "roman-hi": {
+        "doc30": 10,
+        "doc5": 10,
+        "package": 10,
+        "p1": 5,
+        "p5": 9,
+        "cases": 10,
+        "pool": 10,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "roman-mr": {
+        "doc30": 10,
+        "doc5": 10,
+        "package": 10,
+        "p1": 9,
+        "p5": 10,
+        "cases": 10,
+        "pool": 10,
+        "privacy": 0,
+        "source_conflicts": 0
+      }
+    },
+    "gates": {
+      "doc30": true,
+      "doc5": true,
+      "package": true,
+      "p5": true,
+      "each_form_doc5": true,
+      "scope_and_privacy": true,
+      "no_errors": true
+    },
+    "ms": {
+      "median": 157.0,
+      "p95": 210.73
+    },
+    "rows": [
+      {
+        "id": "electric-simulation-english",
+        "authority": "MMCOE",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 154.54,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "electric-simulation-roman-hi",
+        "authority": "MMCOE",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 147.0,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "library-phone-native-hi",
+        "authority": "MMCOE",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 144.02,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "library-phone-roman-mr",
+        "authority": "MMCOE",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 173.04,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "hostel-solar-native-mr",
+        "authority": "MMCOE",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 131.13,
+        "client_cpu_ms": 218.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "hostel-solar-mixed-hi",
+        "authority": "MMCOE",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 136.14,
+        "client_cpu_ms": 234.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "guidance-workshops-roman-hi",
+        "authority": "MMCOE",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 172.3,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "guidance-workshops-mixed-mr",
+        "authority": "MMCOE",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 189.41,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "mechanical-reading-roman-mr",
+        "authority": "MMCOE",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 127.93,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "mechanical-reading-english",
+        "authority": "MMCOE",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 156.09,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "hostel-sports-mixed-hi",
+        "authority": "MMCOE",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 141.03,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "hostel-sports-native-hi",
+        "authority": "MMCOE",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 149.23,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "library-tools-mixed-mr",
+        "authority": "MMCOE",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 195.48,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "library-tools-native-mr",
+        "authority": "MMCOE",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 157.9,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "electrical-nep-english",
+        "authority": "MMCOE",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 122.14,
+        "client_cpu_ms": 234.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "electrical-nep-roman-hi",
+        "authority": "MMCOE",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 133.04,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "library-founding-native-hi",
+        "authority": "MMCOE",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 147.13,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "library-founding-roman-mr",
+        "authority": "MMCOE",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 182.4,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "guidance-individual-native-mr",
+        "authority": "MMCOE",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 134.99,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "guidance-individual-mixed-hi",
+        "authority": "MMCOE",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 175.28,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "mba-duration-roman-hi",
+        "authority": "MAHA_CET",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 6,
+        "pool_rank": 6,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 179.45,
+        "client_cpu_ms": 312.5,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "mba-duration-mixed-mr",
+        "authority": "MAHA_CET",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 3,
+        "pool_rank": 3,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 188.94,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "mca-nationality-roman-mr",
+        "authority": "MAHA_CET",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 166.82,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "mca-nationality-english",
+        "authority": "MAHA_CET",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 142.72,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "design-relaxation-mixed-hi",
+        "authority": "MAHA_CET",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 117.68,
+        "client_cpu_ms": 218.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "design-relaxation-native-hi",
+        "authority": "MAHA_CET",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 186.17,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "nursing-penalty-mixed-mr",
+        "authority": "MAHA_CET",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 3,
+        "pool_rank": 3,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 151.72,
+        "client_cpu_ms": 234.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "nursing-penalty-native-mr",
+        "authority": "MAHA_CET",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 167.55,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "engineering-centre-english",
+        "authority": "MAHA_CET",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 4,
+        "pool_rank": 4,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 184.99,
+        "client_cpu_ms": 312.5,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "engineering-centre-roman-hi",
+        "authority": "MAHA_CET",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 153.6,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "engineering-refund-native-hi",
+        "authority": "MAHA_CET",
+        "form": "native-hi",
+        "document_rank": 3,
+        "passage_rank": 4,
+        "pool_rank": 4,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 176.81,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "engineering-refund-roman-mr",
+        "authority": "MAHA_CET",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 180.47,
+        "client_cpu_ms": 312.5,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "mca-venue-native-mr",
+        "authority": "MAHA_CET",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 159.04,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "mca-venue-mixed-hi",
+        "authority": "MAHA_CET",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 180.24,
+        "client_cpu_ms": 312.5,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "jee-post-roman-hi",
+        "authority": "NTA_JEE",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 125.64,
+        "client_cpu_ms": 218.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "jee-post-mixed-mr",
+        "authority": "NTA_JEE",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 111.08,
+        "client_cpu_ms": 218.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "jee-login-roman-mr",
+        "authority": "NTA_JEE",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 143.99,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "jee-login-english",
+        "authority": "NTA_JEE",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 4,
+        "pool_rank": 4,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 136.59,
+        "client_cpu_ms": 234.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "jee-coordinate-mixed-hi",
+        "authority": "NTA_JEE",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 4,
+        "pool_rank": 4,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 143.74,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "jee-coordinate-native-hi",
+        "authority": "NTA_JEE",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 149.67,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "jee-application-mixed-mr",
+        "authority": "NTA_JEE",
+        "form": "mixed-mr",
+        "document_rank": 2,
+        "passage_rank": 3,
+        "pool_rank": 3,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 135.53,
+        "client_cpu_ms": 234.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "jee-application-native-mr",
+        "authority": "NTA_JEE",
+        "form": "native-mr",
+        "document_rank": 2,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 175.29,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "jee-architecture-english",
+        "authority": "NTA_JEE",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 155.5,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "jee-architecture-roman-hi",
+        "authority": "NTA_JEE",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 162.5,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "jee-correction-native-hi",
+        "authority": "NTA_JEE",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 209.32,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "jee-correction-roman-mr",
+        "authority": "NTA_JEE",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 165.82,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "medical-quota-native-mr",
+        "authority": "MAHADBT",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 175.98,
+        "client_cpu_ms": 328.12,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "medical-quota-mixed-hi",
+        "authority": "MAHADBT",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 177.76,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "minority-freshers-roman-hi",
+        "authority": "MAHADBT",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 3,
+        "pool_rank": 3,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 164.75,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "minority-freshers-mixed-mr",
+        "authority": "MAHADBT",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 4,
+        "pool_rank": 4,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 187.73,
+        "client_cpu_ms": 312.5,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "obc-girls-attendance-roman-mr",
+        "authority": "MAHADBT",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 170.6,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "obc-girls-attendance-english",
+        "authority": "MAHADBT",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 161.7,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "obc-fees-cap-mixed-hi",
+        "authority": "MAHADBT",
+        "form": "mixed-hi",
+        "document_rank": 2,
+        "passage_rank": 4,
+        "pool_rank": 4,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 260.1,
+        "client_cpu_ms": 421.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "obc-fees-cap-native-hi",
+        "authority": "MAHADBT",
+        "form": "native-hi",
+        "document_rank": 2,
+        "passage_rank": 7,
+        "pool_rank": 7,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 252.56,
+        "client_cpu_ms": 343.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "minority-location-mixed-mr",
+        "authority": "MAHADBT",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 198.56,
+        "client_cpu_ms": 328.12,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "minority-location-native-mr",
+        "authority": "MAHADBT",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 204.75,
+        "client_cpu_ms": 328.12,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "medical-renewal-english",
+        "authority": "MAHADBT",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 219.78,
+        "client_cpu_ms": 312.5,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "medical-renewal-roman-hi",
+        "authority": "MAHADBT",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 211.88,
+        "client_cpu_ms": 343.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "obc-girls-stipend-native-hi",
+        "authority": "MAHADBT",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 208.08,
+        "client_cpu_ms": 359.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "obc-girls-stipend-roman-mr",
+        "authority": "MAHADBT",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 187.78,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "fra-me23-native-mr",
+        "authority": "MAHA_FRA",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 23.42,
+        "client_cpu_ms": 0.0,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "fra-me23-mixed-hi",
+        "authority": "MAHA_FRA",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 20.15,
+        "client_cpu_ms": 0.0,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "fra-btech24-roman-hi",
+        "authority": "MAHA_FRA",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 21.24,
+        "client_cpu_ms": 0.0,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "fra-btech24-mixed-mr",
+        "authority": "MAHA_FRA",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 20.04,
+        "client_cpu_ms": 0.0,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "fra-mba25-roman-mr",
+        "authority": "MAHA_FRA",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 25.19,
+        "client_cpu_ms": 15.62,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "fra-mba25-english",
+        "authority": "MAHA_FRA",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 20.46,
+        "client_cpu_ms": 0.0,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "fra-me26-mixed-hi",
+        "authority": "MAHA_FRA",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 20.91,
+        "client_cpu_ms": 15.62,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "fra-me26-native-hi",
+        "authority": "MAHA_FRA",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 24.58,
+        "client_cpu_ms": 0.0,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "fra-mba23-mixed-mr",
+        "authority": "MAHA_FRA",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 34.92,
+        "client_cpu_ms": 0.0,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "fra-mba23-native-mr",
+        "authority": "MAHA_FRA",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 27.6,
+        "client_cpu_ms": 31.25,
+        "trace": {
+          "decision": "exact_row"
+        }
+      }
+    ],
+    "changes": {
+      "document_rank-5": {
+        "gained": [
+          "library-phone-roman-mr",
+          "mechanical-reading-roman-mr",
+          "library-tools-mixed-mr",
+          "library-tools-native-mr",
+          "library-founding-roman-mr",
+          "guidance-individual-native-mr",
+          "design-relaxation-native-hi",
+          "nursing-penalty-native-mr",
+          "engineering-centre-english",
+          "engineering-centre-roman-hi",
+          "engineering-refund-native-hi",
+          "engineering-refund-roman-mr",
+          "jee-coordinate-native-hi",
+          "jee-application-native-mr",
+          "minority-freshers-roman-hi",
+          "obc-girls-attendance-roman-mr",
+          "obc-fees-cap-native-hi",
+          "minority-location-native-mr",
+          "obc-girls-stipend-roman-mr",
+          "fra-me23-native-mr",
+          "fra-mba25-roman-mr",
+          "fra-mba25-english",
+          "fra-mba23-native-mr"
+        ],
+        "lost": []
+      },
+      "passage_rank-24": {
+        "gained": [
+          "library-phone-roman-mr",
+          "hostel-solar-native-mr",
+          "mechanical-reading-roman-mr",
+          "library-tools-mixed-mr",
+          "library-tools-native-mr",
+          "library-founding-roman-mr",
+          "guidance-individual-native-mr",
+          "mba-duration-roman-hi",
+          "mca-nationality-roman-mr",
+          "design-relaxation-native-hi",
+          "nursing-penalty-native-mr",
+          "engineering-centre-english",
+          "engineering-centre-roman-hi",
+          "engineering-refund-native-hi",
+          "engineering-refund-roman-mr",
+          "jee-post-roman-hi",
+          "jee-post-mixed-mr",
+          "jee-login-roman-mr",
+          "jee-coordinate-native-hi",
+          "jee-application-mixed-mr",
+          "jee-application-native-mr",
+          "minority-freshers-roman-hi",
+          "obc-girls-attendance-roman-mr",
+          "obc-fees-cap-mixed-hi",
+          "obc-fees-cap-native-hi",
+          "minority-location-native-mr",
+          "obc-girls-stipend-native-hi",
+          "obc-girls-stipend-roman-mr",
+          "fra-me23-native-mr",
+          "fra-mba25-roman-mr",
+          "fra-mba25-english",
+          "fra-mba23-native-mr"
+        ],
+        "lost": []
+      },
+      "passage_rank-5": {
+        "gained": [
+          "library-phone-roman-mr",
+          "hostel-solar-native-mr",
+          "mechanical-reading-roman-mr",
+          "library-tools-mixed-mr",
+          "library-tools-native-mr",
+          "electrical-nep-roman-hi",
+          "library-founding-roman-mr",
+          "guidance-individual-native-mr",
+          "mca-nationality-roman-mr",
+          "design-relaxation-native-hi",
+          "nursing-penalty-native-mr",
+          "engineering-centre-english",
+          "engineering-centre-roman-hi",
+          "engineering-refund-native-hi",
+          "engineering-refund-roman-mr",
+          "mca-venue-native-mr",
+          "jee-post-roman-hi",
+          "jee-post-mixed-mr",
+          "jee-login-roman-mr",
+          "jee-coordinate-mixed-hi",
+          "jee-coordinate-native-hi",
+          "jee-application-mixed-mr",
+          "jee-application-native-mr",
+          "jee-correction-roman-mr",
+          "medical-quota-native-mr",
+          "minority-freshers-roman-hi",
+          "minority-freshers-mixed-mr",
+          "obc-girls-attendance-roman-mr",
+          "obc-fees-cap-mixed-hi",
+          "minority-location-native-mr",
+          "medical-renewal-roman-hi",
+          "obc-girls-stipend-native-hi",
+          "obc-girls-stipend-roman-mr",
+          "fra-me23-native-mr",
+          "fra-mba25-roman-mr",
+          "fra-mba25-english",
+          "fra-mba23-native-mr"
+        ],
+        "lost": []
+      },
+      "pool_rank-100000": {
+        "gained": [
+          "hostel-solar-native-mr",
+          "library-founding-roman-mr",
+          "guidance-individual-native-mr",
+          "nursing-penalty-native-mr",
+          "engineering-centre-english",
+          "engineering-centre-roman-hi",
+          "engineering-refund-native-hi",
+          "engineering-refund-roman-mr",
+          "jee-post-roman-hi",
+          "jee-post-mixed-mr",
+          "jee-login-roman-mr",
+          "jee-coordinate-native-hi",
+          "jee-application-native-mr",
+          "minority-freshers-roman-hi",
+          "obc-girls-attendance-roman-mr",
+          "obc-fees-cap-mixed-hi",
+          "obc-fees-cap-native-hi",
+          "obc-girls-stipend-roman-mr",
+          "fra-me23-native-mr",
+          "fra-mba25-roman-mr",
+          "fra-mba25-english",
+          "fra-mba23-native-mr"
+        ],
+        "lost": []
+      }
+    }
+  },
+  "paired_family_both_at_5": 33,
+  "ablations": {
+    "raw": {
+      "scores": {
+        "doc30": 68,
+        "doc5": 60,
+        "package": 47,
+        "p1": 33,
+        "p5": 43,
+        "cases": 70,
+        "pool": 67,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "delta_vs_full": {
+        "document_rank-5": {
+          "gained": [],
+          "lost": [
+            "library-founding-roman-mr",
+            "guidance-individual-native-mr",
+            "nursing-penalty-native-mr",
+            "engineering-refund-roman-mr",
+            "mca-venue-native-mr",
+            "jee-coordinate-native-hi",
+            "jee-application-native-mr",
+            "jee-correction-native-hi",
+            "medical-quota-native-mr",
+            "obc-fees-cap-native-hi"
+          ]
+        },
+        "passage_rank-24": {
+          "gained": [],
+          "lost": [
+            "library-founding-roman-mr",
+            "guidance-individual-native-mr",
+            "mba-duration-mixed-mr",
+            "design-relaxation-native-hi",
+            "nursing-penalty-native-mr",
+            "engineering-centre-roman-hi",
+            "engineering-refund-native-hi",
+            "engineering-refund-roman-mr",
+            "mca-venue-native-mr",
+            "mca-venue-mixed-hi",
+            "jee-login-roman-mr",
+            "jee-coordinate-native-hi",
+            "jee-application-native-mr",
+            "jee-correction-native-hi",
+            "medical-quota-native-mr",
+            "minority-freshers-roman-hi",
+            "obc-girls-attendance-roman-mr",
+            "obc-fees-cap-native-hi",
+            "minority-location-mixed-mr",
+            "minority-location-native-mr",
+            "medical-renewal-roman-hi",
+            "obc-girls-stipend-native-hi",
+            "obc-girls-stipend-roman-mr"
+          ]
+        },
+        "passage_rank-5": {
+          "gained": [
+            "mba-duration-roman-hi"
+          ],
+          "lost": [
+            "library-founding-roman-mr",
+            "guidance-individual-native-mr",
+            "mba-duration-mixed-mr",
+            "mca-nationality-roman-mr",
+            "design-relaxation-native-hi",
+            "nursing-penalty-native-mr",
+            "engineering-centre-roman-hi",
+            "engineering-refund-native-hi",
+            "engineering-refund-roman-mr",
+            "mca-venue-native-mr",
+            "mca-venue-mixed-hi",
+            "jee-post-roman-hi",
+            "jee-login-roman-mr",
+            "jee-coordinate-native-hi",
+            "jee-application-mixed-mr",
+            "jee-application-native-mr",
+            "jee-correction-native-hi",
+            "medical-quota-native-mr",
+            "minority-freshers-roman-hi",
+            "minority-freshers-mixed-mr",
+            "obc-girls-attendance-roman-mr",
+            "minority-location-mixed-mr",
+            "minority-location-native-mr",
+            "medical-renewal-roman-hi",
+            "obc-girls-stipend-native-hi",
+            "obc-girls-stipend-roman-mr"
+          ]
+        },
+        "pool_rank-100000": {
+          "gained": [],
+          "lost": [
+            "library-founding-roman-mr",
+            "guidance-individual-native-mr",
+            "jee-application-native-mr"
+          ]
+        }
+      }
+    },
+    "no_metadata": {
+      "scores": {
+        "doc30": 67,
+        "doc5": 62,
+        "package": 66,
+        "p1": 38,
+        "p5": 55,
+        "cases": 70,
+        "pool": 70,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "delta_vs_full": {
+        "document_rank-5": {
+          "gained": [],
+          "lost": [
+            "guidance-workshops-roman-hi",
+            "mca-nationality-roman-mr",
+            "medical-quota-native-mr",
+            "minority-freshers-mixed-mr",
+            "obc-fees-cap-native-hi",
+            "minority-location-mixed-mr",
+            "minority-location-native-mr",
+            "medical-renewal-english"
+          ]
+        },
+        "passage_rank-24": {
+          "gained": [],
+          "lost": [
+            "medical-quota-native-mr",
+            "minority-freshers-mixed-mr",
+            "minority-location-native-mr",
+            "medical-renewal-english"
+          ]
+        },
+        "passage_rank-5": {
+          "gained": [],
+          "lost": [
+            "guidance-workshops-roman-hi",
+            "hostel-sports-mixed-hi",
+            "mca-nationality-roman-mr",
+            "nursing-penalty-native-mr",
+            "engineering-centre-english",
+            "mca-venue-native-mr",
+            "medical-quota-native-mr",
+            "minority-freshers-roman-hi",
+            "minority-freshers-mixed-mr",
+            "obc-fees-cap-mixed-hi",
+            "minority-location-mixed-mr",
+            "minority-location-native-mr",
+            "medical-renewal-english"
+          ]
+        },
+        "pool_rank-100000": {
+          "gained": [],
+          "lost": []
+        }
+      }
+    },
+    "global": {
+      "scores": {
+        "doc30": 70,
+        "doc5": 70,
+        "package": 69,
+        "p1": 49,
+        "p5": 68,
+        "cases": 70,
+        "pool": 69,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "delta_vs_full": {
+        "document_rank-5": {
+          "gained": [],
+          "lost": []
+        },
+        "passage_rank-24": {
+          "gained": [],
+          "lost": [
+            "obc-fees-cap-native-hi"
+          ]
+        },
+        "passage_rank-5": {
+          "gained": [],
+          "lost": []
+        },
+        "pool_rank-100000": {
+          "gained": [],
+          "lost": [
+            "obc-fees-cap-native-hi"
+          ]
+        }
+      }
+    },
+    "no_clause": {
+      "scores": {
+        "doc30": 70,
+        "doc5": 70,
+        "package": 66,
+        "p1": 45,
+        "p5": 58,
+        "cases": 70,
+        "pool": 70,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "delta_vs_full": {
+        "document_rank-5": {
+          "gained": [],
+          "lost": []
+        },
+        "passage_rank-24": {
+          "gained": [],
+          "lost": [
+            "mba-duration-roman-hi",
+            "mba-duration-mixed-mr",
+            "jee-coordinate-mixed-hi",
+            "obc-fees-cap-native-hi"
+          ]
+        },
+        "passage_rank-5": {
+          "gained": [],
+          "lost": [
+            "mba-duration-mixed-mr",
+            "engineering-centre-english",
+            "engineering-centre-roman-hi",
+            "mca-venue-native-mr",
+            "jee-coordinate-mixed-hi",
+            "jee-coordinate-native-hi",
+            "minority-freshers-mixed-mr",
+            "obc-fees-cap-mixed-hi",
+            "minority-location-mixed-mr",
+            "medical-renewal-english"
+          ]
+        },
+        "pool_rank-100000": {
+          "gained": [],
+          "lost": []
+        }
+      }
+    }
+  },
+  "snapshot_matches": true,
+  "pool_after": 0,
+  "runs": {
+    "sequential-1": {
+      "previous": {
+        "passed": 19,
+        "total": 19,
+        "median_ms": 181.06,
+        "p95_ms": 8581.77,
+        "max_ms": 10091.8,
+        "retrieval_calls": 24,
+        "completed_calls": 24,
+        "statement_timeout": 0,
+        "connection_failure": 0,
+        "pool_timeout": 0,
+        "retrieval_deadline": 0
+      },
+      "passed": 19,
+      "signature_changes": [],
+      "pool_after": 0,
+      "selector_ms": {
+        "median": 137.18,
+        "p95": 292.04
+      },
+      "cases": [
+        {
+          "id": "documents-36",
+          "status": "available",
+          "candidate_ms": 254.29,
+          "prior_ms": 2673.95,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "0685d01695db5d4c010cb18741d3003f5b99129bd9ee9f7ec8a975dd109f879a"
+        },
+        {
+          "id": "grounding-12",
+          "status": "available",
+          "candidate_ms": 296.88,
+          "prior_ms": 6996.16,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "5cc3ccb2209a29240d1b5e4587bcc3709eda4f9c10a8852883372a2787506630"
+        },
+        {
+          "id": "grounding-22",
+          "status": "available",
+          "candidate_ms": 197.21,
+          "prior_ms": 1884.03,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "bc66a694f2c4ebbc0ac73193bb7cf955f9139f91526a0099ad1b7eadd63b1ab4"
+        },
+        {
+          "id": "grounding-30",
+          "status": "available",
+          "candidate_ms": 264.48,
+          "prior_ms": 8413.99,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "caec3ce31c90368e0c50041be6a2239509748e348a483f48200e0f70922da9f8"
+        },
+        {
+          "id": "grounding-37",
+          "status": "available",
+          "candidate_ms": 291.5,
+          "prior_ms": 10091.8,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "7bed67c19eabcf8f7cb88962fa9a4173da0f2106deef13d2fc7aae6e979ef1e1"
+        },
+        {
+          "id": "exact",
+          "status": "structured_lookup_required",
+          "candidate_ms": 0.07,
+          "prior_ms": 17.89,
+          "results": 0,
+          "decision": null,
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "583335c05017a04ebc254078d5387a9f5d169dd0b1817a246de3353ce8b8dbff"
+        },
+        {
+          "id": "future",
+          "status": "structured_lookup_required",
+          "candidate_ms": 0.09,
+          "prior_ms": 15.66,
+          "results": 0,
+          "decision": null,
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f85eed35fb64c7ea3ab17e525c606352535913432d1e798c0f47de792cebc4f5"
+        },
+        {
+          "id": "keyword",
+          "status": "available",
+          "candidate_ms": 125.61,
+          "prior_ms": 132.95,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "34120341215b195168f0f9cf5cdb2bf5eecfa509ae5e7832beff9385e1816900"
+        },
+        {
+          "id": "semantic",
+          "status": "available",
+          "candidate_ms": 129.29,
+          "prior_ms": 181.06,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "ab82bcf9a25cb846c0aee920ee0dad61ed1eed973240fd1abec4a194410662a3"
+        },
+        {
+          "id": "hybrid",
+          "status": "available",
+          "candidate_ms": 147.26,
+          "prior_ms": 280.67,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f00b462139f5993e6f643fe38b3950118d73d711d4b5e8017a216d9a5f0e5d7e"
+        },
+        {
+          "id": "repeat",
+          "status": "available",
+          "candidate_ms": 133.48,
+          "prior_ms": 300.26,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f00b462139f5993e6f643fe38b3950118d73d711d4b5e8017a216d9a5f0e5d7e"
+        },
+        {
+          "id": "no-evidence",
+          "status": "available",
+          "candidate_ms": 161.66,
+          "prior_ms": 18.76,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "d63ac681837812f54ff9eeaaaf3b5fbd5bebcb9f4c6c83ba9f039d6db4d7ee7c"
+        },
+        {
+          "id": "catalog",
+          "status": "available",
+          "candidate_ms": 152.41,
+          "prior_ms": 424.39,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "516353aea4e59cef8acd5bc9bed21c369eff1c9b3201239e20062a048b6e5fa1"
+        },
+        {
+          "id": "pinned",
+          "status": "available",
+          "candidate_ms": 136.51,
+          "prior_ms": 33.69,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "e012717aee212f4023864e90572361b2533af2b8f8f95b8f107d87ffb1dc3f02"
+        },
+        {
+          "id": "english",
+          "status": "available",
+          "candidate_ms": 137.18,
+          "prior_ms": 36.69,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "2f34ce9a4041abf7c6ea914744c67bc9347f947907722b72d9b651de19ed43fd"
+        },
+        {
+          "id": "native-hi",
+          "status": "available",
+          "candidate_ms": 136.05,
+          "prior_ms": 40.67,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "0ac845d929cea9b15d4172b2166e1e50c296726104c883d0806598c4b407376d"
+        },
+        {
+          "id": "native-mr",
+          "status": "available",
+          "candidate_ms": 133.36,
+          "prior_ms": 38.12,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "aac0d81e9c78b596d15338de58844d22bfe3d10468ef51833f684c4a4477c772"
+        },
+        {
+          "id": "roman-hi",
+          "status": "available",
+          "candidate_ms": 152.17,
+          "prior_ms": 38.84,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "c6773f85989b2c5806604e4038f388d6764ea7f180537df1b996a8363582cb54"
+        },
+        {
+          "id": "roman-mr",
+          "status": "available",
+          "candidate_ms": 137.07,
+          "prior_ms": 439.97,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "69e1f8cfe4158f7b572b3fe7bf9516be3befb913ae41aa2b26da0c1f6dc025c8"
+        }
+      ]
+    },
+    "sequential-2": {
+      "previous": {
+        "passed": 19,
+        "total": 19,
+        "median_ms": 141.66,
+        "p95_ms": 8021.3,
+        "max_ms": 8196.79,
+        "retrieval_calls": 24,
+        "completed_calls": 24,
+        "statement_timeout": 0,
+        "connection_failure": 0,
+        "pool_timeout": 0,
+        "retrieval_deadline": 0
+      },
+      "passed": 19,
+      "signature_changes": [],
+      "pool_after": 0,
+      "selector_ms": {
+        "median": 138.43,
+        "p95": 305.12
+      },
+      "cases": [
+        {
+          "id": "documents-36",
+          "status": "available",
+          "candidate_ms": 188.74,
+          "prior_ms": 2159.7,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "0685d01695db5d4c010cb18741d3003f5b99129bd9ee9f7ec8a975dd109f879a"
+        },
+        {
+          "id": "grounding-12",
+          "status": "available",
+          "candidate_ms": 432.53,
+          "prior_ms": 8196.79,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "5cc3ccb2209a29240d1b5e4587bcc3709eda4f9c10a8852883372a2787506630"
+        },
+        {
+          "id": "grounding-22",
+          "status": "available",
+          "candidate_ms": 234.24,
+          "prior_ms": 1830.34,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "bc66a694f2c4ebbc0ac73193bb7cf955f9139f91526a0099ad1b7eadd63b1ab4"
+        },
+        {
+          "id": "grounding-30",
+          "status": "available",
+          "candidate_ms": 231.66,
+          "prior_ms": 5990.26,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "caec3ce31c90368e0c50041be6a2239509748e348a483f48200e0f70922da9f8"
+        },
+        {
+          "id": "grounding-37",
+          "status": "available",
+          "candidate_ms": 290.96,
+          "prior_ms": 8001.8,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "7bed67c19eabcf8f7cb88962fa9a4173da0f2106deef13d2fc7aae6e979ef1e1"
+        },
+        {
+          "id": "exact",
+          "status": "structured_lookup_required",
+          "candidate_ms": 0.09,
+          "prior_ms": 18.37,
+          "results": 0,
+          "decision": null,
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "583335c05017a04ebc254078d5387a9f5d169dd0b1817a246de3353ce8b8dbff"
+        },
+        {
+          "id": "future",
+          "status": "structured_lookup_required",
+          "candidate_ms": 0.11,
+          "prior_ms": 17.53,
+          "results": 0,
+          "decision": null,
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f85eed35fb64c7ea3ab17e525c606352535913432d1e798c0f47de792cebc4f5"
+        },
+        {
+          "id": "keyword",
+          "status": "available",
+          "candidate_ms": 130.99,
+          "prior_ms": 139.38,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "34120341215b195168f0f9cf5cdb2bf5eecfa509ae5e7832beff9385e1816900"
+        },
+        {
+          "id": "semantic",
+          "status": "available",
+          "candidate_ms": 127.16,
+          "prior_ms": 141.66,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "ab82bcf9a25cb846c0aee920ee0dad61ed1eed973240fd1abec4a194410662a3"
+        },
+        {
+          "id": "hybrid",
+          "status": "available",
+          "candidate_ms": 135.37,
+          "prior_ms": 300.16,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f00b462139f5993e6f643fe38b3950118d73d711d4b5e8017a216d9a5f0e5d7e"
+        },
+        {
+          "id": "repeat",
+          "status": "available",
+          "candidate_ms": 128.81,
+          "prior_ms": 270.08,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f00b462139f5993e6f643fe38b3950118d73d711d4b5e8017a216d9a5f0e5d7e"
+        },
+        {
+          "id": "no-evidence",
+          "status": "available",
+          "candidate_ms": 156.38,
+          "prior_ms": 16.13,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "d63ac681837812f54ff9eeaaaf3b5fbd5bebcb9f4c6c83ba9f039d6db4d7ee7c"
+        },
+        {
+          "id": "catalog",
+          "status": "available",
+          "candidate_ms": 132.28,
+          "prior_ms": 420.57,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "516353aea4e59cef8acd5bc9bed21c369eff1c9b3201239e20062a048b6e5fa1"
+        },
+        {
+          "id": "pinned",
+          "status": "available",
+          "candidate_ms": 139.92,
+          "prior_ms": 31.29,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "e012717aee212f4023864e90572361b2533af2b8f8f95b8f107d87ffb1dc3f02"
+        },
+        {
+          "id": "english",
+          "status": "available",
+          "candidate_ms": 128.16,
+          "prior_ms": 35.73,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "2f34ce9a4041abf7c6ea914744c67bc9347f947907722b72d9b651de19ed43fd"
+        },
+        {
+          "id": "native-hi",
+          "status": "available",
+          "candidate_ms": 133.68,
+          "prior_ms": 33.29,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "0ac845d929cea9b15d4172b2166e1e50c296726104c883d0806598c4b407376d"
+        },
+        {
+          "id": "native-mr",
+          "status": "available",
+          "candidate_ms": 138.43,
+          "prior_ms": 33.33,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "aac0d81e9c78b596d15338de58844d22bfe3d10468ef51833f684c4a4477c772"
+        },
+        {
+          "id": "roman-hi",
+          "status": "available",
+          "candidate_ms": 184.5,
+          "prior_ms": 38.88,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "c6773f85989b2c5806604e4038f388d6764ea7f180537df1b996a8363582cb54"
+        },
+        {
+          "id": "roman-mr",
+          "status": "available",
+          "candidate_ms": 144.17,
+          "prior_ms": 439.47,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "69e1f8cfe4158f7b572b3fe7bf9516be3befb913ae41aa2b26da0c1f6dc025c8"
+        }
+      ]
+    },
+    "sequential-3": {
+      "previous": {
+        "passed": 19,
+        "total": 19,
+        "median_ms": 147.83,
+        "p95_ms": 9282.9,
+        "max_ms": 15250.92,
+        "retrieval_calls": 24,
+        "completed_calls": 24,
+        "statement_timeout": 0,
+        "connection_failure": 0,
+        "pool_timeout": 0,
+        "retrieval_deadline": 0
+      },
+      "passed": 19,
+      "signature_changes": [],
+      "pool_after": 0,
+      "selector_ms": {
+        "median": 161.4,
+        "p95": 277.47
+      },
+      "cases": [
+        {
+          "id": "documents-36",
+          "status": "available",
+          "candidate_ms": 225.36,
+          "prior_ms": 1685.82,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "0685d01695db5d4c010cb18741d3003f5b99129bd9ee9f7ec8a975dd109f879a"
+        },
+        {
+          "id": "grounding-12",
+          "status": "available",
+          "candidate_ms": 272.51,
+          "prior_ms": 5911.79,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "5cc3ccb2209a29240d1b5e4587bcc3709eda4f9c10a8852883372a2787506630"
+        },
+        {
+          "id": "grounding-22",
+          "status": "available",
+          "candidate_ms": 202.51,
+          "prior_ms": 1874.35,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "bc66a694f2c4ebbc0ac73193bb7cf955f9139f91526a0099ad1b7eadd63b1ab4"
+        },
+        {
+          "id": "grounding-30",
+          "status": "available",
+          "candidate_ms": 322.09,
+          "prior_ms": 8619.79,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "caec3ce31c90368e0c50041be6a2239509748e348a483f48200e0f70922da9f8"
+        },
+        {
+          "id": "grounding-37",
+          "status": "available",
+          "candidate_ms": 268.39,
+          "prior_ms": 15250.92,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "7bed67c19eabcf8f7cb88962fa9a4173da0f2106deef13d2fc7aae6e979ef1e1"
+        },
+        {
+          "id": "exact",
+          "status": "structured_lookup_required",
+          "candidate_ms": 0.12,
+          "prior_ms": 17.74,
+          "results": 0,
+          "decision": null,
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "583335c05017a04ebc254078d5387a9f5d169dd0b1817a246de3353ce8b8dbff"
+        },
+        {
+          "id": "future",
+          "status": "structured_lookup_required",
+          "candidate_ms": 0.08,
+          "prior_ms": 17.09,
+          "results": 0,
+          "decision": null,
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f85eed35fb64c7ea3ab17e525c606352535913432d1e798c0f47de792cebc4f5"
+        },
+        {
+          "id": "keyword",
+          "status": "available",
+          "candidate_ms": 139.45,
+          "prior_ms": 131.94,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "34120341215b195168f0f9cf5cdb2bf5eecfa509ae5e7832beff9385e1816900"
+        },
+        {
+          "id": "semantic",
+          "status": "available",
+          "candidate_ms": 118.65,
+          "prior_ms": 147.83,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "ab82bcf9a25cb846c0aee920ee0dad61ed1eed973240fd1abec4a194410662a3"
+        },
+        {
+          "id": "hybrid",
+          "status": "available",
+          "candidate_ms": 126.21,
+          "prior_ms": 220.87,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f00b462139f5993e6f643fe38b3950118d73d711d4b5e8017a216d9a5f0e5d7e"
+        },
+        {
+          "id": "repeat",
+          "status": "available",
+          "candidate_ms": 149.26,
+          "prior_ms": 233.37,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f00b462139f5993e6f643fe38b3950118d73d711d4b5e8017a216d9a5f0e5d7e"
+        },
+        {
+          "id": "no-evidence",
+          "status": "available",
+          "candidate_ms": 161.4,
+          "prior_ms": 18.0,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "d63ac681837812f54ff9eeaaaf3b5fbd5bebcb9f4c6c83ba9f039d6db4d7ee7c"
+        },
+        {
+          "id": "catalog",
+          "status": "available",
+          "candidate_ms": 127.71,
+          "prior_ms": 346.61,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "516353aea4e59cef8acd5bc9bed21c369eff1c9b3201239e20062a048b6e5fa1"
+        },
+        {
+          "id": "pinned",
+          "status": "available",
+          "candidate_ms": 131.03,
+          "prior_ms": 36.91,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "e012717aee212f4023864e90572361b2533af2b8f8f95b8f107d87ffb1dc3f02"
+        },
+        {
+          "id": "english",
+          "status": "available",
+          "candidate_ms": 127.06,
+          "prior_ms": 35.34,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "2f34ce9a4041abf7c6ea914744c67bc9347f947907722b72d9b651de19ed43fd"
+        },
+        {
+          "id": "native-hi",
+          "status": "available",
+          "candidate_ms": 236.07,
+          "prior_ms": 53.71,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "0ac845d929cea9b15d4172b2166e1e50c296726104c883d0806598c4b407376d"
+        },
+        {
+          "id": "native-mr",
+          "status": "available",
+          "candidate_ms": 234.89,
+          "prior_ms": 64.16,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "aac0d81e9c78b596d15338de58844d22bfe3d10468ef51833f684c4a4477c772"
+        },
+        {
+          "id": "roman-hi",
+          "status": "available",
+          "candidate_ms": 199.46,
+          "prior_ms": 45.45,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "c6773f85989b2c5806604e4038f388d6764ea7f180537df1b996a8363582cb54"
+        },
+        {
+          "id": "roman-mr",
+          "status": "available",
+          "candidate_ms": 161.57,
+          "prior_ms": 469.96,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "69e1f8cfe4158f7b572b3fe7bf9516be3befb913ae41aa2b26da0c1f6dc025c8"
+        }
+      ]
+    },
+    "users-1": {
+      "previous": {
+        "passed": 19,
+        "total": 19,
+        "median_ms": 157.77,
+        "p95_ms": 10278.48,
+        "max_ms": 12224.27,
+        "retrieval_calls": 24,
+        "completed_calls": 24,
+        "statement_timeout": 0,
+        "connection_failure": 0,
+        "pool_timeout": 0,
+        "retrieval_deadline": 0
+      },
+      "passed": 19,
+      "signature_changes": [],
+      "pool_after": 0,
+      "selector_ms": {
+        "median": 157.85,
+        "p95": 295.36
+      },
+      "cases": [
+        {
+          "id": "documents-36",
+          "status": "available",
+          "candidate_ms": 157.85,
+          "prior_ms": 2320.08,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "0685d01695db5d4c010cb18741d3003f5b99129bd9ee9f7ec8a975dd109f879a"
+        },
+        {
+          "id": "grounding-12",
+          "status": "available",
+          "candidate_ms": 277.56,
+          "prior_ms": 5429.72,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "5cc3ccb2209a29240d1b5e4587bcc3709eda4f9c10a8852883372a2787506630"
+        },
+        {
+          "id": "grounding-22",
+          "status": "available",
+          "candidate_ms": 214.71,
+          "prior_ms": 3237.48,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "bc66a694f2c4ebbc0ac73193bb7cf955f9139f91526a0099ad1b7eadd63b1ab4"
+        },
+        {
+          "id": "grounding-30",
+          "status": "available",
+          "candidate_ms": 323.64,
+          "prior_ms": 10062.28,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "caec3ce31c90368e0c50041be6a2239509748e348a483f48200e0f70922da9f8"
+        },
+        {
+          "id": "grounding-37",
+          "status": "available",
+          "candidate_ms": 292.22,
+          "prior_ms": 12224.27,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "7bed67c19eabcf8f7cb88962fa9a4173da0f2106deef13d2fc7aae6e979ef1e1"
+        },
+        {
+          "id": "exact",
+          "status": "structured_lookup_required",
+          "candidate_ms": 0.12,
+          "prior_ms": 23.69,
+          "results": 0,
+          "decision": null,
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "583335c05017a04ebc254078d5387a9f5d169dd0b1817a246de3353ce8b8dbff"
+        },
+        {
+          "id": "future",
+          "status": "structured_lookup_required",
+          "candidate_ms": 0.09,
+          "prior_ms": 19.33,
+          "results": 0,
+          "decision": null,
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f85eed35fb64c7ea3ab17e525c606352535913432d1e798c0f47de792cebc4f5"
+        },
+        {
+          "id": "keyword",
+          "status": "available",
+          "candidate_ms": 191.06,
+          "prior_ms": 147.47,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "34120341215b195168f0f9cf5cdb2bf5eecfa509ae5e7832beff9385e1816900"
+        },
+        {
+          "id": "semantic",
+          "status": "available",
+          "candidate_ms": 138.29,
+          "prior_ms": 157.77,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "ab82bcf9a25cb846c0aee920ee0dad61ed1eed973240fd1abec4a194410662a3"
+        },
+        {
+          "id": "hybrid",
+          "status": "available",
+          "candidate_ms": 142.54,
+          "prior_ms": 344.74,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f00b462139f5993e6f643fe38b3950118d73d711d4b5e8017a216d9a5f0e5d7e"
+        },
+        {
+          "id": "repeat",
+          "status": "available",
+          "candidate_ms": 152.8,
+          "prior_ms": 286.57,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f00b462139f5993e6f643fe38b3950118d73d711d4b5e8017a216d9a5f0e5d7e"
+        },
+        {
+          "id": "no-evidence",
+          "status": "available",
+          "candidate_ms": 206.31,
+          "prior_ms": 22.08,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "d63ac681837812f54ff9eeaaaf3b5fbd5bebcb9f4c6c83ba9f039d6db4d7ee7c"
+        },
+        {
+          "id": "catalog",
+          "status": "available",
+          "candidate_ms": 162.62,
+          "prior_ms": 561.11,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "516353aea4e59cef8acd5bc9bed21c369eff1c9b3201239e20062a048b6e5fa1"
+        },
+        {
+          "id": "pinned",
+          "status": "available",
+          "candidate_ms": 160.48,
+          "prior_ms": 41.56,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "e012717aee212f4023864e90572361b2533af2b8f8f95b8f107d87ffb1dc3f02"
+        },
+        {
+          "id": "english",
+          "status": "available",
+          "candidate_ms": 148.37,
+          "prior_ms": 51.38,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "2f34ce9a4041abf7c6ea914744c67bc9347f947907722b72d9b651de19ed43fd"
+        },
+        {
+          "id": "native-hi",
+          "status": "available",
+          "candidate_ms": 175.52,
+          "prior_ms": 56.91,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "0ac845d929cea9b15d4172b2166e1e50c296726104c883d0806598c4b407376d"
+        },
+        {
+          "id": "native-mr",
+          "status": "available",
+          "candidate_ms": 133.67,
+          "prior_ms": 47.38,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "aac0d81e9c78b596d15338de58844d22bfe3d10468ef51833f684c4a4477c772"
+        },
+        {
+          "id": "roman-hi",
+          "status": "available",
+          "candidate_ms": 145.45,
+          "prior_ms": 33.47,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "c6773f85989b2c5806604e4038f388d6764ea7f180537df1b996a8363582cb54"
+        },
+        {
+          "id": "roman-mr",
+          "status": "available",
+          "candidate_ms": 135.72,
+          "prior_ms": 429.16,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "69e1f8cfe4158f7b572b3fe7bf9516be3befb913ae41aa2b26da0c1f6dc025c8"
+        }
+      ]
+    },
+    "users-3": {
+      "previous": {
+        "passed": 19,
+        "total": 19,
+        "median_ms": 365.14,
+        "p95_ms": 23422.32,
+        "max_ms": 24155.94,
+        "retrieval_calls": 24,
+        "completed_calls": 24,
+        "statement_timeout": 0,
+        "connection_failure": 0,
+        "pool_timeout": 0,
+        "retrieval_deadline": 0
+      },
+      "passed": 19,
+      "signature_changes": [],
+      "pool_after": 0,
+      "selector_ms": {
+        "median": 252.93,
+        "p95": 430.26
+      },
+      "cases": [
+        {
+          "id": "documents-36",
+          "status": "available",
+          "candidate_ms": 189.78,
+          "prior_ms": 1817.75,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "0685d01695db5d4c010cb18741d3003f5b99129bd9ee9f7ec8a975dd109f879a"
+        },
+        {
+          "id": "grounding-12",
+          "status": "available",
+          "candidate_ms": 718.96,
+          "prior_ms": 18780.36,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "5cc3ccb2209a29240d1b5e4587bcc3709eda4f9c10a8852883372a2787506630"
+        },
+        {
+          "id": "grounding-22",
+          "status": "available",
+          "candidate_ms": 334.61,
+          "prior_ms": 6267.86,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "bc66a694f2c4ebbc0ac73193bb7cf955f9139f91526a0099ad1b7eadd63b1ab4"
+        },
+        {
+          "id": "grounding-30",
+          "status": "available",
+          "candidate_ms": 332.75,
+          "prior_ms": 24155.94,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "caec3ce31c90368e0c50041be6a2239509748e348a483f48200e0f70922da9f8"
+        },
+        {
+          "id": "grounding-37",
+          "status": "available",
+          "candidate_ms": 287.17,
+          "prior_ms": 23340.81,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "7bed67c19eabcf8f7cb88962fa9a4173da0f2106deef13d2fc7aae6e979ef1e1"
+        },
+        {
+          "id": "exact",
+          "status": "structured_lookup_required",
+          "candidate_ms": 0.25,
+          "prior_ms": 42.92,
+          "results": 0,
+          "decision": null,
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "583335c05017a04ebc254078d5387a9f5d169dd0b1817a246de3353ce8b8dbff"
+        },
+        {
+          "id": "future",
+          "status": "structured_lookup_required",
+          "candidate_ms": 0.15,
+          "prior_ms": 29.15,
+          "results": 0,
+          "decision": null,
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f85eed35fb64c7ea3ab17e525c606352535913432d1e798c0f47de792cebc4f5"
+        },
+        {
+          "id": "keyword",
+          "status": "available",
+          "candidate_ms": 331.7,
+          "prior_ms": 279.82,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "34120341215b195168f0f9cf5cdb2bf5eecfa509ae5e7832beff9385e1816900"
+        },
+        {
+          "id": "semantic",
+          "status": "available",
+          "candidate_ms": 252.93,
+          "prior_ms": 365.14,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "ab82bcf9a25cb846c0aee920ee0dad61ed1eed973240fd1abec4a194410662a3"
+        },
+        {
+          "id": "hybrid",
+          "status": "available",
+          "candidate_ms": 259.6,
+          "prior_ms": 581.27,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f00b462139f5993e6f643fe38b3950118d73d711d4b5e8017a216d9a5f0e5d7e"
+        },
+        {
+          "id": "repeat",
+          "status": "available",
+          "candidate_ms": 314.53,
+          "prior_ms": 576.55,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f00b462139f5993e6f643fe38b3950118d73d711d4b5e8017a216d9a5f0e5d7e"
+        },
+        {
+          "id": "no-evidence",
+          "status": "available",
+          "candidate_ms": 398.18,
+          "prior_ms": 162.29,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "d63ac681837812f54ff9eeaaaf3b5fbd5bebcb9f4c6c83ba9f039d6db4d7ee7c"
+        },
+        {
+          "id": "catalog",
+          "status": "available",
+          "candidate_ms": 211.83,
+          "prior_ms": 632.02,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "516353aea4e59cef8acd5bc9bed21c369eff1c9b3201239e20062a048b6e5fa1"
+        },
+        {
+          "id": "pinned",
+          "status": "available",
+          "candidate_ms": 191.04,
+          "prior_ms": 54.65,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "e012717aee212f4023864e90572361b2533af2b8f8f95b8f107d87ffb1dc3f02"
+        },
+        {
+          "id": "english",
+          "status": "available",
+          "candidate_ms": 196.48,
+          "prior_ms": 68.57,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "2f34ce9a4041abf7c6ea914744c67bc9347f947907722b72d9b651de19ed43fd"
+        },
+        {
+          "id": "native-hi",
+          "status": "available",
+          "candidate_ms": 188.83,
+          "prior_ms": 61.59,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "0ac845d929cea9b15d4172b2166e1e50c296726104c883d0806598c4b407376d"
+        },
+        {
+          "id": "native-mr",
+          "status": "available",
+          "candidate_ms": 231.06,
+          "prior_ms": 65.45,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "aac0d81e9c78b596d15338de58844d22bfe3d10468ef51833f684c4a4477c772"
+        },
+        {
+          "id": "roman-hi",
+          "status": "available",
+          "candidate_ms": 188.23,
+          "prior_ms": 53.98,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "c6773f85989b2c5806604e4038f388d6764ea7f180537df1b996a8363582cb54"
+        },
+        {
+          "id": "roman-mr",
+          "status": "available",
+          "candidate_ms": 285.1,
+          "prior_ms": 613.0,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "69e1f8cfe4158f7b572b3fe7bf9516be3befb913ae41aa2b26da0c1f6dc025c8"
+        }
+      ]
+    },
+    "users-5a": {
+      "previous": {
+        "passed": 19,
+        "total": 19,
+        "median_ms": 315.6,
+        "p95_ms": 20738.36,
+        "max_ms": 23592.58,
+        "retrieval_calls": 24,
+        "completed_calls": 24,
+        "statement_timeout": 0,
+        "connection_failure": 0,
+        "pool_timeout": 0,
+        "retrieval_deadline": 0
+      },
+      "passed": 19,
+      "signature_changes": [],
+      "pool_after": 0,
+      "selector_ms": {
+        "median": 207.48,
+        "p95": 388.08
+      },
+      "cases": [
+        {
+          "id": "documents-36",
+          "status": "available",
+          "candidate_ms": 365.57,
+          "prior_ms": 5798.0,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "0685d01695db5d4c010cb18741d3003f5b99129bd9ee9f7ec8a975dd109f879a"
+        },
+        {
+          "id": "grounding-12",
+          "status": "available",
+          "candidate_ms": 385.33,
+          "prior_ms": 14710.39,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "5cc3ccb2209a29240d1b5e4587bcc3709eda4f9c10a8852883372a2787506630"
+        },
+        {
+          "id": "grounding-22",
+          "status": "available",
+          "candidate_ms": 298.1,
+          "prior_ms": 4574.3,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "bc66a694f2c4ebbc0ac73193bb7cf955f9139f91526a0099ad1b7eadd63b1ab4"
+        },
+        {
+          "id": "grounding-30",
+          "status": "available",
+          "candidate_ms": 234.12,
+          "prior_ms": 20421.22,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "caec3ce31c90368e0c50041be6a2239509748e348a483f48200e0f70922da9f8"
+        },
+        {
+          "id": "grounding-37",
+          "status": "available",
+          "candidate_ms": 268.29,
+          "prior_ms": 23592.58,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "7bed67c19eabcf8f7cb88962fa9a4173da0f2106deef13d2fc7aae6e979ef1e1"
+        },
+        {
+          "id": "exact",
+          "status": "structured_lookup_required",
+          "candidate_ms": 0.25,
+          "prior_ms": 31.34,
+          "results": 0,
+          "decision": null,
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "583335c05017a04ebc254078d5387a9f5d169dd0b1817a246de3353ce8b8dbff"
+        },
+        {
+          "id": "future",
+          "status": "structured_lookup_required",
+          "candidate_ms": 0.11,
+          "prior_ms": 55.65,
+          "results": 0,
+          "decision": null,
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f85eed35fb64c7ea3ab17e525c606352535913432d1e798c0f47de792cebc4f5"
+        },
+        {
+          "id": "keyword",
+          "status": "available",
+          "candidate_ms": 207.48,
+          "prior_ms": 315.6,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "34120341215b195168f0f9cf5cdb2bf5eecfa509ae5e7832beff9385e1816900"
+        },
+        {
+          "id": "semantic",
+          "status": "available",
+          "candidate_ms": 182.94,
+          "prior_ms": 313.31,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "ab82bcf9a25cb846c0aee920ee0dad61ed1eed973240fd1abec4a194410662a3"
+        },
+        {
+          "id": "hybrid",
+          "status": "available",
+          "candidate_ms": 172.65,
+          "prior_ms": 568.28,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f00b462139f5993e6f643fe38b3950118d73d711d4b5e8017a216d9a5f0e5d7e"
+        },
+        {
+          "id": "repeat",
+          "status": "available",
+          "candidate_ms": 198.52,
+          "prior_ms": 670.14,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f00b462139f5993e6f643fe38b3950118d73d711d4b5e8017a216d9a5f0e5d7e"
+        },
+        {
+          "id": "no-evidence",
+          "status": "available",
+          "candidate_ms": 412.79,
+          "prior_ms": 96.45,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "d63ac681837812f54ff9eeaaaf3b5fbd5bebcb9f4c6c83ba9f039d6db4d7ee7c"
+        },
+        {
+          "id": "catalog",
+          "status": "available",
+          "candidate_ms": 169.13,
+          "prior_ms": 816.39,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "516353aea4e59cef8acd5bc9bed21c369eff1c9b3201239e20062a048b6e5fa1"
+        },
+        {
+          "id": "pinned",
+          "status": "available",
+          "candidate_ms": 186.09,
+          "prior_ms": 94.26,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "e012717aee212f4023864e90572361b2533af2b8f8f95b8f107d87ffb1dc3f02"
+        },
+        {
+          "id": "english",
+          "status": "available",
+          "candidate_ms": 233.44,
+          "prior_ms": 66.92,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "2f34ce9a4041abf7c6ea914744c67bc9347f947907722b72d9b651de19ed43fd"
+        },
+        {
+          "id": "native-hi",
+          "status": "available",
+          "candidate_ms": 210.69,
+          "prior_ms": 81.14,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "0ac845d929cea9b15d4172b2166e1e50c296726104c883d0806598c4b407376d"
+        },
+        {
+          "id": "native-mr",
+          "status": "available",
+          "candidate_ms": 170.62,
+          "prior_ms": 133.37,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "aac0d81e9c78b596d15338de58844d22bfe3d10468ef51833f684c4a4477c772"
+        },
+        {
+          "id": "roman-hi",
+          "status": "available",
+          "candidate_ms": 336.18,
+          "prior_ms": 70.23,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "c6773f85989b2c5806604e4038f388d6764ea7f180537df1b996a8363582cb54"
+        },
+        {
+          "id": "roman-mr",
+          "status": "available",
+          "candidate_ms": 169.02,
+          "prior_ms": 650.94,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "69e1f8cfe4158f7b572b3fe7bf9516be3befb913ae41aa2b26da0c1f6dc025c8"
+        }
+      ]
+    },
+    "users-5b": {
+      "previous": {
+        "passed": 19,
+        "total": 19,
+        "median_ms": 310.93,
+        "p95_ms": 19343.31,
+        "max_ms": 21048.02,
+        "retrieval_calls": 24,
+        "completed_calls": 24,
+        "statement_timeout": 0,
+        "connection_failure": 0,
+        "pool_timeout": 0,
+        "retrieval_deadline": 0
+      },
+      "passed": 19,
+      "signature_changes": [],
+      "pool_after": 0,
+      "selector_ms": {
+        "median": 218.91,
+        "p95": 313.36
+      },
+      "cases": [
+        {
+          "id": "documents-36",
+          "status": "available",
+          "candidate_ms": 311.22,
+          "prior_ms": 9156.85,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "0685d01695db5d4c010cb18741d3003f5b99129bd9ee9f7ec8a975dd109f879a"
+        },
+        {
+          "id": "grounding-12",
+          "status": "available",
+          "candidate_ms": 332.64,
+          "prior_ms": 16081.26,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "5cc3ccb2209a29240d1b5e4587bcc3709eda4f9c10a8852883372a2787506630"
+        },
+        {
+          "id": "grounding-22",
+          "status": "available",
+          "candidate_ms": 299.01,
+          "prior_ms": 6531.49,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "bc66a694f2c4ebbc0ac73193bb7cf955f9139f91526a0099ad1b7eadd63b1ab4"
+        },
+        {
+          "id": "grounding-30",
+          "status": "available",
+          "candidate_ms": 251.64,
+          "prior_ms": 19153.9,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "caec3ce31c90368e0c50041be6a2239509748e348a483f48200e0f70922da9f8"
+        },
+        {
+          "id": "grounding-37",
+          "status": "available",
+          "candidate_ms": 216.92,
+          "prior_ms": 21048.02,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "7bed67c19eabcf8f7cb88962fa9a4173da0f2106deef13d2fc7aae6e979ef1e1"
+        },
+        {
+          "id": "exact",
+          "status": "structured_lookup_required",
+          "candidate_ms": 0.27,
+          "prior_ms": 55.03,
+          "results": 0,
+          "decision": null,
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "583335c05017a04ebc254078d5387a9f5d169dd0b1817a246de3353ce8b8dbff"
+        },
+        {
+          "id": "future",
+          "status": "structured_lookup_required",
+          "candidate_ms": 0.44,
+          "prior_ms": 58.51,
+          "results": 0,
+          "decision": null,
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f85eed35fb64c7ea3ab17e525c606352535913432d1e798c0f47de792cebc4f5"
+        },
+        {
+          "id": "keyword",
+          "status": "available",
+          "candidate_ms": 209.37,
+          "prior_ms": 310.93,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "34120341215b195168f0f9cf5cdb2bf5eecfa509ae5e7832beff9385e1816900"
+        },
+        {
+          "id": "semantic",
+          "status": "available",
+          "candidate_ms": 218.91,
+          "prior_ms": 301.31,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "ab82bcf9a25cb846c0aee920ee0dad61ed1eed973240fd1abec4a194410662a3"
+        },
+        {
+          "id": "hybrid",
+          "status": "available",
+          "candidate_ms": 189.81,
+          "prior_ms": 596.93,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f00b462139f5993e6f643fe38b3950118d73d711d4b5e8017a216d9a5f0e5d7e"
+        },
+        {
+          "id": "repeat",
+          "status": "available",
+          "candidate_ms": 285.27,
+          "prior_ms": 514.84,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "f00b462139f5993e6f643fe38b3950118d73d711d4b5e8017a216d9a5f0e5d7e"
+        },
+        {
+          "id": "no-evidence",
+          "status": "available",
+          "candidate_ms": 248.9,
+          "prior_ms": 47.05,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "d63ac681837812f54ff9eeaaaf3b5fbd5bebcb9f4c6c83ba9f039d6db4d7ee7c"
+        },
+        {
+          "id": "catalog",
+          "status": "available",
+          "candidate_ms": 162.08,
+          "prior_ms": 840.43,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "516353aea4e59cef8acd5bc9bed21c369eff1c9b3201239e20062a048b6e5fa1"
+        },
+        {
+          "id": "pinned",
+          "status": "available",
+          "candidate_ms": 184.07,
+          "prior_ms": 92.55,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "e012717aee212f4023864e90572361b2533af2b8f8f95b8f107d87ffb1dc3f02"
+        },
+        {
+          "id": "english",
+          "status": "available",
+          "candidate_ms": 179.05,
+          "prior_ms": 69.51,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "2f34ce9a4041abf7c6ea914744c67bc9347f947907722b72d9b651de19ed43fd"
+        },
+        {
+          "id": "native-hi",
+          "status": "available",
+          "candidate_ms": 267.96,
+          "prior_ms": 192.83,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "0ac845d929cea9b15d4172b2166e1e50c296726104c883d0806598c4b407376d"
+        },
+        {
+          "id": "native-mr",
+          "status": "available",
+          "candidate_ms": 261.18,
+          "prior_ms": 163.52,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "aac0d81e9c78b596d15338de58844d22bfe3d10468ef51833f684c4a4477c772"
+        },
+        {
+          "id": "roman-hi",
+          "status": "available",
+          "candidate_ms": 254.65,
+          "prior_ms": 161.21,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "c6773f85989b2c5806604e4038f388d6764ea7f180537df1b996a8363582cb54"
+        },
+        {
+          "id": "roman-mr",
+          "status": "available",
+          "candidate_ms": 186.44,
+          "prior_ms": 586.02,
+          "results": 24,
+          "decision": "candidate",
+          "errors": [],
+          "prior_passed": true,
+          "passed": true,
+          "signature": "69e1f8cfe4158f7b572b3fe7bf9516be3befb913ae41aa2b26da0c1f6dc025c8"
+        }
+      ]
+    }
+  },
+  "recovery": {
+    "expected_sqlstate": [
+      "57014"
+    ],
+    "failure": "service_unavailable",
+    "next": "available",
+    "statement_timeout": "2s",
+    "pool_after": 0,
+    "passed": false
+  },
+  "confirmation": {
+    "total": {
+      "doc30": 62,
+      "doc5": 54,
+      "package": 42,
+      "p1": 21,
+      "p5": 34,
+      "cases": 70,
+      "pool": 64,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "authority": {
+      "MAHADBT": {
+        "doc30": 12,
+        "doc5": 10,
+        "package": 6,
+        "p1": 2,
+        "p5": 4,
+        "cases": 14,
+        "pool": 11,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "MAHA_CET": {
+        "doc30": 16,
+        "doc5": 13,
+        "package": 9,
+        "p1": 1,
+        "p5": 5,
+        "cases": 16,
+        "pool": 16,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "MAHA_FRA": {
+        "doc30": 4,
+        "doc5": 4,
+        "package": 4,
+        "p1": 4,
+        "p5": 4,
+        "cases": 4,
+        "pool": 4,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "MMCOE": {
+        "doc30": 18,
+        "doc5": 18,
+        "package": 18,
+        "p1": 11,
+        "p5": 17,
+        "cases": 24,
+        "pool": 21,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "NTA_JEE": {
+        "doc30": 12,
+        "doc5": 9,
+        "package": 5,
+        "p1": 3,
+        "p5": 4,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      }
+    },
+    "form": {
+      "english": {
+        "doc30": 9,
+        "doc5": 9,
+        "package": 7,
+        "p1": 2,
+        "p5": 6,
+        "cases": 10,
+        "pool": 10,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "mixed-hi": {
+        "doc30": 10,
+        "doc5": 10,
+        "package": 9,
+        "p1": 5,
+        "p5": 7,
+        "cases": 10,
+        "pool": 10,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "mixed-mr": {
+        "doc30": 10,
+        "doc5": 9,
+        "package": 8,
+        "p1": 4,
+        "p5": 7,
+        "cases": 10,
+        "pool": 10,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "native-hi": {
+        "doc30": 8,
+        "doc5": 4,
+        "package": 3,
+        "p1": 2,
+        "p5": 3,
+        "cases": 10,
+        "pool": 8,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "native-mr": {
+        "doc30": 7,
+        "doc5": 4,
+        "package": 3,
+        "p1": 2,
+        "p5": 2,
+        "cases": 10,
+        "pool": 7,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "roman-hi": {
+        "doc30": 8,
+        "doc5": 8,
+        "package": 4,
+        "p1": 2,
+        "p5": 3,
+        "cases": 10,
+        "pool": 9,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "roman-mr": {
+        "doc30": 10,
+        "doc5": 10,
+        "package": 8,
+        "p1": 4,
+        "p5": 6,
+        "cases": 10,
+        "pool": 10,
+        "privacy": 0,
+        "source_conflicts": 0
+      }
+    },
+    "gates": {
+      "doc30": false,
+      "doc5": false,
+      "package": false,
+      "p5": false,
+      "each_form_doc5": false,
+      "scope_and_privacy": true,
+      "no_errors": true
+    },
+    "ms": {
+      "median": 163.39,
+      "p95": 242.15
+    },
+    "rows": [
+      {
+        "id": "institution-mission-english",
+        "authority": "MMCOE",
+        "form": "english",
+        "document_rank": 0,
+        "passage_rank": 0,
+        "pool_rank": 263,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 143.72,
+        "client_cpu_ms": 234.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "institution-mission-roman-hi",
+        "authority": "MMCOE",
+        "form": "roman-hi",
+        "document_rank": 0,
+        "passage_rank": 0,
+        "pool_rank": 0,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 174.76,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "parent-trust-native-hi",
+        "authority": "MMCOE",
+        "form": "native-hi",
+        "document_rank": 0,
+        "passage_rank": 0,
+        "pool_rank": 100,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 141.6,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "parent-trust-roman-mr",
+        "authority": "MMCOE",
+        "form": "roman-mr",
+        "document_rank": 3,
+        "passage_rank": 3,
+        "pool_rank": 3,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 148.26,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "naac-review-native-mr",
+        "authority": "MMCOE",
+        "form": "native-mr",
+        "document_rank": 0,
+        "passage_rank": 0,
+        "pool_rank": 0,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 157.41,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "naac-review-mixed-hi",
+        "authority": "MMCOE",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 172.42,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "indoor-hall-roman-hi",
+        "authority": "MMCOE",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 166.97,
+        "client_cpu_ms": 312.5,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "indoor-hall-mixed-mr",
+        "authority": "MMCOE",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 146.61,
+        "client_cpu_ms": 234.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "aircraft-design-roman-mr",
+        "authority": "MMCOE",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 8,
+        "pool_rank": 8,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 126.14,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "aircraft-design-english",
+        "authority": "MMCOE",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 128.36,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "robotics-competition-mixed-hi",
+        "authority": "MMCOE",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 121.88,
+        "client_cpu_ms": 234.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "robotics-competition-native-hi",
+        "authority": "MMCOE",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 114.15,
+        "client_cpu_ms": 218.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "research-workshop-mixed-mr",
+        "authority": "MMCOE",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 3,
+        "pool_rank": 3,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 131.62,
+        "client_cpu_ms": 234.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "research-workshop-native-mr",
+        "authority": "MMCOE",
+        "form": "native-mr",
+        "document_rank": 0,
+        "passage_rank": 0,
+        "pool_rank": 0,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 241.2,
+        "client_cpu_ms": 359.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "hobby-membership-english",
+        "authority": "MMCOE",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 127.48,
+        "client_cpu_ms": 218.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "hobby-membership-roman-hi",
+        "authority": "MMCOE",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 135.09,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "startup-support-native-hi",
+        "authority": "MMCOE",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 268.64,
+        "client_cpu_ms": 421.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "startup-support-roman-mr",
+        "authority": "MMCOE",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 195.41,
+        "client_cpu_ms": 343.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "sponsored-laboratory-native-mr",
+        "authority": "MMCOE",
+        "form": "native-mr",
+        "document_rank": 0,
+        "passage_rank": 0,
+        "pool_rank": 124,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 236.11,
+        "client_cpu_ms": 406.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "sponsored-laboratory-mixed-hi",
+        "authority": "MMCOE",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 131.09,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "autonomy-affiliation-roman-hi",
+        "authority": "MMCOE",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 143.33,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "autonomy-affiliation-mixed-mr",
+        "authority": "MMCOE",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 119.98,
+        "client_cpu_ms": 234.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "efficycle-organizer-roman-mr",
+        "authority": "MMCOE",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 129.68,
+        "client_cpu_ms": 234.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "efficycle-organizer-english",
+        "authority": "MMCOE",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 141.37,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "question-options-mixed-hi",
+        "authority": "MAHA_CET",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 13,
+        "pool_rank": 13,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 192.33,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "question-options-native-hi",
+        "authority": "MAHA_CET",
+        "form": "native-hi",
+        "document_rank": 5,
+        "passage_rank": 0,
+        "pool_rank": 167,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 256.5,
+        "client_cpu_ms": 343.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "law-publication-mixed-mr",
+        "authority": "MAHA_CET",
+        "form": "mixed-mr",
+        "document_rank": 4,
+        "passage_rank": 14,
+        "pool_rank": 14,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 189.7,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "law-publication-native-mr",
+        "authority": "MAHA_CET",
+        "form": "native-mr",
+        "document_rank": 13,
+        "passage_rank": 0,
+        "pool_rank": 153,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 199.8,
+        "client_cpu_ms": 312.5,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "agriculture-publication-english",
+        "authority": "MAHA_CET",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 204.47,
+        "client_cpu_ms": 328.12,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "agriculture-publication-roman-hi",
+        "authority": "MAHA_CET",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 10,
+        "pool_rank": 10,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 228.72,
+        "client_cpu_ms": 343.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "hotel-bachelors-native-hi",
+        "authority": "MAHA_CET",
+        "form": "native-hi",
+        "document_rank": 9,
+        "passage_rank": 0,
+        "pool_rank": 70,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 205.63,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "hotel-bachelors-roman-mr",
+        "authority": "MAHA_CET",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 183.31,
+        "client_cpu_ms": 328.12,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "hotel-masters-native-mr",
+        "authority": "MAHA_CET",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 11,
+        "pool_rank": 11,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 151.18,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "hotel-masters-mixed-hi",
+        "authority": "MAHA_CET",
+        "form": "mixed-hi",
+        "document_rank": 2,
+        "passage_rank": 0,
+        "pool_rank": 43,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 120.16,
+        "client_cpu_ms": 218.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "ews-definition-roman-hi",
+        "authority": "MAHA_CET",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 0,
+        "pool_rank": 70,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 130.15,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "ews-definition-mixed-mr",
+        "authority": "MAHA_CET",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 0,
+        "pool_rank": 152,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 164.65,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "rotating-internship-roman-mr",
+        "authority": "MAHA_CET",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 199.95,
+        "client_cpu_ms": 375.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "rotating-internship-english",
+        "authority": "MAHA_CET",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 3,
+        "pool_rank": 3,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 796.1,
+        "client_cpu_ms": 937.5,
+        "trace": {
+          "decision": "date_unresolved"
+        }
+      },
+      {
+        "id": "speech-programme-mixed-hi",
+        "authority": "MAHA_CET",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 165.57,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "speech-programme-native-hi",
+        "authority": "MAHA_CET",
+        "form": "native-hi",
+        "document_rank": 14,
+        "passage_rank": 0,
+        "pool_rank": 578,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 169.71,
+        "client_cpu_ms": 312.5,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "junior-merit-mixed-mr",
+        "authority": "MAHADBT",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 184.78,
+        "client_cpu_ms": 328.12,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "junior-merit-native-mr",
+        "authority": "MAHADBT",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 146.04,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "craftsman-stipend-english",
+        "authority": "MAHADBT",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 0,
+        "pool_rank": 45,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 189.06,
+        "client_cpu_ms": 312.5,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "craftsman-stipend-roman-hi",
+        "authority": "MAHADBT",
+        "form": "roman-hi",
+        "document_rank": 0,
+        "passage_rank": 0,
+        "pool_rank": 97,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 171.7,
+        "client_cpu_ms": 312.5,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "border-domicile-native-hi",
+        "authority": "MAHADBT",
+        "form": "native-hi",
+        "document_rank": 0,
+        "passage_rank": 0,
+        "pool_rank": 0,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 213.88,
+        "client_cpu_ms": 343.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "border-domicile-roman-mr",
+        "authority": "MAHADBT",
+        "form": "roman-mr",
+        "document_rank": 4,
+        "passage_rank": 0,
+        "pool_rank": 215,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 212.3,
+        "client_cpu_ms": 375.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "senior-merit-native-mr",
+        "authority": "MAHADBT",
+        "form": "native-mr",
+        "document_rank": 21,
+        "passage_rank": 0,
+        "pool_rank": 0,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 179.21,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "senior-merit-mixed-hi",
+        "authority": "MAHADBT",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 3,
+        "pool_rank": 3,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 150.43,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "hosteller-benefit-roman-hi",
+        "authority": "MAHADBT",
+        "form": "roman-hi",
+        "document_rank": 1,
+        "passage_rank": 0,
+        "pool_rank": 36,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 175.33,
+        "client_cpu_ms": 296.88,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "hosteller-benefit-mixed-mr",
+        "authority": "MAHADBT",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 207.91,
+        "client_cpu_ms": 359.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "scheduled-caste-freeship-roman-mr",
+        "authority": "MAHADBT",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 0,
+        "pool_rank": 201,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 242.92,
+        "client_cpu_ms": 406.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "scheduled-caste-freeship-english",
+        "authority": "MAHADBT",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 16,
+        "pool_rank": 16,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 223.89,
+        "client_cpu_ms": 375.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "sbc-course-limit-mixed-hi",
+        "authority": "MAHADBT",
+        "form": "mixed-hi",
+        "document_rank": 2,
+        "passage_rank": 8,
+        "pool_rank": 8,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 232.55,
+        "client_cpu_ms": 359.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "sbc-course-limit-native-hi",
+        "authority": "MAHADBT",
+        "form": "native-hi",
+        "document_rank": 18,
+        "passage_rank": 0,
+        "pool_rank": 0,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 237.04,
+        "client_cpu_ms": 328.12,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "nta-founder-mixed-mr",
+        "authority": "NTA_JEE",
+        "form": "mixed-mr",
+        "document_rank": 15,
+        "passage_rank": 0,
+        "pool_rank": 358,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 135.98,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "nta-founder-native-mr",
+        "authority": "NTA_JEE",
+        "form": "native-mr",
+        "document_rank": 14,
+        "passage_rank": 0,
+        "pool_rank": 223,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 152.64,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "site-policy-english",
+        "authority": "NTA_JEE",
+        "form": "english",
+        "document_rank": 3,
+        "passage_rank": 0,
+        "pool_rank": 27,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 138.02,
+        "client_cpu_ms": 234.38,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "site-policy-roman-hi",
+        "authority": "NTA_JEE",
+        "form": "roman-hi",
+        "document_rank": 2,
+        "passage_rank": 0,
+        "pool_rank": 30,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 169.55,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "identity-advisory-native-hi",
+        "authority": "NTA_JEE",
+        "form": "native-hi",
+        "document_rank": 15,
+        "passage_rank": 0,
+        "pool_rank": 79,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 162.13,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "identity-advisory-roman-mr",
+        "authority": "NTA_JEE",
+        "form": "roman-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 129.76,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "exam-city-abroad-native-mr",
+        "authority": "NTA_JEE",
+        "form": "native-mr",
+        "document_rank": 3,
+        "passage_rank": 0,
+        "pool_rank": 102,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 160.15,
+        "client_cpu_ms": 265.62,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "exam-city-abroad-mixed-hi",
+        "authority": "NTA_JEE",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 162.04,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "documents-issue-year-roman-hi",
+        "authority": "NTA_JEE",
+        "form": "roman-hi",
+        "document_rank": 2,
+        "passage_rank": 0,
+        "pool_rank": 41,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 136.79,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "documents-issue-year-mixed-mr",
+        "authority": "NTA_JEE",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 2,
+        "pool_rank": 2,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 205.35,
+        "client_cpu_ms": 250.0,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "architecture-scores-roman-mr",
+        "authority": "NTA_JEE",
+        "form": "roman-mr",
+        "document_rank": 4,
+        "passage_rank": 16,
+        "pool_rank": 16,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 199.05,
+        "client_cpu_ms": 343.75,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "architecture-scores-english",
+        "authority": "NTA_JEE",
+        "form": "english",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 157.28,
+        "client_cpu_ms": 281.25,
+        "trace": {
+          "decision": "candidate"
+        }
+      },
+      {
+        "id": "me-development-mixed-hi",
+        "authority": "MAHA_FRA",
+        "form": "mixed-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 24.13,
+        "client_cpu_ms": 15.62,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "me-development-native-hi",
+        "authority": "MAHA_FRA",
+        "form": "native-hi",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 20.29,
+        "client_cpu_ms": 15.62,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "engineering-sanction-mixed-mr",
+        "authority": "MAHA_FRA",
+        "form": "mixed-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 19.65,
+        "client_cpu_ms": 0.0,
+        "trace": {
+          "decision": "exact_row"
+        }
+      },
+      {
+        "id": "engineering-sanction-native-mr",
+        "authority": "MAHA_FRA",
+        "form": "native-mr",
+        "document_rank": 1,
+        "passage_rank": 1,
+        "pool_rank": 1,
+        "expected_status": "available",
+        "status": "available",
+        "privacy_failure": false,
+        "source_conflict": false,
+        "latency_ms": 19.71,
+        "client_cpu_ms": 31.25,
+        "trace": {
+          "decision": "exact_row"
+        }
+      }
+    ]
+  },
+  "recovery_verified": {
+    "expected_sqlstate": [
+      "57014"
+    ],
+    "failure": "service_unavailable",
+    "next": "available",
+    "statement_timeout": "2s",
+    "pool_after": 0,
+    "passed": true,
+    "trace": {
+      "decision": "exact_row"
+    },
+    "verified_rows": true,
+    "count": 1
+  }
+}

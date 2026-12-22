@@ -1,0 +1,223 @@
+{
+  "route": "baseline",
+  "integrity": {
+    "tables_match": true,
+    "current": {
+      "tables": {
+        "kb_fact": {
+          "rows": 246,
+          "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+        },
+        "kb_chunk": {
+          "rows": 19355,
+          "sha256": "cce85b1f682b8df81c2221f3ffdc8351566d7ad0c7ff9563b2a8617be37f381c"
+        },
+        "kb_embedding": {
+          "rows": 19355,
+          "sha256": "5c5793b53bea4c35ef4387facf80889d761ba2bff3bb07d7b3ddcd53940ac92f"
+        },
+        "kb_source": {
+          "rows": 5,
+          "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+        },
+        "kb_category": {
+          "rows": 47,
+          "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+        },
+        "kb_domain": {
+          "rows": 15,
+          "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+        }
+      },
+      "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+      "db": {
+        "migration": "0005_documentary_facts",
+        "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+        "pgvector": "0.8.7"
+      },
+      "query_dimensions": 384,
+      "provenance": {
+        "kb_version": {
+          "size": 716,
+          "sha256": "dd957dc9c09ca899ef3b5e1c3c6758425447e78012175300fca2ecb886c285a0"
+        },
+        "kb_resource": {
+          "size": 959,
+          "sha256": "34f56adb42ece7d8409327c7413dac331c22bb950015ff039eb47c38340fe439"
+        },
+        "kb_document": {
+          "size": 699,
+          "sha256": "34f9ba5ee307744cc6ba4093ff8d1215c820fe55b04387ffb9207019e708b92c"
+        },
+        "kb_evidence": {
+          "size": 20645,
+          "sha256": "094b8a61228a78341ce2ae910d6a339c43125991b0382ed45af2223f86c0c64f"
+        },
+        "kb_documentary_fact": {
+          "size": 6,
+          "sha256": "21efd0552ae1d349653c8cd3b76d698e7ac116238f1abf7a85786ad2c4dd0123"
+        }
+      }
+    }
+  },
+  "documentary_facts": 6,
+  "phase2": {
+    "retrieval": [
+      30,
+      30
+    ],
+    "exact": [
+      13,
+      13
+    ],
+    "failures": []
+  },
+  "phase3": [
+    154,
+    154
+  ],
+  "phase4": {
+    "overall": [
+      140,
+      140
+    ],
+    "held_out": [
+      70,
+      70
+    ],
+    "per_form": {
+      "english": [
+        10,
+        10
+      ],
+      "native-hi": [
+        10,
+        10
+      ],
+      "native-mr": [
+        10,
+        10
+      ],
+      "roman-hi": [
+        10,
+        10
+      ],
+      "roman-mr": [
+        10,
+        10
+      ],
+      "mixed-hi": [
+        10,
+        10
+      ],
+      "mixed-mr": [
+        10,
+        10
+      ]
+    },
+    "detection": [
+      140,
+      140
+    ],
+    "form_detection": [
+      140,
+      140
+    ],
+    "output_language": [
+      140,
+      140
+    ],
+    "fully_localised": [
+      140,
+      140
+    ],
+    "intent": [
+      140,
+      140
+    ],
+    "year_parameter": [
+      77,
+      77
+    ],
+    "numeric": [
+      35,
+      35
+    ],
+    "citations": [
+      220,
+      220
+    ],
+    "consistency_groups": [
+      20,
+      20
+    ],
+    "safety": [
+      21,
+      21
+    ],
+    "taxonomy_probes": [
+      47,
+      47
+    ]
+  },
+  "run_id": "43f42fc49007a439fa9e5afa4e2da2df3a301d4d88342d52c9582d3fb1e7615e",
+  "focused": {
+    "overall": [
+      135,
+      136
+    ],
+    "numeric": [
+      70,
+      70
+    ],
+    "failures": {
+      "C092": [
+        "supporting_source"
+      ]
+    }
+  },
+  "component_numeric": {
+    "results": [
+      91,
+      91
+    ],
+    "dataset_sha256": "9d911b07940812dff6dff889ca02cc06be68924df2e6ee2caef5d47fe62910a6",
+    "scope": "Only the 91 cases with numeric labels from the previous frozen 350."
+  },
+  "tests": {
+    "python": {
+      "unit_and_candidate": 359,
+      "isolated_postgres": 5,
+      "live_archive": 28,
+      "new_candidate_tests_included": 21
+    },
+    "frontend": 10,
+    "chromium_live": true
+  },
+  "candidate": "07ea793197bb0e0e875bce3e26167394f6e4761bcb502e587c56c7fe2069e8b0",
+  "application_gate": "Blocked. Reported application regressions apply to the current deterministic route with bounded ranking batches.",
+  "reliability": {
+    "normal_sqlstates": [],
+    "paired_passes": 133,
+    "connection_leaks": 0,
+    "recovery": {
+      "expected_sqlstate": [
+        "57014"
+      ],
+      "failure": "service_unavailable",
+      "next": "available",
+      "statement_timeout": "2s",
+      "pool_after": 0,
+      "passed": true,
+      "trace": {
+        "decision": "exact_row"
+      },
+      "verified_rows": true,
+      "count": 1
+    },
+    "host_log_counts_before_fix": {
+      "keyword_rank": 1,
+      "controlled_sleep": 1
+    }
+  }
+}

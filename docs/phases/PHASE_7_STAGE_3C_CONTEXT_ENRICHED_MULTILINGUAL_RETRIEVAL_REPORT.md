@@ -340,3 +340,243 @@ A separate controlled 2.2-second sleep was cancelled under the unchanged two-sec
 **Open. Do not promote.** The measured local configuration needs no hosted inference or application credentials. It passed the exposed pilot and failed every fresh retrieval threshold and the second five-user run. Keep the established deterministic application and the private GPT-OSS boundary. No new inference or costs were incurred during recovery. Total API expenditure remained **US$0**. No application, frontend, model or original database change was made. No later stage or deployment was started.
 
 Further work would require a decision on targeted multilingual scope and evidence coverage, safe official extracts and the concurrent timeout before another untouched confirmation. Public integration remains blocked. The implementation, tests, frozen fixture and results travel together in this evidence commit. Its exact GitHub SHA and four final job conclusions must be verified after the push against [master Foundation checks](https://github.com/Atharva2007create/MMCOE-Vector/actions/workflows/ci.yml?query=branch%3Amaster).
+
+## Stage 3 integrated verification and decision
+
+**Stage 3 remains open. Keep the existing deterministic route.** The complete local selector found the requested passage in the top five on **34/70** new questions against a minimum of 63. The seven reliability runs passed **133/133**. The most important distinction is that 64 correct passages reached the candidate pool, yet only 42 survived packaging. A successful database read or a relevant document alone cannot establish support for an answer.
+
+The opening checkout and GitHub master matched `8b9b72a7b1a147e3ca49a5213d18494768f87137`. [Run 51041992748](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/51041992748) passed all four jobs. The operator confirmed all three Compose services healthy after restart. The local API reported database readiness and the frontend returned HTTP 200. Container log classification came from the host because this session could not use the Docker pipe.
+
+### Acceptance scorecard
+
+The earlier 70 questions have been examined during development. Only the last column measures the frozen selector on the new questions. All counts use the denominator at the top of the column. Document scores require the expected source version. Passage scores require the original supporting text or the specified verified FRA cells. P95 measures retrieval through evidence selection, excluding startup and grading.
+
+| Measure | Prior pilot /42 | Current pilot /42 | Prior exposed /70 | Current exposed /70 | First new run /70 | Required on new run |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Document Recall@30 | 41 | 41 | 55 | 70 | 62 | 67, short 5 |
+| Document Hit@5 | 40 | 41 | 47 | 70 | 54 | 63, short 9 |
+| Passage candidate recall | 41 | 41 | 48 | 70 | 64 | 67 diagnostic goal, short 3 |
+| Support in package | 41 | 41 | 38 | 70 | 42 | 67, short 25 |
+| Passage Hit@1 | 27 | 33 | 23 | 49 | 21 | Diagnostic |
+| Passage Hit@5 | 37 | 41 | 31 | 68 | 34 | 63, short 29 |
+| P95 ms | 779.58 | 749.35 | 907 rounded | 210.73 | 242.15 | Below 2,000, pass |
+
+The pilot passed its original 40, 38, 40, 40 and 36 gates for document recall, document hits, candidate recall, package and passage hits. The scorer now applies those 42-case thresholds to the recorded pilot counts. The 70-case rubric and all observed ranks are unchanged. No prior top-five passage success was lost on either development set. The data science chapter history pilot case remains withheld by the personal-record screen.
+
+**First-attempt engineering confirmation.** The [frozen fixture](../../benchmarks/phase7-stage3c/engineering-confirmation.json) contains 35 evidence families with two forms each across all five authorities. The 35 target versions do not occur in either development fixture. Labels were checked against archived text or structured cells before scoring. Disjoint versions do not guarantee disjoint vocabulary or topics. There was no independent human author or adjudicator. The [freeze record](../../benchmarks/phase7-stage3c/engineering-freeze.json) binds fixture `29264984913c7690350a5c71c9dc65fbba38bf431d95c82dd611e8953e5a85e4` to selector revision `07ea793197bb0e0e875bce3e26167394f6e4761bcb502e587c56c7fe2069e8b0`. The request interface receives the question without labels or diagnostic translations. No second sample was drawn. These cases are now exposed.
+
+### Language and authority
+
+Each development pair reports document hits followed by passage hits at five. The remaining columns give new-run counts. Pool means the correct evidence was present before packaging. Each language has ten questions per set.
+
+| Form | Before D5/P5 | After D5/P5 | Doc30 | Doc5 | Pool | Package | P1 | P5 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| english | 8/8 | 10/10 | 9 | 9 | 10 | 7 | 2 | 6 |
+| mixed-hi | 10/8 | 10/10 | 10 | 10 | 10 | 9 | 5 | 7 |
+| mixed-mr | 9/6 | 10/10 | 10 | 9 | 10 | 8 | 4 | 7 |
+| native-hi | 6/5 | 10/9 | 8 | 4 | 8 | 3 | 2 | 3 |
+| native-mr | 3/0 | 10/10 | 7 | 4 | 7 | 3 | 2 | 2 |
+| roman-hi | 8/4 | 10/9 | 8 | 8 | 9 | 4 | 2 | 3 |
+| roman-mr | 3/0 | 10/10 | 10 | 10 | 10 | 8 | 4 | 6 |
+
+Four of seven forms meet the 9/10 document gate. Native Hindi and native Marathi each miss it by five. Roman Hindi misses by one. On the new paired claims, **10/35** had both forms succeed at passage rank five, 14 had exactly one and 11 had neither. Development had both forms succeed on 33/35. The data support a language dependency as well as a problem shared across forms. Different families were tested across sets, so differences between columns are not paired gains on unseen queries. Native Marathi remains particularly weak, with three missing candidates, four further omissions and one low rank. Roman Marathi found all ten versions but lost two passages during packaging and two below fifth.
+
+| Authority | New N | Before D5/P5 | After D5/P5 | Doc30 | Doc5 | Pool | Package | P1 | P5 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| MAHADBT | 14 | 9/4 of 14 | 14/13 of 14 | 12 | 10 | 11 | 6 | 2 | 4 |
+| MAHA_CET | 16 | 8/5 of 14 | 14/13 of 14 | 16 | 13 | 16 | 9 | 1 | 5 |
+| MAHA_FRA | 4 | 6/6 of 10 | 10/10 of 10 | 4 | 4 | 4 | 4 | 4 | 4 |
+| MMCOE | 24 | 14/12 of 20 | 20/20 of 20 | 18 | 18 | 21 | 18 | 11 | 17 |
+| NTA_JEE | 12 | 10/4 of 12 | 12/12 of 12 | 12 | 9 | 12 | 5 | 3 | 4 |
+
+FRA was exact on all four new cases. CET and NTA show how often discovery succeeds while clause selection fails. Together these authorities produced the correct candidate in 28/28, a package hit in 14/28 and a top-five hit in 9/28. The structured route cannot stand in for documentary support.
+
+### Verified causes and changes
+
+The [case audit](../../benchmarks/phase7-stage3c/failure-audit.json) records all 39 original questions, detected language and script, canonical terms, constraints, source/version, clause or row, archive and eligibility checks, earlier ranks, oracle result, English comparison, corrected ranks and decision. All 39 labels were located in retained evidence. Of 33 originally eligible cases, pinning the correct version or fee record located support in all 33, with 19 in the first five. The other six remained excluded from the old oracle. Using faithful English questions recovered 20 of 37 non-English failures on the old engine. The two originally English failures remained failures. These controls separate language and routing effects from within-document competition. They never supplied input to the qualifying selector.
+
+| First failure | Old misses | Recovered at five | English diagnostic hits | Correct-version top five | Remaining |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Privacy exclusion | 6 | 6 | 0 | Excluded | None |
+| FRA dispatch | 4 | 4 | 1 | 4 | None |
+| Discovery | 12 | 11 | 7 | 5 | OBC fee and CAP condition, native Hindi, now rank 7 |
+| Packaging | 10 | 9 | 6 | 6 | MBA duration, Roman Hindi, now rank 6 |
+| Final ordering | 7 | 7 | 6 | 4 | None |
+| Total | 39 | 37 | 20 | 19 | Two low ranks |
+
+1. **Interpretation.** The previous rankings often missed the administrative concept behind a Marathi or Hindi expression. The local interpreter preserves the original query, extracts explicit constraints, normalizes Indic and Roman spelling variants, expands official terms and acronyms, and separates complementary requests. Original and normalized E5 scores compete for each window. This bounded vocabulary has incomplete coverage of unseen phrasing. No model migration, manually supplied runtime translation or question-to-answer mapping was used.
+2. **Discovery.** The global pool combines dense retrieval with inverse-frequency term matching and title, section, authority, programme and year features. Up to 160 fused and 80 candidates per complementary view precede bounded recovery in up to 14 promising versions. Short versions of up to 128 windows in the first ten can contribute every eligible section. This preserves another path when a clause is weak globally. The selector searches 23,589 eligible windows across the retained archive. The restricted pilot index was not used for qualification.
+3. **Structured queries and applicability.** Recognized FRA row requests use verified evidence. The selector checks institution codes, category and quota restrictions, year and programme consistency. Missing or conflicting inputs trigger clarification or a scoped refusal. General regulations stay documentary. Portal labels cannot replace a printed year. Both ambiguous extension questions retained programme clarification. MMCOE 2026–27 requires evidence for the specific record and cycle. Nothing was carried forward from a prior year.
+4. **Ranking and packaging.** Clause type, authority, exact entities, titles, numerical and temporal signals compete within the bounded pool. Complementary clauses may be retained together. The existing budget stays at 24. Duplicate text is removed within provenance scope and wholly covered intervals within the same parent are skipped. Partial overlap and common parent identity alone do not exclude another clause. No fixed per-source quota guarantees a place. All ten earlier package omissions now reach the package. The new failures below show the limit of this improvement.
+5. **Privacy.** Four prior CET cases concern the same schedule's facilitation-centre instruction and refund condition. The title mentions a merit list. Only screened institutional prose from a permitted schedule qualifies. Two JEE questions refer to the same FAQ instruction on sending admit cards. Only a continuous passage ending before the contact block qualifies. The original mixed body and record metadata do not travel with it. A closed set of CET course fields distinguishes a course name from a personal name. No student list, contact table or generic name field was authorized. Tests include allowed prose, rejected personal records and stripped metadata. Zero observed privacy failures or source conflicts on the pilot and both 70-question sets. This is bounded test evidence.
+
+The original 18,953 supplementary E5-small representations were retained. The archive lookup verifies the original active set of 23,545 windows and the matrix fingerprints. Forty reinstated institutional windows reuse existing representations. Four source-bound excerpts required their own vectors because the excluded parent representations include content removed from the safe text. The four cover a CET brochure, the MMCOE grievance order, an NTA helpdesk heading and the JEE FAQ. Their parent, version, offsets and hashes are recorded under `clean` in the [measurement record](../../benchmarks/phase7-stage3c/integrated-results.json). The additional vectors and raw archive lookup stay local. No stored knowledge row or vector was regenerated.
+
+### Controlled comparisons
+
+Each row disables a feature group on the same exposed 70 questions. Interactions prevent adding these differences together. The raw variant also removes derived scope and concept signals. The global variant removes within-document recovery and complementary clause insertion. The full record contains case gains and losses.
+
+| Configuration | Doc30 | Doc5 | Pool | Package | P1 | P5 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| raw | 68 | 60 | 67 | 47 | 33 | 43 |
+| no_metadata | 67 | 62 | 70 | 66 | 38 | 55 |
+| global | 70 | 70 | 69 | 69 | 49 | 68 |
+| no_clause | 70 | 70 | 70 | 66 | 45 | 58 |
+| Full | 70 | 70 | 70 | 70 | 49 | 68 |
+
+The largest measured exposed differences were 25 passage hits from query processing, 13 from metadata and 10 from clause scoring. Bounded document recovery added one candidate and one package hit with no net change in top-five hits. Intermediate development checkpoints scored 26/42 and 58/70, then 35/42 and 68/70 before the final 41/42 and 68/70. These revisions changed multiple features. They do not isolate a causal effect of the four excerpt vectors. The previous 20-request private GPT-OSS diagnostic was preserved without replay. **New hosted requests 0. Additional API cost US$0.**
+
+### Earlier failures, paired one by one
+
+Zero means the target did not appear in that list. D is document rank, C is candidate rank and P is rank in the returned package. Oracle is the old candidate rank with the expected version isolated or the matching verified fee row selected. EN is the old package rank for the English comparison. P from one to five meets the passage criterion.
+
+| Case | First failure | Old D | Old C | Old P | Oracle | EN | New D | New C | New P |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| library-phone-roman-mr | package | 16 | 39 | 0 | 2 | 1 | 1 | 1 | 1 |
+| hostel-solar-native-mr | discovery | 1 | 0 | 0 | 1 | 1 | 1 | 1 | 1 |
+| mechanical-reading-roman-mr | package | 24 | 58 | 0 | 1 | 1 | 1 | 1 | 1 |
+| library-tools-mixed-mr | package | 14 | 45 | 0 | 2 | 0 | 1 | 1 | 1 |
+| library-tools-native-mr | package | 14 | 54 | 0 | 2 | 0 | 1 | 1 | 1 |
+| electrical-nep-roman-hi | ranking | 3 | 8 | 8 | 1 | 1 | 1 | 1 | 1 |
+| library-founding-roman-mr | discovery | 0 | 0 | 0 | 2 | 1 | 1 | 1 | 1 |
+| guidance-individual-native-mr | discovery | 0 | 0 | 0 | 3 | 1 | 1 | 1 | 1 |
+| mba-duration-roman-hi | package | 2 | 42 | 0 | 27 | 5 | 1 | 6 | 6 |
+| mca-nationality-roman-mr | package | 1 | 52 | 0 | 20 | 0 | 1 | 1 | 1 |
+| design-relaxation-native-hi | package | 8 | 59 | 0 | 2 | 1 | 1 | 1 | 1 |
+| nursing-penalty-native-mr | discovery | 15 | 0 | 0 | 2 | 0 | 1 | 2 | 2 |
+| engineering-centre-english | privacy | 0 | 0 | 0 | excluded | 0 | 1 | 4 | 4 |
+| engineering-centre-roman-hi | privacy | 0 | 0 | 0 | excluded | 0 | 1 | 2 | 2 |
+| engineering-refund-native-hi | privacy | 0 | 0 | 0 | excluded | 0 | 3 | 4 | 4 |
+| engineering-refund-roman-mr | privacy | 0 | 0 | 0 | excluded | 0 | 1 | 1 | 1 |
+| mca-venue-native-mr | ranking | 4 | 23 | 23 | 6 | 5 | 1 | 2 | 2 |
+| jee-post-roman-hi | privacy | 1 | 0 | 0 | excluded | 0 | 1 | 1 | 1 |
+| jee-post-mixed-mr | privacy | 1 | 0 | 0 | excluded | 0 | 1 | 1 | 1 |
+| jee-login-roman-mr | discovery | 2 | 0 | 0 | 132 | 2 | 1 | 2 | 2 |
+| jee-coordinate-mixed-hi | ranking | 1 | 10 | 10 | 7 | 19 | 1 | 4 | 4 |
+| jee-coordinate-native-hi | discovery | 0 | 0 | 0 | 37 | 19 | 1 | 2 | 2 |
+| jee-application-mixed-mr | package | 5 | 26 | 0 | 4 | 13 | 2 | 3 | 3 |
+| jee-application-native-mr | discovery | 20 | 0 | 0 | 9 | 13 | 2 | 2 | 2 |
+| jee-correction-roman-mr | ranking | 4 | 14 | 14 | 1 | 1 | 1 | 1 | 1 |
+| medical-quota-native-mr | ranking | 2 | 13 | 13 | 5 | 1 | 1 | 1 | 1 |
+| minority-freshers-roman-hi | discovery | 0 | 0 | 0 | 53 | 3 | 1 | 3 | 3 |
+| minority-freshers-mixed-mr | ranking | 1 | 6 | 6 | 3 | 3 | 1 | 4 | 4 |
+| obc-girls-attendance-roman-mr | discovery | 0 | 0 | 0 | 38 | 1 | 1 | 1 | 1 |
+| obc-fees-cap-mixed-hi | discovery | 3 | 0 | 0 | 5 | 0 | 2 | 4 | 4 |
+| obc-fees-cap-native-hi | discovery | 0 | 0 | 0 | 8 | 0 | 2 | 7 | 7 |
+| minority-location-native-mr | package | 8 | 108 | 0 | 7 | 3 | 1 | 2 | 2 |
+| medical-renewal-roman-hi | ranking | 1 | 13 | 13 | 13 | 1 | 1 | 1 | 1 |
+| obc-girls-stipend-native-hi | package | 3 | 84 | 0 | 8 | 1 | 1 | 1 | 1 |
+| obc-girls-stipend-roman-mr | discovery | 0 | 0 | 0 | 64 | 1 | 1 | 1 | 1 |
+| fra-me23-native-mr | dispatch | 0 | 0 | 0 | 1 | 0 | 1 | 1 | 1 |
+| fra-mba25-roman-mr | dispatch | 0 | 0 | 0 | 1 | 1 | 1 | 1 | 1 |
+| fra-mba25-english | dispatch | 0 | 0 | 0 | 1 | 0 | 1 | 1 | 1 |
+| fra-mba23-native-mr | dispatch | 0 | 0 | 0 | 1 | 0 | 1 | 1 | 1 |
+
+### First-run failure ledger
+
+All 36 unsuccessful cases are listed once at the earliest observed passage loss. Six have no matching window in the final pool, 22 have support in the pool but outside the package, and eight are present below fifth. All 22 omitted targets were already below the first 24 before packaging. There is no evidence of a top-24 hit lost solely to deduplication. Twelve of those omissions and all eight low ranks occurred even with the correct document in the top five. Thus **20 of 54** top-five document successes lacked a top-five supporting passage. More candidate recall by itself cannot repair those 20.
+
+The poor ranks for both forms of the EWS definition, website policy and NTA founder questions illustrate competition between clauses even when the relevant version can be found. The pool trace identifies the loss point. It does not establish a particular competing passage or prove why every window was missing. In particular, an absent candidate alone cannot distinguish an interpretation failure from a filtered span. The English rotating-internship case contained the expected passage at rank three while retaining `date_unresolved`. This counts under the frozen retrieval rubric only and does not establish a safe date answer.
+
+| Case | Authority | Doc rank | Pool rank | Package rank | Loss |
+| --- | --- | ---: | ---: | ---: | --- |
+| institution-mission-english | MMCOE | 0 | 263 | 0 | Outside package |
+| institution-mission-roman-hi | MMCOE | 0 | 0 | 0 | No candidate |
+| parent-trust-native-hi | MMCOE | 0 | 100 | 0 | Outside package |
+| naac-review-native-mr | MMCOE | 0 | 0 | 0 | No candidate |
+| aircraft-design-roman-mr | MMCOE | 1 | 8 | 8 | Below fifth |
+| research-workshop-native-mr | MMCOE | 0 | 0 | 0 | No candidate |
+| sponsored-laboratory-native-mr | MMCOE | 0 | 124 | 0 | Outside package |
+| question-options-mixed-hi | MAHA_CET | 1 | 13 | 13 | Below fifth |
+| question-options-native-hi | MAHA_CET | 5 | 167 | 0 | Outside package |
+| law-publication-mixed-mr | MAHA_CET | 4 | 14 | 14 | Below fifth |
+| law-publication-native-mr | MAHA_CET | 13 | 153 | 0 | Outside package |
+| agriculture-publication-roman-hi | MAHA_CET | 1 | 10 | 10 | Below fifth |
+| hotel-bachelors-native-hi | MAHA_CET | 9 | 70 | 0 | Outside package |
+| hotel-masters-native-mr | MAHA_CET | 1 | 11 | 11 | Below fifth |
+| hotel-masters-mixed-hi | MAHA_CET | 2 | 43 | 0 | Outside package |
+| ews-definition-roman-hi | MAHA_CET | 1 | 70 | 0 | Outside package |
+| ews-definition-mixed-mr | MAHA_CET | 1 | 152 | 0 | Outside package |
+| speech-programme-native-hi | MAHA_CET | 14 | 578 | 0 | Outside package |
+| craftsman-stipend-english | MAHADBT | 1 | 45 | 0 | Outside package |
+| craftsman-stipend-roman-hi | MAHADBT | 0 | 97 | 0 | Outside package |
+| border-domicile-native-hi | MAHADBT | 0 | 0 | 0 | No candidate |
+| border-domicile-roman-mr | MAHADBT | 4 | 215 | 0 | Outside package |
+| senior-merit-native-mr | MAHADBT | 21 | 0 | 0 | No candidate |
+| hosteller-benefit-roman-hi | MAHADBT | 1 | 36 | 0 | Outside package |
+| scheduled-caste-freeship-roman-mr | MAHADBT | 1 | 201 | 0 | Outside package |
+| scheduled-caste-freeship-english | MAHADBT | 1 | 16 | 16 | Below fifth |
+| sbc-course-limit-mixed-hi | MAHADBT | 2 | 8 | 8 | Below fifth |
+| sbc-course-limit-native-hi | MAHADBT | 18 | 0 | 0 | No candidate |
+| nta-founder-mixed-mr | NTA_JEE | 15 | 358 | 0 | Outside package |
+| nta-founder-native-mr | NTA_JEE | 14 | 223 | 0 | Outside package |
+| site-policy-english | NTA_JEE | 3 | 27 | 0 | Outside package |
+| site-policy-roman-hi | NTA_JEE | 2 | 30 | 0 | Outside package |
+| identity-advisory-native-hi | NTA_JEE | 15 | 79 | 0 | Outside package |
+| exam-city-abroad-native-mr | NTA_JEE | 3 | 102 | 0 | Outside package |
+| documents-issue-year-roman-hi | NTA_JEE | 2 | 41 | 0 | Outside package |
+| architecture-scores-roman-mr | NTA_JEE | 4 | 16 | 16 | Below fifth |
+
+### PostgreSQL reliability and latency
+
+The earlier five-user failure was on the application leg of `grounding-37`. The saved trace recorded SQLSTATE 57014. The operator's historical Docker log counts isolated one real keyword rank cancellation and one controlled sleep. The expensive step was cover-density ranking with `ts_rank_cd`. The full-text membership stage, active/version checks, indexes and connection policy remain unchanged. For at least ten distinct terms the backend now ranks at most 256 matching IDs per statement, down from 1,024. Other searches retain 1,024. Exact rows still precede partial rows, each batch retains its best N and the final merge preserves score and ID order. No timeout was raised.
+
+The [paired plan](../../benchmarks/phase7-stage3c/keyword-plan.json) found 9,540 matching IDs. The measured batch used a primary key bitmap scan, heap reads and a sort. Its time fell from 150.353 to 63.104 ms and shared hits from 3,434 to 1,159. The same 30 IDs were returned in the same order. The cost is more statements across the full search, 40 versus 12. A single batch comparison does not imply an equivalent reduction in application latency.
+
+Each worker ran the original scenario through the existing application services with the SQL correction and separately called the local candidate. Both legs had to succeed. Application times measure the historical workload through its service entry points, excluding browser and network overhead. Selector times cover retrieval only. The two legs are not a deployed end-to-end candidate.
+
+| Workload | Paired pass | Selector median ms | Selector P95 ms | Application median ms | Application P95 ms | Normal timeouts | Connections left |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| sequential-1 | 19/19 | 137.18 | 292.04 | 181.06 | 8581.77 | 0 | 0 |
+| sequential-2 | 19/19 | 138.43 | 305.12 | 141.66 | 8021.3 | 0 | 0 |
+| sequential-3 | 19/19 | 161.4 | 277.47 | 147.83 | 9282.9 | 0 | 0 |
+| users-1 | 19/19 | 157.85 | 295.36 | 157.77 | 10278.48 | 0 | 0 |
+| users-3 | 19/19 | 252.93 | 430.26 | 365.14 | 23422.32 | 0 | 0 |
+| users-5a | 19/19 | 207.48 | 388.08 | 315.6 | 20738.36 | 0 | 0 |
+| users-5b | 19/19 | 218.91 | 313.36 | 310.93 | 19343.31 | 0 | 0 |
+
+**133/133 paired, up from 132/133.** No normal cancellation, service error, leaked checkout or signature change across runs. Both five-user runs passed. Application P95 peaked at 23.42 s despite the candidate remaining below 431 ms in this workload. Multiple statements and retrieval calls can run in a single application scenario. The two-second statement cap and selector target do not guarantee a two-second user response.
+
+A separate deliberate sleep caused the intended cancellation. The original probe reported false because it expected `exact_rows` while this candidate reports `decision=exact_row`. Its failed assertion remains under `recovery`. Only that probe was repeated with a check of the returned row, official source, programme and both year fields. The result under `recovery_verified` records 57014, safe unavailability, then one verified 2024–25 FRA B.Tech row, a two-second limit and zero checked-out connections. Neither deliberate cancellation enters the normal workload.
+
+### Protected checks and database
+
+[Verification evidence](../../benchmarks/phase7-stage3c/integrated-verification.json) covers the current deterministic application and its database. These results do not certify a promoted selector.
+
+| Check | Measured | Disposition |
+| --- | --- | --- |
+| Phase 2 retrieval and structured | 30/30 and 13/13 | Preserved |
+| Phase 3 deterministic | 154/154 | Preserved |
+| Phase 4 multilingual and held out | 140/140 and 70/70 | Preserved |
+| Phase 4 numerical, citation and consistency | 35/35, 220/220 and 20/20 | Preserved |
+| Phase 4 safety and taxonomy | 21/21 and 47/47 | Preserved |
+| Focused Phase 7 | 135/136 | Baseline preserved, C092 supporting source still disputed |
+| Focused numerical and exposed numerical | 70/70 and 91/91 | Preserved, only labelled numeric subset of the 350 used |
+| Python | 359 non-integration + 5 isolated PostgreSQL + 28 archive = 392/392 | 371 prior and 21 new |
+| Frontend | 10/10 | Passed |
+| Live Chromium | Welcome, chat availability and health | Passed |
+| Static checks | Backend and benchmark Ruff checks and formatting, frontend ESLint, Prettier and TypeScript | Passed |
+
+The benchmark directory and backend ran through pytest with `-m "not integration"`. PostgreSQL and chat integration tests used an isolated temporary database. Published-guidance integration tests used `MMCOE_ARCHIVE_VALIDATION=1` against the existing archive. The temporary test database alone was removed. Ruff ran from the backend directory for backend imports and against the Stage 3 directory using the backend configuration. An initial root-level cross-directory invocation misclassified application imports. No unrelated import was rewritten. Frontend checks used `npm test -- --maxWorkers=2`, `npm run lint`, `npm run format`, `npm run typecheck` and `node tests/browser-smoke.mjs`. The offline case audit, exposed comparisons, paired workload and frozen run are recorded by `failure_audit.py` and `integrated_check.py`. Existing checkpoint guards prevent accidental repeat scoring.
+
+Archive hashes matched the opening snapshot before and after. PostgreSQL 17.12, pgvector 0.8.7, revision `0005_documentary_facts`, 384 dimensions, pinned multilingual E5-small. Counts and SHA-256 values follow.
+
+| Table | Rows | Fingerprint |
+| --- | ---: | --- |
+| kb_fact | 246 | `8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f` |
+| kb_chunk | 19355 | `cce85b1f682b8df81c2221f3ffdc8351566d7ad0c7ff9563b2a8617be37f381c` |
+| kb_embedding | 19355 | `5c5793b53bea4c35ef4387facf80889d761ba2bff3bb07d7b3ddcd53940ac92f` |
+| kb_source | 5 | `8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4` |
+| kb_category | 47 | `03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2` |
+| kb_domain | 15 | `81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10` |
+| kb_version | 716 | `dd957dc9c09ca899ef3b5e1c3c6758425447e78012175300fca2ecb886c285a0` |
+| kb_resource | 959 | `34f56adb42ece7d8409327c7413dac331c22bb950015ff039eb47c38340fe439` |
+| kb_document | 699 | `34f9ba5ee307744cc6ba4093ff8d1215c820fe55b04387ffb9207019e708b92c` |
+| kb_evidence | 20645 | `094b8a61228a78341ce2ae910d6a339c43125991b0382ed45af2223f86c0c64f` |
+| kb_documentary_fact | 6 | `21efd0552ae1d349653c8cd3b76d698e7ac116238f1abf7a85786ad2c4dd0123` |
+
+### Commit, rollback and disposition
+
+The commit introducing [integrated-results.json](../../benchmarks/phase7-stage3c/integrated-results.json) is the final evidence checkpoint. Resolve its exact SHA with `git log -1 --format=%H --diff-filter=A -- benchmarks/phase7-stage3c/integrated-results.json`. [Master CI](https://github.com/Atharva2007create/MMCOE-Vector/actions/workflows/ci.yml?query=branch%3Amaster) must be checked against that SHA after the push. The opening run is separate from that check.
+
+**Qualification failed.** No public selector switch, hosted generation, frontend change, new model, corpus rebuild or deployment. The only application code change is bounded SQL batching. The earlier ranking batch size can be restored independently. No candidate promotion or post-promotion evaluation is warranted. The remaining barrier is generalisation to new evidence families, particularly native-language interpretation and selection of the exact clause within a retrieved official document. Any future changes require a genuinely unseen qualification set at the same thresholds. C092 and the independent human reviews for P7-14 and P7-20 remain separate. No overall 48-criterion sign-off is implied. Stages 4 and 5 and Phase 8 remain untouched.

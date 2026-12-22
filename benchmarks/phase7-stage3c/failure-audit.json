@@ -1,0 +1,1916 @@
+[
+  {
+    "id": "library-phone-roman-mr",
+    "query": "Mahavidyalayachya madhyavarti granthalayat mobile vaprayla parvangi aahe ka?",
+    "detected": {
+      "language": "mr",
+      "script": "latin",
+      "form": "roman-mr"
+    },
+    "normalized": "mahavidyalayachya madhyavarti granthalayat mobile vaprayla parvangi aahe ka?",
+    "constraints": {},
+    "years": [],
+    "authority": "MMCOE",
+    "expected": {
+      "version_id": "ebecd8618cbc620718423bc3abd7c7d918517c386979e00cf31f5334dd1e2c75",
+      "url": "https://mmcoe.edu.in/facilities/library/",
+      "passage": "Use of mobile phones is not permitted",
+      "chunk_id": "bff7d1c1d22076d2a97926b0f056b37ab5023050d8b3e4b75f2ccb812d45a2fc",
+      "page": null,
+      "section": "Library Rules",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 16,
+    "prior_pool": 39,
+    "prior_package": 0,
+    "oracle_pool_rank": 2,
+    "first_failure": "package",
+    "english_query": "Does the college central library permit the use of mobile phones?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "hostel-solar-native-mr",
+    "query": "महाविद्यालयाच्या वसतिगृहात पाणी गरम करण्यासाठी कोणती ऊर्जा वापरली जाते?",
+    "detected": {
+      "language": "mr",
+      "script": "devanagari",
+      "form": "native-mr"
+    },
+    "normalized": "महाविद्यालयाच्या वसतिगृहात पाणी गरम करण्यासाठी कोणती ऊर्जा वापरली जाते? hostel",
+    "constraints": {
+      "hostel": true
+    },
+    "years": [],
+    "authority": "MMCOE",
+    "expected": {
+      "version_id": "7764e80663a3982b50e17a58861cb75fab91e028c3dec6c30685dce42b753b07",
+      "url": "https://mmcoe.edu.in/facilities/hostel/",
+      "passage": "Hot water facility through Solar system",
+      "chunk_id": "2998e0bd2ade6df61681b8b64e252384089707b86954bfe05ac2b7a0958eae46",
+      "page": null,
+      "section": "Hostel Amenities",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 1,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 1,
+    "first_failure": "discovery",
+    "english_query": "How does the hostel heat water?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "mechanical-reading-roman-mr",
+    "query": "Yantriki vibhagachya swatantra granthalayat kontya don prakarche sahitya milte?",
+    "detected": {
+      "language": "mr",
+      "script": "latin",
+      "form": "roman-mr"
+    },
+    "normalized": "yantriki vibhagachya swatantra granthalayat kontya don prakarche sahitya milte?",
+    "constraints": {},
+    "years": [],
+    "authority": "MMCOE",
+    "expected": {
+      "version_id": "22c19f04370394ec0fba40e607bd94882060fa4066d7ad19aeaf51c934922a47",
+      "url": "https://mmcoe.edu.in/departments/mechanical/learning-infrastructure/departmental-library/",
+      "passage": "books and journals that are required by students of Mechanical Department",
+      "chunk_id": "1e892104b54ef44546296689353da73d8946c9d5914690c55164723c336e9483",
+      "page": null,
+      "section": "Departmental Library",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 24,
+    "prior_pool": 58,
+    "prior_package": 0,
+    "oracle_pool_rank": 1,
+    "first_failure": "package",
+    "english_query": "What two types of resources are kept in the departmental library for mechanical engineering?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "library-tools-mixed-mr",
+    "query": "Central Library मध्ये साहित्यचौर्य तपासण्यासाठी कोणते software नमूद आहे?",
+    "detected": {
+      "language": "mr",
+      "script": "mixed",
+      "form": "mixed-mr"
+    },
+    "normalized": "central library मध्ये साहित्यचौर्य तपासण्यासाठी कोणते software नमूद आहे?",
+    "constraints": {},
+    "years": [],
+    "authority": "MMCOE",
+    "expected": {
+      "version_id": "ebecd8618cbc620718423bc3abd7c7d918517c386979e00cf31f5334dd1e2c75",
+      "url": "https://mmcoe.edu.in/facilities/library/",
+      "passage": "Turnitin Plagiarism software",
+      "chunk_id": "7d5ab83b2217aa6c919cec96438a7150462904f61ba4e79b68b289b6b2bfd7cf",
+      "page": null,
+      "section": "Access to E- Journals",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 14,
+    "prior_pool": 45,
+    "prior_package": 0,
+    "oracle_pool_rank": 2,
+    "first_failure": "package",
+    "english_query": "Which software for detecting plagiarism is provided by the central library?",
+    "english_diagnostic": {
+      "document_rank": 11,
+      "pool_rank": 43,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "library-tools-native-mr",
+    "query": "महाविद्यालयाच्या मध्यवर्ती ग्रंथालयात वाङ्मयचौर्य शोधण्यासाठी कोणती संगणक प्रणाली उपलब्ध आहे?",
+    "detected": {
+      "language": "mr",
+      "script": "devanagari",
+      "form": "native-mr"
+    },
+    "normalized": "महाविद्यालयाच्या मध्यवर्ती library वाङ्मयचौर्य शोधण्यासाठी कोणती संगणक प्रणाली उपलब्ध आहे?",
+    "constraints": {
+      "branches": [
+        "Computer Engineering"
+      ]
+    },
+    "years": [],
+    "authority": "MMCOE",
+    "expected": {
+      "version_id": "ebecd8618cbc620718423bc3abd7c7d918517c386979e00cf31f5334dd1e2c75",
+      "url": "https://mmcoe.edu.in/facilities/library/",
+      "passage": "Turnitin Plagiarism software",
+      "chunk_id": "7d5ab83b2217aa6c919cec96438a7150462904f61ba4e79b68b289b6b2bfd7cf",
+      "page": null,
+      "section": "Access to E- Journals",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 14,
+    "prior_pool": 54,
+    "prior_package": 0,
+    "oracle_pool_rank": 2,
+    "first_failure": "package",
+    "english_query": "Which software for detecting plagiarism is provided by the central library?",
+    "english_diagnostic": {
+      "document_rank": 11,
+      "pool_rank": 43,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "electrical-nep-roman-hi",
+    "query": "Electrical engineering ke career page ke mutabik nayi shiksha niti se alag alag vishayon ko padhne ka kya mauka mila?",
+    "detected": {
+      "language": "hi",
+      "script": "latin",
+      "form": "roman-hi"
+    },
+    "normalized": "electrical engineering ke career page ke mutabik nayi shiksha niti se alag alag vishayon ko padhne ka kya mauka mila?",
+    "constraints": {
+      "branches": [
+        "Electrical Engineering"
+      ]
+    },
+    "years": [],
+    "authority": "MMCOE",
+    "expected": {
+      "version_id": "87a9cb5120e388927b3ece946e6da348ed061c785dc87d490566bc88745a0ab9",
+      "url": "https://mmcoe.edu.in/blog/career-after-electrical-engineering-degree/",
+      "passage": "NEP curriculum has opened doors to multidisciplinary courses",
+      "chunk_id": "240efc374685e880a0ddaf4d379707136f4c9ed29a6d3f8d988a1e12421a9fc9",
+      "page": null,
+      "section": "Career After Electrical Engineering Degree",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 3,
+    "prior_pool": 8,
+    "prior_package": 8,
+    "oracle_pool_rank": 1,
+    "first_failure": "ranking",
+    "english_query": "How has NEP expanded the range of subjects according to the electrical engineering careers page?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "library-founding-roman-mr",
+    "query": "MMCOE chya madhyavarti granthalayachi sthapana kontya varshi zali?",
+    "detected": {
+      "language": "mr",
+      "script": "latin",
+      "form": "roman-mr"
+    },
+    "normalized": "mmcoe chya madhyavarti granthalayachi sthapana kontya varshi zali?",
+    "constraints": {},
+    "years": [],
+    "authority": "MMCOE",
+    "expected": {
+      "version_id": "ebecd8618cbc620718423bc3abd7c7d918517c386979e00cf31f5334dd1e2c75",
+      "url": "https://mmcoe.edu.in/facilities/library/",
+      "passage": "was established in 2006",
+      "chunk_id": "edd2a517839cda896c4ca6bfe682dade7f02fce635d322d99bbb6b221dd9395d",
+      "page": null,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 2,
+    "first_failure": "discovery",
+    "english_query": "In which year was MMCOE's central library established?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "guidance-individual-native-mr",
+    "query": "करिअर मार्गदर्शन मंडळात प्रत्येक विद्यार्थ्याला त्याच्या ध्येयांनुसार सल्ला दिला जातो का?",
+    "detected": {
+      "language": "und",
+      "script": "devanagari",
+      "form": "ambiguous"
+    },
+    "normalized": "करिअर मार्गदर्शन मंडळात प्रत्येक विद्यार्थ्याला त्याच्या ध्येयांनुसार सल्ला दिला जातो का?",
+    "constraints": {},
+    "years": [],
+    "authority": "MMCOE",
+    "expected": {
+      "version_id": "a67af0bfc040f4a16952fd06f1bac1dea733c5995d3d1f6b245439f1e55f4b4b",
+      "url": "https://mmcoe.edu.in/departments/information-technology/student-club/career-guidance-club/",
+      "passage": "career advice tailored to your individual goals",
+      "chunk_id": "91e42973fe100a4dba5ec6b6d4e48a6fd839bff964d16c30063b4f277c0b9486",
+      "page": null,
+      "section": "Key features of the Career Guidance Club",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 3,
+    "first_failure": "discovery",
+    "english_query": "Does the career guidance club offer counselling tailored to individual goals?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "mba-duration-roman-hi",
+    "query": "MAH MBA MMS CET 2026 mein sirf pariksha ke liye kitne minute milte hain?",
+    "detected": {
+      "language": "hi",
+      "script": "latin",
+      "form": "roman-hi"
+    },
+    "normalized": "mah mba mms cet 2026 mein sirf pariksha ke liye kitne minute milte hain?",
+    "constraints": {
+      "exam": "MHT-CET",
+      "exam_year": 2026,
+      "programme": "MBA"
+    },
+    "years": [],
+    "authority": "MAHA_CET",
+    "expected": {
+      "version_id": "545f6098222145e72da1891f77c7b6aebbde32915b112d1dad139e531e6c4965",
+      "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MAH-MBA-MMS-CET-2026-Information-Brochure.pdf",
+      "passage": "duration of the examination is 2.5 hours (150 minutes)",
+      "chunk_id": "027da1b78994918467ee2e3f7ddaf3baaad7efd76af53b024766d90a0f31e8ad",
+      "page": 7,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 2,
+    "prior_pool": 42,
+    "prior_package": 0,
+    "oracle_pool_rank": 27,
+    "first_failure": "package",
+    "english_query": "How many minutes of actual test time does MAH MBA MMS CET 2026 provide?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 5,
+      "passage_rank": 5
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 6,
+      "passage_rank": 6,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": false,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "mca-nationality-roman-mr",
+    "query": "Maharashtra MCA CET 2026 la basnyasathi nagarikatvachi konti at aahe?",
+    "detected": {
+      "language": "mr",
+      "script": "latin",
+      "form": "roman-mr"
+    },
+    "normalized": "maharashtra mca cet 2026 la basnyasathi nagarikatvachi konti at aahe?",
+    "constraints": {
+      "exam": "MHT-CET",
+      "exam_year": 2026
+    },
+    "years": [],
+    "authority": "MAHA_CET",
+    "expected": {
+      "version_id": "ea8461fcd58da0dc489460d3ca9d0fefdd206813aa2f5fcaeb7d932ceeb66d53",
+      "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Information-Brochure-MAH-MCA-CET-2026_up.pdf",
+      "passage": "candidate should be an Indian National",
+      "chunk_id": "8cd92610135447ec719732a5692571e974906e9ecbc99c5b608c71d9934782de",
+      "page": 3,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 1,
+    "prior_pool": 52,
+    "prior_package": 0,
+    "oracle_pool_rank": 20,
+    "first_failure": "package",
+    "english_query": "What is the citizenship requirement to take Maharashtra MCA CET 2026?",
+    "english_diagnostic": {
+      "document_rank": 2,
+      "pool_rank": 78,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "design-relaxation-native-hi",
+    "query": "महाराष्ट्र की २०२६ की स्नातक डिज़ाइन प्रवेश परीक्षा में आर्थिक रूप से कमज़ोर वर्ग के लिए अंकों में क्या छूट है?",
+    "detected": {
+      "language": "hi",
+      "script": "devanagari",
+      "form": "native-hi"
+    },
+    "normalized": "महाराष्ट्र की 2026 की स्नातक डिज़ाइन admission परीक्षा में आर्थिक रूप से कमज़ोर वर्ग के लिए अंकों में क्या छूट है? undergraduate",
+    "constraints": {},
+    "years": [],
+    "authority": "MAHA_CET",
+    "expected": {
+      "version_id": "dd6d3c36b3a71f774ab2859345c6bf822b78dde5e9f591614a397cb139b1e291",
+      "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Updated-Information-brochure-for-MAH-B.-Design-CET-2026-16.03.2026.pdf",
+      "passage": "45% (40% for reserved category, EWS and PWD candidates)",
+      "chunk_id": "cbf513600b4b6b0a7ee190d97b0960249613aac2c0a1824bca6bf27c839f994f",
+      "page": 7,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 8,
+    "prior_pool": 59,
+    "prior_package": 0,
+    "oracle_pool_rank": 2,
+    "first_failure": "package",
+    "english_query": "What percentage concession is given to EWS candidates in the 2026 Maharashtra undergraduate design entrance exam?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "nursing-penalty-native-mr",
+    "query": "महाराष्ट्राच्या २०२६ च्या परिचर्या प्रवेश परीक्षेत उत्तर चुकले तर गुण कापतात का?",
+    "detected": {
+      "language": "hi",
+      "script": "devanagari",
+      "form": "native-hi"
+    },
+    "normalized": "महाराष्ट्राच्या 2026 च्या परिचर्या admission परीक्षेत उत्तर चुकले तर marks कापतात का?",
+    "constraints": {},
+    "years": [],
+    "authority": "MAHA_CET",
+    "expected": {
+      "version_id": "71a3a8cac1ca7e22be57ac835b66c198c949a90726b48cd078ef65683c7be215",
+      "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Nursing-CET-2026-brochure-1.pdf",
+      "passage": "There will be no Negative Marking",
+      "chunk_id": "7160a0c25b2a08a8ae80d0e484f05c0b665a3cb43f24d671da907b16ea573660",
+      "page": 6,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 15,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 2,
+    "first_failure": "discovery",
+    "english_query": "Is there a penalty for a wrong answer in Maharashtra Nursing CET 2026?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 34,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 2,
+      "passage_rank": 2,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "engineering-centre-english",
+    "query": "Where did the 2024–25 Maharashtra BE/BTech admissions notice tell physical scrutiny applicants to go for document checks?",
+    "detected": {
+      "language": "en",
+      "script": "latin",
+      "form": "english"
+    },
+    "normalized": "where did the 2024–25 maharashtra be/btech admissions notice tell physical scrutiny applicants to go for document checks?",
+    "constraints": {
+      "programme": "B.Tech",
+      "year": "2024-25"
+    },
+    "years": [
+      "2024-25"
+    ],
+    "authority": "MAHA_CET",
+    "expected": {
+      "version_id": "60b568211b0732db7c46e28a41e1cce4adab7f32c83d82a5bdc0a0f1193264cc",
+      "url": "https://fe2024.mahacet.org/ViewPublicDocument?MenuId=9740",
+      "passage": "visit nearest SC/FC Centre",
+      "chunk_id": "d6cc507f9136865fa691904e45d94a04fc3e994989d32c584046b1620cb9e76f",
+      "page": 1,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": false,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": null,
+    "first_failure": "privacy",
+    "english_query": "Where did the 2024–25 Maharashtra BE/BTech admissions notice tell physical scrutiny applicants to go for document checks?",
+    "english_diagnostic": {
+      "document_rank": 0,
+      "pool_rank": 0,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 4,
+      "passage_rank": 4,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "CET schedule. The closed title exception permits only screened institutional instructions."
+  },
+  {
+    "id": "engineering-centre-roman-hi",
+    "query": "Maharashtra BE BTech pravesh 2024-25 mein kagaz ki jaanch khud karwane par kis kendra par jana tha?",
+    "detected": {
+      "language": "hi",
+      "script": "latin",
+      "form": "roman-hi"
+    },
+    "normalized": "maharashtra be btech admission 2024-25 mein kagaz ki jaanch khud karwane par kis kendra par jana tha?",
+    "constraints": {
+      "programme": "B.Tech",
+      "year": "2024-25"
+    },
+    "years": [
+      "2024-25"
+    ],
+    "authority": "MAHA_CET",
+    "expected": {
+      "version_id": "60b568211b0732db7c46e28a41e1cce4adab7f32c83d82a5bdc0a0f1193264cc",
+      "url": "https://fe2024.mahacet.org/ViewPublicDocument?MenuId=9740",
+      "passage": "visit nearest SC/FC Centre",
+      "chunk_id": "d6cc507f9136865fa691904e45d94a04fc3e994989d32c584046b1620cb9e76f",
+      "page": 1,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": false,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": null,
+    "first_failure": "privacy",
+    "english_query": "Where did Maharashtra BE BTech applicants have to take their documents for physical scrutiny in 2024-25?",
+    "english_diagnostic": {
+      "document_rank": 0,
+      "pool_rank": 0,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 2,
+      "passage_rank": 2,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "CET schedule. The closed title exception permits only screened institutional instructions."
+  },
+  {
+    "id": "engineering-refund-native-hi",
+    "query": "महाराष्ट्र के २०२४–२५ के प्रथम वर्ष अभियांत्रिकी प्रवेश पंजीकरण में आवेदन शुल्क वापस मिलने का क्या नियम था?",
+    "detected": {
+      "language": "hi",
+      "script": "devanagari",
+      "form": "native-hi"
+    },
+    "normalized": "महाराष्ट्र के 2024–25 के प्रथम वर्ष अभियांत्रिकी admission पंजीकरण में आवेदन fees वापस मिलने का क्या नियम था? first year",
+    "constraints": {
+      "year": "2024-25"
+    },
+    "years": [
+      "2024-25"
+    ],
+    "authority": "MAHA_CET",
+    "expected": {
+      "version_id": "60b568211b0732db7c46e28a41e1cce4adab7f32c83d82a5bdc0a0f1193264cc",
+      "url": "https://fe2024.mahacet.org/ViewPublicDocument?MenuId=9740",
+      "passage": "Fees paid is non-refundable",
+      "chunk_id": "2e3d672c5df95b672de5713a7f907359664dba6252c95ae6b6f81c7a665d5856",
+      "page": 4,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": false,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": null,
+    "first_failure": "privacy",
+    "english_query": "Could students get a refund of the application fee for first year engineering admission in Maharashtra in 2024-25?",
+    "english_diagnostic": {
+      "document_rank": 0,
+      "pool_rank": 0,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 3,
+      "pool_rank": 4,
+      "passage_rank": 4,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "CET schedule. The closed title exception permits only screened institutional instructions."
+  },
+  {
+    "id": "engineering-refund-roman-mr",
+    "query": "Maharashtra pratham varsha abhiyantriki pravesh 2024-25 cha bharlela arj shulk parat milat hota ka?",
+    "detected": {
+      "language": "mr",
+      "script": "latin",
+      "form": "roman-mr"
+    },
+    "normalized": "maharashtra pratham varsha abhiyantriki admission 2024-25 cha bharlela arj fees parat milat hota ka?",
+    "constraints": {
+      "year": "2024-25"
+    },
+    "years": [
+      "2024-25"
+    ],
+    "authority": "MAHA_CET",
+    "expected": {
+      "version_id": "60b568211b0732db7c46e28a41e1cce4adab7f32c83d82a5bdc0a0f1193264cc",
+      "url": "https://fe2024.mahacet.org/ViewPublicDocument?MenuId=9740",
+      "passage": "Fees paid is non-refundable",
+      "chunk_id": "2e3d672c5df95b672de5713a7f907359664dba6252c95ae6b6f81c7a665d5856",
+      "page": 4,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": false,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": null,
+    "first_failure": "privacy",
+    "english_query": "Could students get a refund of the application fee for first year engineering admission in Maharashtra in 2024-25?",
+    "english_diagnostic": {
+      "document_rank": 0,
+      "pool_rank": 0,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "CET schedule. The closed title exception permits only screened institutional instructions."
+  },
+  {
+    "id": "mca-venue-native-mr",
+    "query": "महाराष्ट्राची संगणक अनुप्रयोग पदव्युत्तर प्रवेश परीक्षा २०२६ देताना परीक्षा केंद्रावर एकूण किती वेळ थांबावे लागू शकते?",
+    "detected": {
+      "language": "mr",
+      "script": "devanagari",
+      "form": "native-mr"
+    },
+    "normalized": "महाराष्ट्राची संगणक अनुप्रयोग पदव्युत्तर admission परीक्षा 2026 देताना परीक्षा केंद्रावर total किती वेळ थांबावे लागू शकते? postgraduate",
+    "constraints": {
+      "branches": [
+        "Computer Engineering"
+      ]
+    },
+    "years": [],
+    "authority": "MAHA_CET",
+    "expected": {
+      "version_id": "ea8461fcd58da0dc489460d3ca9d0fefdd206813aa2f5fcaeb7d932ceeb66d53",
+      "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Information-Brochure-MAH-MCA-CET-2026_up.pdf",
+      "passage": "at the venue for about 140 minutes",
+      "chunk_id": "5e627d43fbcb9d930bc2599c2e2ccd9fdefb44c709bafd4c47f5baf0dab1480e",
+      "page": 7,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 4,
+    "prior_pool": 23,
+    "prior_package": 23,
+    "oracle_pool_rank": 6,
+    "first_failure": "ranking",
+    "english_query": "How much time might a candidate have to spend at the examination venue in all for MAH MCA CET 2026?",
+    "english_diagnostic": {
+      "document_rank": 2,
+      "pool_rank": 5,
+      "passage_rank": 5
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 2,
+      "passage_rank": 2,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "jee-post-roman-hi",
+    "query": "JEE Main 2027 ke FAQ mein pravesh patra daak se milne ke baare mein kya likha hai?",
+    "detected": {
+      "language": "hi",
+      "script": "latin",
+      "form": "roman-hi"
+    },
+    "normalized": "jee main 2027 ke faq mein admission patra daak se milne ke baare mein kya likha hai?",
+    "constraints": {
+      "exam": "JEE",
+      "exam_year": 2027
+    },
+    "years": [],
+    "authority": "NTA_JEE",
+    "expected": {
+      "version_id": "236ca59e5f79d995659d31b510c862be1b8301c7956429a5f9d190ded9493519",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201718701424.pdf",
+      "passage": "Admit Cards will not be sent by",
+      "chunk_id": "4a8481669cdc205a2885e56bbda03faf77c589f84bff248fc341913233cd7c41",
+      "page": 7,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": false,
+    "prior_document": 1,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": null,
+    "first_failure": "privacy",
+    "english_query": "According to JEE Main 2027 FAQs are admit cards sent by post?",
+    "english_diagnostic": {
+      "document_rank": 2,
+      "pool_rank": 0,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "JEE FAQ. Only the verified continuous excerpt before the contact block is permitted."
+  },
+  {
+    "id": "jee-post-mixed-mr",
+    "query": "JEE Main 2027 च्या FAQ नुसार admit card टपालाने येईल का?",
+    "detected": {
+      "language": "hi",
+      "script": "mixed",
+      "form": "mixed-hi"
+    },
+    "normalized": "jee main 2027 च्या faq नुसार admit card टपालाने येईल का?",
+    "constraints": {
+      "exam": "JEE",
+      "exam_year": 2027
+    },
+    "years": [],
+    "authority": "NTA_JEE",
+    "expected": {
+      "version_id": "236ca59e5f79d995659d31b510c862be1b8301c7956429a5f9d190ded9493519",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201718701424.pdf",
+      "passage": "Admit Cards will not be sent by",
+      "chunk_id": "4a8481669cdc205a2885e56bbda03faf77c589f84bff248fc341913233cd7c41",
+      "page": 7,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": false,
+    "prior_document": 1,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": null,
+    "first_failure": "privacy",
+    "english_query": "According to JEE Main 2027 FAQs are admit cards sent by post?",
+    "english_diagnostic": {
+      "document_rank": 2,
+      "pool_rank": 0,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "JEE FAQ. Only the verified continuous excerpt before the contact block is permitted."
+  },
+  {
+    "id": "jee-login-roman-mr",
+    "query": "JEE Main 2027 chya mahiti pustikenusar donhi satransathi arj kramank ekach asel ka?",
+    "detected": {
+      "language": "mr",
+      "script": "latin",
+      "form": "roman-mr"
+    },
+    "normalized": "jee main 2027 chya mahiti pustikenusar donhi satransathi arj kramank ekach asel ka?",
+    "constraints": {
+      "exam": "JEE",
+      "exam_year": 2027
+    },
+    "years": [],
+    "authority": "NTA_JEE",
+    "expected": {
+      "version_id": "259b48c449c1fed7c8ed07f4a1b7d8b639c2e6c96a284af1d5f1220df30524fe",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+      "passage": "Application Number will be used/referred for both Sessions",
+      "chunk_id": "2b1596c3153862f9fd46e396021aeeb9c85f79c5c0273b57a4d0b92081c514e6",
+      "page": 9,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 2,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 132,
+    "first_failure": "discovery",
+    "english_query": "Is the same application number valid for both sessions per the JEE Main 2027 bulletin?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 2,
+      "passage_rank": 2
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 2,
+      "passage_rank": 2,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "jee-coordinate-mixed-hi",
+    "query": "JEE Main 2027 Paper 1 Maths में coordinate geometry किस इकाई में है?",
+    "detected": {
+      "language": "hi",
+      "script": "mixed",
+      "form": "mixed-hi"
+    },
+    "normalized": "jee main 2027 paper 1 maths में coordinate geometry किस इकाई में है?",
+    "constraints": {
+      "exam": "JEE",
+      "exam_year": 2027
+    },
+    "years": [],
+    "authority": "NTA_JEE",
+    "expected": {
+      "version_id": "bae43e0762e8f1346d32a4e92033aed7334afd9a21a6f4fe51683671e7878e09",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+      "passage": "UNIT 10: CO-ORDINATE GEOMETRY",
+      "chunk_id": "b320d50e9c2d99d416dbfb2a555e2bf406aa101f015eed97d7ce4de11acb6030",
+      "page": 2,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 1,
+    "prior_pool": 10,
+    "prior_package": 10,
+    "oracle_pool_rank": 7,
+    "first_failure": "ranking",
+    "english_query": "Which unit covers coordinate geometry in JEE Main 2027 paper one?",
+    "english_diagnostic": {
+      "document_rank": 2,
+      "pool_rank": 19,
+      "passage_rank": 19
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 4,
+      "passage_rank": 4,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "jee-coordinate-native-hi",
+    "query": "संयुक्त प्रवेश परीक्षा मुख्य २०२७ के पहले प्रश्नपत्र में निर्देशांक ज्यामिति का इकाई क्रमांक क्या है?",
+    "detected": {
+      "language": "hi",
+      "script": "devanagari",
+      "form": "native-hi"
+    },
+    "normalized": "संयुक्त admission परीक्षा मुख्य 2027 के पहले प्रश्नपत्र में निर्देशांक ज्यामिति का इकाई क्रमांक क्या है?",
+    "constraints": {},
+    "years": [],
+    "authority": "NTA_JEE",
+    "expected": {
+      "version_id": "bae43e0762e8f1346d32a4e92033aed7334afd9a21a6f4fe51683671e7878e09",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+      "passage": "UNIT 10: CO-ORDINATE GEOMETRY",
+      "chunk_id": "b320d50e9c2d99d416dbfb2a555e2bf406aa101f015eed97d7ce4de11acb6030",
+      "page": 2,
+      "section": null,
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 37,
+    "first_failure": "discovery",
+    "english_query": "Which unit covers coordinate geometry in JEE Main 2027 paper one?",
+    "english_diagnostic": {
+      "document_rank": 2,
+      "pool_rank": 19,
+      "passage_rank": 19
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 2,
+      "passage_rank": 2,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "jee-application-mixed-mr",
+    "query": "JEE Main 2026 च्या Session 1 साठी online अर्जात दुरुस्ती करण्याची सूचना कोणती?",
+    "detected": {
+      "language": "mr",
+      "script": "mixed",
+      "form": "mixed-mr"
+    },
+    "normalized": "jee main 2026 च्या session 1 साठी online अर्जात दुरुस्ती करण्याची सूचना कोणती?",
+    "constraints": {
+      "exam": "JEE",
+      "exam_year": 2026
+    },
+    "years": [],
+    "authority": "NTA_JEE",
+    "expected": {
+      "version_id": "f31468147187572929242a410b99eb2eb96d40130e726f7a8d551db9b40786fd",
+      "url": "https://jeemain.nta.nic.in/document-category/2026-public-notices/page/3/",
+      "passage": "Correction in Particulars of the Online Application Form of Joint Entrance Examination (Main)-2026 Session 1",
+      "chunk_id": "30994a03650fb074249ad8633705ffce3ef2a7e72210c6bff35a01b76e210953",
+      "page": null,
+      "section": null,
+      "table": 1,
+      "row": 6
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 5,
+    "prior_pool": 26,
+    "prior_package": 0,
+    "oracle_pool_rank": 4,
+    "first_failure": "package",
+    "english_query": "Where is the notice about changes to the application form for JEE Main 2026 session 1?",
+    "english_diagnostic": {
+      "document_rank": 2,
+      "pool_rank": 13,
+      "passage_rank": 13
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 2,
+      "pool_rank": 3,
+      "passage_rank": 3,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "jee-application-native-mr",
+    "query": "संयुक्त प्रवेश परीक्षा मुख्य २०२६ च्या पहिल्या सत्रातील अर्जात बदल करण्यासंबंधीची सूचना कुठे आहे?",
+    "detected": {
+      "language": "mr",
+      "script": "devanagari",
+      "form": "native-mr"
+    },
+    "normalized": "संयुक्त admission परीक्षा मुख्य 2026 च्या पहिल्या सत्रातील अर्जात बदल करण्यासंबंधीची सूचना कुठे आहे?",
+    "constraints": {},
+    "years": [],
+    "authority": "NTA_JEE",
+    "expected": {
+      "version_id": "f31468147187572929242a410b99eb2eb96d40130e726f7a8d551db9b40786fd",
+      "url": "https://jeemain.nta.nic.in/document-category/2026-public-notices/page/3/",
+      "passage": "Correction in Particulars of the Online Application Form of Joint Entrance Examination (Main)-2026 Session 1",
+      "chunk_id": "30994a03650fb074249ad8633705ffce3ef2a7e72210c6bff35a01b76e210953",
+      "page": null,
+      "section": null,
+      "table": 1,
+      "row": 6
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 20,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 9,
+    "first_failure": "discovery",
+    "english_query": "Where is the notice about changes to the application form for JEE Main 2026 session 1?",
+    "english_diagnostic": {
+      "document_rank": 2,
+      "pool_rank": 13,
+      "passage_rank": 13
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 2,
+      "pool_rank": 2,
+      "passage_rank": 2,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "jee-correction-roman-mr",
+    "query": "JEE Main 2025 cha form sudharayla November 2024 madhe kontya don tarakha hotya?",
+    "detected": {
+      "language": "mr",
+      "script": "latin",
+      "form": "roman-mr"
+    },
+    "normalized": "jee main 2025 cha form sudharayla november 2024 madhe kontya don tarakha hotya?",
+    "constraints": {
+      "exam": "JEE",
+      "exam_year": 2025
+    },
+    "years": [],
+    "authority": "NTA_JEE",
+    "expected": {
+      "version_id": "cf4719dbf7412823d364df379f43a4d6c90ef6e1a819630b74a547fcd74caf90",
+      "url": "https://jeemain.nta.nic.in/document-category/2025-public-notices/page/3/",
+      "passage": "26th and 27th November 2024 (till 11:30 p.m.)",
+      "chunk_id": "958b98848ab075fadc35ca7717840b587f1403be263c91fb3dfb9bacca978161",
+      "page": null,
+      "section": null,
+      "table": 1,
+      "row": 13
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 4,
+    "prior_pool": 14,
+    "prior_package": 14,
+    "oracle_pool_rank": 1,
+    "first_failure": "ranking",
+    "english_query": "Which two days in November 2024 were scheduled for corrections to the JEE Main 2025 online application?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "medical-quota-native-mr",
+    "query": "वैद्यकीय आणि दंत महाविद्यालयातील खुल्या प्रवर्गाच्या शुल्क प्रतिपूर्ती योजनेत व्यवस्थापन कोट्यातून प्रवेश घेतल्यास लाभ मिळतो का?",
+    "detected": {
+      "language": "hi",
+      "script": "devanagari",
+      "form": "native-hi"
+    },
+    "normalized": "वैद्यकीय आणि दंत महाविद्यालयातील खुल्या प्रवर्गाच्या fees प्रतिपूर्ती योजनेत व्यवस्थापन कोट्यातून admission घेतल्यास लाभ मिळतो का?",
+    "constraints": {},
+    "years": [],
+    "authority": "MAHADBT",
+    "expected": {
+      "version_id": "26f9fa928df643d9a7ea902822e09ef01926564d92ed32eec9f57c91650f687a",
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A4B35AA6BF0E14F175519B3FFB55DBFB0420845CFD04D6FA5",
+      "passage": "No scholarship for Management Quota Admission",
+      "chunk_id": "dcf0ec5fdfb21ce5a781b4f5725effa154da1097fccf18d5840ffe882f29b20c",
+      "page": null,
+      "section": "Eligibility",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 2,
+    "prior_pool": 13,
+    "prior_package": 13,
+    "oracle_pool_rank": 5,
+    "first_failure": "ranking",
+    "english_query": "Does medical and dental open category fee reimbursement cover management quota admissions?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "minority-freshers-roman-hi",
+    "query": "MahaDBT par rajya alpasankhyak chhatravritti bhaag do mein kitne naye aavedakon ka kota hai?",
+    "detected": {
+      "language": "hi",
+      "script": "latin",
+      "form": "roman-hi"
+    },
+    "normalized": "mahadbt par rajya alpasankhyak scholarship bhaag do mein kitne naye aavedakon ka kota hai?",
+    "constraints": {},
+    "years": [],
+    "authority": "MAHADBT",
+    "expected": {
+      "version_id": "9d46c0a14aef7f9840b3e8942e077547ea6c6824acb68660bb0422dc11b750e9",
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A0D73B666D1DADFB476AD7228CCFCCECE862BCF76CF63E6DB",
+      "passage": "Only 2000 applicants will be provided quota (freshers)",
+      "chunk_id": "12edd3cd72d8c0648584a0c053518986d85bdc0d93901c16cbb542677d146863",
+      "page": null,
+      "section": "Eligibility",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 53,
+    "first_failure": "discovery",
+    "english_query": "How many fresh applicants are covered by the State Minority Scholarship Part II on MahaDBT?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 3,
+      "passage_rank": 3
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 3,
+      "passage_rank": 3,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "minority-freshers-mixed-mr",
+    "query": "State Minority Scholarship Part II मध्ये DHE ने किती fresh applicants साठी जागा ठेवल्या आहेत?",
+    "detected": {
+      "language": "mr",
+      "script": "mixed",
+      "form": "mixed-mr"
+    },
+    "normalized": "state minority scholarship part ii मध्ये dhe ने किती fresh applicants साठी seats ठेवल्या आहेत?",
+    "constraints": {},
+    "years": [],
+    "authority": "MAHADBT",
+    "expected": {
+      "version_id": "9d46c0a14aef7f9840b3e8942e077547ea6c6824acb68660bb0422dc11b750e9",
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A0D73B666D1DADFB476AD7228CCFCCECE862BCF76CF63E6DB",
+      "passage": "Only 2000 applicants will be provided quota (freshers)",
+      "chunk_id": "12edd3cd72d8c0648584a0c053518986d85bdc0d93901c16cbb542677d146863",
+      "page": null,
+      "section": "Eligibility",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 1,
+    "prior_pool": 6,
+    "prior_package": 6,
+    "oracle_pool_rank": 3,
+    "first_failure": "ranking",
+    "english_query": "How many fresh applicants are covered by the State Minority Scholarship Part II on MahaDBT?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 3,
+      "passage_rank": 3
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 4,
+      "passage_rank": 4,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "obc-girls-attendance-roman-mr",
+    "query": "Vyavsayik abhyaskramatlya OBC mulinchya matricottar shishyavruttisathi chalu varshi kiti hajeri havi?",
+    "detected": {
+      "language": "mr",
+      "script": "latin",
+      "form": "roman-mr"
+    },
+    "normalized": "vyavsayik curriculum obc mulinchya matricottar scholarship chalu varshi kiti hajeri havi?",
+    "constraints": {
+      "category": "OBC"
+    },
+    "years": [],
+    "authority": "MAHADBT",
+    "expected": {
+      "version_id": "d643ad1a24716afd60bf17ca51fc176b8951833d50409e6042c84fa6a4f66c2a",
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A20E2AADEC5FCAFCAA9EF15C9E7BE6DA49EFF8397D1CB5063",
+      "passage": "Minimum 75% attendance is mandatory",
+      "chunk_id": "d14f0c50b8ba9102ac20616e597bd453ed7c6427dd46460a30293d2d065d8267",
+      "page": null,
+      "section": "Eligibility",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 38,
+    "first_failure": "discovery",
+    "english_query": "What attendance is required this year for the post matric scholarship for OBC girls in professional courses?",
+    "english_diagnostic": {
+      "document_rank": 2,
+      "pool_rank": 1,
+      "passage_rank": 1
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "obc-fees-cap-mixed-hi",
+    "query": "MahaDBT की OBC tuition और exam fees योजना में professional courses के लिए कौन सा admission route अनिवार्य है?",
+    "detected": {
+      "language": "hi",
+      "script": "mixed",
+      "form": "mixed-hi"
+    },
+    "normalized": "mahadbt की obc tuition और exam fees योजना में professional courses के लिए कौन सा admission route अनिवार्य है?",
+    "constraints": {
+      "category": "OBC"
+    },
+    "years": [],
+    "authority": "MAHADBT",
+    "expected": {
+      "version_id": "9fb9b90fbc4ad952c888d89156a4257c0dfa4a602c6934d11fe70a17018e623d",
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A19A7691F3B40AD4EE0F3DDA5DE324AC54819922BB3D36B63",
+      "passage": "For professional courses Applicant should admitted through CAP round",
+      "chunk_id": "e7dbef1f27ddf4c87992a3f56b86fa9c24edd28836470fd7b62a3e2b325ce451",
+      "page": null,
+      "section": "Eligibility",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 3,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 5,
+    "first_failure": "discovery",
+    "english_query": "Which admission route does the MahaDBT OBC tuition and examination fees scheme require for professional courses?",
+    "english_diagnostic": {
+      "document_rank": 12,
+      "pool_rank": 0,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 2,
+      "pool_rank": 4,
+      "passage_rank": 4,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "obc-fees-cap-native-hi",
+    "query": "अन्य पिछड़ा वर्ग की शिक्षण और परीक्षा शुल्क योजना में व्यावसायिक पाठ्यक्रम का प्रवेश किस प्रक्रिया से लेना ज़रूरी है?",
+    "detected": {
+      "language": "hi",
+      "script": "devanagari",
+      "form": "native-hi"
+    },
+    "normalized": "obc की शिक्षण और परीक्षा fees योजना में व्यावसायिक curriculum का admission किस प्रक्रिया से लेना ज़रूरी है?",
+    "constraints": {
+      "category": "OBC"
+    },
+    "years": [],
+    "authority": "MAHADBT",
+    "expected": {
+      "version_id": "9fb9b90fbc4ad952c888d89156a4257c0dfa4a602c6934d11fe70a17018e623d",
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A19A7691F3B40AD4EE0F3DDA5DE324AC54819922BB3D36B63",
+      "passage": "For professional courses Applicant should admitted through CAP round",
+      "chunk_id": "e7dbef1f27ddf4c87992a3f56b86fa9c24edd28836470fd7b62a3e2b325ce451",
+      "page": null,
+      "section": "Eligibility",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 8,
+    "first_failure": "discovery",
+    "english_query": "Which admission route does the MahaDBT OBC tuition and examination fees scheme require for professional courses?",
+    "english_diagnostic": {
+      "document_rank": 12,
+      "pool_rank": 0,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 2,
+      "pool_rank": 7,
+      "passage_rank": 7,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": false,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "minority-location-native-mr",
+    "query": "राज्य अल्पसंख्याक शिष्यवृत्ती भाग दोनमध्ये महाराष्ट्रातील रहिवासी इतर राज्यात शिकत असल्यास पात्र असतो का?",
+    "detected": {
+      "language": "und",
+      "script": "devanagari",
+      "form": "ambiguous"
+    },
+    "normalized": "राज्य अल्पसंख्याक scholarship भाग दोनमध्ये महाराष्ट्रातील रहिवासी इतर राज्यात शिकत असल्यास पात्र असतो का? scholarship minority",
+    "constraints": {},
+    "years": [],
+    "authority": "MAHADBT",
+    "expected": {
+      "version_id": "9d46c0a14aef7f9840b3e8942e077547ea6c6824acb68660bb0422dc11b750e9",
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A0D73B666D1DADFB476AD7228CCFCCECE862BCF76CF63E6DB",
+      "passage": "Maharashtrian Students studying Out of Maharashtra cannot apply",
+      "chunk_id": "12edd3cd72d8c0648584a0c053518986d85bdc0d93901c16cbb542677d146863",
+      "page": null,
+      "section": "Eligibility",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 8,
+    "prior_pool": 108,
+    "prior_package": 0,
+    "oracle_pool_rank": 7,
+    "first_failure": "package",
+    "english_query": "Can a Maharashtra resident studying outside the state apply for State Minority Scholarship Part II?",
+    "english_diagnostic": {
+      "document_rank": 2,
+      "pool_rank": 3,
+      "passage_rank": 3
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 2,
+      "passage_rank": 2,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "medical-renewal-roman-hi",
+    "query": "SEBC aur EWS aarakshan se prabhavit open category ke medical aur dental vidyarthiyon ki fees waapsi ka navinikaran karne ke liye kitni haziri chahiye?",
+    "detected": {
+      "language": "hi",
+      "script": "latin",
+      "form": "roman-hi"
+    },
+    "normalized": "sebc aur ews aarakshan se prabhavit open category ke medical aur dental vidyarthiyon ki fees waapsi ka navinikaran karne ke liye kitni haziri chahiye?",
+    "constraints": {
+      "category": "SEBC",
+      "seat": "EWS"
+    },
+    "years": [],
+    "authority": "MAHADBT",
+    "expected": {
+      "version_id": "26f9fa928df643d9a7ea902822e09ef01926564d92ed32eec9f57c91650f687a",
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A4B35AA6BF0E14F175519B3FFB55DBFB0420845CFD04D6FA5",
+      "passage": "50 % Attendance is mandatory for renewal",
+      "chunk_id": "6257cf7cba6350080ec772e9811bde1f00d4f7e0021a916660f6f520fe6c5e49",
+      "page": null,
+      "section": "Renewal Policy",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 1,
+    "prior_pool": 13,
+    "prior_package": 13,
+    "oracle_pool_rank": 13,
+    "first_failure": "ranking",
+    "english_query": "What attendance is needed to renew fee reimbursement for open category medical and dental students affected by SEBC and EWS reservation?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "obc-girls-stipend-native-hi",
+    "query": "व्यावसायिक पाठ्यक्रम में अन्य पिछड़ा वर्ग की छात्राओं की मैट्रिकोत्तर छात्रवृत्ति के दौरान दूसरी वृत्ति लेने से पात्रता पर क्या असर पड़ता है?",
+    "detected": {
+      "language": "hi",
+      "script": "devanagari",
+      "form": "native-hi"
+    },
+    "normalized": "व्यावसायिक curriculum में obc की छात्राओं की मैट्रिकोत्तर scholarship के दौरान दूसरी वृत्ति लेने से eligibility पर क्या असर पड़ता है? scholarship",
+    "constraints": {
+      "category": "OBC"
+    },
+    "years": [],
+    "authority": "MAHADBT",
+    "expected": {
+      "version_id": "d643ad1a24716afd60bf17ca51fc176b8951833d50409e6042c84fa6a4f66c2a",
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A20E2AADEC5FCAFCAA9EF15C9E7BE6DA49EFF8397D1CB5063",
+      "passage": "another scholarship or stipend, she will be ineligible",
+      "chunk_id": "d14f0c50b8ba9102ac20616e597bd453ed7c6427dd46460a30293d2d065d8267",
+      "page": null,
+      "section": "Eligibility",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 3,
+    "prior_pool": 84,
+    "prior_package": 0,
+    "oracle_pool_rank": 8,
+    "first_failure": "package",
+    "english_query": "What happens to eligibility if an OBC girl receiving the professional courses post matric scholarship takes another stipend?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "obc-girls-stipend-roman-mr",
+    "query": "OBC mulinsathi vyavsayik abhyaskramachya matricottar shishyavruttit dusare vidyavetan svikarle tar patrata rahate ka?",
+    "detected": {
+      "language": "en",
+      "script": "latin",
+      "form": "english"
+    },
+    "normalized": "obc mulinsathi vyavsayik curriculum matricottar scholarship dusare vidyavetan svikarle tar eligibility rahate ka?",
+    "constraints": {
+      "category": "OBC"
+    },
+    "years": [],
+    "authority": "MAHADBT",
+    "expected": {
+      "version_id": "d643ad1a24716afd60bf17ca51fc176b8951833d50409e6042c84fa6a4f66c2a",
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A20E2AADEC5FCAFCAA9EF15C9E7BE6DA49EFF8397D1CB5063",
+      "passage": "another scholarship or stipend, she will be ineligible",
+      "chunk_id": "d14f0c50b8ba9102ac20616e597bd453ed7c6427dd46460a30293d2d065d8267",
+      "page": null,
+      "section": "Eligibility",
+      "table": null,
+      "row": null
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 64,
+    "first_failure": "discovery",
+    "english_query": "What happens to eligibility if an OBC girl receiving the professional courses post matric scholarship takes another stipend?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "candidate"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Eligible under original passage mask"
+  },
+  {
+    "id": "fra-me23-native-mr",
+    "query": "२०२३–२४ साठी महाविद्यालयाच्या अभियांत्रिकी पदव्युत्तर शुल्काला नियामक प्राधिकरणाने कोणत्या दिवशी मंजुरी दिली?",
+    "detected": {
+      "language": "mr",
+      "script": "devanagari",
+      "form": "native-mr"
+    },
+    "normalized": "2023–24 साठी महाविद्यालयाच्या अभियांत्रिकी पदव्युत्तर शुल्काला नियामक प्राधिकरणाने कोणत्या दिवशी मंजुरी दिली? postgraduate authority",
+    "constraints": {
+      "year": "2023-24"
+    },
+    "years": [
+      "2023-24"
+    ],
+    "authority": "MAHA_FRA",
+    "expected": {
+      "version_id": "d8bd8451d24072076557f8909c80485566832caeb6d963fb6ce0cdc05d0a7995",
+      "url": "https://ay23-24.mahafraportal.org/ssi_prp_22/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=ME&type=HT",
+      "passage": "Approved 19-07-2023 47598 6902 54500",
+      "evidence_id": "ae3dd11954520dfaa2bdcee98a0eb18a5e3dd2ec43f3434e9dea53d0f03aeead",
+      "table": 1,
+      "row": 9
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 1,
+    "first_failure": "dispatch",
+    "english_query": "On what day did the regulator approve the college postgraduate engineering fees for 2023-24?",
+    "english_diagnostic": {
+      "document_rank": 0,
+      "pool_rank": 0,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "exact_row"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Verified fee row"
+  },
+  {
+    "id": "fra-mba25-roman-mr",
+    "query": "MMCOE chya MBA sathi 2025-26 chya FRA ahavalat shulk vadhichya nirnayachi nond konti?",
+    "detected": {
+      "language": "mr",
+      "script": "latin",
+      "form": "roman-mr"
+    },
+    "normalized": "mmcoe chya mba sathi 2025-26 chya fra ahavalat fees vadhichya nirnayachi nond konti?",
+    "constraints": {
+      "programme": "MBA",
+      "year": "2025-26"
+    },
+    "years": [
+      "2025-26"
+    ],
+    "authority": "MAHA_FRA",
+    "expected": {
+      "version_id": "9ff3550e64492cb1c3aec7b1b48104c3709a6bcebc7663d2fc733a94c90942ee",
+      "url": "https://ay25-26.mahafraportal.org/ssi_prp_24/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+      "passage": "No Upward Revision 27-02-2025 78261 11739 90000",
+      "evidence_id": "ff0fb65a4215ca22570cc5617f689f5fc4bf8c6262ff600bec3def7973b2f476",
+      "table": 1,
+      "row": 8
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 1,
+    "first_failure": "dispatch",
+    "english_query": "What decision on fee increases was recorded for MMCOE MBA in the FRA report for 2025-26?",
+    "english_diagnostic": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1
+    },
+    "english_restored": true,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "exact_row"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Verified fee row"
+  },
+  {
+    "id": "fra-mba25-english",
+    "query": "What fee revision status does the regulator's 2025–26 MBA row show for EN6156?",
+    "detected": {
+      "language": "en",
+      "script": "latin",
+      "form": "english"
+    },
+    "normalized": "what fee revision status does the regulator's 2025–26 mba row show for en6156?",
+    "constraints": {
+      "institute": "EN6156",
+      "programme": "MBA",
+      "year": "2025-26"
+    },
+    "years": [
+      "2025-26"
+    ],
+    "authority": "MAHA_FRA",
+    "expected": {
+      "version_id": "9ff3550e64492cb1c3aec7b1b48104c3709a6bcebc7663d2fc733a94c90942ee",
+      "url": "https://ay25-26.mahafraportal.org/ssi_prp_24/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+      "passage": "No Upward Revision 27-02-2025 78261 11739 90000",
+      "evidence_id": "ff0fb65a4215ca22570cc5617f689f5fc4bf8c6262ff600bec3def7973b2f476",
+      "table": 1,
+      "row": 8
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 1,
+    "first_failure": "dispatch",
+    "english_query": "What fee revision status does the regulator's 2025–26 MBA row show for EN6156?",
+    "english_diagnostic": {
+      "document_rank": 0,
+      "pool_rank": 0,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "exact_row"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Verified fee row"
+  },
+  {
+    "id": "fra-mba23-native-mr",
+    "query": "२०२३–२४ साठी शुल्क नियामक प्राधिकरणाने या महाविद्यालयाच्या व्यवस्थापन पदव्युत्तर अभ्यासक्रमाचे एकूण शुल्क कोणत्या नोंदीत मंजूर केले?",
+    "detected": {
+      "language": "mr",
+      "script": "devanagari",
+      "form": "native-mr"
+    },
+    "normalized": "2023–24 साठी fees नियामक प्राधिकरणाने या महाविद्यालयाच्या व्यवस्थापन पदव्युत्तर curriculum total fees कोणत्या नोंदीत मंजूर केले? postgraduate fee regulatory authority fra authority",
+    "constraints": {
+      "year": "2023-24"
+    },
+    "years": [
+      "2023-24"
+    ],
+    "authority": "MAHA_FRA",
+    "expected": {
+      "version_id": "e87dcf4898c8e1ca4c085a613f71869a1d4a47b1c1a1816f3c463a661abff599",
+      "url": "https://ay23-24.mahafraportal.org/ssi_prp_22/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=MBA&type=HT",
+      "passage": "Approved 19-07-2023 54147 7853 62000",
+      "evidence_id": "611609e37cbebd4ad346e27cf6543b31c89afd221e00999ab4bd2aea9f450d77",
+      "table": 1,
+      "row": 8
+    },
+    "archived": true,
+    "prior_filter_eligible": true,
+    "prior_document": 0,
+    "prior_pool": 0,
+    "prior_package": 0,
+    "oracle_pool_rank": 1,
+    "first_failure": "dispatch",
+    "english_query": "In which entry did the fee regulatory authority approve total college postgraduate management fees for 2023-24?",
+    "english_diagnostic": {
+      "document_rank": 0,
+      "pool_rank": 0,
+      "passage_rank": 0
+    },
+    "english_restored": false,
+    "after": {
+      "document_rank": 1,
+      "pool_rank": 1,
+      "passage_rank": 1,
+      "trace": {
+        "decision": "exact_row"
+      }
+    },
+    "recovered_at_5": true,
+    "eligibility_review": "Verified fee row"
+  }
+]

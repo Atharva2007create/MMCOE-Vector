@@ -1,0 +1,1474 @@
+{
+  "method": "35 distinct claims in two forms each. Query text only. Match exact active version for documents and original normalized literal within an output window for passages. For FRA require verified evidence ID and cells. No alternative-credit or retuning.",
+  "gates": {
+    "doc30": 67,
+    "doc5": 63,
+    "package": 67,
+    "p5": 63,
+    "each_form_doc5": 9
+  },
+  "cases": [
+    {
+      "id": "institution-mission-english",
+      "form": "english",
+      "authority": "MMCOE",
+      "query": "What two priorities does MMCOE put together in its second mission statement?",
+      "family": "institution-mission",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "620e61f8a4bd5de70ffd05c52f1521d04d9a2d1f80c435be5c97a86700b47dfe",
+            "url": "https://mmcoe.edu.in/about-mmcoe/",
+            "passage": "M2 : Foster culture of research and entrepreneurial mindset",
+            "chunk_id": "af547aeccc77f5895ce21fa6f4d963165f5825c82dd9ac5d579f079c04fd997d",
+            "page": null,
+            "section": "Mission",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "institution-mission-roman-hi",
+      "form": "roman-hi",
+      "authority": "MMCOE",
+      "query": "MMCOE ke mission ke dusre bindu mein kaun si sanskriti aur kaunsi soch ko badhava diya gaya hai?",
+      "family": "institution-mission",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "620e61f8a4bd5de70ffd05c52f1521d04d9a2d1f80c435be5c97a86700b47dfe",
+            "url": "https://mmcoe.edu.in/about-mmcoe/",
+            "passage": "M2 : Foster culture of research and entrepreneurial mindset",
+            "chunk_id": "af547aeccc77f5895ce21fa6f4d963165f5825c82dd9ac5d579f079c04fd997d",
+            "page": null,
+            "section": "Mission",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "parent-trust-native-hi",
+      "form": "native-hi",
+      "authority": "MMCOE",
+      "query": "पुणे के मराठवाड़ा मित्र मंडल न्यास की स्थापना किस वर्ष हुई थी?",
+      "family": "parent-trust",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "95bb82261bdee7a79f05aa59d37d0dcd1519c295c19beb6fb84f02dbe3afb9d5",
+            "url": "https://mmcoe.edu.in/about-marathwada-mitramandal-mmcoe/",
+            "passage": "was established in 1967",
+            "chunk_id": "35fa9d016a819a9a953c96ea537134661115f7bc7081eebe029b0b7183bf7259",
+            "page": null,
+            "section": "Hon. Late Shri. Shankarao Chavan",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "parent-trust-roman-mr",
+      "form": "roman-mr",
+      "authority": "MMCOE",
+      "query": "Punyatil Marathwada Mitra Mandal ya nyasachi sthapana kontya sali zali?",
+      "family": "parent-trust",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "95bb82261bdee7a79f05aa59d37d0dcd1519c295c19beb6fb84f02dbe3afb9d5",
+            "url": "https://mmcoe.edu.in/about-marathwada-mitramandal-mmcoe/",
+            "passage": "was established in 1967",
+            "chunk_id": "35fa9d016a819a9a953c96ea537134661115f7bc7081eebe029b0b7183bf7259",
+            "page": null,
+            "section": "Hon. Late Shri. Shankarao Chavan",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "naac-review-native-mr",
+      "form": "native-mr",
+      "authority": "MMCOE",
+      "query": "महाविद्यालयाच्या नॅक पृष्ठावर कागदपत्रांबरोबर पडताळणीसंबंधी स्पष्टीकरणांचा विभागही आहे का?",
+      "family": "naac-review",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "7527f435fc066b4d374faf35709a2df0c400b077738844b1e7880a9ed93d85ac",
+            "url": "https://mmcoe.edu.in/naac-ssr/",
+            "passage": "DVV Documents DVV Clarifications",
+            "chunk_id": "1d0811b1ff568e4a0d7389c8781c1e9e183c9c733237c18a395e63bda0f0fa90",
+            "page": null,
+            "section": "Cycle 2",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "naac-review-mixed-hi",
+      "form": "mixed-hi",
+      "authority": "MMCOE",
+      "query": "MMCOE के NAAC page पर DVV के documents के साथ और कौन सी सामग्री रखी है?",
+      "family": "naac-review",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "7527f435fc066b4d374faf35709a2df0c400b077738844b1e7880a9ed93d85ac",
+            "url": "https://mmcoe.edu.in/naac-ssr/",
+            "passage": "DVV Documents DVV Clarifications",
+            "chunk_id": "1d0811b1ff568e4a0d7389c8781c1e9e183c9c733237c18a395e63bda0f0fa90",
+            "page": null,
+            "section": "Cycle 2",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "indoor-hall-roman-hi",
+      "form": "roman-hi",
+      "authority": "MMCOE",
+      "query": "MMCOE ke bahuuddeshiya hall mein gym ke alava kaun se khel khel sakte hain?",
+      "family": "indoor-hall",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "698994b24122433f817b16245f3acc581e65f9f15e73cba92ec5a14abf4122a3",
+            "url": "https://mmcoe.edu.in/facilities/sports-gym/",
+            "passage": "Gymnasium, Table Tennis, Carrom and Chess",
+            "chunk_id": "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471",
+            "page": null,
+            "section": "Gymnasium",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "indoor-hall-mixed-mr",
+      "form": "mixed-mr",
+      "authority": "MMCOE",
+      "query": "Sports and Gym च्या माहितीनुसार multipurpose hall मध्ये व्यायामाव्यतिरिक्त कोणते खेळ खेळता येतात?",
+      "family": "indoor-hall",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "698994b24122433f817b16245f3acc581e65f9f15e73cba92ec5a14abf4122a3",
+            "url": "https://mmcoe.edu.in/facilities/sports-gym/",
+            "passage": "Gymnasium, Table Tennis, Carrom and Chess",
+            "chunk_id": "36713875c3729ddfb107c0a3ef17d8bc7dc8cfa50247e3fe40e40149615bf471",
+            "page": null,
+            "section": "Gymnasium",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "aircraft-design-roman-mr",
+      "form": "roman-mr",
+      "authority": "MMCOE",
+      "query": "Drone Club madhye vidyarthi manavrahit vimanache konte teen tappe swatah karun shiktat?",
+      "family": "aircraft-design",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "7dac0a06f583c55ceaf00a7f7bec2f719040e7d3247a852a3143dc04ebf8726b",
+            "url": "https://mmcoe.edu.in/departments/e-tc/student-club/drone-club/",
+            "passage": "end-to-end UAV design, development, and testing",
+            "chunk_id": "f09737a4df7306364e7eefadd918f0a32da92221a648d32586fd8a523daea9b3",
+            "page": null,
+            "section": "Objectives",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "aircraft-design-english",
+      "form": "english",
+      "authority": "MMCOE",
+      "query": "Which stages of UAV engineering do students practise hands-on in the Drone Club?",
+      "family": "aircraft-design",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "7dac0a06f583c55ceaf00a7f7bec2f719040e7d3247a852a3143dc04ebf8726b",
+            "url": "https://mmcoe.edu.in/departments/e-tc/student-club/drone-club/",
+            "passage": "end-to-end UAV design, development, and testing",
+            "chunk_id": "f09737a4df7306364e7eefadd918f0a32da92221a648d32586fd8a523daea9b3",
+            "page": null,
+            "section": "Objectives",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "robotics-competition-mixed-hi",
+      "form": "mixed-hi",
+      "authority": "MMCOE",
+      "query": "MMCOE की Team Rudra किस robotics competition में हिस्सा लेती है?",
+      "family": "robotics-competition",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "6bb87ec5fc5becbb6632f64751222a9e931956bf93478c53830a0942ff8636ab",
+            "url": "https://mmcoe.edu.in/departments/e-tc/student-club/robocon-club-team-rudra/",
+            "passage": "competing in the prestigious ABU Robocon",
+            "chunk_id": "faf9d721b5e821f66d05ee789c9853b52891f2753c403a5c4e051db4d9ac9a8f",
+            "page": null,
+            "section": "Robocon Club : Team Rudra",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "robotics-competition-native-hi",
+      "form": "native-hi",
+      "authority": "MMCOE",
+      "query": "महाविद्यालय का आधिकारिक रोबोटिकी दल रुद्र किस प्रतियोगिता में उतरता है?",
+      "family": "robotics-competition",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "6bb87ec5fc5becbb6632f64751222a9e931956bf93478c53830a0942ff8636ab",
+            "url": "https://mmcoe.edu.in/departments/e-tc/student-club/robocon-club-team-rudra/",
+            "passage": "competing in the prestigious ABU Robocon",
+            "chunk_id": "faf9d721b5e821f66d05ee789c9853b52891f2753c403a5c4e051db4d9ac9a8f",
+            "page": null,
+            "section": "Robocon Club : Team Rudra",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "research-workshop-mixed-mr",
+      "form": "mixed-mr",
+      "authority": "MMCOE",
+      "query": "Research and Development Cell च्या workshops मध्ये कोणत्या प्रकारचे लेखन शिकवतात?",
+      "family": "research-workshop",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "60cd30039772450be46ad5e63a4dc9bea7b3d0bc677ebd20163e05f3dc40edb8",
+            "url": "https://mmcoe.edu.in/research/research-and-development-cell/",
+            "passage": "Workshops – Art of Technical Paper Writing",
+            "chunk_id": "9186a2af8eb26024c2a8bb1754203a0e313a008b347cea384e55af4ad4de0303",
+            "page": null,
+            "section": "Cross Disciplinary Thematic Research and Output Enhancement",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "research-workshop-native-mr",
+      "form": "native-mr",
+      "authority": "MMCOE",
+      "query": "संशोधन व विकास कक्षाच्या कार्यशाळांमध्ये कोणत्या लेखनकलेवर भर दिला आहे?",
+      "family": "research-workshop",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "60cd30039772450be46ad5e63a4dc9bea7b3d0bc677ebd20163e05f3dc40edb8",
+            "url": "https://mmcoe.edu.in/research/research-and-development-cell/",
+            "passage": "Workshops – Art of Technical Paper Writing",
+            "chunk_id": "9186a2af8eb26024c2a8bb1754203a0e313a008b347cea384e55af4ad4de0303",
+            "page": null,
+            "section": "Cross Disciplinary Thematic Research and Output Enhancement",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "hobby-membership-english",
+      "form": "english",
+      "authority": "MMCOE",
+      "query": "Can engineering students outside electronics join the Electronics Hobby Club?",
+      "family": "hobby-membership",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "6f01982cdf8d5315955b7257eb1b4f3e27d8eb57cdd6f8f060b6971e2b2d1183",
+            "url": "https://mmcoe.edu.in/departments/e-tc/student-club/electronics-hobby-club/",
+            "passage": "welcome students from all branches of engineering",
+            "chunk_id": "ea2f3d82f5bfc312207c34a7da1c7810285076eee73a6211f085f3812a97103b",
+            "page": null,
+            "section": "Objectives",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "hobby-membership-roman-hi",
+      "form": "roman-hi",
+      "authority": "MMCOE",
+      "query": "Electronics Hobby Club mein doosri engineering branch ke vidyarthiyon ka bhi swagat hai kya?",
+      "family": "hobby-membership",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "6f01982cdf8d5315955b7257eb1b4f3e27d8eb57cdd6f8f060b6971e2b2d1183",
+            "url": "https://mmcoe.edu.in/departments/e-tc/student-club/electronics-hobby-club/",
+            "passage": "welcome students from all branches of engineering",
+            "chunk_id": "ea2f3d82f5bfc312207c34a7da1c7810285076eee73a6211f085f3812a97103b",
+            "page": null,
+            "section": "Objectives",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "startup-support-native-hi",
+      "form": "native-hi",
+      "authority": "MMCOE",
+      "query": "महाविद्यालय की राष्ट्रीय नवाचार और स्टार्टअप नीति के तहत विचार के बाद नमूना बनाने और शोध को बाज़ार तक पहुँचाने में भी मदद है क्या?",
+      "family": "startup-support",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "d6bb174338b569a2d44c7b0c82700baf3bb667da98b4f2bf0da4e31db080d61b",
+            "url": "https://mmcoe.edu.in/startup-entrepreneurship-nisp/",
+            "passage": "ideation, prototype development, research commercialization",
+            "chunk_id": "45bdd80f8527d7cd1bc07870048095f902d4ee618c776f14bb2daa62c219c04d",
+            "page": null,
+            "section": "National Innovation and Startup Policy (NISP)",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "startup-support-roman-mr",
+      "form": "roman-mr",
+      "authority": "MMCOE",
+      "query": "MMCOE chya NISP upakramat kalpana mandnyanantar namuna tayar karne ani sanshodhanache vyavasayikaran yanna pathimba aahe ka?",
+      "family": "startup-support",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "d6bb174338b569a2d44c7b0c82700baf3bb667da98b4f2bf0da4e31db080d61b",
+            "url": "https://mmcoe.edu.in/startup-entrepreneurship-nisp/",
+            "passage": "ideation, prototype development, research commercialization",
+            "chunk_id": "45bdd80f8527d7cd1bc07870048095f902d4ee618c776f14bb2daa62c219c04d",
+            "page": null,
+            "section": "National Innovation and Startup Policy (NISP)",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "sponsored-laboratory-native-mr",
+      "form": "native-mr",
+      "authority": "MMCOE",
+      "query": "इलेक्ट्रॉनिक्स आणि दूरसंचार विभागाच्या प्रायोजित प्रयोगशाळेला कोणती कंपनी मदत करते आणि तिची शैक्षणिक भागीदारी कोणासोबत आहे?",
+      "family": "sponsored-laboratory",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "bf4f8801cb169a6ddc48d232bcf970727adb19bcb2d574f189ac1e995761bc52",
+            "url": "https://mmcoe.edu.in/departments/e-tc/industry-association-lab/analog-lab/",
+            "passage": "EdGate Technologies, the academic partner of Texas Instruments",
+            "chunk_id": "f11d2b7376840457282d2410816fdbef558229c1a35998b1b75902895a9ca4f4",
+            "page": null,
+            "section": "Analog lab Sponsored by Texas Instruments",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "sponsored-laboratory-mixed-hi",
+      "form": "mixed-hi",
+      "authority": "MMCOE",
+      "query": "E&TC की sponsored Analog Lab को सहयोग देने वाली कंपनी किसकी academic partner है?",
+      "family": "sponsored-laboratory",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "bf4f8801cb169a6ddc48d232bcf970727adb19bcb2d574f189ac1e995761bc52",
+            "url": "https://mmcoe.edu.in/departments/e-tc/industry-association-lab/analog-lab/",
+            "passage": "EdGate Technologies, the academic partner of Texas Instruments",
+            "chunk_id": "f11d2b7376840457282d2410816fdbef558229c1a35998b1b75902895a9ca4f4",
+            "page": null,
+            "section": "Analog lab Sponsored by Texas Instruments",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "autonomy-affiliation-roman-hi",
+      "form": "roman-hi",
+      "authority": "MMCOE",
+      "query": "UGC ke autonomous darje wale patra mein MMCOE kis vishwavidyalay se juda hua bataya gaya hai?",
+      "family": "autonomy-affiliation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "b662e40c209adc673048b97d2866f92f5edfd021c5ec3d948d3c186240be5945",
+            "url": "https://mmcoe.edu.in/wp-content/uploads/2024/08/UGC-Autonomy-Letter.pdf",
+            "passage": "affiliated to Savitribai Phule Pune University",
+            "chunk_id": "2fc4d4d1dad41aeeece8e357fabf8fe0ffc77dedcb969570e4f21d6dd5b63f60",
+            "page": 1,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "autonomy-affiliation-mixed-mr",
+      "form": "mixed-mr",
+      "authority": "MMCOE",
+      "query": "UGC Autonomous Letter मध्ये MMCOE कोणत्या विद्यापीठाशी affiliated असल्याचे नमूद केले आहे?",
+      "family": "autonomy-affiliation",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "b662e40c209adc673048b97d2866f92f5edfd021c5ec3d948d3c186240be5945",
+            "url": "https://mmcoe.edu.in/wp-content/uploads/2024/08/UGC-Autonomy-Letter.pdf",
+            "passage": "affiliated to Savitribai Phule Pune University",
+            "chunk_id": "2fc4d4d1dad41aeeece8e357fabf8fe0ffc77dedcb969570e4f21d6dd5b63f60",
+            "page": 1,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "efficycle-organizer-roman-mr",
+      "form": "roman-mr",
+      "authority": "MMCOE",
+      "query": "SAENIS Effi-Cycle chya varshik antarmahavidyalayin rachana spardheche ayojak kon aahet?",
+      "family": "efficycle-organizer",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "b4eb61485f5ad54c86b0be6664a728d7a2caa2162708abbfd0633f9a89ce5ff2",
+            "url": "https://mmcoe.edu.in/departments/electrical/student-club/sae-india-effi-cycle/",
+            "passage": "organized by the Society of Automotive Engineers Northern India Section",
+            "chunk_id": "ca6781396125a95a63affe07b72fa43981368c652a4c6858785b388077f0aaff",
+            "page": null,
+            "section": "SAE India Effi-Cycle",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "efficycle-organizer-english",
+      "form": "english",
+      "authority": "MMCOE",
+      "query": "Which organization runs the annual intercollegiate Effi-Cycle design challenge described by MMCOE?",
+      "family": "efficycle-organizer",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "b4eb61485f5ad54c86b0be6664a728d7a2caa2162708abbfd0633f9a89ce5ff2",
+            "url": "https://mmcoe.edu.in/departments/electrical/student-club/sae-india-effi-cycle/",
+            "passage": "organized by the Society of Automotive Engineers Northern India Section",
+            "chunk_id": "ca6781396125a95a63affe07b72fa43981368c652a4c6858785b388077f0aaff",
+            "page": null,
+            "section": "SAE India Effi-Cycle",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "question-options-mixed-hi",
+      "form": "mixed-hi",
+      "authority": "MAHA_CET",
+      "query": "MHT-CET 2026 के examination brochure में एक MCQ के लिए कितने विकल्प बताए गए हैं?",
+      "family": "question-options",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "27300af8d9056c8af90a6c4348977975adf0b346e2761d234e865a2668d40dcd",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-10.02.2026.pdf",
+            "passage": "Multiple Choice Questions (MCQs) with Four options",
+            "chunk_id": "1cb5b24922e075de40e1e4e3f362fcb144a201ee723b6fc5480303c809b643df",
+            "page": 11,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "question-options-native-hi",
+      "form": "native-hi",
+      "authority": "MAHA_CET",
+      "query": "महाराष्ट्राच्या २०२६ च्या सामाईक प्रवेश परीक्षेच्या पुस्तिकेतील कलम ७.१.१ नुसार प्रत्येक बहुपर्यायी प्रश्नाला किती पर्याय आहेत?",
+      "family": "question-options",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "27300af8d9056c8af90a6c4348977975adf0b346e2761d234e865a2668d40dcd",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-10.02.2026.pdf",
+            "passage": "Multiple Choice Questions (MCQs) with Four options",
+            "chunk_id": "1cb5b24922e075de40e1e4e3f362fcb144a201ee723b6fc5480303c809b643df",
+            "page": 11,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "law-publication-mixed-mr",
+      "form": "mixed-mr",
+      "authority": "MAHA_CET",
+      "query": "CET Cell च्या 2026–27 च्या यादीत तीन वर्षांच्या LLB entrance brochure समोर कोणती तारीख दिली आहे?",
+      "family": "law-publication",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "1f569f28a29ad5725e7030ab84883d0a425df375e0fdbabc428ea4e3eba68b74",
+            "url": "https://cetcell.mahacet.org/cet-3/",
+            "passage": "Information Brochure for MAH-L.L.B.3 Yrs. CET A.Y.2026-27 06/01/2026",
+            "chunk_id": "6cf6cde29cf858111bd0dc3b65acb0c5771b808a8c0ce9719fb91779f190df4f",
+            "page": null,
+            "section": "CET",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "law-publication-native-mr",
+      "form": "native-mr",
+      "authority": "MAHA_CET",
+      "query": "महाराष्ट्रातील तीन वर्षांच्या विधी पदवीच्या २०२६–२७ च्या प्रवेश परीक्षा माहितीपुस्तिकेची सूचीतील तारीख काय आहे?",
+      "family": "law-publication",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "1f569f28a29ad5725e7030ab84883d0a425df375e0fdbabc428ea4e3eba68b74",
+            "url": "https://cetcell.mahacet.org/cet-3/",
+            "passage": "Information Brochure for MAH-L.L.B.3 Yrs. CET A.Y.2026-27 06/01/2026",
+            "chunk_id": "6cf6cde29cf858111bd0dc3b65acb0c5771b808a8c0ce9719fb91779f190df4f",
+            "page": null,
+            "section": "CET",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "agriculture-publication-english",
+      "form": "english",
+      "authority": "MAHA_CET",
+      "query": "Which date is printed against the English Agriculture and Allied Courses brochure in the Maharashtra CAP brochure list?",
+      "family": "agriculture-publication",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "15c703a406688609fe4d71fd0b1b6e52ce198aadac4ce0cc81bbdcc48e8516e5",
+            "url": "https://cetcell.mahacet.org/cap-2/",
+            "passage": "Information Brochure for Agriculture & Allied Courses (English) 10/07/2026",
+            "chunk_id": "769f63d0d31720e3b52d5748a26fe80bf2bb56ce4d16d5afb228367a965e3ea6",
+            "page": null,
+            "section": "CAP",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "agriculture-publication-roman-hi",
+      "form": "roman-hi",
+      "authority": "MAHA_CET",
+      "query": "Maharashtra CAP ki suchi mein krishi aur sambandhit pathyakramon ki angrezi pustika ke samne kaunsi tarikh hai?",
+      "family": "agriculture-publication",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "15c703a406688609fe4d71fd0b1b6e52ce198aadac4ce0cc81bbdcc48e8516e5",
+            "url": "https://cetcell.mahacet.org/cap-2/",
+            "passage": "Information Brochure for Agriculture & Allied Courses (English) 10/07/2026",
+            "chunk_id": "769f63d0d31720e3b52d5748a26fe80bf2bb56ce4d16d5afb228367a965e3ea6",
+            "page": null,
+            "section": "CAP",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "hotel-bachelors-native-hi",
+      "form": "native-hi",
+      "authority": "MAHA_CET",
+      "query": "महाराष्ट्र की २०२६ की संयुक्त होटल प्रबंधन तथा व्यवसाय प्रवेश परीक्षा पुस्तिका के अनुसार होटल प्रबंधन और खानपान प्रौद्योगिकी की पूर्णकालिक स्नातक डिग्री कितने साल की है?",
+      "family": "hotel-bachelors",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "0eac26b7f2f599797ab627598e0eb212d90959b0a13ea4a2d1468058686e5db6",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Information-brochure-for-MAH-BHMCT-BCA-BBA-BMS-BBM-CET-2026.pdf",
+            "passage": "Four Year Full Time Under Graduate Degree Course in Bachelor of Hotel Management",
+            "chunk_id": "f2370f66d009ad176077c41196c9bd2e410a22bd431334e3e2f3bf5fb39351df",
+            "page": 1,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "hotel-bachelors-roman-mr",
+      "form": "roman-mr",
+      "authority": "MAHA_CET",
+      "query": "MAH BHMCT BCA BBA BMS BBM CET 2026 chya pustikenusar hotel management chi purnavel padavi kiti varshanchi ahe?",
+      "family": "hotel-bachelors",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "0eac26b7f2f599797ab627598e0eb212d90959b0a13ea4a2d1468058686e5db6",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Information-brochure-for-MAH-BHMCT-BCA-BBA-BMS-BBM-CET-2026.pdf",
+            "passage": "Four Year Full Time Under Graduate Degree Course in Bachelor of Hotel Management",
+            "chunk_id": "f2370f66d009ad176077c41196c9bd2e410a22bd431334e3e2f3bf5fb39351df",
+            "page": 1,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "hotel-masters-native-mr",
+      "form": "native-mr",
+      "authority": "MAHA_CET",
+      "query": "२०२५–२६ मधील हॉटेल व्यवस्थापन आणि खानपान तंत्रज्ञानाच्या पदव्युत्तर प्रवेश परीक्षेचे माध्यम कोणते होते?",
+      "family": "hotel-masters",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "bc7e1e52dd978589804a43ed5f7784f03a16854f2a5388ab006fb4e887b1ea8d",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHMCT-Information-Brochure-2025-final.pdf",
+            "passage": "Medium of CET: English",
+            "chunk_id": "076b40df4c5fb987e4fdafb13f1adfa85c322fc0937a8bfa9967a5a85ea3f18c",
+            "page": 9,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "hotel-masters-mixed-hi",
+      "form": "mixed-hi",
+      "authority": "MAHA_CET",
+      "query": "MAH M.HMCT CET 2025 में question paper का medium कौन सा था?",
+      "family": "hotel-masters",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "bc7e1e52dd978589804a43ed5f7784f03a16854f2a5388ab006fb4e887b1ea8d",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHMCT-Information-Brochure-2025-final.pdf",
+            "passage": "Medium of CET: English",
+            "chunk_id": "076b40df4c5fb987e4fdafb13f1adfa85c322fc0937a8bfa9967a5a85ea3f18c",
+            "page": 9,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "ews-definition-roman-hi",
+      "form": "roman-hi",
+      "authority": "MAHA_CET",
+      "query": "Maharashtra DPN Nursing ki 2024-25 ki pustika mein EWS ka poora naam kya diya hai?",
+      "family": "ews-definition",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "f6aee890a844ff2461bc2487af85a3d49ac5f0e077649a97ee026edd11db21e9",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Inforamation-Brochure.pdf",
+            "passage": "EWS” means Economically Weaker Section",
+            "chunk_id": "792ed41545bf3822fb36d21718b5e31a9404b080191a674cefab2c76baee86de",
+            "page": 5,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "ews-definition-mixed-mr",
+      "form": "mixed-mr",
+      "authority": "MAHA_CET",
+      "query": "DPN Nursing 2024–25 च्या brochure मध्ये EWS या संज्ञेचा विस्तार काय दिला आहे?",
+      "family": "ews-definition",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "f6aee890a844ff2461bc2487af85a3d49ac5f0e077649a97ee026edd11db21e9",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Inforamation-Brochure.pdf",
+            "passage": "EWS” means Economically Weaker Section",
+            "chunk_id": "792ed41545bf3822fb36d21718b5e31a9404b080191a674cefab2c76baee86de",
+            "page": 5,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "rotating-internship-roman-mr",
+      "form": "roman-mr",
+      "authority": "MAHA_CET",
+      "query": "PG P O ASLP 2026 pravesh pustiket kalam 6.3 pramane chalu asleli anivarya firti internship kontya divasaparyant purna hone apekshit hote?",
+      "family": "rotating-internship",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "44e2ecea20cd3e195ab113528ff2917959f07877046324b40049e1abd55fb462",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/10/Brochure-06.10.2026.pdf",
+            "passage": "likely to complete the same by 30th September 2026",
+            "chunk_id": "1abdcb3b79929859b65b49ae9a8691d1f108d4890d73b7b3435d8fd14414e2d4",
+            "page": 9,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "rotating-internship-english",
+      "form": "english",
+      "authority": "MAHA_CET",
+      "query": "What completion deadline does clause 6.3 of the 2026 PG-P-O-ASLP brochure set for candidates still doing their compulsory rotating internship?",
+      "family": "rotating-internship",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "44e2ecea20cd3e195ab113528ff2917959f07877046324b40049e1abd55fb462",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/10/Brochure-06.10.2026.pdf",
+            "passage": "likely to complete the same by 30th September 2026",
+            "chunk_id": "1abdcb3b79929859b65b49ae9a8691d1f108d4890d73b7b3435d8fd14414e2d4",
+            "page": 9,
+            "section": null,
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "speech-programme-mixed-hi",
+      "form": "mixed-hi",
+      "authority": "MAHA_CET",
+      "query": "PG P O ASLP 2025 के brochure में Mumbai के TNMC और Nair Hospital के MSc Speech Language Pathology का code क्या है?",
+      "family": "speech-programme",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "0e89e9532f9d54060a483a40e07598364d6ae9b8e4279f42443023d2ce43a236",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/PGPInformation-Brochure.pdf",
+            "passage": "Code No.: 4101; Subject: M.Sc. Speech Language pathology; College: T.N.M.C. & Nair Hospital",
+            "chunk_id": "d8c980a2a002b64eb54f24ac530bd380eae6efc8e56227a81310b64124528060",
+            "page": 26,
+            "section": null,
+            "table": 1,
+            "row": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "speech-programme-native-hi",
+      "form": "native-hi",
+      "authority": "MAHA_CET",
+      "query": "२०२५ च्या पदव्युत्तर प्रवेश पुस्तिकेत मुंबईच्या नायर रुग्णालयातील वाचा व भाषा विकारशास्त्राच्या विज्ञान पदव्युत्तर अभ्यासक्रमाचा संकेतांक कोणता आहे?",
+      "family": "speech-programme",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "0e89e9532f9d54060a483a40e07598364d6ae9b8e4279f42443023d2ce43a236",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/PGPInformation-Brochure.pdf",
+            "passage": "Code No.: 4101; Subject: M.Sc. Speech Language pathology; College: T.N.M.C. & Nair Hospital",
+            "chunk_id": "d8c980a2a002b64eb54f24ac530bd380eae6efc8e56227a81310b64124528060",
+            "page": 26,
+            "section": null,
+            "table": 1,
+            "row": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "junior-merit-mixed-mr",
+      "form": "mixed-mr",
+      "authority": "MAHADBT",
+      "query": "MahaDBT Open Merit Scholarships in Junior College साठी पहिल्याच प्रयत्नात SSC चे किमान किती गुण आवश्यक आहेत?",
+      "family": "junior-merit",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "3ab340a7da27972f3b1950f6b61cfaedfb33b6685c89c2dd33b2c3b494199644",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AD2BE9F3A5300828BE4EFF8979CAC37F89BF462A7353CD060",
+            "passage": "minimum of 60 percent marks in the SSC examination in First Attempt",
+            "chunk_id": "2f8ecbb72125496d8f5e939debef6f4c91264680aa35911fb7b54e571077a222",
+            "page": null,
+            "section": "Eligibility",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "junior-merit-native-mr",
+      "form": "native-mr",
+      "authority": "MAHADBT",
+      "query": "कनिष्ठ महाविद्यालयातील खुल्या गुणवत्ता शिष्यवृत्तीसाठी दहावीच्या पहिल्या प्रयत्नात किती टक्के गुण लागतात?",
+      "family": "junior-merit",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "3ab340a7da27972f3b1950f6b61cfaedfb33b6685c89c2dd33b2c3b494199644",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AD2BE9F3A5300828BE4EFF8979CAC37F89BF462A7353CD060",
+            "passage": "minimum of 60 percent marks in the SSC examination in First Attempt",
+            "chunk_id": "2f8ecbb72125496d8f5e939debef6f4c91264680aa35911fb7b54e571077a222",
+            "page": null,
+            "section": "Eligibility",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "craftsman-stipend-english",
+      "form": "english",
+      "authority": "MAHADBT",
+      "query": "What monthly stipend does the government ITI Craftsman Training Scheme award from the 2023–24 session?",
+      "family": "craftsman-stipend",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "71620763b9b8ccf090ca7750d9669e09d5f44bb137a08795201f84348606593d",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A8D6E1E4E8866EE600571B0A841AF768C93C24C5AEB049B3D",
+            "passage": "Rs. 500/- per month to all trainees",
+            "chunk_id": "facf368dbc7245b5f7577faa53c67c430320413cce599412f937879968b3f469",
+            "page": null,
+            "section": "Overview",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "craftsman-stipend-roman-hi",
+      "form": "roman-hi",
+      "authority": "MAHADBT",
+      "query": "MahaDBT ki sarkari ITI Craftsman Training Scheme mein 2023-24 se har mahine prati prashikshu kitna bhatta hai?",
+      "family": "craftsman-stipend",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "71620763b9b8ccf090ca7750d9669e09d5f44bb137a08795201f84348606593d",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A8D6E1E4E8866EE600571B0A841AF768C93C24C5AEB049B3D",
+            "passage": "Rs. 500/- per month to all trainees",
+            "chunk_id": "facf368dbc7245b5f7577faa53c67c430320413cce599412f937879968b3f469",
+            "page": null,
+            "section": "Overview",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "border-domicile-native-hi",
+      "form": "native-hi",
+      "authority": "MAHADBT",
+      "query": "राजर्षि छत्रपति शाहू महाराज शिक्षण शुल्क छात्रवृत्ति की पात्रता में महाराष्ट्र के साथ किस राज्य की सीमा के आवेदकों का ज़िक्र है?",
+      "family": "border-domicile",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "7e0670c28fca653e3fce75a2b901dd871cf7878fb19361c55a8be89150b71245",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AA86467549C6E0CFFDFD61E992C8610ED352EC9DEF886C9CD",
+            "passage": "Maharashtra State and Karnataka state border can apply",
+            "chunk_id": "ed12d05f5d918864ae8a0eab1b644e8e15eb5755c5fde71d16a073a7902e8705",
+            "page": null,
+            "section": "Eligibility",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "border-domicile-roman-mr",
+      "form": "roman-mr",
+      "authority": "MAHADBT",
+      "query": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Scheme madhye Maharashtra va kontya rajyachya simevaril lok arj karu shaktat?",
+      "family": "border-domicile",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "7e0670c28fca653e3fce75a2b901dd871cf7878fb19361c55a8be89150b71245",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AA86467549C6E0CFFDFD61E992C8610ED352EC9DEF886C9CD",
+            "passage": "Maharashtra State and Karnataka state border can apply",
+            "chunk_id": "ed12d05f5d918864ae8a0eab1b644e8e15eb5755c5fde71d16a073a7902e8705",
+            "page": null,
+            "section": "Eligibility",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "senior-merit-native-mr",
+      "form": "native-mr",
+      "authority": "MAHADBT",
+      "query": "गुणवंत विद्यार्थ्यांना मदत देणाऱ्या योजनेच्या वरिष्ठ स्तरासाठी अभ्यासक्रमानुसार अनुदानाची कोणती व्याप्ती नोंदवली आहे?",
+      "family": "senior-merit",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "ae6e52f18853a2ad0878555a64c3dfa25571de6d0e3f8e0339cffebeafeb1b99",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A081772910D526AF0EDDF60A95235BCA1E7C80233A30F725A",
+            "passage": "Rs.2800 to 72000/- plus",
+            "chunk_id": "e310f3ca95539b64cc545d04b549b6048597afd624e9e45f8a04c42c31136279",
+            "page": null,
+            "section": "Benefits",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "senior-merit-mixed-hi",
+      "form": "mixed-hi",
+      "authority": "MAHADBT",
+      "query": "MahaDBT के Assistance to Meritorious Students में AMS Senior Level की रकम कितने से कितने तक लिखी है?",
+      "family": "senior-merit",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "ae6e52f18853a2ad0878555a64c3dfa25571de6d0e3f8e0339cffebeafeb1b99",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A081772910D526AF0EDDF60A95235BCA1E7C80233A30F725A",
+            "passage": "Rs.2800 to 72000/- plus",
+            "chunk_id": "e310f3ca95539b64cc545d04b549b6048597afd624e9e45f8a04c42c31136279",
+            "page": null,
+            "section": "Benefits",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "hosteller-benefit-roman-hi",
+      "form": "roman-hi",
+      "authority": "MAHADBT",
+      "query": "Aarthik roop se pichhde vidyarthiyon ki merit scholarship mein hostel mein rehne wale ladkon ko das mahine ka kul kitna milta hai?",
+      "family": "hosteller-benefit",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "d3648b1c26bbd0854f4068c61823635291c3fbed7432d0332bf5577db53ad4c8",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A28BFA30CC1E4590B8F718E4CDE619112BB546E172DF7EFEA",
+            "passage": "INR 140 per month for 10 months that sums up to INR 1400",
+            "chunk_id": "340a17aea51a0c87286b2ec10aefff8759d24c38a0ec9404aa2309d38f369ddc",
+            "page": null,
+            "section": "Benefits",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "hosteller-benefit-mixed-mr",
+      "form": "mixed-mr",
+      "authority": "MAHADBT",
+      "query": "Merit Scholarships for Economically Backward Class Students या योजनेत hosteler boys साठी दहा महिन्यांची एकूण रक्कम किती आहे?",
+      "family": "hosteller-benefit",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "d3648b1c26bbd0854f4068c61823635291c3fbed7432d0332bf5577db53ad4c8",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A28BFA30CC1E4590B8F718E4CDE619112BB546E172DF7EFEA",
+            "passage": "INR 140 per month for 10 months that sums up to INR 1400",
+            "chunk_id": "340a17aea51a0c87286b2ec10aefff8759d24c38a0ec9404aa2309d38f369ddc",
+            "page": null,
+            "section": "Benefits",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "scheduled-caste-freeship-roman-mr",
+      "form": "roman-mr",
+      "authority": "MAHADBT",
+      "query": "MahaDBT varil Post Matric Tuition Fee and Examination Fee Freeship madhe anusuchit jati sobat kontya samuhacha spashta ullekh aahe?",
+      "family": "scheduled-caste-freeship",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "18092a6b317d522844ae43ef73cf76b591a1331ea09a0c09c57e743d891f8078",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AE0CB048159E784170A4F3BD768B3A64E4772B0EF7B9990B2",
+            "passage": "Student category should be Scheduled caste or Neo bouddhist",
+            "chunk_id": "85e96074717b143deee3e6599ecb0be96f6722f4401472a34d690b18fe7e8e99",
+            "page": null,
+            "section": "Eligibility",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "scheduled-caste-freeship-english",
+      "form": "english",
+      "authority": "MAHADBT",
+      "query": "Which community is named alongside Scheduled Castes in MahaDBT's post-matric tuition and examination fee freeship eligibility?",
+      "family": "scheduled-caste-freeship",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "18092a6b317d522844ae43ef73cf76b591a1331ea09a0c09c57e743d891f8078",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AE0CB048159E784170A4F3BD768B3A64E4772B0EF7B9990B2",
+            "passage": "Student category should be Scheduled caste or Neo bouddhist",
+            "chunk_id": "85e96074717b143deee3e6599ecb0be96f6722f4401472a34d690b18fe7e8e99",
+            "page": null,
+            "section": "Eligibility",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "sbc-course-limit-mixed-hi",
+      "form": "mixed-hi",
+      "authority": "MAHADBT",
+      "query": "MahaDBT की SBC tuition और exam fees योजना में एक समय पर कितने courses के लिए freeship ले सकते हैं?",
+      "family": "sbc-course-limit",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "a6b212037b374ac3c09f586f5000511a77d732393b9cddab6864713f969d5206",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A1D7F9196D9D63BED796B8715593324631CD0734AB93952ED",
+            "passage": "Applicant can apply freeship for only one educational course",
+            "chunk_id": "c067b08246c2898520a74612360b26f49ac9f5268fe01119d7c96c6b568fbb93",
+            "page": null,
+            "section": "Renewal Policy",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "sbc-course-limit-native-hi",
+      "form": "native-hi",
+      "authority": "MAHADBT",
+      "query": "विशेष मागास प्रवर्गाच्या शिक्षण व परीक्षा शुल्कमाफीसाठी एका वेळी किती अभ्यासक्रमांसाठी अर्ज करता येतो?",
+      "family": "sbc-course-limit",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "a6b212037b374ac3c09f586f5000511a77d732393b9cddab6864713f969d5206",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A1D7F9196D9D63BED796B8715593324631CD0734AB93952ED",
+            "passage": "Applicant can apply freeship for only one educational course",
+            "chunk_id": "c067b08246c2898520a74612360b26f49ac9f5268fe01119d7c96c6b568fbb93",
+            "page": null,
+            "section": "Renewal Policy",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "nta-founder-mixed-mr",
+      "form": "mixed-mr",
+      "authority": "NTA_JEE",
+      "query": "JEE Main च्या home page नुसार केंद्रातील कोणत्या मंत्रालयाने NTA स्थापन केली?",
+      "family": "nta-founder",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "72538fffbfc140a30c1e6d5df19f0aa741c7f209a4b0d4681626081b38531738",
+            "url": "https://jeemain.nta.nic.in/",
+            "passage": "Ministry of Education (MoE), Government of India (GoI) has established the National Testing Agency",
+            "chunk_id": "43d4e30ef5bc9326a231058c17afc325be392f118822d1eaa3c5ae5fa7f30c25",
+            "page": null,
+            "section": "INTRODUCTION",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "nta-founder-native-mr",
+      "form": "native-mr",
+      "authority": "NTA_JEE",
+      "query": "संयुक्त प्रवेश परीक्षेच्या मुख्य संकेतस्थळानुसार राष्ट्रीय परीक्षा संस्थेची स्थापना कोणत्या केंद्रीय मंत्रालयाने केली?",
+      "family": "nta-founder",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "72538fffbfc140a30c1e6d5df19f0aa741c7f209a4b0d4681626081b38531738",
+            "url": "https://jeemain.nta.nic.in/",
+            "passage": "Ministry of Education (MoE), Government of India (GoI) has established the National Testing Agency",
+            "chunk_id": "43d4e30ef5bc9326a231058c17afc325be392f118822d1eaa3c5ae5fa7f30c25",
+            "page": null,
+            "section": "INTRODUCTION",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "site-policy-english",
+      "form": "english",
+      "authority": "NTA_JEE",
+      "query": "In the JEE Main site map, which policy is listed between privacy and terms and conditions?",
+      "family": "site-policy",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "210f35f8f04630c160e4387dcf71bb644526c77542e33db168285ed5dde749bb",
+            "url": "https://jeemain.nta.nic.in/sitemap/",
+            "passage": "Privacy Policy Hyperlink Policy Terms and Conditions",
+            "chunk_id": "91d090419c56c8b6f9928d001fcb8d7bef66b14b583abb6f85b33a5c4ae8b75d",
+            "page": null,
+            "section": "Footer Menu",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "site-policy-roman-hi",
+      "form": "roman-hi",
+      "authority": "NTA_JEE",
+      "query": "JEE Main ke site map mein privacy policy aur niyam sharton ke beech kis policy ki kadi hai?",
+      "family": "site-policy",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "210f35f8f04630c160e4387dcf71bb644526c77542e33db168285ed5dde749bb",
+            "url": "https://jeemain.nta.nic.in/sitemap/",
+            "passage": "Privacy Policy Hyperlink Policy Terms and Conditions",
+            "chunk_id": "91d090419c56c8b6f9928d001fcb8d7bef66b14b583abb6f85b33a5c4ae8b75d",
+            "page": null,
+            "section": "Footer Menu",
+            "table": null,
+            "row": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "identity-advisory-native-hi",
+      "form": "native-hi",
+      "authority": "NTA_JEE",
+      "query": "संयुक्त प्रवेश परीक्षा मुख्य २०२५ का आवेदन भरते समय आधार कार्ड के नाम में अंतर के लिए कौन सा परामर्श था?",
+      "family": "identity-advisory",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "2d071165d7a0a01a24aac7e602989b6db8228ae990a41b1c993f72b6156971c7",
+            "url": "https://jeemain.nta.nic.in/document-category/2025-public-notices/page/4/",
+            "passage": "Advisory and Instructions on Aadhaar Card Name Mismatch",
+            "chunk_id": "14063903db0689c67b66164e1f7edd90d2655ddbcef92ca0f138b5c2d17433f1",
+            "page": null,
+            "section": null,
+            "table": 1,
+            "row": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "identity-advisory-roman-mr",
+      "form": "roman-mr",
+      "authority": "NTA_JEE",
+      "query": "JEE Main 2025 cha arj bharatana Aadhaar card var naav julat nasel tar konti suchana pahavi?",
+      "family": "identity-advisory",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "2d071165d7a0a01a24aac7e602989b6db8228ae990a41b1c993f72b6156971c7",
+            "url": "https://jeemain.nta.nic.in/document-category/2025-public-notices/page/4/",
+            "passage": "Advisory and Instructions on Aadhaar Card Name Mismatch",
+            "chunk_id": "14063903db0689c67b66164e1f7edd90d2655ddbcef92ca0f138b5c2d17433f1",
+            "page": null,
+            "section": null,
+            "table": 1,
+            "row": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "exam-city-abroad-native-mr",
+      "form": "native-mr",
+      "authority": "NTA_JEE",
+      "query": "२०२६ च्या संयुक्त प्रवेश परीक्षेच्या परीक्षा शहरावरील सूचनेत कुवेत आणि दुबईबरोबर तिसरा कोणता प्रदेश दिला आहे?",
+      "family": "exam-city-abroad",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "3cabb2fbdcb67b32998564bb06ec952b5f1c7bc7ed67a0963295f55a50466bec",
+            "url": "https://jeemain.nta.nic.in/document-category/2026-public-notices/page/2/",
+            "passage": "Advisory on City of Examination for the Candidates Registered from Kuwait, Dubai and Bahrain",
+            "chunk_id": "f82baa9394b4fe8211f7013408a645ae42003d00a1d0a2f97aba82557a9d9c37",
+            "page": null,
+            "section": null,
+            "table": 1,
+            "row": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "exam-city-abroad-mixed-hi",
+      "form": "mixed-hi",
+      "authority": "NTA_JEE",
+      "query": "JEE Main 2026 की exam city advisory में Kuwait और Dubai के अलावा कहाँ से register करने वालों का ज़िक्र है?",
+      "family": "exam-city-abroad",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "3cabb2fbdcb67b32998564bb06ec952b5f1c7bc7ed67a0963295f55a50466bec",
+            "url": "https://jeemain.nta.nic.in/document-category/2026-public-notices/page/2/",
+            "passage": "Advisory on City of Examination for the Candidates Registered from Kuwait, Dubai and Bahrain",
+            "chunk_id": "f82baa9394b4fe8211f7013408a645ae42003d00a1d0a2f97aba82557a9d9c37",
+            "page": null,
+            "section": null,
+            "table": 1,
+            "row": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "documents-issue-year-roman-hi",
+      "form": "roman-hi",
+      "authority": "NTA_JEE",
+      "query": "JEE Main ke documents page par 2027 satra ek ka naya form jama karne wali safai ke samne prakashan varsh kya hai?",
+      "family": "documents-issue-year",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "6401fa64326727bb34f671b88530c4277d38dd6ef0de963c251f3be1be285c2a",
+            "url": "https://jeemain.nta.nic.in/documents/",
+            "passage": "fresh Online Application Form for JEE (Main) – 2027 (Session 1); Year: 2026",
+            "chunk_id": "fb7a05f5681ac4ec020935585d5cc82a1ca580bdd64ae21d54ab74682c4a713d",
+            "page": null,
+            "section": null,
+            "table": 1,
+            "row": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "documents-issue-year-mixed-mr",
+      "form": "mixed-mr",
+      "authority": "NTA_JEE",
+      "query": "JEE Main Documents यादीत 2027 Session 1 चा fresh form भरण्याच्या स्पष्टीकरणासमोर कोणते year दाखवले आहे?",
+      "family": "documents-issue-year",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "6401fa64326727bb34f671b88530c4277d38dd6ef0de963c251f3be1be285c2a",
+            "url": "https://jeemain.nta.nic.in/documents/",
+            "passage": "fresh Online Application Form for JEE (Main) – 2027 (Session 1); Year: 2026",
+            "chunk_id": "fb7a05f5681ac4ec020935585d5cc82a1ca580bdd64ae21d54ab74682c4a713d",
+            "page": null,
+            "section": null,
+            "table": 1,
+            "row": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "architecture-scores-roman-mr",
+      "form": "roman-mr",
+      "authority": "NTA_JEE",
+      "query": "JEE Main 2025 chya antim NTA gunanchya ghoshanet Paper 2A ani Paper 2B konte don abhyaskram dakhavtat?",
+      "family": "architecture-scores",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "83fbdd607c27a518b9982dc6648743520e842a7ff10932ef3892cc3930a552b2",
+            "url": "https://jeemain.nta.nic.in/document-category/2025-public-notices/",
+            "passage": "Declaration of Final NTA Scores for Joint Entrance Examination (Main) – 2025 for Paper-2A (B. Arch) and Paper-2B (B. Planning)",
+            "chunk_id": "7e8ab94b000a08a2d57ba3d0efe86ef60bb241cb1b3e7c25a11234d145c5f883",
+            "page": null,
+            "section": null,
+            "table": 1,
+            "row": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "architecture-scores-english",
+      "form": "english",
+      "authority": "NTA_JEE",
+      "query": "Which two programmes correspond to Papers 2A and 2B in the 2025 JEE Main final NTA score declaration?",
+      "family": "architecture-scores",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "83fbdd607c27a518b9982dc6648743520e842a7ff10932ef3892cc3930a552b2",
+            "url": "https://jeemain.nta.nic.in/document-category/2025-public-notices/",
+            "passage": "Declaration of Final NTA Scores for Joint Entrance Examination (Main) – 2025 for Paper-2A (B. Arch) and Paper-2B (B. Planning)",
+            "chunk_id": "7e8ab94b000a08a2d57ba3d0efe86ef60bb241cb1b3e7c25a11234d145c5f883",
+            "page": null,
+            "section": null,
+            "table": 1,
+            "row": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "me-development-mixed-hi",
+      "form": "mixed-hi",
+      "authority": "MAHA_FRA",
+      "query": "FRA के 2024–25 ME report में EN6156 के development charge का प्रमाण किस entry में मिलेगा?",
+      "family": "me-development",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "bc4773fc32bc7b6d329e7d69b12748de7122bb3a16e9429dca7c669c4fd7c453",
+            "url": "https://ay24-25.mahafraportal.org/ssi_prp_23/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=ME&type=HT",
+            "passage": "Approved 09-05-2024 58929 8839 67768",
+            "evidence_id": "20e47880e75a1b0592b7fba2a6d89f0d527db75160cef3315531a1fa0f384b3f",
+            "table": 1,
+            "row": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "me-development-native-hi",
+      "form": "native-hi",
+      "authority": "MAHA_FRA",
+      "query": "२०२४–२५ च्या अभियांत्रिकी पदव्युत्तर अभ्यासक्रमासाठी शुल्क नियामक प्राधिकरणाच्या महाविद्यालयाच्या नोंदीत विकास शुल्क किती आहे?",
+      "family": "me-development",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "bc4773fc32bc7b6d329e7d69b12748de7122bb3a16e9429dca7c669c4fd7c453",
+            "url": "https://ay24-25.mahafraportal.org/ssi_prp_23/admin/reports/ajax/get_report_ajax.php?district=Pune&institute=&sub_type=ME&type=HT",
+            "passage": "Approved 09-05-2024 58929 8839 67768",
+            "evidence_id": "20e47880e75a1b0592b7fba2a6d89f0d527db75160cef3315531a1fa0f384b3f",
+            "table": 1,
+            "row": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "engineering-sanction-mixed-mr",
+      "form": "mixed-mr",
+      "authority": "MAHA_FRA",
+      "query": "FRA च्या 2025–26 च्या B.Tech तक्त्यात EN6156 ची fee sanction कोणत्या तारखेची आहे?",
+      "family": "engineering-sanction",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "d1955c996a92561300eb90645d5a8b9c2cff126bdd5a58c3848bde304dbfb49b",
+            "url": "https://ay25-26.mahafraportal.org/ssi_prp_24/admin/reports/ajax/get_report_ajax.php?district=all&institute=&sub_type=ENGG&type=HT",
+            "passage": "Approved 03-04-2025 105217 15783 121000",
+            "evidence_id": "ee9883dcb10c904e6577eced0cb35e5a455be1f9274befd12b191000c3a5e9d1",
+            "table": 1,
+            "row": 198
+          }
+        ]
+      }
+    },
+    {
+      "id": "engineering-sanction-native-mr",
+      "form": "native-mr",
+      "authority": "MAHA_FRA",
+      "query": "२०२५–२६ च्या शुल्क नियामकाच्या नोंदीत प्रथम वर्ष अभियांत्रिकी शुल्काला कोणत्या दिवशी मंजुरी मिळाली?",
+      "family": "engineering-sanction",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "d1955c996a92561300eb90645d5a8b9c2cff126bdd5a58c3848bde304dbfb49b",
+            "url": "https://ay25-26.mahafraportal.org/ssi_prp_24/admin/reports/ajax/get_report_ajax.php?district=all&institute=&sub_type=ENGG&type=HT",
+            "passage": "Approved 03-04-2025 105217 15783 121000",
+            "evidence_id": "ee9883dcb10c904e6577eced0cb35e5a455be1f9274befd12b191000c3a5e9d1",
+            "table": 1,
+            "row": 198
+          }
+        ]
+      }
+    }
+  ]
+}
