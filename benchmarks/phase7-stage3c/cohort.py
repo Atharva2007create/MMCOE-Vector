@@ -158,7 +158,7 @@ def context(row, scheme, passage):
     return f"{known}\nPassage: {passage.quote}"
 
 
-def archive(engine):
+def archive(engine, *, include_stored_vectors=True):
     started, cpu = monotonic(), process_time()
     with engine.connect() as conn, conn.begin():
         conn.execute(text("SET TRANSACTION ISOLATION LEVEL REPEATABLE READ, READ ONLY"))
@@ -166,16 +166,18 @@ def archive(engine):
         rows = conn.execute(QUERY, {"sources": list(CAPS)}).mappings().all()
         parents, removed = choose_rows(rows)
         versions = schemes(rows)
-        chunks = sorted({row["id"] for row in parents})
-        vectors = dict(
-            conn.execute(
-                text("""
+        vectors = None
+        if include_stored_vectors:
+            chunks = sorted({row["id"] for row in parents})
+            vectors = dict(
+                conn.execute(
+                    text("""
             SELECT chunk_id,embedding::text FROM kb_embedding
             WHERE model_id=:model AND chunk_id=ANY(:ids)
         """),
-                {"model": MODEL_ID, "ids": chunks},
-            ).all()
-        )
+                    {"model": MODEL_ID, "ids": chunks},
+                ).all()
+            )
         fees = verified_fee_rows(
             conn, RegulatoryScope((), None), SearchRequest(query="FRA reports")
         )
@@ -195,8 +197,9 @@ def archive(engine):
             record={"document_id": row["document_id"]},
         )
         original = Passage(evidence, 0, len(row["body"]))
-        raw_vector = np.fromstring(vectors[row["id"]][1:-1], dtype=np.float32, sep=",")
-        originals_vectors.append(raw_vector)
+        if vectors is not None:
+            raw_vector = np.fromstring(vectors[row["id"]][1:-1], dtype=np.float32, sep=",")
+            originals_vectors.append(raw_vector)
         originals.append(original)
         counts[row["source"]] += 1
         label = labels.setdefault(
@@ -220,8 +223,8 @@ def archive(engine):
             searchable = context(row, versions.get(row["version"]), passage)
             spans.update(f"{row['evidence_id']}:{passage.key}:{searchable}\n".encode())
             enriched.append((passage, searchable))
-    raw = np.stack(originals_vectors)
-    if raw.shape[1] != 384 or not np.isfinite(raw).all():
+    raw = np.stack(originals_vectors) if vectors is not None else None
+    if raw is not None and (raw.shape[1] != 384 or not np.isfinite(raw).all()):
         raise ValueError("Incompatible stored E5 vectors")
     for row in labels.values():
         row["headings"] = sorted(row["headings"])
@@ -232,7 +235,7 @@ def archive(engine):
         "versions": len(labels),
         "by_authority": dict(counts),
         "removed": removed,
-        "original_vector_bytes": raw.nbytes,
+        "original_vector_bytes": raw.nbytes if raw is not None else None,
         "scheme_headings": len(versions),
         "derived_units": len(enriched),
         "sha256": spans.hexdigest(),
