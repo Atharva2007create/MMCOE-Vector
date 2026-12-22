@@ -1,0 +1,41 @@
+{
+  "scope": "Developer English paraphrases of exposed synthetic questions only. Keep all original queries. No production translation or independent assessment.",
+  "controls": [
+    0,
+    2,
+    5,
+    10,
+    15,
+    32,
+    41
+  ],
+  "english": {
+    "2": "Does the CET Cell 2025-26 CAP helpdesk list a separate entry for MBA lateral second year?",
+    "3": "Do the NTA 2027 JEE FAQ allow Overseas Citizen of India cardholders to register?",
+    "5": "Which guide in MahaDBT's Marathi citizen manual covers a browser blocking pop-ups?",
+    "6": "Does the Aaple Sarkar DBT help for missing courses mention an incorrect course name?",
+    "8": "Which link entry on the NTA JEE Main 2026 archive lists the information bulletin?",
+    "9": "What is the final October date in the 2024-25 institute-level registration extension notice?",
+    "10": "How many working days does the MahaDBT college student dashboard give for applications to the Rajarshi Chhatrapati Shahu Maharaj tuition fee scheme?",
+    "11": "Does Maharashtra's 2026-27 technical admissions brochure include direct second year pharmacy?",
+    "12": "Do MMCOE's scholarship portal links mention the Reliance Foundation scholarship?",
+    "13": "How many megabytes does NTA's JEE Main 2025 syllabus page show for the accessible version?",
+    "15": "When was MMCOE's Computer Society of India student chapter established?",
+    "17": "Where is Maharashtra CET Cell's 2026-27 All India seats cutoff list for the second round of CAP?",
+    "18": "Under which heading does the JEE contact page list the general NTA helpdesk?",
+    "19": "Which academic year is the provisional seat matrix for on Maharashtra's old 2024 direct second year engineering portal?",
+    "20": "What professional capability is mentioned in the first educational objective of the Information Technology department?",
+    "24": "Which two student years were the introductory seminars intended for in the college campus training notice?",
+    "26": "Does NTA's 2027 engineering entrance mathematics syllabus give a positive integer index for the binomial theorem?",
+    "27": "How many projects were exhibited at Udaan and how many were selected?",
+    "29": "In which academic year was the AI and Data Science student chapter established?",
+    "30": "Does the Institution's Innovation Council mention promoting entrepreneurship and new businesses among its functions?",
+    "31": "What instructions apply to asterisk (*) fields in the MahaDBT form to find eligible schemes?",
+    "32": "Which entry years are allowed under the undergraduate Pragati scholarship guidelines for girls?",
+    "33": "Is there a separate MBA lateral second year entry in Maharashtra CET's 2025-26 CAP helpdesk?",
+    "36": "Does the 2026-27 Maharashtra technical admissions brochure include B.Pharm direct second year?",
+    "37": "What guidance is offered in the MahaDBT user manual section when browser pop-ups are blocked?",
+    "39": "What was the final date in October according to the institute-level admission extension notice for 2024-25?",
+    "41": "Can Overseas Citizen of India cardholders register according to the NTA 2027 JEE Main FAQ?"
+  }
+}

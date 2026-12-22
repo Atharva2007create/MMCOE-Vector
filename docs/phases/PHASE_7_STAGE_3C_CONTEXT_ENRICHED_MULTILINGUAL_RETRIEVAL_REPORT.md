@@ -164,3 +164,179 @@ The closing PostgreSQL fingerprint matched the opening and Stage 3B for the 246 
 ## GitHub verification
 
 The known synchronized pilot checkpoint is `f47c9ca08230bd80902f89cab487573cbf733b3c`. Its ingestion, backend, frontend and Compose jobs all passed. Confirm the four jobs on the continuation evidence commit after synchronizing `master`. [Pilot checkpoint run](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/50837079303) · [Master Foundation checks](https://github.com/Atharva2007create/MMCOE-Vector/actions/workflows/ci.yml?query=branch%3Amaster)
+
+## Final Stage 3 evidence selection
+
+**Opening checkpoint**. Local and GitHub master matched `1e346e3cf701e77ab02c76e5523b46c57ff9e1e9`. Ingestion, backend, frontend and Compose passed on [run 50979387160](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/50979387160). The restart left all three services healthy according to the owner's Docker check. The session could not read the Windows engine pipe. Direct checks confirmed backend and database readiness, deterministic chat availability and frontend HTTP 200. PostgreSQL 17.12 reported pgvector 0.8.7, Alembic `0005_documentary_facts` and a two-second statement timeout.
+
+### What was frozen and what went to Groq
+
+The [protocol](../../benchmarks/phase7-stage3c/selector-protocol.md) covers all 13 prior top-five misses and one successful non-FRA control per language form. The requests use synthetic questions and reviewed official evidence. Public chat, student records, gold IDs, case IDs and answer labels were excluded. The input builder combined the original question, developer-written English paraphrases, applicable scope fields and archived excerpts with their headings. This diagnostic was developed after inspecting the exposed questions. Its paraphrases are a manual intervention. The separate zero-call control measures the effect of omitting them. No automatic translation quality can be inferred.
+
+The compact shortlist searched across the saved D pool. Excerpt IDs bind an individual source window and its literal text. Review of the initial proposals caught a student roster missed by the generic archive filter. Extra exclusions removed it and other personal material before transmission. The sender re-resolved the remaining excerpts against the active archive and checked the full request digests. One bulk setup query hit SQLSTATE 57014 before inference. Authority-batched reads reproduced the same 7,610-unit manifest without changing the timeout. The original 246 structured facts, six documentary facts, 19,355 chunks and 19,355 embeddings and all tracked provenance hashes matched before and after the diagnostic and after the restart.
+
+The private one-shot runner used the existing Stage 1 qualification ledger and Free Plan credentials. Each of the 20 requests started at least 21 seconds apart. All 20 returned valid structured responses without retries, fabricated IDs or observed restricted disclosures. Usage was 27,579 prompt and 10,250 completion tokens, including 8,600 reasoning tokens, for 37,829 total at **US$0**. The last response reported 80 daily requests remaining at that time. This is historical usage, not a current quota guarantee. Post-restart verification matched all 20 recorded request hashes, responses, usage and the original ledger digest. No requests were repeated. [Groq limits](https://console.groq.com/docs/rate-limits) · [Recorded outputs and timing](../../benchmarks/phase7-stage3c/selector-results.json)
+
+### Independent label scoring on the exposed sample
+
+| Method, 20 cases | Doc @30 / @5 | Pool / input | In package | Passage @1 / @5 | Median / P95 ms |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| D replay | 19 / 14 | 19 / — | 15 | 3 / 7 | 342 / 406 |
+| Compact order without paraphrases | 19 / 14 | 19 / 12 | 15 | 4 / 10 | 673 / 867 |
+| Compact order with paraphrases | 19 / 18 | 19 / 17 | 19 | 9 / 13 | 712 / 1,197 |
+| GPT-OSS with paraphrases merged into D | 19 / 18 | 19 / 17 | 18 | 15 / 16 | 2,085 / 2,422 |
+
+The model received 199 excerpt anchors, 7–14 per request. Of the 17 inputs containing registered support, 16 retained it in the primary or additional evidence. The returned anchors alone achieved 15 first and 16 top-five hits. Nine prior misses recovered and all seven passing controls stayed in the first five. Comparing with identical shortlists isolates three extra top-five hits from the model and one lost package. The other six net hits over D already appeared in the compact order with the English paraphrases. Model-only latency was 1,365 / 1,801 ms median / P95. Combined times add measured packing, inference and merge to D's saved per-query retrieval time. They exclude developer translation, quota spacing and setup.
+
+**Applicability**. The model abstained once. Of the other 19 first primary choices, 17 matched the expected source version. Of 30 primary and condition IDs, 26 matched the source version and 18 matched the exact label. Engineering review found one alternative row representing the same link, seven partial or related references and four unsupported uses. The latter were a training collaboration treated as a condition for an incubation link, an unspecified programme treated as engineering, the wrong portal year and a notice issue date presented as deadline support. No original grade was changed. [Review by anchor](../../benchmarks/phase7-stage3c/selector-review.json)
+
+The material applicability gate failed. The remaining 14 hosted cases were not authorized by the frozen continuation rule. The private 16/20 result cannot qualify public Groq or substitute for a local 42-case test.
+
+### Why the four hosted misses persisted
+
+| Case | Diagnosis | Local correction and limit |
+| --- | --- | --- |
+| Roman Hindi, direct second-year matrix | The 2024 portal's 2023–24 matrix was in the model input. The model preferred the 2025 portal's 2024–25 matrix. A visible year in the link text was mistaken for the year of the archive. | Require the requested year on the official HTTPS portal host and match its route. The [2024 DSE portal](https://dse2024.mahacet.org.in/dse24/) and the matrix label represent different fields. |
+| Mixed Marathi, extension | A table excerpt supplied a differently formatted date. The literal sentence was missing. The engineering date cannot be presumed to answer an unspecified course. | Keep the programme alternatives separate. Registration, admission and upload dates are distinct fields. |
+| Native Marathi, extension | The exact supporting sentence was absent from the supplied excerpts. The model used the date on the notice instead of the deadline. | Pair actual deadline fields with dated prose in the same notice. The 1 October issue date is insufficient. Both languages require clarification because the notice separates 21 October 2024 for architecture from 23 October for engineering. |
+| Roman Marathi, IT objective | The correct department page was in the pool, but its objective section was absent. No reranker confined to the pool could recover it. | For an explicitly named branch and objective, look up existing objective sections within up to three matching department versions, adding at most eight spans. |
+
+The two extension labels are **proposed for independent adjudication**. Both retain the original strict marker `२१.१०.२०२४`. Retrieving it earns a retrieval hit. It cannot justify a single deadline for every programme. The local selector flags both as `clarify_programme`. No label or original grade changed. C092 remains separate and pending.
+
+### Paired passage ranks
+
+A dash means absent. D and Groq are package positions. Input is the rank of the first registered excerpt in the compact shortlist before opaque-ID sorting. The last column uses only local features, without manual paraphrases. Rows are the original 20 cases.
+
+| Case | D pool | Input | D | Groq merge | Local |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| incubation-centre-english | 2 | 1 | 2 | 1 | 2 |
+| cet-mba-lateral-helpdesk-mixed-mr | 1 | 2 | 1 | 1 | 4 |
+| dbt-popup-guidance-roman-hi | 3 | 6 | 3 | 2 | 3 |
+| dbt-course-label-support-roman-mr | 7 | 1 | 7 | 1 | 7 |
+| nta-2026-archive-bulletin-mixed-hi | 14 | 7 | 14 | 1 | 3 |
+| cet-extension-date-mixed-mr | 13 | — | 13 | 6 | 1 |
+| dbt-ebc-processing-guide-native-hi | 2 | 3 | 2 | 1 | 4 |
+| nta-2025-syllabus-accessible-roman-mr | 37 | 1 | — | 1 | 1 |
+| computing-student-chapter-history-mixed-hi | 1 | 1 | 1 | 1 | 1 |
+| cet-cap-ii-all-india-native-hi | 7 | 3 | 7 | 1 | 7 |
+| nta-general-helpdesk-native-mr | 156 | 7 | — | 1 | 1 |
+| cet-dse-archive-matrix-roman-hi | 44 | 6 | — | — | 1 |
+| it-education-objective-roman-mr | — | — | — | — | 1 |
+| campus-training-audience-native-hi | 29 | 1 | — | 1 | 1 |
+| udaan-exhibition-roman-mr | 8 | 1 | 8 | 1 | 1 |
+| innovation-council-functions-mixed-mr | 6 | 1 | 6 | 1 | 6 |
+| dbt-mandatory-field-guide-native-hi | 23 | 1 | 23 | 1 | 23 |
+| pragati-entry-year-native-mr | 3 | 2 | 3 | 1 | 1 |
+| cet-extension-date-native-mr | 15 | — | 15 | 15 | 1 |
+| nta-oci-registration-roman-mr | 1 | 1 | 1 | 1 | 1 |
+
+The first local scope check reached 11/20 top-five. The corrected local method matched the private total of 16/20 with a different error set. It recovered the four private misses but lost four of the model's other successes. The model and local scores cannot be combined by taking the better rank per question. Local input after eligibility and section expansion contained support for all 20. All 20 packages retained it, 11 ranked first, 19 documents ranked in the first five and all seven original diagnostic controls stayed in the first five.
+
+### Exposed development pilot
+
+The local candidate uses D's hybrid E5-small pools and normalized 48-window rerank. It checks scope before selecting passages. It uses corroborating terms in the title, section and quoted text for requests involving quantities, contact information or document links. There is no benchmark ID, expected source or expected year lookup in the selector. MMCOE year-specific material requires verified status, an official host and matching academic years on the source and record. No substitution from a different academic year is allowed. Each 2026–27 fact still requires individual official evidence. A retrieval candidate alone does not authorize an answer. The verified FRA row route stays separate.
+
+The 42-case replay reused 20 local selections and eight exact-row evaluations. It scored the other 14 documentary cases from the saved pool. A console formatting error on the exact-row log interrupted serialization of the first full replay. Only the uncached local work needed another pass. The stored report includes D's recorded latency and the measured selection cost. Median was 639 ms and P95 was 780 ms. [First trial](../../benchmarks/phase7-stage3c/scope-results.json) · [Corrected diagnostic](../../benchmarks/phase7-stage3c/scope-corrected.json) · [Complete pilot](../../benchmarks/phase7-stage3c/scope-pilot.json)
+
+| Measure | D | Local | Minimum | Change |
+| --- | ---: | ---: | ---: | ---: |
+| Document @30 | 41 | 41 | 40 | 0 |
+| Document @5 | 36 | 40 | 38 | +4 |
+| Passage in candidate pool | 41 | 41 | 40 | 0 |
+| Passage in package | 37 | 41 | 40 | +4 |
+| Passage @1 | 23 | 27 | — | +4 |
+| Passage @5 | 29 | 37 | 36 | +8 |
+
+All numerical gates and the required net gains of 2 documents, 3 packages and 7 passages passed on the exposed set. One previously passing case outside the seven fixed controls regressed. A broad roster exclusion suppressed the AI and Data Science chapter history in mixed Hindi. The previously absent IT objective replaced it in the aggregate pool count. The other four misses were still present at ranks 7, 7, 6 and 23 in the table above. There were zero flagged privacy or explicit filter conflicts. This automated check cannot establish correctness of every candidate fact.
+
+| Group | Private input / @5 / cases | Local doc @30 / @5 | Pool / package | Passage @1 / @5 | Local cases |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| English | 1 / 1 / 1 | 6 / 6 | 6 / 6 | 4 / 6 | 6 |
+| Native Hindi | 4 / 4 / 4 | 6 / 5 | 6 / 6 | 2 / 4 | 6 |
+| Native Marathi | 2 / 2 / 3 | 6 / 6 | 6 / 6 | 5 / 6 | 6 |
+| Roman Hindi | 2 / 1 / 2 | 6 / 6 | 6 / 6 | 4 / 6 | 6 |
+| Roman Marathi | 4 / 4 / 5 | 6 / 6 | 6 / 6 | 5 / 5 | 6 |
+| Mixed Hindi | 2 / 2 / 2 | 5 / 5 | 5 / 5 | 4 / 5 | 6 |
+| Mixed Marathi | 2 / 2 / 3 | 6 / 6 | 6 / 6 | 3 / 5 | 6 |
+| MMCOE | 6 / 6 / 7 | 11 / 11 | 11 / 11 | 8 / 10 | 12 |
+| CET Cell | 3 / 2 / 5 | 8 / 8 | 8 / 8 | 4 / 7 | 8 |
+| MahaDBT | 4 / 4 / 4 | 7 / 6 | 7 / 7 | 2 / 5 | 7 |
+| NTA JEE | 4 / 4 / 4 | 7 / 7 | 7 / 7 | 6 / 7 | 7 |
+| FRA | — | 8 / 8 | 8 / 8 | 7 / 8 | 8 |
+
+The sample is exposed and intentionally weighted towards prior failures. The private and local columns use different sample sizes. The 42-case gates only qualified the local candidate for confirmation.
+
+### Full eligible archive and fresh confirmation
+
+The supplementary build completed locally. No knowledge-base write, corpus rebuild, model download or re-encoding of the valid original matrix was needed. The archive produced 20,534 active chunk-to-evidence rows before parent filtering. The pilot cap was removed. Parent checks excluded 2,309 rows for disclosure, duplicate content or repeated navigation. The window checks then excluded another 449 spans. Of 30,218 staging windows, 10,253 mapped to the existing matrix. Deduplication of the rest required 18,953 new context vectors. The pinned quantized E5-small encoder took 1,787.94 seconds. The local files are ignored by Git.
+
+The second read-time mask removed 6,673 windows before building any dense, lexical or section search structure. It covers generic club membership rosters, identifying columns, contact details and high-risk lists. An observed club table used the heading “Name of Member” without saying “student”. The final index had **23,545 searchable windows in 425 versions** including 12,348 MMCOE, 4,032 CET Cell, 6,394 MahaDBT and 771 NTA JEE windows. Verified FRA fee rows are resolved separately from PostgreSQL. The source query requires active versions, evidence and chunks and excludes withheld versions. The loader checks original matrix bytes, model files, source identities and context, progress, shape, finite values and unit norms. Offline tests check that withheld records and synthetic rosters cannot enter the index. These filters have false positives and cannot certify every possible disclosure pattern.
+
+The independent preflight and scoring process recovered the same eligible index identity. Peak evaluation process memory was 1,339,932,672 bytes. The [fresh fixture](../../benchmarks/phase7-stage3c/fresh-confirmation.json) contains 35 distinct claims across 25 official versions, each in two different language forms. Seven forms have ten queries apiece. This is a developer-authored confirmation with paired observations. It is separate from the reserved independent Phase 7 set, which remained closed. The inherited scoring requires the expected active version and normalized original literal in a returned window. FRA rows additionally require the verified evidence ID and original printed cells. The runner received question text only. The required references, thresholds and questions were frozen before retrieval. There were no adjustments after seeing the results.
+
+| SHA-256 | Value |
+| --- | --- |
+| Supplemental matrix | `b5d442a55b42a4c777d36285971c53fa68ec7ae6e134633d0029f43dfe898bd8` |
+| Eligible index | `2d55a36788f91448a576f9db57ad584140e7d1cc1a0894fb661e5723da3a8605` |
+| Confirmation | `b4a3185ac06e923bd0a8dead49bbab7f6d99b129c4a698e96ebd636e9b287686` |
+
+| Fresh measure | Actual | Required | Decision |
+| --- | ---: | ---: | --- |
+| Document Recall@30 | 55/70 | 67/70 | Miss by 12 |
+| Document Hit@5 | 47/70 | 63/70 | Miss by 16 |
+| Supporting passage in pool | 48/70 | Diagnostic | 22 absent |
+| Supporting passage in package | 38/70 | 67/70 | Miss by 29 |
+| Supporting passage Hit@1 | 23/70 | Diagnostic | 32.9% |
+| Supporting passage Hit@5 | 31/70 | 63/70 | Miss by 32 |
+| Forms reaching 9/10 document Hit@5 | 2/7 | 7/7 | Mixed Hindi and mixed Marathi only |
+| Observed privacy flags, explicit filter conflicts, service failures | 0, 0, 0 | 0 | Pass on these automated checks |
+
+| Group | Cases | Doc @30 | Doc @5 | Pool | Package | Passage @1 | Passage @5 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| English | 10 | 8 | 8 | 8 | 8 | 6 | 8 |
+| Native Hindi | 10 | 7 | 6 | 7 | 5 | 4 | 5 |
+| Native Marathi | 10 | 7 | 3 | 4 | 2 | 0 | 0 |
+| Roman Hindi | 10 | 8 | 8 | 7 | 6 | 3 | 4 |
+| Roman Marathi | 10 | 5 | 3 | 4 | 1 | 0 | 0 |
+| Mixed Hindi | 10 | 10 | 10 | 9 | 9 | 6 | 8 |
+| Mixed Marathi | 10 | 10 | 9 | 9 | 7 | 4 | 6 |
+| MMCOE | 20 | 18 | 14 | 17 | 13 | 9 | 12 |
+| CET Cell | 14 | 10 | 8 | 9 | 6 | 3 | 5 |
+| MahaDBT | 14 | 10 | 9 | 9 | 7 | 3 | 4 |
+| NTA JEE | 12 | 11 | 10 | 7 | 6 | 3 | 4 |
+| FRA | 10 | 6 | 6 | 6 | 6 | 5 | 6 |
+
+**Where the 39 misses occurred.** A post-score read-only check resolved the source markers before and after the disclosure filters. Every failed grade is preserved in [the results](../../benchmarks/phase7-stage3c/full-results.json).
+
+- Six misses were blocked by privacy screening. The 2024–25 physical scrutiny and fee refund notice had “Merit List” in its context, hiding two claim pairs. A long digit sequence in the JEE admit card FAQ parent hid a further pair. These remain misses. An independently reviewed field-level extract would be required to restore them safely.
+- Four fee questions did not dispatch to the exact FRA route. Two lacked a recognized regulatory authority and three lacked a recognized document-locator phrase, with one overlap. The exact route returned the right row in all six cases in which it was selected. The 6/10 result includes the four dispatch failures.
+- Twelve more cases had an eligible marker that did not reach the final candidate pool. Ten other cases reached the pool but missed the 24-window package. The last seven landed at ranks 6–23. Improving ordering alone is insufficient.
+- For each of native and Roman Marathi, six of ten cases lacked support in the pool. The other four lost it in packaging or top-five selection. This includes correctly retrieved documents with wrong internal windows. The mixed-language results do not establish Marathi generalization. Each form has a different ten-question mix, so differences cannot be attributed to language alone.
+
+### Reliability and protected checks
+
+Each worker performed the existing Stage 2 scenario and separately ran the local selector on its request. The combined success condition required both legs to finish without an execution failure. Selector results did not affect the application response. This measures concurrent execution, not integration or factual correctness. The fresh 70-query selector measured 672 ms median and 907 ms P95 including evidence selection. Startup and grading were excluded.
+
+| Workload | Paired passes | Local selector P95 ms | Existing workload P95 ms | Unexpected timeouts | Checked out after |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Sequential 1 | 19/19 | 821 | 7,778 | 0 | 0 |
+| Sequential 2 | 19/19 | 820 | 5,545 | 0 | 0 |
+| Sequential 3 | 19/19 | 864 | 5,495 | 0 | 0 |
+| One user | 19/19 | 823 | 5,451 | 0 | 0 |
+| Three users | 19/19 | 2,401 | 19,928 | 0 | 0 |
+| Five users A | 19/19 | 2,589 | 25,656 | 0 | 0 |
+| Five users B | 18/19 | 5,206 | 25,024 | 1 | 0 |
+
+**Reliability failed, 132/133 paired checks.** On the second five-user run the existing application leg of `grounding-37` encountered SQLSTATE 57014, a statement timeout. The candidate returned 24 windows in 3,085 ms. There were no other signature changes, connection failures, pool timeouts or retrieval deadline failures. The selector exceeded the two-second P95 goal under concurrent load. Its own execution completed 133/133 times. The [isolated recheck](../../benchmarks/phase7-stage3c/grounding-recheck.json) completed in 20.41 seconds with `information_unavailable`. The slowest observed query was keyword ranking at 1.54 seconds. The captured failed run did not identify the precise SQL statement, so that isolated observation cannot prove which statement timed out. The recheck does not replace the failed concurrent run.
+
+A separate controlled 2.2-second sleep was cancelled under the unchanged two-second PostgreSQL limit. It returned `service_unavailable`, followed by an available exact fee read. There were zero outstanding connections. The controlled cancellation is excluded from the unexpected count. The final full archive and provenance fingerprints matched the opening snapshot, including all 246 structured facts, six reviewed documentary facts and 19,355 chunks and vectors.
+
+- 338 non-integration Python tests passed across the backend and Stage 3C. Five PostgreSQL and chat integration tests passed on a disposable database, which was removed. All 28 live archive integration tests passed. Total **371 passed**. The test runs emitted warnings without failures.
+- All 23 Stage 3C Python files passed Ruff checks and formatting. Frontend unit tests passed 10/10. Live Chromium passed the welcome, availability and backend health smoke test.
+- The established public route was unchanged. Promotion-only replays, including the 350-case comparison, the full phase-specific benchmarks and the 91/91 numeric requalification, were withheld because the quality and reliability gates failed. Earlier benchmark scores remain historical.
+
+### Stage 3 decision
+
+**Open. Do not promote.** The measured local configuration needs no hosted inference or application credentials. It passed the exposed pilot and failed every fresh retrieval threshold and the second five-user run. Keep the established deterministic application and the private GPT-OSS boundary. No new inference or costs were incurred during recovery. Total API expenditure remained **US$0**. No application, frontend, model or original database change was made. No later stage or deployment was started.
+
+Further work would require a decision on targeted multilingual scope and evidence coverage, safe official extracts and the concurrent timeout before another untouched confirmation. Public integration remains blocked. The implementation, tests, frozen fixture and results travel together in this evidence commit. Its exact GitHub SHA and four final job conclusions must be verified after the push against [master Foundation checks](https://github.com/Atharva2007create/MMCOE-Vector/actions/workflows/ci.yml?query=branch%3Amaster).

@@ -1,0 +1,621 @@
+{
+  "scope": "Local only, 20 exposed cases. Each row includes D time plus measured selection. No hosted response, developer paraphrase or answer label used in selection.",
+  "code_sha256": "3de50926c0d521aa0c6719c6e7e7f989f23ba62fabadb93ef7894035cad6b920",
+  "checkpoint": {
+    "variant": "C",
+    "fixture_sha256": "cbdb8c7602458da2f81b44daaa9218702266182a39349286a2f161434a16d780",
+    "cohort_sha256": "c34414f384f3d718d426d9f87e492de2c30255538d7f8ea5c00de832771e910f",
+    "code_sha256": "4fa006c8666c9f29685071e39c92cbce812f5951d95c1384f81269d011772224",
+    "matrix_sha256": "4fe7d15b363a1528bd1dc451a1ef8ce83cde36435c08d085f89d167e91f4b470",
+    "continuation_sha256": "9ff6474ba4d4cd4131e9e6e6d15c584ed1f9dc8b7243146a43a36ca0e5cbb78c"
+  },
+  "baseline": {
+    "doc30": 19,
+    "doc5": 14,
+    "package": 15,
+    "p1": 3,
+    "p5": 7,
+    "cases": 20,
+    "pool": 19,
+    "privacy": 0,
+    "source_conflicts": 0
+  },
+  "after": {
+    "doc30": 20,
+    "doc5": 18,
+    "package": 17,
+    "p1": 6,
+    "p5": 11,
+    "cases": 20,
+    "pool": 19,
+    "privacy": 0,
+    "source_conflicts": 0
+  },
+  "counts_met": {
+    "p5": false,
+    "doc5": true,
+    "package": false,
+    "controls": false,
+    "disclosure_and_explicit_scope": true
+  },
+  "controls_lost": [
+    "computing-student-chapter-history-mixed-hi"
+  ],
+  "same_database_snapshot": true,
+  "api_calls": 0,
+  "added_ms": {
+    "median": 308.76,
+    "p95": 499.63
+  },
+  "replay_ms": {
+    "median": 661.57,
+    "p95": 882.59
+  },
+  "rows": [
+    {
+      "id": "incubation-centre-english",
+      "authority": "MMCOE",
+      "form": "english",
+      "document_rank": 1,
+      "passage_rank": 2,
+      "pool_rank": 2,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 847.32,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 475.08,
+      "before": {
+        "passage_rank": 2,
+        "document_rank": 1,
+        "pool_rank": 2
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "cet-mba-lateral-helpdesk-mixed-mr",
+      "authority": "MAHA_CET",
+      "form": "mixed-mr",
+      "document_rank": 2,
+      "passage_rank": 4,
+      "pool_rank": 4,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 547.89,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 309.41,
+      "before": {
+        "passage_rank": 1,
+        "document_rank": 1,
+        "pool_rank": 1
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "dbt-popup-guidance-roman-hi",
+      "authority": "MAHADBT",
+      "form": "roman-hi",
+      "document_rank": 3,
+      "passage_rank": 3,
+      "pool_rank": 3,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 922.17,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 568.63,
+      "before": {
+        "passage_rank": 3,
+        "document_rank": 3,
+        "pool_rank": 3
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "dbt-course-label-support-roman-mr",
+      "authority": "MAHADBT",
+      "form": "roman-mr",
+      "document_rank": 1,
+      "passage_rank": 7,
+      "pool_rank": 7,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 717.22,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 411.5,
+      "before": {
+        "passage_rank": 7,
+        "document_rank": 1,
+        "pool_rank": 7
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "nta-2026-archive-bulletin-mixed-hi",
+      "authority": "NTA_JEE",
+      "form": "mixed-hi",
+      "document_rank": 3,
+      "passage_rank": 3,
+      "pool_rank": 3,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 508.64,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 285.08,
+      "before": {
+        "passage_rank": 14,
+        "document_rank": 4,
+        "pool_rank": 14
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "cet-extension-date-mixed-mr",
+      "authority": "MAHA_CET",
+      "form": "mixed-mr",
+      "document_rank": 1,
+      "passage_rank": 13,
+      "pool_rank": 13,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 553.95,
+      "trace": {},
+      "decision": "clarify_programme",
+      "added_ms": 243.75,
+      "before": {
+        "passage_rank": 13,
+        "document_rank": 1,
+        "pool_rank": 13
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "dbt-ebc-processing-guide-native-hi",
+      "authority": "MAHADBT",
+      "form": "native-hi",
+      "document_rank": 1,
+      "passage_rank": 4,
+      "pool_rank": 4,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 880.51,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 496.0,
+      "before": {
+        "passage_rank": 2,
+        "document_rank": 1,
+        "pool_rank": 2
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "nta-2025-syllabus-accessible-roman-mr",
+      "authority": "NTA_JEE",
+      "form": "roman-mr",
+      "document_rank": 8,
+      "passage_rank": 0,
+      "pool_rank": 37,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 551.72,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 307.47,
+      "before": {
+        "passage_rank": 0,
+        "document_rank": 8,
+        "pool_rank": 37
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "computing-student-chapter-history-mixed-hi",
+      "authority": "MMCOE",
+      "form": "mixed-hi",
+      "document_rank": 1,
+      "passage_rank": 0,
+      "pool_rank": 0,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 731.23,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 395.07,
+      "before": {
+        "passage_rank": 1,
+        "document_rank": 1,
+        "pool_rank": 1
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "cet-cap-ii-all-india-native-hi",
+      "authority": "MAHA_CET",
+      "form": "native-hi",
+      "document_rank": 4,
+      "passage_rank": 7,
+      "pool_rank": 7,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 829.38,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 468.97,
+      "before": {
+        "passage_rank": 7,
+        "document_rank": 4,
+        "pool_rank": 7
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "nta-general-helpdesk-native-mr",
+      "authority": "NTA_JEE",
+      "form": "native-mr",
+      "document_rank": 1,
+      "passage_rank": 0,
+      "pool_rank": 155,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 576.16,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 281.06,
+      "before": {
+        "passage_rank": 0,
+        "document_rank": 5,
+        "pool_rank": 156
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "cet-dse-archive-matrix-roman-hi",
+      "authority": "MAHA_CET",
+      "form": "roman-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 494.97,
+      "trace": {},
+      "decision": "portal_candidate",
+      "added_ms": 165.24,
+      "before": {
+        "passage_rank": 0,
+        "document_rank": 29,
+        "pool_rank": 44
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "it-education-objective-roman-mr",
+      "authority": "MMCOE",
+      "form": "roman-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 620.86,
+      "trace": {},
+      "decision": "section_candidate",
+      "added_ms": 259.15,
+      "before": {
+        "passage_rank": 0,
+        "document_rank": 0,
+        "pool_rank": 0
+      },
+      "added_candidates": 1
+    },
+    {
+      "id": "campus-training-audience-native-hi",
+      "authority": "MMCOE",
+      "form": "native-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 785.39,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 437.82,
+      "before": {
+        "passage_rank": 0,
+        "document_rank": 14,
+        "pool_rank": 29
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "udaan-exhibition-roman-mr",
+      "authority": "MMCOE",
+      "form": "roman-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 702.27,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 269.36,
+      "before": {
+        "passage_rank": 8,
+        "document_rank": 8,
+        "pool_rank": 8
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "innovation-council-functions-mixed-mr",
+      "authority": "MMCOE",
+      "form": "mixed-mr",
+      "document_rank": 1,
+      "passage_rank": 6,
+      "pool_rank": 6,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 738.25,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 374.34,
+      "before": {
+        "passage_rank": 6,
+        "document_rank": 1,
+        "pool_rank": 6
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "dbt-mandatory-field-guide-native-hi",
+      "authority": "MAHADBT",
+      "form": "native-hi",
+      "document_rank": 7,
+      "passage_rank": 23,
+      "pool_rank": 23,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 614.59,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 308.11,
+      "before": {
+        "passage_rank": 23,
+        "document_rank": 7,
+        "pool_rank": 23
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "pragati-entry-year-native-mr",
+      "authority": "MMCOE",
+      "form": "native-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 768.29,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 363.91,
+      "before": {
+        "passage_rank": 3,
+        "document_rank": 4,
+        "pool_rank": 3
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "cet-extension-date-native-mr",
+      "authority": "MAHA_CET",
+      "form": "native-mr",
+      "document_rank": 1,
+      "passage_rank": 14,
+      "pool_rank": 14,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 569.16,
+      "trace": {},
+      "decision": "clarify_programme",
+      "added_ms": 219.28,
+      "before": {
+        "passage_rank": 15,
+        "document_rank": 1,
+        "pool_rank": 15
+      },
+      "added_candidates": 0
+    },
+    {
+      "id": "nta-oci-registration-roman-mr",
+      "authority": "NTA_JEE",
+      "form": "roman-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 502.03,
+      "trace": {},
+      "decision": "candidate",
+      "added_ms": 261.23,
+      "before": {
+        "passage_rank": 1,
+        "document_rank": 1,
+        "pool_rank": 1
+      },
+      "added_candidates": 0
+    }
+  ],
+  "form": {
+    "english": {
+      "doc30": 1,
+      "doc5": 1,
+      "package": 1,
+      "p1": 0,
+      "p5": 1,
+      "cases": 1,
+      "pool": 1,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "mixed-hi": {
+      "doc30": 2,
+      "doc5": 2,
+      "package": 1,
+      "p1": 0,
+      "p5": 1,
+      "cases": 2,
+      "pool": 1,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "mixed-mr": {
+      "doc30": 3,
+      "doc5": 3,
+      "package": 3,
+      "p1": 0,
+      "p5": 1,
+      "cases": 3,
+      "pool": 3,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "native-hi": {
+      "doc30": 4,
+      "doc5": 3,
+      "package": 4,
+      "p1": 1,
+      "p5": 2,
+      "cases": 4,
+      "pool": 4,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "native-mr": {
+      "doc30": 3,
+      "doc5": 3,
+      "package": 2,
+      "p1": 1,
+      "p5": 1,
+      "cases": 3,
+      "pool": 3,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "roman-hi": {
+      "doc30": 2,
+      "doc5": 2,
+      "package": 2,
+      "p1": 1,
+      "p5": 2,
+      "cases": 2,
+      "pool": 2,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "roman-mr": {
+      "doc30": 5,
+      "doc5": 4,
+      "package": 4,
+      "p1": 3,
+      "p5": 3,
+      "cases": 5,
+      "pool": 5,
+      "privacy": 0,
+      "source_conflicts": 0
+    }
+  },
+  "authority": {
+    "MAHADBT": {
+      "doc30": 4,
+      "doc5": 3,
+      "package": 4,
+      "p1": 0,
+      "p5": 2,
+      "cases": 4,
+      "pool": 4,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "MAHA_CET": {
+      "doc30": 5,
+      "doc5": 5,
+      "package": 5,
+      "p1": 1,
+      "p5": 2,
+      "cases": 5,
+      "pool": 5,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "MMCOE": {
+      "doc30": 7,
+      "doc5": 7,
+      "package": 6,
+      "p1": 4,
+      "p5": 5,
+      "cases": 7,
+      "pool": 6,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "NTA_JEE": {
+      "doc30": 4,
+      "doc5": 3,
+      "package": 2,
+      "p1": 1,
+      "p5": 2,
+      "cases": 4,
+      "pool": 4,
+      "privacy": 0,
+      "source_conflicts": 0
+    }
+  }
+}

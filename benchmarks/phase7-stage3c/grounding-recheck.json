@@ -1,0 +1,33 @@
+{
+  "scope": "Isolated retry of failed historical leg only. The recorded two five-user runs are unchanged.",
+  "id": "grounding-37",
+  "passed": true,
+  "status": "information_unavailable",
+  "metrics": {
+    "ms": 20410.75,
+    "calls": 3
+  },
+  "slowest": [
+    [
+      "keyword_rank_batch",
+      1542.96
+    ],
+    [
+      "keyword_rank_batch",
+      1000.74
+    ],
+    [
+      "keyword_rank_batch",
+      903.67
+    ],
+    [
+      "keyword_rank_batch",
+      893.0
+    ],
+    [
+      "metadata_passage_ranking",
+      863.04
+    ]
+  ],
+  "checked_out": 0
+}

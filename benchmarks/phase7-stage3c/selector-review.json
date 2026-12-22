@@ -1,0 +1,62 @@
+{
+  "scope": "Engineering review of nonmatching primary and condition IDs after grading. No grade overrides or independent adjudication.",
+  "diagnostic_cases": 20,
+  "preflight_timeouts": 1,
+  "live_retries": 0,
+  "primary_and_condition_ids": 30,
+  "strict_matches": 18,
+  "remaining": 12,
+  "classifications": {
+    "equivalent_in_same_source": {
+      "Pd69b8": "The same 2026 archive link is a labelled key-value row instead of the registered flattened list."
+    },
+    "related_or_partial": {
+      "Pffd8e": "Course listing, no separate helpdesk record.",
+      "P68453": "English guide in a different MahaDBT section, not the requested Marathi manual.",
+      "P12f29": "Related council goal, incomplete relationship.",
+      "P6a81d": "Related council links, incomplete relationship.",
+      "P3f031": "Related council wording, incomplete relationship.",
+      "P218f0": "Additional scholarship gap and progression terms, not the entry year.",
+      "Pe61d9": "Truncated registration excerpt without the requested year."
+    },
+    "unsupported_as_selected": {
+      "Pa25e1": "Training collaboration under a different acronym does not establish a condition for the incubation link.",
+      "Pd9d6e": "Programme-specific engineering date cannot resolve the unqualified notice question. Architecture rows were marked as conflicts.",
+      "P29c01": "2025-26 portal chosen for the requested 2024 archive. The expected version was excluded as a conflict.",
+      "P42e40": "Notice heading and date of issue do not establish the admission deadline."
+    }
+  },
+  "failures": [
+    {
+      "id": "cet-extension-date-mixed-mr",
+      "cause": "input_coverage",
+      "secondary": "scope ambiguity and overconfident support",
+      "review": "Check programme scope and conflicting date labels together with native Marathi."
+    },
+    {
+      "id": "cet-extension-date-native-mr",
+      "cause": "input_coverage",
+      "secondary": "issue date treated as support",
+      "review": "Separate the registration date, admission deadline and programme."
+    },
+    {
+      "id": "cet-dse-archive-matrix-roman-hi",
+      "cause": "version_applicability",
+      "secondary": "archive URL year not exposed in candidate heading"
+    },
+    {
+      "id": "it-education-objective-roman-mr",
+      "cause": "discovery",
+      "secondary": "correct abstention"
+    }
+  ],
+  "decision": {
+    "material_applicability_errors": true,
+    "all_controls_preserved": true,
+    "production_qualified": false,
+    "full_pilot_executed": false,
+    "stage3_complete": false,
+    "public_route": "unchanged deterministic",
+    "cost_usd": 0
+  }
+}

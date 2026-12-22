@@ -1,0 +1,2169 @@
+{
+  "snapshot": {
+    "tables": {
+      "kb_fact": {
+        "rows": 246,
+        "sha256": "8a9aaa8f08affc0767c9b322fbd2608ce620961f487ccb3ee40f6cae49b5a23f"
+      },
+      "kb_chunk": {
+        "rows": 19355,
+        "sha256": "cce85b1f682b8df81c2221f3ffdc8351566d7ad0c7ff9563b2a8617be37f381c"
+      },
+      "kb_embedding": {
+        "rows": 19355,
+        "sha256": "5c5793b53bea4c35ef4387facf80889d761ba2bff3bb07d7b3ddcd53940ac92f"
+      },
+      "kb_source": {
+        "rows": 5,
+        "sha256": "8ffe1a17a84e35860aca1543ee61b4b8fbba84e02d25f7f8f4dad29970662fe4"
+      },
+      "kb_category": {
+        "rows": 47,
+        "sha256": "03f2123fcc80de5bfdabee678da8cf6a3004767352b85b598bd82307bb3b20f2"
+      },
+      "kb_domain": {
+        "rows": 15,
+        "sha256": "81c9db6aa405c94037be8d86b07359634c0834d47f24d7922e13dbb55b906e10"
+      }
+    },
+    "model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3:onnx-int8:mean-l2:v1",
+    "provenance": {
+      "kb_version": {
+        "size": 716,
+        "sha256": "dd957dc9c09ca899ef3b5e1c3c6758425447e78012175300fca2ecb886c285a0"
+      },
+      "kb_resource": {
+        "size": 959,
+        "sha256": "34f56adb42ece7d8409327c7413dac331c22bb950015ff039eb47c38340fe439"
+      },
+      "kb_document": {
+        "size": 699,
+        "sha256": "34f9ba5ee307744cc6ba4093ff8d1215c820fe55b04387ffb9207019e708b92c"
+      },
+      "kb_evidence": {
+        "size": 20645,
+        "sha256": "094b8a61228a78341ce2ae910d6a339c43125991b0382ed45af2223f86c0c64f"
+      },
+      "kb_documentary_fact": {
+        "size": 6,
+        "sha256": "21efd0552ae1d349653c8cd3b76d698e7ac116238f1abf7a85786ad2c4dd0123"
+      }
+    }
+  },
+  "local_without_gloss": [
+    {
+      "id": "incubation-centre-english",
+      "input_rank": 1,
+      "pack_ms": 259.66,
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 633.42
+      }
+    },
+    {
+      "id": "cet-mba-lateral-helpdesk-mixed-mr",
+      "input_rank": 2,
+      "pack_ms": 266.48,
+      "shortlist": {
+        "document_rank": 2,
+        "passage_rank": 2,
+        "replay_ms": 505.53
+      }
+    },
+    {
+      "id": "dbt-popup-guidance-roman-hi",
+      "input_rank": 6,
+      "pack_ms": 314.4,
+      "shortlist": {
+        "document_rank": 6,
+        "passage_rank": 6,
+        "replay_ms": 668.93
+      }
+    },
+    {
+      "id": "dbt-course-label-support-roman-mr",
+      "input_rank": 3,
+      "pack_ms": 263.22,
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 3,
+        "replay_ms": 570.03
+      }
+    },
+    {
+      "id": "nta-2026-archive-bulletin-mixed-hi",
+      "input_rank": 2,
+      "pack_ms": 148.4,
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 2,
+        "replay_ms": 372.74
+      }
+    },
+    {
+      "id": "cet-extension-date-mixed-mr",
+      "input_rank": 0,
+      "pack_ms": 259.85,
+      "shortlist": {
+        "document_rank": 2,
+        "passage_rank": 15,
+        "replay_ms": 570.96
+      }
+    },
+    {
+      "id": "dbt-ebc-processing-guide-native-hi",
+      "input_rank": 3,
+      "pack_ms": 328.83,
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 3,
+        "replay_ms": 714.56
+      }
+    },
+    {
+      "id": "nta-2025-syllabus-accessible-roman-mr",
+      "input_rank": 0,
+      "pack_ms": 176.96,
+      "shortlist": {
+        "document_rank": 8,
+        "passage_rank": 0,
+        "replay_ms": 422.66
+      }
+    },
+    {
+      "id": "computing-student-chapter-history-mixed-hi",
+      "input_rank": 1,
+      "pack_ms": 330.03,
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 667.54
+      }
+    },
+    {
+      "id": "cet-cap-ii-all-india-native-hi",
+      "input_rank": 0,
+      "pack_ms": 314.07,
+      "shortlist": {
+        "document_rank": 5,
+        "passage_rank": 11,
+        "replay_ms": 677.1
+      }
+    },
+    {
+      "id": "nta-general-helpdesk-native-mr",
+      "input_rank": 0,
+      "pack_ms": 785.15,
+      "shortlist": {
+        "document_rank": 8,
+        "passage_rank": 0,
+        "replay_ms": 1082.45
+      }
+    },
+    {
+      "id": "cet-dse-archive-matrix-roman-hi",
+      "input_rank": 3,
+      "pack_ms": 355.43,
+      "shortlist": {
+        "document_rank": 3,
+        "passage_rank": 3,
+        "replay_ms": 687.02
+      }
+    },
+    {
+      "id": "it-education-objective-roman-mr",
+      "input_rank": 0,
+      "pack_ms": 492.57,
+      "shortlist": {
+        "document_rank": 0,
+        "passage_rank": 0,
+        "replay_ms": 855.55
+      }
+    },
+    {
+      "id": "campus-training-audience-native-hi",
+      "input_rank": 0,
+      "pack_ms": 433.86,
+      "shortlist": {
+        "document_rank": 14,
+        "passage_rank": 0,
+        "replay_ms": 782.69
+      }
+    },
+    {
+      "id": "udaan-exhibition-roman-mr",
+      "input_rank": 1,
+      "pack_ms": 307.31,
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 741.65
+      }
+    },
+    {
+      "id": "innovation-council-functions-mixed-mr",
+      "input_rank": 3,
+      "pack_ms": 364.74,
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 3,
+        "replay_ms": 729.5
+      }
+    },
+    {
+      "id": "dbt-mandatory-field-guide-native-hi",
+      "input_rank": 0,
+      "pack_ms": 227.74,
+      "shortlist": {
+        "document_rank": 7,
+        "passage_rank": 0,
+        "replay_ms": 535.72
+      }
+    },
+    {
+      "id": "pragati-entry-year-native-mr",
+      "input_rank": 6,
+      "pack_ms": 407.4,
+      "shortlist": {
+        "document_rank": 4,
+        "passage_rank": 6,
+        "replay_ms": 813.63
+      }
+    },
+    {
+      "id": "cet-extension-date-native-mr",
+      "input_rank": 0,
+      "pack_ms": 360.04,
+      "shortlist": {
+        "document_rank": 2,
+        "passage_rank": 19,
+        "replay_ms": 711.2
+      }
+    },
+    {
+      "id": "nta-oci-registration-roman-mr",
+      "input_rank": 1,
+      "pack_ms": 186.93,
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 429.15
+      }
+    }
+  ],
+  "model": "openai/gpt-oss-120b",
+  "scope": "exposed development diagnostic",
+  "spend_usd": 0,
+  "frozen_pool_sha256": "72a952362a1531a9a94a394d23cfe5261f1f2c02530218a613ed48d1840a9188",
+  "reviewed_map_sha256": "0599557980bbd2cac712f866c98e94f683bd1586673b085253874340c7c8bd67",
+  "ledger_sha256": "83a66f70043cbdc1b2c8f59ebfb67d5be6e246c1263d083e91951a9de6b94aff",
+  "protocol_sha256": "fd46c45be2f4309c16a14df241979e1842aad492b80018496278cbdadd350755",
+  "planned": 20,
+  "observations": {
+    "cases": 20,
+    "pool": 19,
+    "input": 17,
+    "selected_support": 16,
+    "model_only_p1": 15,
+    "model_only_p5": 16,
+    "valid": 20,
+    "D": {
+      "doc30": 19,
+      "doc5": 14,
+      "package": 15,
+      "p1": 3,
+      "p5": 7
+    },
+    "shortlist": {
+      "doc30": 19,
+      "doc5": 18,
+      "package": 19,
+      "p1": 9,
+      "p5": 13
+    },
+    "hybrid": {
+      "doc30": 19,
+      "doc5": 18,
+      "package": 18,
+      "p1": 15,
+      "p5": 16
+    },
+    "form": {
+      "english": {
+        "cases": 1,
+        "pool": 1,
+        "input": 1,
+        "selected_support": 1,
+        "model_only_p1": 1,
+        "model_only_p5": 1,
+        "valid": 1,
+        "D": {
+          "doc30": true,
+          "doc5": true,
+          "package": true,
+          "p1": false,
+          "p5": true
+        },
+        "shortlist": {
+          "doc30": true,
+          "doc5": true,
+          "package": true,
+          "p1": true,
+          "p5": true
+        },
+        "hybrid": {
+          "doc30": true,
+          "doc5": true,
+          "package": true,
+          "p1": true,
+          "p5": true
+        }
+      },
+      "mixed-hi": {
+        "cases": 2,
+        "pool": 2,
+        "input": 2,
+        "selected_support": 2,
+        "model_only_p1": 2,
+        "model_only_p5": 2,
+        "valid": 2,
+        "D": {
+          "doc30": 2,
+          "doc5": 2,
+          "package": 2,
+          "p1": 1,
+          "p5": 1
+        },
+        "shortlist": {
+          "doc30": 2,
+          "doc5": 2,
+          "package": 2,
+          "p1": 1,
+          "p5": 1
+        },
+        "hybrid": {
+          "doc30": 2,
+          "doc5": 2,
+          "package": 2,
+          "p1": 2,
+          "p5": 2
+        }
+      },
+      "mixed-mr": {
+        "cases": 3,
+        "pool": 3,
+        "input": 2,
+        "selected_support": 2,
+        "model_only_p1": 2,
+        "model_only_p5": 2,
+        "valid": 3,
+        "D": {
+          "doc30": 3,
+          "doc5": 3,
+          "package": 3,
+          "p1": 1,
+          "p5": 1
+        },
+        "shortlist": {
+          "doc30": 3,
+          "doc5": 3,
+          "package": 3,
+          "p1": 1,
+          "p5": 2
+        },
+        "hybrid": {
+          "doc30": 3,
+          "doc5": 3,
+          "package": 3,
+          "p1": 2,
+          "p5": 2
+        }
+      },
+      "native-hi": {
+        "cases": 4,
+        "pool": 4,
+        "input": 4,
+        "selected_support": 4,
+        "model_only_p1": 4,
+        "model_only_p5": 4,
+        "valid": 4,
+        "D": {
+          "doc30": 4,
+          "doc5": 2,
+          "package": 3,
+          "p1": 0,
+          "p5": 1
+        },
+        "shortlist": {
+          "doc30": 4,
+          "doc5": 4,
+          "package": 4,
+          "p1": 2,
+          "p5": 4
+        },
+        "hybrid": {
+          "doc30": 4,
+          "doc5": 4,
+          "package": 4,
+          "p1": 4,
+          "p5": 4
+        }
+      },
+      "native-mr": {
+        "cases": 3,
+        "pool": 3,
+        "input": 2,
+        "selected_support": 2,
+        "model_only_p1": 2,
+        "model_only_p5": 2,
+        "valid": 3,
+        "D": {
+          "doc30": 3,
+          "doc5": 3,
+          "package": 2,
+          "p1": 0,
+          "p5": 1
+        },
+        "shortlist": {
+          "doc30": 3,
+          "doc5": 3,
+          "package": 3,
+          "p1": 0,
+          "p5": 1
+        },
+        "hybrid": {
+          "doc30": 3,
+          "doc5": 3,
+          "package": 3,
+          "p1": 2,
+          "p5": 2
+        }
+      },
+      "roman-hi": {
+        "cases": 2,
+        "pool": 2,
+        "input": 2,
+        "selected_support": 1,
+        "model_only_p1": 0,
+        "model_only_p5": 1,
+        "valid": 2,
+        "D": {
+          "doc30": 2,
+          "doc5": 1,
+          "package": 1,
+          "p1": 0,
+          "p5": 1
+        },
+        "shortlist": {
+          "doc30": 2,
+          "doc5": 1,
+          "package": 2,
+          "p1": 0,
+          "p5": 0
+        },
+        "hybrid": {
+          "doc30": 2,
+          "doc5": 1,
+          "package": 1,
+          "p1": 0,
+          "p5": 1
+        }
+      },
+      "roman-mr": {
+        "cases": 5,
+        "pool": 4,
+        "input": 4,
+        "selected_support": 4,
+        "model_only_p1": 4,
+        "model_only_p5": 4,
+        "valid": 5,
+        "D": {
+          "doc30": 4,
+          "doc5": 2,
+          "package": 3,
+          "p1": 1,
+          "p5": 1
+        },
+        "shortlist": {
+          "doc30": 4,
+          "doc5": 4,
+          "package": 4,
+          "p1": 4,
+          "p5": 4
+        },
+        "hybrid": {
+          "doc30": 4,
+          "doc5": 4,
+          "package": 4,
+          "p1": 4,
+          "p5": 4
+        }
+      }
+    },
+    "authority": {
+      "MAHADBT": {
+        "cases": 4,
+        "pool": 4,
+        "input": 4,
+        "selected_support": 4,
+        "model_only_p1": 3,
+        "model_only_p5": 4,
+        "valid": 4,
+        "D": {
+          "doc30": 4,
+          "doc5": 3,
+          "package": 4,
+          "p1": 0,
+          "p5": 2
+        },
+        "shortlist": {
+          "doc30": 4,
+          "doc5": 3,
+          "package": 4,
+          "p1": 2,
+          "p5": 3
+        },
+        "hybrid": {
+          "doc30": 4,
+          "doc5": 4,
+          "package": 4,
+          "p1": 3,
+          "p5": 4
+        }
+      },
+      "MAHA_CET": {
+        "cases": 5,
+        "pool": 5,
+        "input": 3,
+        "selected_support": 2,
+        "model_only_p1": 2,
+        "model_only_p5": 2,
+        "valid": 5,
+        "D": {
+          "doc30": 5,
+          "doc5": 4,
+          "package": 4,
+          "p1": 1,
+          "p5": 1
+        },
+        "shortlist": {
+          "doc30": 5,
+          "doc5": 5,
+          "package": 5,
+          "p1": 0,
+          "p5": 2
+        },
+        "hybrid": {
+          "doc30": 5,
+          "doc5": 4,
+          "package": 4,
+          "p1": 2,
+          "p5": 2
+        }
+      },
+      "MMCOE": {
+        "cases": 7,
+        "pool": 6,
+        "input": 6,
+        "selected_support": 6,
+        "model_only_p1": 6,
+        "model_only_p5": 6,
+        "valid": 7,
+        "D": {
+          "doc30": 6,
+          "doc5": 4,
+          "package": 5,
+          "p1": 1,
+          "p5": 3
+        },
+        "shortlist": {
+          "doc30": 6,
+          "doc5": 6,
+          "package": 6,
+          "p1": 5,
+          "p5": 6
+        },
+        "hybrid": {
+          "doc30": 6,
+          "doc5": 6,
+          "package": 6,
+          "p1": 6,
+          "p5": 6
+        }
+      },
+      "NTA_JEE": {
+        "cases": 4,
+        "pool": 4,
+        "input": 4,
+        "selected_support": 4,
+        "model_only_p1": 4,
+        "model_only_p5": 4,
+        "valid": 4,
+        "D": {
+          "doc30": 4,
+          "doc5": 3,
+          "package": 2,
+          "p1": 1,
+          "p5": 1
+        },
+        "shortlist": {
+          "doc30": 4,
+          "doc5": 4,
+          "package": 4,
+          "p1": 2,
+          "p5": 2
+        },
+        "hybrid": {
+          "doc30": 4,
+          "doc5": 4,
+          "package": 4,
+          "p1": 4,
+          "p5": 4
+        }
+      }
+    },
+    "selected_count": 30,
+    "selected_label_matches": 18,
+    "selected_version_matches": 26,
+    "first_primary_version_match": 17,
+    "input_count": 199,
+    "latency_ms": {
+      "D": {
+        "median": 341.87,
+        "p95": 405.81
+      },
+      "shortlist": {
+        "median": 712.46,
+        "p95": 1196.94
+      },
+      "hybrid": {
+        "median": 2085.21,
+        "p95": 2421.98
+      },
+      "model": {
+        "median": 1364.8,
+        "p95": 1800.54
+      },
+      "packing": {
+        "median": 362.73,
+        "p95": 897.37
+      }
+    },
+    "tokens": {
+      "prompt_tokens": 27579,
+      "completion_tokens": 10250,
+      "reasoning_tokens": 8600,
+      "total_tokens": 37829
+    }
+  },
+  "rows": [
+    {
+      "id": "incubation-centre-english",
+      "form": "english",
+      "authority": "MMCOE",
+      "pool_rank": 2,
+      "input_count": 11,
+      "input_rank": 1,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 2,
+      "selected_label_matches": 1,
+      "selected_version_matches": 1,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "P2a8db"
+      ],
+      "request": {
+        "index": 0,
+        "sha256": "115a2e2003c120c4d7c5431b6d60b3a280becbda31a2f83dac3c0e5b1031878d",
+        "utc": "2026-12-22T06:45:00.515835+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "99",
+          "x-ratelimit-remaining-tokens": "6267",
+          "x-ratelimit-reset-requests": "14m24s",
+          "x-ratelimit-reset-tokens": "12.997s"
+        },
+        "usage": {
+          "prompt_tokens": 1421,
+          "completion_tokens": 573,
+          "total_tokens": 1994,
+          "reasoning_tokens": 513
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "P2a8db"
+          ],
+          "ranked": [
+            "P2a8db",
+            "Pa25e1"
+          ],
+          "conditions": [
+            "Pa25e1"
+          ],
+          "conflicts": [],
+          "inapplicable": [],
+          "status": "supported"
+        },
+        "model_ms": 1438.43
+      },
+      "pack_ms": 315.33,
+      "D": {
+        "document_rank": 1,
+        "passage_rank": 2,
+        "replay_ms": 372.24
+      },
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 688.72
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 2127.25
+      }
+    },
+    {
+      "id": "cet-mba-lateral-helpdesk-mixed-mr",
+      "form": "mixed-mr",
+      "authority": "MAHA_CET",
+      "pool_rank": 1,
+      "input_count": 7,
+      "input_rank": 2,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 2,
+      "selected_label_matches": 1,
+      "selected_version_matches": 1,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "P2e4b8"
+      ],
+      "request": {
+        "index": 2,
+        "sha256": "9c4058b1336f1f85f03ac3638459d95c5e22a8809a0d77e47a7048a6e290af82",
+        "utc": "2026-12-22T06:45:21.516654+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "98",
+          "x-ratelimit-remaining-tokens": "6448",
+          "x-ratelimit-reset-requests": "28m48s",
+          "x-ratelimit-reset-tokens": "11.64s"
+        },
+        "usage": {
+          "prompt_tokens": 1191,
+          "completion_tokens": 602,
+          "total_tokens": 1793,
+          "reasoning_tokens": 517
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "P2e4b8",
+            "Pffd8e"
+          ],
+          "ranked": [
+            "P2e4b8",
+            "Pffd8e",
+            "P1ff2f",
+            "P80091",
+            "Pc78ac"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [
+            "P29c01",
+            "Pd4478"
+          ],
+          "status": "supported"
+        },
+        "model_ms": 1614.46
+      },
+      "pack_ms": 190.85,
+      "D": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 238.48
+      },
+      "shortlist": {
+        "document_rank": 2,
+        "passage_rank": 2,
+        "replay_ms": 430.65
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 2044.6
+      }
+    },
+    {
+      "id": "dbt-popup-guidance-roman-hi",
+      "form": "roman-hi",
+      "authority": "MAHADBT",
+      "pool_rank": 3,
+      "input_count": 10,
+      "input_rank": 6,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 2,
+      "selected_count": 2,
+      "selected_label_matches": 1,
+      "selected_version_matches": 1,
+      "first_primary_version_match": false,
+      "primary_label_matches": [
+        "P3988e"
+      ],
+      "request": {
+        "index": 5,
+        "sha256": "e34e57b834bc3b75afa61461b472d962eca37eda584b81b50c7a0b614d7f40e8",
+        "utc": "2026-12-22T06:45:42.517657+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "97",
+          "x-ratelimit-remaining-tokens": "5986",
+          "x-ratelimit-reset-requests": "43m12s",
+          "x-ratelimit-reset-tokens": "15.104s"
+        },
+        "usage": {
+          "prompt_tokens": 1412,
+          "completion_tokens": 436,
+          "total_tokens": 1848,
+          "reasoning_tokens": 340
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "P68453",
+            "P3988e"
+          ],
+          "ranked": [
+            "P68453",
+            "P3988e"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [
+            "P2a130",
+            "P3818b",
+            "P3a24c",
+            "P56e45",
+            "P5708e",
+            "P99343",
+            "Pc741f",
+            "Pf2b0c"
+          ],
+          "status": "supported"
+        },
+        "model_ms": 1410.74
+      },
+      "pack_ms": 442.14,
+      "D": {
+        "document_rank": 3,
+        "passage_rank": 3,
+        "replay_ms": 353.54
+      },
+      "shortlist": {
+        "document_rank": 6,
+        "passage_rank": 6,
+        "replay_ms": 797.31
+      },
+      "hybrid": {
+        "document_rank": 2,
+        "passage_rank": 2,
+        "replay_ms": 2208.12
+      }
+    },
+    {
+      "id": "dbt-course-label-support-roman-mr",
+      "form": "roman-mr",
+      "authority": "MAHADBT",
+      "pool_rank": 7,
+      "input_count": 14,
+      "input_rank": 1,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 1,
+      "selected_label_matches": 1,
+      "selected_version_matches": 1,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "P4dc19"
+      ],
+      "request": {
+        "index": 6,
+        "sha256": "372afce1d77f1991614db982cd1682b6ad2e81cadcaf192d7459e76a4645ba3a",
+        "utc": "2026-12-22T06:46:03.518301+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "96",
+          "x-ratelimit-remaining-tokens": "6001",
+          "x-ratelimit-reset-requests": "57m36s",
+          "x-ratelimit-reset-tokens": "14.992s"
+        },
+        "usage": {
+          "prompt_tokens": 1426,
+          "completion_tokens": 581,
+          "total_tokens": 2007,
+          "reasoning_tokens": 513
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "P4dc19"
+          ],
+          "ranked": [
+            "P4dc19",
+            "P58c77",
+            "P8f515",
+            "P353f4",
+            "P1790d"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [],
+          "status": "supported"
+        },
+        "model_ms": 1418.35
+      },
+      "pack_ms": 349.83,
+      "D": {
+        "document_rank": 1,
+        "passage_rank": 7,
+        "replay_ms": 305.72
+      },
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 656.83
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 2075.58
+      }
+    },
+    {
+      "id": "nta-2026-archive-bulletin-mixed-hi",
+      "form": "mixed-hi",
+      "authority": "NTA_JEE",
+      "pool_rank": 14,
+      "input_count": 14,
+      "input_rank": 7,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 2,
+      "selected_label_matches": 1,
+      "selected_version_matches": 2,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "P21747"
+      ],
+      "request": {
+        "index": 8,
+        "sha256": "91ecb4b8698de784a008ba7f073be054c886aa1e31c125b8a5c4d7bb2b423e9c",
+        "utc": "2026-12-22T06:46:24.520482+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "95",
+          "x-ratelimit-remaining-tokens": "6254",
+          "x-ratelimit-reset-requests": "1h12m0s",
+          "x-ratelimit-reset-tokens": "13.095s"
+        },
+        "usage": {
+          "prompt_tokens": 1412,
+          "completion_tokens": 531,
+          "total_tokens": 1943,
+          "reasoning_tokens": 415
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "P21747",
+            "Pd69b8"
+          ],
+          "ranked": [
+            "P21747",
+            "Pd69b8"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [
+            "P0459f",
+            "P05390",
+            "P1b2b6",
+            "P20c74",
+            "P26fa7",
+            "P2ebf3",
+            "P86aef",
+            "P99024",
+            "P9ba07",
+            "Pb9a54",
+            "Pdcee9",
+            "Pde87d"
+          ],
+          "status": "supported"
+        },
+        "model_ms": 1336.34
+      },
+      "pack_ms": 244.33,
+      "D": {
+        "document_rank": 4,
+        "passage_rank": 14,
+        "replay_ms": 223.56
+      },
+      "shortlist": {
+        "document_rank": 2,
+        "passage_rank": 7,
+        "replay_ms": 468.62
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 1805.53
+      }
+    },
+    {
+      "id": "cet-extension-date-mixed-mr",
+      "form": "mixed-mr",
+      "authority": "MAHA_CET",
+      "pool_rank": 13,
+      "input_count": 11,
+      "input_rank": 0,
+      "primary_or_condition_hit": false,
+      "selected_anchor_rank": 0,
+      "selected_count": 1,
+      "selected_label_matches": 0,
+      "selected_version_matches": 1,
+      "first_primary_version_match": true,
+      "primary_label_matches": [],
+      "request": {
+        "index": 9,
+        "sha256": "feace9462f61932760486b514606c655deaea57e1e47996b523eedde23f16f3c",
+        "utc": "2026-12-22T06:46:45.521275+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "94",
+          "x-ratelimit-remaining-tokens": "5972",
+          "x-ratelimit-reset-requests": "1h26m24s",
+          "x-ratelimit-reset-tokens": "15.21s"
+        },
+        "usage": {
+          "prompt_tokens": 1426,
+          "completion_tokens": 920,
+          "total_tokens": 2346,
+          "reasoning_tokens": 810
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "Pd9d6e"
+          ],
+          "ranked": [
+            "Pd9d6e",
+            "P187a2",
+            "P28ee2"
+          ],
+          "conditions": [],
+          "conflicts": [
+            "P187a2",
+            "P28ee2"
+          ],
+          "inapplicable": [
+            "P640bf",
+            "P7b24a",
+            "P7dc13",
+            "P7fe2e",
+            "P9154c",
+            "Pb46c6",
+            "Pbd3dc",
+            "Pc4755"
+          ],
+          "status": "supported"
+        },
+        "model_ms": 1804.76
+      },
+      "pack_ms": 344.66,
+      "D": {
+        "document_rank": 1,
+        "passage_rank": 13,
+        "replay_ms": 310.2
+      },
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 16,
+        "replay_ms": 656.31
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 6,
+        "replay_ms": 2460.81
+      }
+    },
+    {
+      "id": "dbt-ebc-processing-guide-native-hi",
+      "form": "native-hi",
+      "authority": "MAHADBT",
+      "pool_rank": 2,
+      "input_count": 7,
+      "input_rank": 3,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 1,
+      "selected_label_matches": 1,
+      "selected_version_matches": 1,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "P9c3f6"
+      ],
+      "request": {
+        "index": 10,
+        "sha256": "2d166a50d093a24402a612a1aa755496a460b8afd065e2a459c795f25195b061",
+        "utc": "2026-12-22T06:47:06.521925+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "93",
+          "x-ratelimit-remaining-tokens": "5992",
+          "x-ratelimit-reset-requests": "1h40m48s",
+          "x-ratelimit-reset-tokens": "15.06s"
+        },
+        "usage": {
+          "prompt_tokens": 1427,
+          "completion_tokens": 441,
+          "total_tokens": 1868,
+          "reasoning_tokens": 366
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "P9c3f6"
+          ],
+          "ranked": [
+            "P9c3f6",
+            "P2973e",
+            "P3f15e",
+            "P6e87e",
+            "P8e3ce"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [],
+          "status": "supported"
+        },
+        "model_ms": 1143.33
+      },
+      "pack_ms": 298.64,
+      "D": {
+        "document_rank": 1,
+        "passage_rank": 2,
+        "replay_ms": 384.51
+      },
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 3,
+        "replay_ms": 684.99
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 1828.27
+      }
+    },
+    {
+      "id": "nta-2025-syllabus-accessible-roman-mr",
+      "form": "roman-mr",
+      "authority": "NTA_JEE",
+      "pool_rank": 37,
+      "input_count": 12,
+      "input_rank": 1,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 1,
+      "selected_label_matches": 1,
+      "selected_version_matches": 1,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "P26932"
+      ],
+      "request": {
+        "index": 13,
+        "sha256": "f396bdfb6e2244d8dbf4d37181063d3a234dc25903ecf1b4a1970ee9d84afc19",
+        "utc": "2026-12-22T06:47:27.523111+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "92",
+          "x-ratelimit-remaining-tokens": "5642",
+          "x-ratelimit-reset-requests": "1h55m12s",
+          "x-ratelimit-reset-tokens": "17.685s"
+        },
+        "usage": {
+          "prompt_tokens": 1438,
+          "completion_tokens": 504,
+          "total_tokens": 1942,
+          "reasoning_tokens": 401
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "P26932"
+          ],
+          "ranked": [
+            "P26932"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [
+            "P063c1",
+            "P0946e",
+            "P36d86",
+            "P5cdb9",
+            "P6b9f3",
+            "P8371a",
+            "Pa11f0",
+            "Pb4fb9",
+            "Pf0a14",
+            "Pfaf34",
+            "Pfcfb1"
+          ],
+          "status": "supported"
+        },
+        "model_ms": 1087.24
+      },
+      "pack_ms": 335.67,
+      "D": {
+        "document_rank": 8,
+        "passage_rank": 0,
+        "replay_ms": 244.25
+      },
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 581.46
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 1668.46
+      }
+    },
+    {
+      "id": "computing-student-chapter-history-mixed-hi",
+      "form": "mixed-hi",
+      "authority": "MMCOE",
+      "pool_rank": 1,
+      "input_count": 14,
+      "input_rank": 1,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 1,
+      "selected_label_matches": 1,
+      "selected_version_matches": 1,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "P2f09e"
+      ],
+      "request": {
+        "index": 15,
+        "sha256": "1b09d3a50adfdd53465f994399465747304df3dbdc386a545924582771e98884",
+        "utc": "2026-12-22T06:47:48.524047+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "91",
+          "x-ratelimit-remaining-tokens": "6087",
+          "x-ratelimit-reset-requests": "2h9m36s",
+          "x-ratelimit-reset-tokens": "14.347s"
+        },
+        "usage": {
+          "prompt_tokens": 1332,
+          "completion_tokens": 455,
+          "total_tokens": 1787,
+          "reasoning_tokens": 344
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "P2f09e"
+          ],
+          "ranked": [
+            "P2f09e"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [
+            "P07f35",
+            "P13d63",
+            "P1b857",
+            "P51ed9",
+            "P54052",
+            "P591e0",
+            "P6513f",
+            "P81dfc",
+            "Pa2436",
+            "Pa512b",
+            "Pb1bc7",
+            "Pe1bb5",
+            "Pf8728"
+          ],
+          "status": "supported"
+        },
+        "model_ms": 1072.88
+      },
+      "pack_ms": 415.45,
+      "D": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 336.16
+      },
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 753.96
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 1826.22
+      }
+    },
+    {
+      "id": "cet-cap-ii-all-india-native-hi",
+      "form": "native-hi",
+      "authority": "MAHA_CET",
+      "pool_rank": 7,
+      "input_count": 7,
+      "input_rank": 3,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 1,
+      "selected_label_matches": 1,
+      "selected_version_matches": 1,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "Pb0993"
+      ],
+      "request": {
+        "index": 17,
+        "sha256": "5217c645e3f712433f8ff547eb3abf42dfed3977921f026353e05d9beca2ab77",
+        "utc": "2026-12-22T06:48:09.524943+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "90",
+          "x-ratelimit-remaining-tokens": "6031",
+          "x-ratelimit-reset-requests": "2h24m0s",
+          "x-ratelimit-reset-tokens": "14.767s"
+        },
+        "usage": {
+          "prompt_tokens": 1438,
+          "completion_tokens": 604,
+          "total_tokens": 2042,
+          "reasoning_tokens": 528
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "Pb0993"
+          ],
+          "ranked": [
+            "Pb0993"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [
+            "P11b96",
+            "P5419a",
+            "P7dc13",
+            "P8f434",
+            "P9d261",
+            "Pc7ed8"
+          ],
+          "status": "supported"
+        },
+        "model_ms": 1424.78
+      },
+      "pack_ms": 234.06,
+      "D": {
+        "document_rank": 4,
+        "passage_rank": 7,
+        "replay_ms": 360.41
+      },
+      "shortlist": {
+        "document_rank": 2,
+        "passage_rank": 3,
+        "replay_ms": 596.01
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 2020.84
+      }
+    },
+    {
+      "id": "nta-general-helpdesk-native-mr",
+      "form": "native-mr",
+      "authority": "NTA_JEE",
+      "pool_rank": 156,
+      "input_count": 9,
+      "input_rank": 7,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 1,
+      "selected_label_matches": 1,
+      "selected_version_matches": 1,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "P74760"
+      ],
+      "request": {
+        "index": 18,
+        "sha256": "c9573e495009664801712965d9d6fc3f825599bc9a88033cd1300be7dfe445c0",
+        "utc": "2026-12-22T06:48:30.525995+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "89",
+          "x-ratelimit-remaining-tokens": "5637",
+          "x-ratelimit-reset-requests": "2h38m24s",
+          "x-ratelimit-reset-tokens": "17.722s"
+        },
+        "usage": {
+          "prompt_tokens": 1443,
+          "completion_tokens": 482,
+          "total_tokens": 1925,
+          "reasoning_tokens": 396
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "P74760"
+          ],
+          "ranked": [
+            "P74760"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [
+            "P2cee1",
+            "P41d43",
+            "P6b134",
+            "P6e57e",
+            "P7dc13",
+            "P9aa0c",
+            "Pc4755",
+            "Pd03cd"
+          ],
+          "status": "supported"
+        },
+        "model_ms": 1246.48
+      },
+      "pack_ms": 877.0,
+      "D": {
+        "document_rank": 5,
+        "passage_rank": 0,
+        "replay_ms": 295.1
+      },
+      "shortlist": {
+        "document_rank": 4,
+        "passage_rank": 7,
+        "replay_ms": 1173.24
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 2419.94
+      }
+    },
+    {
+      "id": "cet-dse-archive-matrix-roman-hi",
+      "form": "roman-hi",
+      "authority": "MAHA_CET",
+      "pool_rank": 44,
+      "input_count": 7,
+      "input_rank": 6,
+      "primary_or_condition_hit": false,
+      "selected_anchor_rank": 0,
+      "selected_count": 1,
+      "selected_label_matches": 0,
+      "selected_version_matches": 0,
+      "first_primary_version_match": false,
+      "primary_label_matches": [],
+      "request": {
+        "index": 19,
+        "sha256": "2c3c4bc66cb70f5b45ec1602a194835baef6926f556e6f85d3d5e3b6d2ec30f2",
+        "utc": "2026-12-22T06:48:51.526794+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "88",
+          "x-ratelimit-remaining-tokens": "5633",
+          "x-ratelimit-reset-requests": "2h52m48s",
+          "x-ratelimit-reset-tokens": "17.752s"
+        },
+        "usage": {
+          "prompt_tokens": 1447,
+          "completion_tokens": 667,
+          "total_tokens": 2114,
+          "reasoning_tokens": 585
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "P29c01"
+          ],
+          "ranked": [
+            "P29c01",
+            "P28446",
+            "P98fe5",
+            "Peadbf"
+          ],
+          "conditions": [],
+          "conflicts": [
+            "Peadbf"
+          ],
+          "inapplicable": [
+            "P4f70b",
+            "P7b0ee",
+            "Pce33d"
+          ],
+          "status": "supported"
+        },
+        "model_ms": 1393.25
+      },
+      "pack_ms": 375.63,
+      "D": {
+        "document_rank": 29,
+        "passage_rank": 0,
+        "replay_ms": 329.73
+      },
+      "shortlist": {
+        "document_rank": 5,
+        "passage_rank": 6,
+        "replay_ms": 706.33
+      },
+      "hybrid": {
+        "document_rank": 29,
+        "passage_rank": 0,
+        "replay_ms": 2099.54
+      }
+    },
+    {
+      "id": "it-education-objective-roman-mr",
+      "form": "roman-mr",
+      "authority": "MMCOE",
+      "pool_rank": 0,
+      "input_count": 9,
+      "input_rank": 0,
+      "primary_or_condition_hit": false,
+      "selected_anchor_rank": 0,
+      "selected_count": 0,
+      "selected_label_matches": 0,
+      "selected_version_matches": 0,
+      "first_primary_version_match": false,
+      "primary_label_matches": [],
+      "request": {
+        "index": 20,
+        "sha256": "fb375252606c8e1f50dd8ca62ae32883bb37def2ca304096575687a8841b504c",
+        "utc": "2026-12-22T06:49:12.527661+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "87",
+          "x-ratelimit-remaining-tokens": "5909",
+          "x-ratelimit-reset-requests": "3h7m12s",
+          "x-ratelimit-reset-tokens": "15.682s"
+        },
+        "usage": {
+          "prompt_tokens": 1171,
+          "completion_tokens": 193,
+          "total_tokens": 1364,
+          "reasoning_tokens": 154
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [],
+          "ranked": [],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [],
+          "status": "insufficient"
+        },
+        "model_ms": 767.98
+      },
+      "pack_ms": 1284.35,
+      "D": {
+        "document_rank": 0,
+        "passage_rank": 0,
+        "replay_ms": 361.71
+      },
+      "shortlist": {
+        "document_rank": 0,
+        "passage_rank": 0,
+        "replay_ms": 1647.16
+      },
+      "hybrid": {
+        "document_rank": 0,
+        "passage_rank": 0,
+        "replay_ms": 2415.06
+      }
+    },
+    {
+      "id": "campus-training-audience-native-hi",
+      "form": "native-hi",
+      "authority": "MMCOE",
+      "pool_rank": 29,
+      "input_count": 10,
+      "input_rank": 1,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 1,
+      "selected_label_matches": 1,
+      "selected_version_matches": 1,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "Pf2478"
+      ],
+      "request": {
+        "index": 24,
+        "sha256": "43ab7897bdfdfa6338d76ecc421885b87fb558e886f803b54017e1e524b5a660",
+        "utc": "2026-12-22T06:49:33.528147+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "86",
+          "x-ratelimit-remaining-tokens": "5961",
+          "x-ratelimit-reset-requests": "3h21m36s",
+          "x-ratelimit-reset-tokens": "15.292s"
+        },
+        "usage": {
+          "prompt_tokens": 1435,
+          "completion_tokens": 405,
+          "total_tokens": 1840,
+          "reasoning_tokens": 314
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "Pf2478"
+          ],
+          "ranked": [
+            "Pf2478",
+            "P670d6"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [
+            "P0893e",
+            "P11b96",
+            "P2af3e",
+            "P555f6",
+            "P70cec",
+            "P7c08c",
+            "Pa214f",
+            "Pbf34e"
+          ],
+          "status": "supported"
+        },
+        "model_ms": 1046.59
+      },
+      "pack_ms": 385.5,
+      "D": {
+        "document_rank": 14,
+        "passage_rank": 0,
+        "replay_ms": 347.57
+      },
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 734.35
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 1781.26
+      }
+    },
+    {
+      "id": "udaan-exhibition-roman-mr",
+      "form": "roman-mr",
+      "authority": "MMCOE",
+      "pool_rank": 8,
+      "input_count": 7,
+      "input_rank": 1,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 1,
+      "selected_label_matches": 1,
+      "selected_version_matches": 1,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "Pd921c"
+      ],
+      "request": {
+        "index": 27,
+        "sha256": "60cd335f0c02e61ef5b6caba4895634724500047ebd7703c1a3bf7b10e0d86e3",
+        "utc": "2026-12-22T06:49:54.528762+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "85",
+          "x-ratelimit-remaining-tokens": "6129",
+          "x-ratelimit-reset-requests": "3h36m0s",
+          "x-ratelimit-reset-tokens": "14.032s"
+        },
+        "usage": {
+          "prompt_tokens": 1267,
+          "completion_tokens": 328,
+          "total_tokens": 1595,
+          "reasoning_tokens": 282
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "Pd921c"
+          ],
+          "ranked": [
+            "Pd921c"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [],
+          "status": "supported"
+        },
+        "model_ms": 1116.04
+      },
+      "pack_ms": 544.55,
+      "D": {
+        "document_rank": 8,
+        "passage_rank": 8,
+        "replay_ms": 432.91
+      },
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 978.68
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 2094.84
+      }
+    },
+    {
+      "id": "innovation-council-functions-mixed-mr",
+      "form": "mixed-mr",
+      "authority": "MMCOE",
+      "pool_rank": 6,
+      "input_count": 13,
+      "input_rank": 1,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 4,
+      "selected_label_matches": 1,
+      "selected_version_matches": 4,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "Pad81b"
+      ],
+      "request": {
+        "index": 30,
+        "sha256": "d18cd4b72ab2bff4e957c73ed1f0b9cb50bb49f1710cbc2e4d16f91a1c92cad8",
+        "utc": "2026-12-22T06:50:15.529436+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "84",
+          "x-ratelimit-remaining-tokens": "5887",
+          "x-ratelimit-reset-requests": "3h50m24s",
+          "x-ratelimit-reset-tokens": "15.847s"
+        },
+        "usage": {
+          "prompt_tokens": 1193,
+          "completion_tokens": 688,
+          "total_tokens": 1881,
+          "reasoning_tokens": 571
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "Pad81b",
+            "P12f29",
+            "P6a81d",
+            "P3f031"
+          ],
+          "ranked": [
+            "Pad81b",
+            "P12f29",
+            "P6a81d",
+            "P3f031"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [
+            "P4677a",
+            "P51c10",
+            "P579a8",
+            "P694d8",
+            "P89202",
+            "P9147d",
+            "Pb5a20",
+            "Pb7ddc"
+          ],
+          "status": "supported"
+        },
+        "model_ms": 1485.82
+      },
+      "pack_ms": 532.69,
+      "D": {
+        "document_rank": 1,
+        "passage_rank": 6,
+        "replay_ms": 363.91
+      },
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 897.97
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 2383.85
+      }
+    },
+    {
+      "id": "dbt-mandatory-field-guide-native-hi",
+      "form": "native-hi",
+      "authority": "MAHADBT",
+      "pool_rank": 23,
+      "input_count": 11,
+      "input_rank": 1,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 1,
+      "selected_label_matches": 1,
+      "selected_version_matches": 1,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "P531c6"
+      ],
+      "request": {
+        "index": 31,
+        "sha256": "8d772267a1924929505d62a430ef6531fe6205d8142c27a4730e425a8345dc06",
+        "utc": "2026-12-22T06:50:36.530041+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "83",
+          "x-ratelimit-remaining-tokens": "5981",
+          "x-ratelimit-reset-requests": "4h4m48s",
+          "x-ratelimit-reset-tokens": "15.142s"
+        },
+        "usage": {
+          "prompt_tokens": 1438,
+          "completion_tokens": 302,
+          "total_tokens": 1740,
+          "reasoning_tokens": 254
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "P531c6"
+          ],
+          "ranked": [
+            "P531c6"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [],
+          "status": "supported"
+        },
+        "model_ms": 1015.28
+      },
+      "pack_ms": 487.71,
+      "D": {
+        "document_rank": 7,
+        "passage_rank": 23,
+        "replay_ms": 306.48
+      },
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 795.3
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 1810.71
+      }
+    },
+    {
+      "id": "pragati-entry-year-native-mr",
+      "form": "native-mr",
+      "authority": "MMCOE",
+      "pool_rank": 3,
+      "input_count": 9,
+      "input_rank": 2,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 2,
+      "selected_label_matches": 1,
+      "selected_version_matches": 2,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "P45d55"
+      ],
+      "request": {
+        "index": 32,
+        "sha256": "db56623fc9caf9d89bed4fba219e64344a599486c4955f19fd98bd5b2f60ef34",
+        "utc": "2026-12-22T06:50:57.530915+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "82",
+          "x-ratelimit-remaining-tokens": "5654",
+          "x-ratelimit-reset-requests": "4h19m12s",
+          "x-ratelimit-reset-tokens": "17.595s"
+        },
+        "usage": {
+          "prompt_tokens": 1426,
+          "completion_tokens": 508,
+          "total_tokens": 1934,
+          "reasoning_tokens": 416
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "P45d55"
+          ],
+          "ranked": [
+            "P45d55",
+            "P218f0"
+          ],
+          "conditions": [
+            "P218f0"
+          ],
+          "conflicts": [],
+          "inapplicable": [
+            "P11d89",
+            "P180c4",
+            "P34e00",
+            "P88794",
+            "Pad0fc",
+            "Pe3b55",
+            "Pff9f7"
+          ],
+          "status": "supported"
+        },
+        "model_ms": 1265.02
+      },
+      "pack_ms": 312.76,
+      "D": {
+        "document_rank": 4,
+        "passage_rank": 3,
+        "replay_ms": 404.38
+      },
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 2,
+        "replay_ms": 718.59
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 1984.2
+      }
+    },
+    {
+      "id": "cet-extension-date-native-mr",
+      "form": "native-mr",
+      "authority": "MAHA_CET",
+      "pool_rank": 15,
+      "input_count": 9,
+      "input_rank": 0,
+      "primary_or_condition_hit": false,
+      "selected_anchor_rank": 0,
+      "selected_count": 1,
+      "selected_label_matches": 0,
+      "selected_version_matches": 1,
+      "first_primary_version_match": true,
+      "primary_label_matches": [],
+      "request": {
+        "index": 39,
+        "sha256": "4a28784d3454df02db623437e5a9e51fd6e8d4eb080d5bbc19e289c1440d0c83",
+        "utc": "2026-12-22T06:51:18.531751+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "81",
+          "x-ratelimit-remaining-tokens": "5996",
+          "x-ratelimit-reset-requests": "4h33m36s",
+          "x-ratelimit-reset-tokens": "15.03s"
+        },
+        "usage": {
+          "prompt_tokens": 1423,
+          "completion_tokens": 350,
+          "total_tokens": 1773,
+          "reasoning_tokens": 302
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "P42e40"
+          ],
+          "ranked": [
+            "P42e40"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [],
+          "status": "supported"
+        },
+        "model_ms": 1658.96
+      },
+      "pack_ms": 404.17,
+      "D": {
+        "document_rank": 1,
+        "passage_rank": 15,
+        "replay_ms": 349.88
+      },
+      "shortlist": {
+        "document_rank": 2,
+        "passage_rank": 19,
+        "replay_ms": 755.08
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 15,
+        "replay_ms": 2413.99
+      }
+    },
+    {
+      "id": "nta-oci-registration-roman-mr",
+      "form": "roman-mr",
+      "authority": "NTA_JEE",
+      "pool_rank": 1,
+      "input_count": 8,
+      "input_rank": 1,
+      "primary_or_condition_hit": true,
+      "selected_anchor_rank": 1,
+      "selected_count": 4,
+      "selected_label_matches": 3,
+      "selected_version_matches": 4,
+      "first_primary_version_match": true,
+      "primary_label_matches": [
+        "P17c1b",
+        "P56e45",
+        "P68b9a"
+      ],
+      "request": {
+        "index": 41,
+        "sha256": "3e27846456525c8b4b21127c1b7c0cda336024c7ecf133d373ac8145ce8983ed",
+        "utc": "2026-12-22T06:51:39.532430+00:00",
+        "state": "finished",
+        "http_status": 200,
+        "limits": {
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "80",
+          "x-ratelimit-remaining-tokens": "5983",
+          "x-ratelimit-reset-requests": "4h48m0s",
+          "x-ratelimit-reset-tokens": "15.127s"
+        },
+        "usage": {
+          "prompt_tokens": 1413,
+          "completion_tokens": 680,
+          "total_tokens": 2093,
+          "reasoning_tokens": 579
+        },
+        "finish": "stop",
+        "selection": {
+          "primary": [
+            "P17c1b",
+            "P56e45",
+            "P68b9a",
+            "Pe61d9"
+          ],
+          "ranked": [
+            "P17c1b",
+            "P56e45",
+            "P68b9a",
+            "Pe61d9"
+          ],
+          "conditions": [],
+          "conflicts": [],
+          "inapplicable": [
+            "P0d760",
+            "P99fbc",
+            "Pcf140",
+            "P7ffec"
+          ],
+          "status": "supported"
+        },
+        "model_ms": 1800.32
+      },
+      "pack_ms": 311.67,
+      "D": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 240.8
+      },
+      "shortlist": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 553.91
+      },
+      "hybrid": {
+        "document_rank": 1,
+        "passage_rank": 1,
+        "replay_ms": 2353.87
+      }
+    }
+  ]
+}
