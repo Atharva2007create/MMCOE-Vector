@@ -1,0 +1,1176 @@
+{
+  "candidate": "40a0fa942356248a88a158317fe0a07a84fc42a09d6f0f5f93abf7979c15f2ac",
+  "regressions": {
+    "route": "baseline",
+    "documentary_facts": 6,
+    "phase2": {
+      "retrieval": [
+        30,
+        30
+      ],
+      "exact": [
+        13,
+        13
+      ],
+      "failures": []
+    },
+    "phase3": [
+      154,
+      154
+    ],
+    "phase4": {
+      "overall": [
+        140,
+        140
+      ],
+      "held_out": [
+        70,
+        70
+      ],
+      "per_form": {
+        "english": [
+          10,
+          10
+        ],
+        "native-hi": [
+          10,
+          10
+        ],
+        "native-mr": [
+          10,
+          10
+        ],
+        "roman-hi": [
+          10,
+          10
+        ],
+        "roman-mr": [
+          10,
+          10
+        ],
+        "mixed-hi": [
+          10,
+          10
+        ],
+        "mixed-mr": [
+          10,
+          10
+        ]
+      },
+      "detection": [
+        140,
+        140
+      ],
+      "form_detection": [
+        140,
+        140
+      ],
+      "output_language": [
+        140,
+        140
+      ],
+      "fully_localised": [
+        140,
+        140
+      ],
+      "intent": [
+        140,
+        140
+      ],
+      "year_parameter": [
+        77,
+        77
+      ],
+      "numeric": [
+        35,
+        35
+      ],
+      "citations": [
+        220,
+        220
+      ],
+      "consistency_groups": [
+        20,
+        20
+      ],
+      "safety": [
+        21,
+        21
+      ],
+      "taxonomy_probes": [
+        47,
+        47
+      ]
+    },
+    "run_id": "43f42fc49007a439fa9e5afa4e2da2df3a301d4d88342d52c9582d3fb1e7615e",
+    "focused": {
+      "overall": [
+        135,
+        136
+      ],
+      "numeric": [
+        70,
+        70
+      ],
+      "failures": {
+        "C092": [
+          "supporting_source"
+        ]
+      }
+    },
+    "component_numeric": {
+      "score": [
+        91,
+        91
+      ],
+      "dataset": "9d911b07940812dff6dff889ca02cc06be68924df2e6ee2caef5d47fe62910a6"
+    },
+    "database": {
+      "migration": "0005_documentary_facts",
+      "server": "17.12 (Debian 17.12-1.pgdg12+1)",
+      "pgvector": "0.8.7"
+    }
+  },
+  "development_losses": {
+    "institution-mission-english": {
+      "loss": "rank before truncation",
+      "old_pool": 263,
+      "old_package": 0,
+      "new_pool": 365,
+      "new_package": 0
+    },
+    "institution-mission-roman-hi": {
+      "loss": "candidate absent",
+      "old_pool": 0,
+      "old_package": 0,
+      "new_pool": 0,
+      "new_package": 0
+    },
+    "parent-trust-native-hi": {
+      "loss": "rank before truncation",
+      "old_pool": 100,
+      "old_package": 0,
+      "new_pool": 3,
+      "new_package": 3
+    },
+    "naac-review-native-mr": {
+      "loss": "candidate absent",
+      "old_pool": 0,
+      "old_package": 0,
+      "new_pool": 184,
+      "new_package": 0
+    },
+    "aircraft-design-roman-mr": {
+      "loss": "below fifth",
+      "old_pool": 8,
+      "old_package": 8,
+      "new_pool": 16,
+      "new_package": 16
+    },
+    "research-workshop-native-mr": {
+      "loss": "candidate absent",
+      "old_pool": 0,
+      "old_package": 0,
+      "new_pool": 377,
+      "new_package": 0
+    },
+    "sponsored-laboratory-native-mr": {
+      "loss": "rank before truncation",
+      "old_pool": 124,
+      "old_package": 0,
+      "new_pool": 1,
+      "new_package": 1
+    },
+    "question-options-mixed-hi": {
+      "loss": "below fifth",
+      "old_pool": 13,
+      "old_package": 13,
+      "new_pool": 4,
+      "new_package": 4
+    },
+    "question-options-native-hi": {
+      "loss": "rank before truncation",
+      "old_pool": 167,
+      "old_package": 0,
+      "new_pool": 5,
+      "new_package": 5
+    },
+    "law-publication-mixed-mr": {
+      "loss": "below fifth",
+      "old_pool": 14,
+      "old_package": 14,
+      "new_pool": 32,
+      "new_package": 0
+    },
+    "law-publication-native-mr": {
+      "loss": "rank before truncation",
+      "old_pool": 153,
+      "old_package": 0,
+      "new_pool": 72,
+      "new_package": 0
+    },
+    "agriculture-publication-roman-hi": {
+      "loss": "below fifth",
+      "old_pool": 10,
+      "old_package": 10,
+      "new_pool": 19,
+      "new_package": 19
+    },
+    "hotel-bachelors-native-hi": {
+      "loss": "rank before truncation",
+      "old_pool": 70,
+      "old_package": 0,
+      "new_pool": 5,
+      "new_package": 5
+    },
+    "hotel-masters-native-mr": {
+      "loss": "below fifth",
+      "old_pool": 11,
+      "old_package": 11,
+      "new_pool": 5,
+      "new_package": 5
+    },
+    "hotel-masters-mixed-hi": {
+      "loss": "rank before truncation",
+      "old_pool": 43,
+      "old_package": 0,
+      "new_pool": 32,
+      "new_package": 0
+    },
+    "ews-definition-roman-hi": {
+      "loss": "rank before truncation",
+      "old_pool": 70,
+      "old_package": 0,
+      "new_pool": 53,
+      "new_package": 0
+    },
+    "ews-definition-mixed-mr": {
+      "loss": "rank before truncation",
+      "old_pool": 152,
+      "old_package": 0,
+      "new_pool": 49,
+      "new_package": 0
+    },
+    "speech-programme-native-hi": {
+      "loss": "rank before truncation",
+      "old_pool": 578,
+      "old_package": 0,
+      "new_pool": 1,
+      "new_package": 1
+    },
+    "craftsman-stipend-english": {
+      "loss": "rank before truncation",
+      "old_pool": 45,
+      "old_package": 0,
+      "new_pool": 10,
+      "new_package": 10
+    },
+    "craftsman-stipend-roman-hi": {
+      "loss": "rank before truncation",
+      "old_pool": 97,
+      "old_package": 0,
+      "new_pool": 103,
+      "new_package": 0
+    },
+    "border-domicile-native-hi": {
+      "loss": "candidate absent",
+      "old_pool": 0,
+      "old_package": 0,
+      "new_pool": 20,
+      "new_package": 20
+    },
+    "border-domicile-roman-mr": {
+      "loss": "rank before truncation",
+      "old_pool": 215,
+      "old_package": 0,
+      "new_pool": 131,
+      "new_package": 0
+    },
+    "senior-merit-native-mr": {
+      "loss": "candidate absent",
+      "old_pool": 0,
+      "old_package": 0,
+      "new_pool": 16,
+      "new_package": 16
+    },
+    "hosteller-benefit-roman-hi": {
+      "loss": "rank before truncation",
+      "old_pool": 36,
+      "old_package": 0,
+      "new_pool": 61,
+      "new_package": 0
+    },
+    "scheduled-caste-freeship-roman-mr": {
+      "loss": "rank before truncation",
+      "old_pool": 201,
+      "old_package": 0,
+      "new_pool": 199,
+      "new_package": 0
+    },
+    "scheduled-caste-freeship-english": {
+      "loss": "below fifth",
+      "old_pool": 16,
+      "old_package": 16,
+      "new_pool": 15,
+      "new_package": 15
+    },
+    "sbc-course-limit-mixed-hi": {
+      "loss": "below fifth",
+      "old_pool": 8,
+      "old_package": 8,
+      "new_pool": 14,
+      "new_package": 14
+    },
+    "sbc-course-limit-native-hi": {
+      "loss": "candidate absent",
+      "old_pool": 0,
+      "old_package": 0,
+      "new_pool": 112,
+      "new_package": 0
+    },
+    "nta-founder-mixed-mr": {
+      "loss": "rank before truncation",
+      "old_pool": 358,
+      "old_package": 0,
+      "new_pool": 384,
+      "new_package": 0
+    },
+    "nta-founder-native-mr": {
+      "loss": "rank before truncation",
+      "old_pool": 223,
+      "old_package": 0,
+      "new_pool": 6,
+      "new_package": 6
+    },
+    "site-policy-english": {
+      "loss": "rank before truncation",
+      "old_pool": 27,
+      "old_package": 0,
+      "new_pool": 4,
+      "new_package": 4
+    },
+    "site-policy-roman-hi": {
+      "loss": "rank before truncation",
+      "old_pool": 30,
+      "old_package": 0,
+      "new_pool": 6,
+      "new_package": 6
+    },
+    "identity-advisory-native-hi": {
+      "loss": "rank before truncation",
+      "old_pool": 79,
+      "old_package": 0,
+      "new_pool": 1,
+      "new_package": 1
+    },
+    "exam-city-abroad-native-mr": {
+      "loss": "rank before truncation",
+      "old_pool": 102,
+      "old_package": 0,
+      "new_pool": 1,
+      "new_package": 1
+    },
+    "documents-issue-year-roman-hi": {
+      "loss": "rank before truncation",
+      "old_pool": 41,
+      "old_package": 0,
+      "new_pool": 11,
+      "new_package": 11
+    },
+    "architecture-scores-roman-mr": {
+      "loss": "below fifth",
+      "old_pool": 16,
+      "old_package": 16,
+      "new_pool": 10,
+      "new_package": 10
+    }
+  },
+  "native": {
+    "last": {
+      "baseline": {
+        "doc30": 15,
+        "doc5": 8,
+        "package": 6,
+        "p1": 4,
+        "p5": 5,
+        "cases": 20,
+        "pool": 15,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "english_oracle": {
+        "doc30": 20,
+        "doc5": 18,
+        "package": 17,
+        "p1": 10,
+        "p5": 14,
+        "cases": 20,
+        "pool": 20,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "machine_view_with_guard": {
+        "doc30": 19,
+        "doc5": 15,
+        "package": 13,
+        "p1": 8,
+        "p5": 10,
+        "cases": 20,
+        "pool": 19,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "joint_pipeline": {
+        "doc30": 18,
+        "doc5": 16,
+        "package": 16,
+        "p1": 9,
+        "p5": 13,
+        "cases": 20,
+        "pool": 20,
+        "privacy": 0,
+        "source_conflicts": 0
+      }
+    },
+    "pilot": {
+      "baseline": {
+        "doc30": 12,
+        "doc5": 12,
+        "package": 12,
+        "p1": 10,
+        "p5": 12,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "english_oracle": {
+        "doc30": 12,
+        "doc5": 12,
+        "package": 12,
+        "p1": 10,
+        "p5": 11,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "machine_view_with_guard": {
+        "doc30": 11,
+        "doc5": 11,
+        "package": 10,
+        "p1": 8,
+        "p5": 9,
+        "cases": 12,
+        "pool": 11,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "joint_pipeline": {
+        "doc30": 12,
+        "doc5": 12,
+        "package": 12,
+        "p1": 10,
+        "p5": 12,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      }
+    },
+    "local_screen": {
+      "count": 52,
+      "preliminary_validation_fallbacks": [
+        "question-options-native-hi",
+        "junior-merit-native-mr",
+        "jee-application-native-mr",
+        "jee-correction-native-hi"
+      ],
+      "median_ms": 574.8,
+      "recorded_peak_bytes": 390578176
+    }
+  },
+  "conditioned_panels": {
+    "bge": {
+      "manifest": {
+        "name": "onnx-community/bge-reranker-v2-m3-ONNX",
+        "revision": "6f5ff65298512715a1e669753bc754d2bc8f367b",
+        "files": {
+          "tokenizer.json": "8bf8afbfd11306bd872018c53bfdf2e160a56f8edbcf49933324404791c148d3",
+          "model_int8.onnx": "912fc1215c2dbff6499700534bd8d31253af01573861abbfc43afd1fab6cce5d"
+        }
+      },
+      "pairs": [
+        {
+          "id": "institution-mission-english",
+          "old": 6,
+          "original": 3,
+          "normalized": 3,
+          "both": 2,
+          "prior_and_both": 4,
+          "ms": [
+            6482.2,
+            5288.0
+          ]
+        },
+        {
+          "id": "parent-trust-native-hi",
+          "old": 6,
+          "original": 1,
+          "normalized": 1,
+          "both": 1,
+          "prior_and_both": 1,
+          "ms": [
+            5420.5,
+            5260.4
+          ]
+        },
+        {
+          "id": "parent-trust-roman-mr",
+          "old": 3,
+          "original": 2,
+          "normalized": 4,
+          "both": 3,
+          "prior_and_both": 3,
+          "ms": [
+            5622.9,
+            5454.4
+          ]
+        },
+        {
+          "id": "naac-review-mixed-hi",
+          "old": 1,
+          "original": 1,
+          "normalized": 1,
+          "both": 1,
+          "prior_and_both": 1,
+          "ms": [
+            5605.3,
+            5726.4
+          ]
+        },
+        {
+          "id": "indoor-hall-roman-hi",
+          "old": 1,
+          "original": 2,
+          "normalized": 1,
+          "both": 1,
+          "prior_and_both": 1,
+          "ms": [
+            5549.7,
+            5809.3
+          ]
+        },
+        {
+          "id": "indoor-hall-mixed-mr",
+          "old": 1,
+          "original": 1,
+          "normalized": 1,
+          "both": 1,
+          "prior_and_both": 1,
+          "ms": [
+            7766.5,
+            6188.8
+          ]
+        },
+        {
+          "id": "aircraft-design-english",
+          "old": 2,
+          "original": 1,
+          "normalized": 1,
+          "both": 1,
+          "prior_and_both": 1,
+          "ms": [
+            5444.4,
+            5293.4
+          ]
+        },
+        {
+          "id": "robotics-competition-native-hi",
+          "old": 2,
+          "original": 1,
+          "normalized": 1,
+          "both": 1,
+          "prior_and_both": 1,
+          "ms": [
+            5665.8,
+            5267.5
+          ]
+        }
+      ],
+      "contrasts": [
+        [
+          true,
+          434.4
+        ],
+        [
+          true,
+          441.5
+        ],
+        [
+          true,
+          419.5
+        ],
+        [
+          true,
+          472.9
+        ],
+        [
+          true,
+          363.0
+        ],
+        [
+          true,
+          459.4
+        ]
+      ],
+      "pair_cpu_s": 162.52,
+      "peak_bytes": 1374068736,
+      "concurrent_ms": [
+        14555.0,
+        14669.9,
+        14327.1,
+        14614.1,
+        14408.6
+      ],
+      "compact": [
+        {
+          "id": "question-options-mixed-hi",
+          "old": 4,
+          "original": 4,
+          "normalized": 3,
+          "both": 4,
+          "prior_and_both": 4,
+          "ms": 2035.6
+        },
+        {
+          "id": "law-publication-mixed-mr",
+          "old": 4,
+          "original": 2,
+          "normalized": 3,
+          "both": 3,
+          "prior_and_both": 3,
+          "ms": 1692.7
+        },
+        {
+          "id": "hotel-masters-native-mr",
+          "old": 4,
+          "original": 4,
+          "normalized": 3,
+          "both": 3,
+          "prior_and_both": 4,
+          "ms": 1939.0
+        },
+        {
+          "id": "nta-founder-native-mr",
+          "old": 4,
+          "original": 1,
+          "normalized": 1,
+          "both": 1,
+          "prior_and_both": 3,
+          "ms": 1953.2
+        },
+        {
+          "id": "site-policy-english",
+          "old": 4,
+          "original": 1,
+          "normalized": 1,
+          "both": 1,
+          "prior_and_both": 2,
+          "ms": 1688.3
+        }
+      ]
+    },
+    "l2": {
+      "manifest": {
+        "name": "cross-encoder/ms-marco-MiniLM-L-2-v2",
+        "revision": "1b5cd67b15209f24824c50370e0397743aa9b787",
+        "files": {
+          "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+          "model_quint8_avx2.onnx": "2c7f4c682cf9320acb3748c619b2e21d24ef460e2f96b98b0ab6b190c5eb2ca9"
+        }
+      },
+      "pairs": [
+        {
+          "id": "institution-mission-english",
+          "old": 6,
+          "original": 6,
+          "normalized": 6,
+          "both": 6,
+          "prior_and_both": 6,
+          "ms": [
+            121.8,
+            128.7
+          ]
+        },
+        {
+          "id": "parent-trust-native-hi",
+          "old": 6,
+          "original": 5,
+          "normalized": 5,
+          "both": 5,
+          "prior_and_both": 6,
+          "ms": [
+            119.6,
+            113.4
+          ]
+        },
+        {
+          "id": "parent-trust-roman-mr",
+          "old": 3,
+          "original": 3,
+          "normalized": 4,
+          "both": 4,
+          "prior_and_both": 4,
+          "ms": [
+            123.6,
+            115.9
+          ]
+        },
+        {
+          "id": "naac-review-mixed-hi",
+          "old": 1,
+          "original": 1,
+          "normalized": 1,
+          "both": 1,
+          "prior_and_both": 1,
+          "ms": [
+            115.0,
+            121.5
+          ]
+        },
+        {
+          "id": "indoor-hall-roman-hi",
+          "old": 1,
+          "original": 3,
+          "normalized": 1,
+          "both": 1,
+          "prior_and_both": 1,
+          "ms": [
+            120.7,
+            118.2
+          ]
+        },
+        {
+          "id": "indoor-hall-mixed-mr",
+          "old": 1,
+          "original": 1,
+          "normalized": 1,
+          "both": 1,
+          "prior_and_both": 1,
+          "ms": [
+            107.8,
+            117.7
+          ]
+        },
+        {
+          "id": "aircraft-design-english",
+          "old": 2,
+          "original": 1,
+          "normalized": 1,
+          "both": 1,
+          "prior_and_both": 1,
+          "ms": [
+            124.3,
+            121.8
+          ]
+        },
+        {
+          "id": "robotics-competition-native-hi",
+          "old": 2,
+          "original": 1,
+          "normalized": 1,
+          "both": 1,
+          "prior_and_both": 2,
+          "ms": [
+            121.3,
+            168.5
+          ]
+        }
+      ],
+      "contrasts": [
+        [
+          true,
+          17.0
+        ],
+        [
+          true,
+          8.5
+        ],
+        [
+          true,
+          7.6
+        ],
+        [
+          true,
+          9.1
+        ],
+        [
+          true,
+          8.9
+        ],
+        [
+          true,
+          9.8
+        ]
+      ],
+      "pair_cpu_s": 3.48,
+      "peak_bytes": 286429184,
+      "concurrent_ms": [
+        349.0,
+        318.5,
+        407.4,
+        391.1,
+        286.7
+      ],
+      "compact": [
+        {
+          "id": "question-options-mixed-hi",
+          "old": 4,
+          "original": 4,
+          "normalized": 4,
+          "both": 4,
+          "prior_and_both": 4,
+          "ms": 39.0
+        },
+        {
+          "id": "law-publication-mixed-mr",
+          "old": 4,
+          "original": 3,
+          "normalized": 3,
+          "both": 3,
+          "prior_and_both": 4,
+          "ms": 34.6
+        },
+        {
+          "id": "hotel-masters-native-mr",
+          "old": 4,
+          "original": 2,
+          "normalized": 3,
+          "both": 3,
+          "prior_and_both": 4,
+          "ms": 32.4
+        },
+        {
+          "id": "nta-founder-native-mr",
+          "old": 4,
+          "original": 4,
+          "normalized": 4,
+          "both": 4,
+          "prior_and_both": 4,
+          "ms": 34.5
+        },
+        {
+          "id": "site-policy-english",
+          "old": 4,
+          "original": 2,
+          "normalized": 2,
+          "both": 2,
+          "prior_and_both": 2,
+          "ms": 33.0
+        }
+      ]
+    }
+  },
+  "ablation": {
+    "comparison": {
+      "lastqueue": {
+        "doc30": 66,
+        "doc5": 58,
+        "package": 55,
+        "p1": 26,
+        "p5": 42,
+        "cases": 70,
+        "pool": 69,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "lastweak": {
+        "doc30": 66,
+        "doc5": 59,
+        "package": 55,
+        "p1": 26,
+        "p5": 39,
+        "cases": 70,
+        "pool": 69,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "lastjoint": {
+        "doc30": 66,
+        "doc5": 58,
+        "package": 55,
+        "p1": 22,
+        "p5": 34,
+        "cases": 70,
+        "pool": 69,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "laststrong": {
+        "doc30": 66,
+        "doc5": 58,
+        "package": 55,
+        "p1": 17,
+        "p5": 32,
+        "cases": 70,
+        "pool": 69,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "lastprior": {
+        "doc30": 65,
+        "doc5": 62,
+        "package": 49,
+        "p1": 26,
+        "p5": 39,
+        "cases": 70,
+        "pool": 69,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "last-translated": {
+        "doc30": 19,
+        "doc5": 15,
+        "package": 13,
+        "p1": 8,
+        "p5": 10,
+        "cases": 20,
+        "pool": 19,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "ctrl-translated": {
+        "doc30": 11,
+        "doc5": 11,
+        "package": 10,
+        "p1": 8,
+        "p5": 9,
+        "cases": 12,
+        "pool": 11,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "ctrlqueue": {
+        "doc30": 12,
+        "doc5": 12,
+        "package": 12,
+        "p1": 10,
+        "p5": 11,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "ctrlweak": {
+        "doc30": 12,
+        "doc5": 12,
+        "package": 12,
+        "p1": 7,
+        "p5": 11,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "ctrljoint": {
+        "doc30": 12,
+        "doc5": 12,
+        "package": 12,
+        "p1": 8,
+        "p5": 9,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "ctrlstrong": {
+        "doc30": 12,
+        "doc5": 12,
+        "package": 12,
+        "p1": 9,
+        "p5": 9,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "ctrlprior": {
+        "doc30": 12,
+        "doc5": 12,
+        "package": 12,
+        "p1": 10,
+        "p5": 11,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      }
+    },
+    "lanes": {
+      "lastqueue": {
+        "doc30": 66,
+        "doc5": 59,
+        "package": 54,
+        "p1": 26,
+        "p5": 42,
+        "cases": 70,
+        "pool": 69,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "lastweak": {
+        "doc30": 66,
+        "doc5": 59,
+        "package": 54,
+        "p1": 26,
+        "p5": 43,
+        "cases": 70,
+        "pool": 69,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "lastjoint": {
+        "doc30": 66,
+        "doc5": 60,
+        "package": 54,
+        "p1": 26,
+        "p5": 41,
+        "cases": 70,
+        "pool": 69,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "laststrong": {
+        "doc30": 66,
+        "doc5": 60,
+        "package": 54,
+        "p1": 26,
+        "p5": 41,
+        "cases": 70,
+        "pool": 69,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "lastprior": {
+        "doc30": 65,
+        "doc5": 62,
+        "package": 49,
+        "p1": 26,
+        "p5": 39,
+        "cases": 70,
+        "pool": 69,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "last-translated": {
+        "doc30": 19,
+        "doc5": 15,
+        "package": 13,
+        "p1": 8,
+        "p5": 10,
+        "cases": 20,
+        "pool": 19,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "ctrl-translated": {
+        "doc30": 11,
+        "doc5": 11,
+        "package": 10,
+        "p1": 8,
+        "p5": 9,
+        "cases": 12,
+        "pool": 11,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "ctrlqueue": {
+        "doc30": 12,
+        "doc5": 12,
+        "package": 12,
+        "p1": 10,
+        "p5": 11,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "ctrlweak": {
+        "doc30": 12,
+        "doc5": 12,
+        "package": 12,
+        "p1": 10,
+        "p5": 12,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "ctrljoint": {
+        "doc30": 12,
+        "doc5": 12,
+        "package": 12,
+        "p1": 10,
+        "p5": 12,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "ctrlstrong": {
+        "doc30": 12,
+        "doc5": 12,
+        "package": 12,
+        "p1": 10,
+        "p5": 12,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      },
+      "ctrlprior": {
+        "doc30": 12,
+        "doc5": 12,
+        "package": 12,
+        "p1": 10,
+        "p5": 11,
+        "cases": 12,
+        "pool": 12,
+        "privacy": 0,
+        "source_conflicts": 0
+      }
+    }
+  },
+  "disjoint_version_subset": {
+    "doc30": 60,
+    "doc5": 52,
+    "package": 51,
+    "p1": 37,
+    "p5": 46,
+    "cases": 66,
+    "pool": 59,
+    "privacy": 0,
+    "source_conflicts": 0
+  },
+  "review_cases": [
+    "power-lab-roman-mr",
+    "meal-service-native-hi",
+    "meal-service-roman-mr",
+    "immersive-users-native-mr",
+    "immersive-users-mixed-hi",
+    "sponsor-pdc-roman-hi",
+    "sponsor-pdc-mixed-mr",
+    "security-training-roman-mr",
+    "security-training-english",
+    "developer-group-native-mr",
+    "data-science-start-roman-hi",
+    "association-events-native-hi",
+    "pg-allowance-roman-hi"
+  ],
+  "pairs_at_five": {
+    "2": 21,
+    "0": 6,
+    "1": 8
+  }
+}

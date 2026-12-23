@@ -1,0 +1,244 @@
+{
+  "code": "17c7beddbca212cb679bb190676cbd69839389ccf674d4273d5865186863afe5",
+  "basis": "Additional engineering diagnostic only. Two per form. Fourteen distinct versions and URLs absent from the tracked benchmark files at 90b1c08 and the first specialist confirmation. No author independence or five-authority coverage.",
+  "cases": [
+    {
+      "id": "unused-01",
+      "authority": "MAHA_CET",
+      "family": "BCA structure",
+      "form": "english",
+      "query": "What durations does the Maharashtra 2025 BCA BBA BMS BBM entrance brochure give for full-time degrees?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "b7b2ed16e76620a4e1f5d46c0e2661271dc26305e9c2efeb8664a2230b8b36c2",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MAH-B-BCA-BBA-BMS-BBM-CET-2025-Information-Brochure.pdf",
+            "passage": "THREE / FOUR YEAR FULL TIME UNDER GRADUATE DEGREE COURSE in Bachelor of Computer Application (BCA)",
+            "chunk_id": "605c488e1c55f05717023d803327722748e1567b03f6d34c519da13f85e6155b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unused-02",
+      "authority": "MMCOE",
+      "family": "E&TC lab equipment",
+      "form": "native-hi",
+      "query": "एमएमसीओई के इलेक्ट्रॉनिक्स और दूरसंचार विभाग की लैब में ग्यारहवीं पीढ़ी के आई सेवन कंप्यूटरों की रैम कितनी है?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "0db9b9cecac922b4fce52bd6107476690d1c89afc11ccca975d684ce9165daf5",
+            "url": "https://mmcoe.edu.in/departments/e-tc/learning-infrastructure/labs/",
+            "passage": "Desktop PC I7 Processor 11 Gen , 16GB RAM",
+            "chunk_id": "78bb73bb833431dbaf690fe287e5301eb38979e48bd1b93da526028057e815dd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unused-03",
+      "authority": "MMCOE",
+      "family": "Masters document checklist",
+      "form": "native-mr",
+      "query": "एमएमसीओईच्या एमटेक प्रवेशाच्या कागदपत्रांच्या यादीत प्रायोजित विद्यार्थ्यांसाठी भारतीय राष्ट्रीयत्वाचा पुरावा कोणता आहे?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "2f39b01403baaa203bededd6f612d2902a03d14985f2d90b99100970dd8da416",
+            "url": "https://mmcoe.edu.in/wp-content/uploads/2026/06/Documents-Required-for-MTech-Admissions-2.pdf",
+            "passage": "Certificate of Indian Nationality; Open: ✓; EBC: ✓; SC/ST: ✓; VJNT/S BC/OBC: ✓; EWS: ✓; Sponsored: ✓",
+            "chunk_id": "71660104cd98c5997fc9430cf3a5d310b50ae23a01ce4fc8d9f08b4e27719f07"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unused-04",
+      "authority": "MMCOE",
+      "family": "Career club vision",
+      "form": "roman-hi",
+      "query": "MMCOE ke career development club ka vision apne career ka raasta chunne ke baare mein kya kehta hai?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "57f01947fd6d6fe8351ee97f13605ab57dd776fb65c51ec4fef3027f4bc7f087",
+            "url": "https://mmcoe.edu.in/departments/electrical/student-club/career-development-club/",
+            "passage": "Potential to choose one's own unique path for a successful and flourishing career.",
+            "chunk_id": "9cada5b8f6b72d04b24382513d596890ec8badbf2b5707e9ecfdf390c30874a1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unused-05",
+      "authority": "MMCOE",
+      "family": "NIRF listings",
+      "form": "roman-mr",
+      "query": "MMCOE chya NIRF panavar 2024 sathi kontya don prakarchya reports aahet?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "7e88fed8e5ef3b0d9735e15346eea3c49263349a89aeb875e7e05d991c96a71b",
+            "url": "https://mmcoe.edu.in/nirf/",
+            "passage": "Overall MMCOE Report 2024 Engineering MMCOE Report 2024",
+            "chunk_id": "3bfe815968846d4926a63927ad06eaab6c0705e486d787c5137b5b648c252500"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unused-06",
+      "authority": "MMCOE",
+      "family": "E and TC syllabus index",
+      "form": "mixed-hi",
+      "query": "MMCOE के E & TC academic calendar में BE का syllabus किस साल का दिखता है?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "e501ce4ad591fec1fc6d3ae444260c84a69a66b143800c80833fb36575c43d32",
+            "url": "https://mmcoe.edu.in/departments/e-tc/student-desk/academic-calender/",
+            "passage": "BE E & TC Engineering Syllabus 2019",
+            "chunk_id": "700134d43fde5654e0ceb4c34e9c49a644f9f3dcf1e2814b92c4e85cf095814e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unused-07",
+      "authority": "MMCOE",
+      "family": "Employer survey",
+      "form": "mixed-mr",
+      "query": "MMCOE च्या 2021-22 Employer Feedback मध्ये Communication Skills साठी कोणते rating पर्याय दिले आहेत?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "d5597f04c606fe78c401d9e67f4db7fb8ab1d26f0dc1f97ea6ba35d9f419e889",
+            "url": "https://mmcoe.edu.in/wp-content/uploads/2024/08/4-Employer-Feedback-2021-22.pdf",
+            "passage": "Communication Skills* Mark only one oval. Excellent Very Good Good Average Poor",
+            "chunk_id": "1dc795d61eff69383cb9cbc202e5b7394d7d5b7f2e200562971ad949cae1f2ed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unused-08",
+      "authority": "MAHADBT",
+      "family": "Vocational courses",
+      "form": "english",
+      "query": "Which two management and computer application degrees are listed on the MahaDBT vocational education page for parental income above 2.5 lakhs?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "122952bb5257534858f6eeeb7efeabcd4402df5227c749ca4fb02c6810128dea",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A903EC510F2DCBF009D17A0AB763F0C2343B13AF0AB323366",
+            "passage": "Vaastu Shastra, MBA, MCA can take benefit. Applicant whose parent income limit is above 2.5 Lakhs",
+            "chunk_id": "7efec225e6c2193fd133555f8e0a36009f4c788c65a98f8494f4d53faaae83e0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unused-09",
+      "authority": "MMCOE",
+      "family": "Co teaching",
+      "form": "native-hi",
+      "query": "एमएमसीओई के विद्युत विभाग में उद्योग विशेषज्ञ अपने बनाए पाठ्यक्रम की इकाई के लिए कितने घंटे का व्याख्यान देते हैं?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "ec8354197760e2863d2e86e250f1d704dedbeedc031692a3a257581b5c92c545",
+            "url": "https://mmcoe.edu.in/departments/electrical/co-curricular-activities/co-teaching/",
+            "passage": "The same industry expert conducts a 6 hr lecture for this unit.",
+            "chunk_id": "82e26bdda08c7e50e3211b36cac82574c1bc873eecef59d32ab3f2b8517c9945"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unused-10",
+      "authority": "MMCOE",
+      "family": "Entrepreneurship vision",
+      "form": "native-mr",
+      "query": "एमएमसीओईच्या नवोपक्रम आणि उद्योजकता विभागाच्या दृष्टीकोनानुसार कसे व्यावसायिक व उद्योजक घडवायचे आहेत?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "effd4f4c52e5ff87bc26872f312e7061686a2f62e60e43e5b71c678d0ed76261",
+            "url": "https://mmcoe.edu.in/about-i-and-e/",
+            "passage": "creative and socially responsible professionals and entrepreneurs",
+            "chunk_id": "da1bfe3125a8877ea24b828dff41036b8d77c5da5c1f875faaf56d732a28594c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unused-11",
+      "authority": "MAHADBT",
+      "family": "SC maintenance",
+      "form": "roman-hi",
+      "query": "MahaDBT par professional course mein SC maintenance allowance ke liye kis sarkar ki scholarship milni chahiye?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "04037fe4f504bd99878195d8490817b2fe95596d516d80b7a71a7c470ddd6018",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A178A7905AEC2C82CFA6A7ADA9024B0C242EEB3AA7065D22A",
+            "passage": "Students should be the scholarship holder of Government of India",
+            "chunk_id": "3f017bc2392fe704938320729fd7debdb57161c78f66e7816986145e5ff2d3d1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unused-12",
+      "authority": "MAHADBT",
+      "family": "Hostel cities",
+      "form": "roman-mr",
+      "query": "MahaDBT var aath lakhapeksha kami utpanna aslyas Pune ani Nagpur sathi varshik vasatigruh bhatta kiti aahe?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "1c609d408a0e9f71da7158efcfeeb3b43f1fdc671a6ab0330981fab1951f76b1",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A154AF155ACB2A8B2FDDAB7A49A24E2B13EFE22C60B340852",
+            "passage": "Rs.3000 per year for Mumbai ,Pune ,Nagpur ,Aurangabad",
+            "chunk_id": "76a05a9d2279da7315dc742c42442c0e55e9faf0ffdb0189aef49dc00d240493"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unused-13",
+      "authority": "MAHADBT",
+      "family": "Tribal vocational aid",
+      "form": "mixed-hi",
+      "query": "MahaDBT की ST vocational scholarship में family income 2,50,000 से ज्यादा हो तो क्या मिलता है?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "84d2fd4a66df82462226f406378766176a78445ef3adc48ef159d44bef2e0264",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A150D8D3BD5BBF9E579F0BA8D2D926043D82C17776CB73469",
+            "passage": "If income is >2,50,000 then he will get a freeship",
+            "chunk_id": "55e94d77598c28fc053bd86586a868d5c6fe01e285216d3a879a2a69f263cf8c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unused-14",
+      "authority": "MAHADBT",
+      "family": "Open merit award",
+      "form": "mixed-mr",
+      "query": "MahaDBT च्या 1208 जागांच्या merit योजनेत fresh application साठी बारावीत किमान किती टक्के लागतात?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "f5ca6121103e2f6ac99a07e4963f2a29597810d7d647c5e77dd92761c99558d0",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AED33CA69606C0CC2EF25388FB8EC7046E5E9B1E993657CEB",
+            "passage": "Sanction Set - 1208 Students Admited in Arts Commerce Science Law Graduation are eligible for application For Fresh - Candidate must secure 60 Percentage in 12th standard",
+            "chunk_id": "9ae1c46a910e2a549cfe50b45a4c06ba9ed2186891c57f313e2971085ca2741c"
+          }
+        ]
+      }
+    }
+  ]
+}

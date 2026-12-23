@@ -1,0 +1,16 @@
+{
+  "fixture": "384e17759975ea4203f93d9706c7205449c58d893572722daaf18e928b5adb57",
+  "candidate": "40a0fa942356248a88a158317fe0a07a84fc42a09d6f0f5f93abf7979c15f2ac",
+  "versions": 35,
+  "prior_integrated_overlap": 2,
+  "overlap_versions": [
+    "4c7c9c66eca697dd18f555b0dfbed30a5ad8b75277abe0325f744b6950f81f96",
+    "b35297876bf1aeb7f607b144b61f586d72dd3813a68da11dbe3ca3446d50851c"
+  ],
+  "novel_versions": 33,
+  "earlier_stage3b_families": [
+    "engineering-total",
+    "mba-split"
+  ],
+  "basis": "Engineering confirmation. No external adjudicator. All 12 retained FRA report versions previously appeared in development. Two rows overlap the pilot and Stage 3B. The four new questions target other fields on those rows. Report the full set and the 66 disjoint-version cases separately. No strict independent acceptance."
+}

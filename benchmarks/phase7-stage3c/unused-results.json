@@ -1,0 +1,416 @@
+{
+  "code": "17c7beddbca212cb679bb190676cbd69839389ccf674d4273d5865186863afe5",
+  "fixture": "c4dffd7410714a1f063b289179062c512ebd9947256ba54eaf6a85a4a952902c",
+  "rows": [
+    {
+      "id": "unused-01",
+      "authority": "MAHA_CET",
+      "form": "english",
+      "document_rank": 3,
+      "passage_rank": 6,
+      "pool_rank": 6,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 413.11,
+      "client_cpu_ms": 531.25,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 713
+      },
+      "eligible_support": true
+    },
+    {
+      "id": "unused-02",
+      "authority": "MMCOE",
+      "form": "native-hi",
+      "document_rank": 0,
+      "passage_rank": 0,
+      "pool_rank": 286,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1311.71,
+      "client_cpu_ms": 2453.12,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 471
+      },
+      "eligible_support": true
+    },
+    {
+      "id": "unused-03",
+      "authority": "MMCOE",
+      "form": "native-mr",
+      "document_rank": 1,
+      "passage_rank": 6,
+      "pool_rank": 6,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1107.84,
+      "client_cpu_ms": 2328.12,
+      "trace": {
+        "decision": "bounded",
+        "translated": true,
+        "pool": 719
+      },
+      "eligible_support": true
+    },
+    {
+      "id": "unused-04",
+      "authority": "MMCOE",
+      "form": "roman-hi",
+      "document_rank": 2,
+      "passage_rank": 4,
+      "pool_rank": 4,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 246.19,
+      "client_cpu_ms": 375.0,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 344
+      },
+      "eligible_support": true
+    },
+    {
+      "id": "unused-05",
+      "authority": "MMCOE",
+      "form": "roman-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 253.04,
+      "client_cpu_ms": 375.0,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 486
+      },
+      "eligible_support": true
+    },
+    {
+      "id": "unused-06",
+      "authority": "MMCOE",
+      "form": "mixed-hi",
+      "document_rank": 5,
+      "passage_rank": 20,
+      "pool_rank": 20,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 309.32,
+      "client_cpu_ms": 453.12,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 635
+      },
+      "eligible_support": true
+    },
+    {
+      "id": "unused-07",
+      "authority": "MMCOE",
+      "form": "mixed-mr",
+      "document_rank": 0,
+      "passage_rank": 0,
+      "pool_rank": 0,
+      "expected_status": "available",
+      "status": "no_match",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 735.17,
+      "client_cpu_ms": 906.25,
+      "trace": {
+        "decision": "no_verified_evidence"
+      },
+      "eligible_support": true
+    },
+    {
+      "id": "unused-08",
+      "authority": "MAHADBT",
+      "form": "english",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 447.58,
+      "client_cpu_ms": 562.5,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 1194
+      },
+      "eligible_support": true
+    },
+    {
+      "id": "unused-09",
+      "authority": "MMCOE",
+      "form": "native-hi",
+      "document_rank": 14,
+      "passage_rank": 0,
+      "pool_rank": 317,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1115.75,
+      "client_cpu_ms": 2109.38,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 761
+      },
+      "eligible_support": true
+    },
+    {
+      "id": "unused-10",
+      "authority": "MMCOE",
+      "form": "native-mr",
+      "document_rank": 8,
+      "passage_rank": 0,
+      "pool_rank": 82,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1401.43,
+      "client_cpu_ms": 2750.0,
+      "trace": {
+        "decision": "bounded",
+        "translated": true,
+        "pool": 956
+      },
+      "eligible_support": true
+    },
+    {
+      "id": "unused-11",
+      "authority": "MAHADBT",
+      "form": "roman-hi",
+      "document_rank": 12,
+      "passage_rank": 0,
+      "pool_rank": 242,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 510.35,
+      "client_cpu_ms": 531.25,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 989
+      },
+      "eligible_support": true
+    },
+    {
+      "id": "unused-12",
+      "authority": "MAHADBT",
+      "form": "roman-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 492.18,
+      "client_cpu_ms": 593.75,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 1100
+      },
+      "eligible_support": true
+    },
+    {
+      "id": "unused-13",
+      "authority": "MAHADBT",
+      "form": "mixed-hi",
+      "document_rank": 4,
+      "passage_rank": 8,
+      "pool_rank": 8,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 368.12,
+      "client_cpu_ms": 468.75,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 1128
+      },
+      "eligible_support": true
+    },
+    {
+      "id": "unused-14",
+      "authority": "MAHADBT",
+      "form": "mixed-mr",
+      "document_rank": 4,
+      "passage_rank": 6,
+      "pool_rank": 6,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 391.54,
+      "client_cpu_ms": 531.25,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 1012
+      },
+      "eligible_support": true
+    }
+  ],
+  "total": {
+    "doc30": 12,
+    "doc5": 9,
+    "package": 9,
+    "p1": 3,
+    "p5": 4,
+    "cases": 14,
+    "pool": 13,
+    "privacy": 0,
+    "source_conflicts": 0
+  },
+  "authority": {
+    "MAHADBT": {
+      "doc30": 5,
+      "doc5": 4,
+      "package": 4,
+      "p1": 2,
+      "p5": 2,
+      "cases": 5,
+      "pool": 5,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "MAHA_CET": {
+      "doc30": 1,
+      "doc5": 1,
+      "package": 1,
+      "p1": 0,
+      "p5": 0,
+      "cases": 1,
+      "pool": 1,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "MMCOE": {
+      "doc30": 6,
+      "doc5": 4,
+      "package": 4,
+      "p1": 1,
+      "p5": 2,
+      "cases": 8,
+      "pool": 7,
+      "privacy": 0,
+      "source_conflicts": 0
+    }
+  },
+  "form": {
+    "english": {
+      "doc30": 2,
+      "doc5": 2,
+      "package": 2,
+      "p1": 1,
+      "p5": 1,
+      "cases": 2,
+      "pool": 2,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "mixed-hi": {
+      "doc30": 2,
+      "doc5": 2,
+      "package": 2,
+      "p1": 0,
+      "p5": 0,
+      "cases": 2,
+      "pool": 2,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "mixed-mr": {
+      "doc30": 1,
+      "doc5": 1,
+      "package": 1,
+      "p1": 0,
+      "p5": 0,
+      "cases": 2,
+      "pool": 1,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "native-hi": {
+      "doc30": 1,
+      "doc5": 0,
+      "package": 0,
+      "p1": 0,
+      "p5": 0,
+      "cases": 2,
+      "pool": 2,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "native-mr": {
+      "doc30": 2,
+      "doc5": 1,
+      "package": 1,
+      "p1": 0,
+      "p5": 0,
+      "cases": 2,
+      "pool": 2,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "roman-hi": {
+      "doc30": 2,
+      "doc5": 1,
+      "package": 1,
+      "p1": 0,
+      "p5": 1,
+      "cases": 2,
+      "pool": 2,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "roman-mr": {
+      "doc30": 2,
+      "doc5": 2,
+      "package": 2,
+      "p1": 2,
+      "p5": 2,
+      "cases": 2,
+      "pool": 2,
+      "privacy": 0,
+      "source_conflicts": 0
+    }
+  },
+  "ms": {
+    "median": 469.88,
+    "p95": 1343.11
+  },
+  "peak_bytes": 1095204864,
+  "snapshot_matches": true,
+  "pool_after": 0
+}

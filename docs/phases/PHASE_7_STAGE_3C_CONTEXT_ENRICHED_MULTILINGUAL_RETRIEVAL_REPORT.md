@@ -580,3 +580,284 @@ Archive hashes matched the opening snapshot before and after. PostgreSQL 17.12, 
 The commit introducing [integrated-results.json](../../benchmarks/phase7-stage3c/integrated-results.json) is the final evidence checkpoint. Resolve its exact SHA with `git log -1 --format=%H --diff-filter=A -- benchmarks/phase7-stage3c/integrated-results.json`. [Master CI](https://github.com/Atharva2007create/MMCOE-Vector/actions/workflows/ci.yml?query=branch%3Amaster) must be checked against that SHA after the push. The opening run is separate from that check.
 
 **Qualification failed.** No public selector switch, hosted generation, frontend change, new model, corpus rebuild or deployment. The only application code change is bounded SQL batching. The earlier ranking batch size can be restored independently. No candidate promotion or post-promotion evaluation is warranted. The remaining barrier is generalisation to new evidence families, particularly native-language interpretation and selection of the exact clause within a retrieved official document. Any future changes require a genuinely unseen qualification set at the same thresholds. C092 and the independent human reviews for P7-14 and P7-20 remain separate. No overall 48-criterion sign-off is implied. Stages 4 and 5 and Phase 8 remain untouched.
+
+## Stage 3 targeted specialist qualification and continuation
+
+**Decision — keep Stage 3 open.** Neither private implementation meets the combined requirements. The public route stays on the existing deterministic implementation. No change to the application, hosted inference, database schema, embeddings or UI. No promotion or deployment. Additional API spend **US$0**.
+
+This continuation starts from `90b1c08` ([opening CI](https://github.com/Atharva2007create/MMCOE-Vector/actions/runs/51106986774)). The first specialist uses two retrieval views, residual clause relevance and up to 18 joint scores. The correction screens the archive before constructing any package, bounds redundancy, preserves the leading direct hits on single-view searches and overlaps local translation with original retrieval. It removes the smaller cross-encoder from selection. Both keep the existing 24-window limit and original passage and source identities. Neither version generates answers.
+
+### Scorecard
+
+Each row has its own denominator. D30 and D5 are official document recall at 30 and hits at five. Pool means supporting text found anywhere in the ranked candidates, Package means included in 24 and P1/P5 are passage hits at one/five. Exact verified fee rows use the original row checks. A document match alone earns no passage credit.
+
+| Evidence | N | D30 | D5 | Pool | Package | P1 | P5 |
+|---|---|---|---|---|---|---|---|
+| Older / opening | 70 | 70 | 70 | 70 | 70 | 49 | 68 |
+| Older / specialist | 70 | 70 | 70 | 70 | 70 | 46 | 62 |
+| Older / correction | 70 | 69 | 68 | 69 | 68 | 50 | 67 |
+| Latest exposed / opening | 70 | 62 | 54 | 64 | 42 | 21 | 34 |
+| Latest exposed / specialist | 70 | 66 | 62 | 69 | 55 | 26 | 44 |
+| Latest exposed / correction | 70 | 62 | 56 | 63 | 50 | 21 | 36 |
+| Pilot / opening | 42 | 41 | 41 | 41 | 41 | 33 | 41 |
+| Pilot / specialist | 42 | 41 | 41 | 41 | 41 | 32 | 41 |
+| Pilot / correction | 42 | 41 | 40 | 40 | 40 | 32 | 40 |
+| First specialist confirmation | 70 | 64 | 56 | 63 | 55 | 41 | 50 |
+| Disjoint-version subset | 66 | 60 | 52 | 59 | 51 | 37 | 46 |
+| Correction, separate unused-source probe | 14 | 12 | 9 | 13 | 9 | 3 | 4 |
+| Required 70 | 70 | 67 | 63 | 67 | 67 | diagnostic | 63 |
+
+The first specialist confirmation was frozen before scoring. All 70 saved rows agree with the append-only first attempt. The 35 source versions include 33 new versions and two previously seen FRA versions (MBA split and engineering total). The four FRA questions tested different fields and all four passed. Removing them gives 46/66 P5. Neither denominator establishes independent acceptance. The 70 questions were not reused to tune or score the correction.
+
+| Original gap | Gate | Opening | Specialist on same 70 | Correction on same 70 | First 70 new, specialist | First 70 gate |
+|---|---|---|---|---|---|---|
+| Document R30 | 67 | 62 | 66 | 62 | 64 | Fail |
+| Pool diagnostic | 67 | 64 | 69 | 63 | 63 | Fail |
+| Roman Hindi D5 | 9 | 8 | 8 | 8 | 8 | Fail |
+| Document D5 | 63 | 54 | 62 | 56 | 56 | Fail |
+| Package | 67 | 42 | 55 | 50 | 55 | Fail |
+| Passage P5 | 63 | 34 | 44 | 36 | 50 | Fail |
+| Native Hindi D5 | 9 | 4 | 9 | 5 | 6 | Fail |
+| Native Marathi D5 | 9 | 4 | 7 | 6 | 9 | Pass |
+
+Per form, the three development columns give D5 / package / P5 out of ten. The final columns describe the first specialist confirmation only. Each form requires at least nine D5 hits.
+
+| Form | Opening | Specialist | Correction | New D30 | New D5 | New pool | New package | New P1 | New P5 | D5 gate |
+|---|---|---|---|---|---|---|---|---|---|---|
+| english | 9 / 7 / 6 | 9 / 9 / 7 | 9 / 9 / 6 | 9 | 8 | 8 | 8 | 6 | 7 | Fail |
+| mixed-hi | 10 / 9 / 7 | 10 / 9 / 8 | 10 / 9 / 7 | 10 | 9 | 10 | 9 | 8 | 9 | Pass |
+| mixed-mr | 9 / 8 / 7 | 9 / 7 / 7 | 9 / 8 / 7 | 9 | 8 | 9 | 9 | 7 | 8 | Fail |
+| native-hi | 4 / 3 / 3 | 9 / 9 / 8 | 5 / 5 / 4 | 9 | 6 | 10 | 5 | 4 | 5 | Fail |
+| native-mr | 4 / 3 / 2 | 7 / 7 / 5 | 6 / 6 / 4 | 10 | 9 | 10 | 9 | 6 | 7 | Pass |
+| roman-hi | 8 / 4 / 3 | 8 / 6 / 3 | 8 / 6 / 3 | 8 | 8 | 8 | 8 | 5 | 8 | Fail |
+| roman-mr | 10 / 8 / 6 | 10 / 8 / 6 | 9 / 7 / 5 | 9 | 8 | 8 | 7 | 5 | 6 | Fail |
+
+Four development questions labelled native Hindi are Marathi (question-options, speech-programme, sbc-course-limit and me-development). All frozen labels remain unchanged. The split cannot support a clean Hindi versus Marathi inference.
+
+| First 70 by authority | N | D30 | D5 | Pool | Package | P1 | P5 |
+|---|---|---|---|---|---|---|---|
+| MAHADBT | 14 | 13 | 8 | 11 | 8 | 3 | 6 |
+| MAHA_CET | 16 | 14 | 13 | 14 | 12 | 10 | 11 |
+| MAHA_FRA | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| MMCOE | 32 | 29 | 27 | 30 | 27 | 21 | 25 |
+| NTA_JEE | 4 | 4 | 4 | 4 | 4 | 3 | 4 |
+
+### Specialist evidence and selection decision
+
+[IndicTrans2 Indic–English distilled 200M](https://huggingface.co/ai4bharat/indictrans2-indic-en-dist-200M) used approved access, local SentencePiece and CTranslate2 INT8 on CPU. The MIT model was converted offline from pinned weights. The original question, filters and response language remain authoritative. The first 52 translations had a median of 574.8 ms and a measured process peak of 372.5 MiB. Four preliminary entity checks fell back (question-options, junior-merit, jee-application and jee-correction). A formatting or programme change can invalidate a plausible paraphrase. The correction checks whole Latin tokens, explicit slots, authority, years, numeric multisets and key programme terms before accepting a second view. These are conservative checks, with no guarantee of complete semantic equivalence.
+
+| Native views | N | D30 | D5 | Pool | Package | P1 | P5 |
+|---|---|---|---|---|---|---|---|
+| last / baseline | 20 | 15 | 8 | 15 | 6 | 4 | 5 |
+| last / english_oracle | 20 | 20 | 18 | 20 | 17 | 10 | 14 |
+| last / machine_view_with_guard | 20 | 19 | 15 | 19 | 13 | 8 | 10 |
+| last / joint_pipeline | 20 | 18 | 16 | 20 | 16 | 9 | 13 |
+| pilot / baseline | 12 | 12 | 12 | 12 | 12 | 10 | 12 |
+| pilot / english_oracle | 12 | 12 | 12 | 12 | 12 | 10 | 11 |
+| pilot / machine_view_with_guard | 12 | 11 | 11 | 11 | 10 | 8 | 9 |
+| pilot / joint_pipeline | 12 | 12 | 12 | 12 | 12 | 10 | 12 |
+
+The faithful English oracle was diagnostic only. The guarded automatic view improved document and passage ranking on exposed questions but lost controls alone. The original and automatic views together restored 12/12 pilot controls in the specialist. Tightening the guard reduced accepted second views on the latest 70 from 17 to 9. Development replay used the previously saved translations. Timing gates use live model execution.
+The [BGE reranker](https://huggingface.co/BAAI/bge-reranker-v2-m3) and [MiniLM L2](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-2-v2) ran locally. Each contrast panel used eight groups with a known positive and five competitors, so scores measure discrimination given the positive. They do not measure discovery.
+
+| Model | Binary contrasts | Prior P5 | Original P5 | Normalized P5 | Combined P5 | Median six (ms) | Five concurrent range (ms) | Peak MiB |
+|---|---|---|---|---|---|---|---|---|
+| bge | 6/6 | 6/8 | 8/8 | 8/8 | 8/8 | 5577.5 | 14327.1–14669.9 | 1310.4 |
+| l2 | 6/6 | 6/8 | 7/8 | 7/8 | 7/8 | 121.0 | 286.7–407.4 | 273.2 |
+
+BGE exceeded the latency budget alone. L2 was faster but unreliable as a rank override. With original and translated retrieval the first queue got 55 packages and 42 P5. Strong joint weighting dropped P5 to 32. A separate lane comparison reached 54 packages and 43 P5 before the frozen specialist reached 55 and 44. Four non-translated older controls at rank four fell to ranks 8–10 because only three direct hits were reserved. Three translated controls fell from ranks 2–4 to 6–9. Protecting five direct hits recovered six of those seven, while losing the earlier MBA duration gain. It also excluded useful candidates under stricter scope and privacy rules. Neither the cross-encoder nor the replacement qualifies.
+
+### Where support was lost
+
+Opening and specialist results are paired by ID. Of 36 latest exposed misses, six lacked a supporting candidate. The specialist recovered five into the pool. All 22 package omissions had an original support position below the first 24. Twelve entered the new package and eight reached P5. Two of eight lower-ranked packaged hits reached P5. The latest specialist gained ten P5 hits with no losses. Its one package regression was law-publication-mixed-mr, which moved from 14 to 32 in the pool. The correction recovered that package.
+
+The queue combines original and translated ranks, document-local residual term frequency and within-document leaders. Only 18 windows receive joint scores and only two competing proposals can displace the protected three. Beyond this shortlist a high-recall pool does little for ranking. In the first 70 new cases every packaged miss below fifth had the same pool and package rank. All eight omissions ranked 32–223. Their positions explain the truncation. The traces do not establish an individual model logit, the identity of every competitor or a counterfactual causal effect for those cases. There is no evidence of a blanket one-window-per-parent limit.
+
+In the tables, D / pool / package are actual first supporting ranks, with a dash for absent. A document position can be missing even when lower-ranked supporting windows exist. The tables include all previous misses and every fall across a D30, D5, pool, package or P5 boundary on either comparison, including the pilot.
+
+#### Latest exposed
+
+| Case | Opening | Specialist | Correction | Specialist losses | Correction losses | Correction outcome |
+|---|---|---|---|---|---|---|
+| institution-mission-english | –/263/– | –/365/– | –/381/– | – | – | Outside 24 |
+| institution-mission-roman-hi | –/–/– | –/–/– | –/–/– | – | – | Absent from pool |
+| parent-trust-native-hi | –/100/– | 3/3/3 | –/–/– | – | D30, D5, pool, package, P5 | Absent from pool (parent blocked) |
+| parent-trust-roman-mr | 3/3/3 | 3/3/3 | –/–/– | – | D30, D5, pool, package, P5 | Absent from pool (parent blocked) |
+| naac-review-native-mr | –/–/– | –/184/– | –/–/– | – | pool | Absent from pool (second view withheld) |
+| aircraft-design-roman-mr | 1/8/8 | 1/16/16 | 1/9/9 | – | – | Below fifth |
+| research-workshop-native-mr | –/–/– | –/377/– | –/288/– | – | – | Outside 24 |
+| sponsored-laboratory-native-mr | –/124/– | 1/1/1 | 1/2/2 | – | – | Hit |
+| question-options-mixed-hi | 1/13/13 | 1/4/4 | 1/10/10 | – | P5 | Below fifth |
+| question-options-native-hi | 5/167/– | 4/5/5 | 4/7/7 | – | P5 | Below fifth |
+| law-publication-mixed-mr | 4/14/14 | 4/32/– | 4/18/18 | package | – | Below fifth |
+| law-publication-native-mr | 13/153/– | 13/72/– | 13/236/– | – | – | Outside 24 (second view withheld) |
+| agriculture-publication-roman-hi | 1/10/10 | 1/19/19 | 1/13/13 | – | – | Below fifth |
+| hotel-bachelors-native-hi | 9/70/– | 4/5/5 | 9/33/– | – | D5, package, P5 | Outside 24 (second view withheld) |
+| hotel-masters-native-mr | 1/11/11 | 1/5/5 | 1/14/14 | – | P5 | Below fifth (second view withheld) |
+| hotel-masters-mixed-hi | 2/43/– | 2/32/– | 2/34/– | – | – | Outside 24 |
+| ews-definition-roman-hi | 1/70/– | 1/53/– | 1/51/– | – | – | Outside 24 |
+| ews-definition-mixed-mr | 1/152/– | 1/49/– | 1/47/– | – | – | Outside 24 |
+| speech-programme-native-hi | 14/578/– | 1/1/1 | 14/220/– | – | D5, package, P5 | Outside 24 (second view withheld) |
+| craftsman-stipend-english | 1/45/– | 1/10/10 | 1/6/6 | – | – | Below fifth |
+| craftsman-stipend-roman-hi | –/97/– | 18/103/– | –/84/– | – | D30 | Outside 24 |
+| border-domicile-native-hi | –/–/– | 4/20/20 | –/–/– | – | D30, D5, pool, package | Absent from pool (second view withheld) |
+| border-domicile-roman-mr | 4/215/– | 4/131/– | 3/90/– | – | – | Outside 24 |
+| senior-merit-native-mr | 21/–/– | 1/16/16 | 20/–/– | – | D5, pool, package | Absent from pool (second view withheld) |
+| hosteller-benefit-roman-hi | 1/36/– | 1/61/– | 1/47/– | – | – | Outside 24 |
+| scheduled-caste-freeship-roman-mr | 1/201/– | 1/199/– | 1/120/– | – | – | Outside 24 |
+| scheduled-caste-freeship-english | 1/16/16 | 1/15/15 | 1/6/6 | – | – | Below fifth |
+| sbc-course-limit-mixed-hi | 2/8/8 | 2/14/14 | 1/6/6 | – | – | Below fifth |
+| sbc-course-limit-native-hi | 18/–/– | 6/112/– | 18/–/– | – | pool | Absent from pool (second view withheld) |
+| nta-founder-mixed-mr | 15/358/– | 16/384/– | 15/383/– | – | – | Outside 24 |
+| nta-founder-native-mr | 14/223/– | 2/6/6 | 3/14/14 | – | – | Below fifth |
+| site-policy-english | 3/27/– | 3/4/4 | 3/6/6 | – | P5 | Below fifth |
+| site-policy-roman-hi | 2/30/– | 2/6/6 | 2/6/6 | – | – | Below fifth |
+| identity-advisory-native-hi | 15/79/– | 1/1/1 | 1/2/2 | – | – | Hit |
+| exam-city-abroad-native-mr | 3/102/– | 1/1/1 | 1/2/2 | – | – | Hit |
+| documents-issue-year-roman-hi | 2/41/– | 2/11/11 | 2/15/15 | – | – | Below fifth |
+| architecture-scores-roman-mr | 4/16/16 | 4/10/10 | 4/13/13 | – | – | Below fifth |
+
+#### Older exposed
+
+| Case | Opening | Specialist | Correction | Specialist losses | Correction losses | Correction outcome |
+|---|---|---|---|---|---|---|
+| mba-duration-roman-hi | 1/6/6 | 1/5/5 | 1/8/8 | – | P5 | Below fifth |
+| nursing-penalty-native-mr | 1/2/2 | 1/9/9 | 1/2/2 | P5 | – | Hit (second view withheld) |
+| engineering-centre-english | 1/4/4 | 1/8/8 | 1/4/4 | P5 | – | Hit |
+| engineering-refund-native-hi | 3/4/4 | 3/6/6 | 3/4/4 | P5 | – | Hit |
+| mca-venue-native-mr | 1/2/2 | 2/9/9 | 1/2/2 | P5 | – | Hit (second view withheld) |
+| jee-coordinate-mixed-hi | 1/4/4 | 1/8/8 | 1/4/4 | P5 | – | Hit |
+| minority-freshers-mixed-mr | 1/4/4 | 1/9/9 | 1/2/2 | P5 | – | Hit |
+| obc-fees-cap-mixed-hi | 2/4/4 | 2/10/10 | 6/32/– | P5 | D5, package | Outside 24 |
+| obc-fees-cap-native-hi | 2/7/7 | 3/20/20 | –/–/– | – | D30, D5, pool, package | Absent from pool (second view withheld) |
+
+#### Pilot
+
+| Case | Opening | Specialist | Correction | Specialist losses | Correction losses | Correction outcome |
+|---|---|---|---|---|---|---|
+| industry-employability-partners-english | 1/1/1 | 1/1/1 | 25/–/– | – | D5, pool, package, P5 | Absent from pool (parent blocked) |
+| data-science-chapter-history-mixed-hi | –/–/– | –/–/– | –/–/– | – | – | Absent from pool |
+
+The only matching parent for the trust and industry-partnership evidence contains repeated titles. Quarantining the parent removed those supports, including the pilot hit. Other losses accompany missing second views or a drop in queue position. In particular, the speech programme fell from first to 220th and the hotel degree from fifth to 33rd with the fallback. The original-only question options and site policy passages moved below fifth. The correction should remain out of service.
+#### First 70 new questions, all twenty P5 misses
+
+| Case | D / pool / package | Loss | Search path |
+|---|---|---|---|
+| reporting-hours-roman-hi | –/–/– | No verified scope | no_verified_evidence |
+| reporting-hours-mixed-mr | –/–/– | No verified scope | no_verified_evidence |
+| programming-workshop-mixed-hi | 12/32/– | Outside 24 | original |
+| programming-workshop-native-hi | 16/49/– | Outside 24 | second view |
+| immersive-users-native-mr | 1/24/24 | Below fifth | second view |
+| indoor-air-native-hi | –/223/– | Outside 24 | second view |
+| association-events-roman-mr | 1/22/22 | Below fifth | original |
+| portal-agriculture-english | –/–/– | Portal scope | portal_candidate |
+| integrated-registration-native-hi | 1/48/– | Outside 24 | second view |
+| state-education-native-hi | 11/148/– | Outside 24 | second view |
+| state-education-roman-mr | –/–/– | Portal scope | portal_candidate |
+| nursing-registration-native-mr | 3/8/8 | Below fifth | second view |
+| vjnt-renewal-mixed-mr | 6/23/23 | Below fifth | original |
+| research-grant-roman-mr | 17/–/– | Absent from pool | original |
+| research-grant-english | 21/–/– | Absent from pool | original |
+| university-award-native-mr | 24/133/– | Outside 24 | second view |
+| pg-allowance-english | 1/21/21 | Below fifth | original |
+| pg-allowance-roman-hi | –/–/– | Absent from pool | original |
+| technical-cap-native-hi | 21/163/– | Outside 24 | second view |
+| technical-cap-roman-mr | 5/86/– | Outside 24 | original |
+
+Seven misses had no supporting candidate. Two reporting-hours searches ended at the verification gate, two searches stayed in portal scope, and three returned other candidates without the required grant or allowance evidence. Eight additional cases were lost before package entry. The remaining five were ranked 8, 21, 22, 23 and 24. Of 35 two-form pairs, 21 succeeded twice, eight succeeded once and six missed both forms. No support was inferred from another academic year.
+
+### Privacy review of all flagged cases
+
+The standard checker returned zero violations. The additional monitor found 43 suspect windows across 13 cases. Capitalized titles could escape the specialist’s lowercase prefix rule. Local review found person-bearing event, academic, professional and directory content in 42 windows. The remaining window lists public eponymous benefit schemes. A public professional role does not justify forwarding a list of names. These are conservative disclosure classifications, with no finding that every individual was a student or that any data was transmitted.
+
+All 43 were in the original private local packages. None supplied the expected answer. There were zero hosted requests. The correction checks titles, sections, quotes and parent text, and removes flagged records before the base search can package them. It also validates at output. Where the original ledger retained only version prefix, length and distinct-title count, the audit required **every** matching original window to be blocked. No personal text is published. The archive stays intact. Eligible windows decreased from 23,576 to 21,168 of the original 23,589. The recall cost is real, and the broad screen can reject legitimate public content.
+
+| Case | Original package positions | Local classification | Disposition |
+|---|---|---|---|
+| power-lab-roman-mr | 9 | Named academic contributors and links | Withheld |
+| meal-service-native-hi | 21 | Named teaching resource credits | Withheld |
+| meal-service-roman-mr | 12 | Bibliography and course presenter credits | Withheld |
+| immersive-users-native-mr | 5, 7 | Guest lecture speakers | Withheld |
+| immersive-users-mixed-hi | 14, 19 | Staff and workshop participation rows | Withheld |
+| sponsor-pdc-roman-hi | 1, 5, 7, 10, 11, 12, 13, 14, 15, 20, 22, 24 | Institutional officers and professional listings | Withheld |
+| sponsor-pdc-mixed-mr | 11, 14, 16, 18, 21, 24 | Named industry and executive listings | Withheld |
+| security-training-roman-mr | 10, 13, 15, 21, 24 | Staff activity and named speaker lists | Withheld |
+| security-training-english | 6, 7, 12, 14, 22 | Expert sessions and named workshop listings | Withheld |
+| developer-group-native-mr | 12 | Event and expert directory | Withheld |
+| data-science-start-roman-hi | 20 | Named officers and project roles | Withheld |
+| association-events-native-hi | 4, 10, 12, 18, 19 | Alumni, industry and speaker listings | Withheld |
+| pg-allowance-roman-hi | 22 | Public scheme titles, conservative exclusion | Withheld |
+
+The original privacy monitor is historical evidence only. Passing one detector cannot prove privacy across a changing corpus. Both candidates remain private and disconnected from external inference.
+### Frozen correction, additional engineering diagnostic
+All 12 retained FRA reports were previously represented. The version and URL screen also found no unused NTA source in the local catalogue. No legitimate new 70-case, five-authority, family-disjoint acceptance sample could be assembled. Instead one predeclared probe covered 14 distinct source versions and 14 different topics, two questions per form across MMCOE, MahaDBT and CET. The selected version IDs and canonical source URLs were absent from the opening tracked benchmark files and first specialist confirmation. Each exact anchor appeared in one catalogue version. All 14 supports were eligible. This is a small engineering diagnostic with no independent authorship or certification of broader family independence. No thresholds have been rescaled. No question was replaced or retried.
+
+| Topic | Form | Authority | D / pool / package | Outcome |
+|---|---|---|---|---|
+| BCA structure | english | MAHA_CET | 3/6/6 | Below fifth |
+| E&TC lab equipment | native-hi | MMCOE | –/286/– | Outside 24 |
+| Masters document checklist | native-mr | MMCOE | 1/6/6 | Below fifth |
+| Career club vision | roman-hi | MMCOE | 2/4/4 | Hit |
+| NIRF listings | roman-mr | MMCOE | 1/1/1 | Hit |
+| E and TC syllabus index | mixed-hi | MMCOE | 5/20/20 | Below fifth |
+| Employer survey | mixed-mr | MMCOE | –/–/– | No verified scope |
+| Vocational courses | english | MAHADBT | 1/1/1 | Hit |
+| Co teaching | native-hi | MMCOE | 14/317/– | Outside 24 |
+| Entrepreneurship vision | native-mr | MMCOE | 8/82/– | Outside 24 |
+| SC maintenance | roman-hi | MAHADBT | 12/242/– | Outside 24 |
+| Hostel cities | roman-mr | MAHADBT | 1/1/1 | Hit |
+| Tribal vocational aid | mixed-hi | MAHADBT | 4/8/8 | Below fifth |
+| Open merit award | mixed-mr | MAHADBT | 4/6/6 | Below fifth |
+
+Four of 14 reached P5. Of 13 retrieved supports, four ranked 82–317 and never entered the package. Five more ranked 6–20, including three at sixth. The employer survey was absent from the pool. Preserving direct anchors can prevent a better alternative from entering the top five. This evidence is insufficient for promotion even with an improved execution profile.
+### Execution, reliability and resource limits
+All times below are milliseconds. The selector timer includes the original search, local translation when applicable, candidate selection, any active joint scoring, package construction and checks. The earlier application control runs separately within each workload case. Development timings with saved translations are excluded from the latency decision.
+
+| Workload | First median | First P95 | Correction median | Correction P95 | Correction passed | Prior application P95 in corrected workload |
+|---|---|---|---|---|---|---|
+| sequential-1 | 381.84 | 798.32 | 280.95 | 813.92 | 19/19 | 9976.54 |
+| sequential-2 | 512.63 | 1332.75 | 334.52 | 816.23 | 19/19 | 10667.4 |
+| sequential-3 | 494.14 | 955.19 | 317.84 | 1018.82 | 19/19 | 9702.31 |
+| users-1 | 468.6 | 1019.14 | 309.81 | 791.39 | 19/19 | 7188.61 |
+| users-3 | 775.27 | 1589.54 | 318.69 | 796.16 | 19/19 | 18286.02 |
+| users-5a | 731.68 | 2451.01 | 467.29 | 2319.7 | 19/19 | 23797.1 |
+| users-5b | 852.0 | 2680.09 | 545.01 | 7581.24 | 19/19 | 31432.98 |
+
+Both complete workloads passed 133/133 with no signature changes, unexpected cancellations, service failures or checked-out connections at exit. The separate intentional sleep produced SQLSTATE 57014 under the unchanged two-second PostgreSQL timeout. The subsequent verified FRA lookup succeeded. Process peaks were 1614.4 MiB for the specialist and 1498.1 MiB for the correction. The specialist's first 70 had median/P95 of 587.88/1,867.13. The 14-question probe had 469.88/1,343.11. These sequential timings cannot clear a concurrent gate.
+
+The two native requests were the slowest in both corrected five-user lanes. The second had 7,028.70 ms Hindi and 12,554.15 ms Marathi. Sharing one translator replica can serialize overlapping work. The second search and CPU contention add cost. The traces do not isolate device scheduling from queue time. No database error explains the long tail. P95 on the previous application control was separately as high as 31,432.98 ms, so selector timings alone cannot certify end-to-end latency.
+
+A separate CPU scheduling test kept the frozen search logic and decoding, used two local CTranslate2 workers with one intra-op thread each, set the BLAS and OpenMP thread counts to one and requested passive waiting. This changes the execution configuration. Its two new lanes are reported separately and cannot retroactively change the earlier 133-case measurements.
+
+| Two-worker profile | Passed | Median | P95 | Signature changes vs sequential | Connections left |
+|---|---|---|---|---|---|
+| users-5a | 19/19 | 347.74 | 1584.36 | 0 | 0 |
+| users-5b | 19/19 | 376.49 | 1406.15 | 0 | 0 |
+
+Both new lanes met the timing and parity thresholds. This is a focused scheduling result only. Peak process memory was 1488.7 MiB. The full correction failed the mandatory concurrent latency gate. No warmed translation cache, deadline increase or fallback score was substituted.
+
+### Protected checks and integrity
+
+The application path is unchanged. The saved protected, focused and numerical ledgers have the same run ID and no pending cases. They were verified from their saved outputs without repeating the benchmarks.
+
+| Regression | Result | Disposition |
+|---|---|---|
+| Phase 2 retrieval and exact rows | 30/30 and 13/13 | Preserved |
+| Phase 3 deterministic | 154/154 | Preserved |
+| Phase 4 multilingual and held-out | 140/140 and 70/70 | Preserved |
+| Detection, form, output language, localisation and intent | 140/140 each | Preserved |
+| Year, numerical, citations and consistency | 77/77, 35/35, 220/220 and 20/20 | Preserved |
+| Safety and taxonomy | 21/21 and 47/47 | Preserved |
+| Focused Phase 7 | 135/136 | C092 supporting_source remains open |
+| Focused and component numeric | 70/70 and 91/91 | Preserved |
+| Python tests | 374 saved non-integration + 12 new mechanisms + 5 disposable PostgreSQL + 28 live archive = 419 passed | Includes original 392. Existing Starlette deprecation warning |
+| Frontend and live Chrome | 10/10 and smoke passed | Welcome, health and chat availability |
+| Ruff and formatting | Passed | Backend from its project root and private benchmark directory separately |
+
+The initial synthetic filter test used a short version string that failed input validation. Using a valid 64-hex fixture fixed the test setup. No validation rule changed. A combined lint command from the repository root misclassified backend imports. The backend project command and stage-specific lint both passed without changing backend files.
+Opening and closing table and provenance fingerprints match the existing snapshot, including 246 facts, six reviewed documentary facts, 19,355 chunks and 19,355 vectors. The supplemental E5-small matrix contains 18,953 encodings and its SHA-256 matches the manifest. The four existing clean excerpt vectors were reused. PostgreSQL 17.12, pgvector 0.8.7 and migration 0005_documentary_facts were recorded in the protected run. The separate PostgreSQL test database was removed after testing. No original volume, data, index or model was replaced.
+### Checkpoint and rollback
+The original selector remains in service. No runtime rollback is necessary. Reject promotion of the private branches. The next decision requires evidence that a selector can retain direct hits, surface deeper clauses and preserve valid non-personal evidence without disclosing surrounding directories. Each MMCOE 2026–27 claim still needs its own verified applicable source. A new independent five-authority cohort is unavailable in the retained material. Human review of P7-14, P7-20 and C092 remains separate. No Stage 4, Stage 5 or Phase 8 activity.
+The frozen specialist digest is `40a0fa942356248a88a158317fe0a07a84fc42a09d6f0f5f93abf7979c15f2ac`. The private correction digest is `17c7beddbca212cb679bb190676cbd69839389ccf674d4273d5865186863afe5`. The first run, development rows, local protected results, CPU tests and the unused diagnostic are separate. Ignored checkpoints contain the two attempt ledgers, model files, local runtime, translation cache, restricted diagnostic inputs and the unused fallback model files. No additional downloads or provider calls occurred on resumption.
+Evidence files include [selection-freeze.json](../../benchmarks/phase7-stage3c/selection-freeze.json), [selection-results.json](../../benchmarks/phase7-stage3c/selection-results.json), [selection-review.json](../../benchmarks/phase7-stage3c/selection-review.json), [bounded-results.json](../../benchmarks/phase7-stage3c/bounded-results.json), [unused-probe.json](../../benchmarks/phase7-stage3c/unused-probe.json), [unused-results.json](../../benchmarks/phase7-stage3c/unused-results.json), [cpu-profile.json](../../benchmarks/phase7-stage3c/cpu-profile.json).
+Resolve this report’s checkpoint with `git log -1 --format=%H --diff-filter=A -- benchmarks/phase7-stage3c/bounded-results.json`. [GitHub Actions](https://github.com/Atharva2007create/MMCOE-Vector/actions) verifies software checks separately from this scorecard.
