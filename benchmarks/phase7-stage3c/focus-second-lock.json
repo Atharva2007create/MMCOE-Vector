@@ -1,0 +1,31 @@
+{
+  "selector": "5739d5979c05f8993e9034f6f5c25b6ebcd5618ad3641cca6d28709c7711719a",
+  "source": {
+    "core": "17c7beddbca212cb679bb190676cbd69839389ccf674d4273d5865186863afe5",
+    "selection": "3bf16163d9a0298e97089a7f2621bd00109b40a5c2ec8943f1be3e0b3e6b1b9c",
+    "fixtures": {
+      "selection-confirmation": "384e17759975ea4203f93d9706c7205449c58d893572722daaf18e928b5adb57",
+      "unused-probe": "c4dffd7410714a1f063b289179062c512ebd9947256ba54eaf6a85a4a952902c",
+      "engineering-confirmation": "29264984913c7690350a5c71c9dc65fbba38bf431d95c82dd611e8953e5a85e4",
+      "fresh-confirmation": "b4a3185ac06e923bd0a8dead49bbab7f6d99b129c4a698e96ebd636e9b287686",
+      "pilot-fixture": "cbdb8c7602458da2f81b44daaa9218702266182a39349286a2f161434a16d780",
+      "clause-probe": "ee40143f5b068a4478d3f64145d54fd555473f5599f5114b8c68f05b21fb3a50"
+    },
+    "driver": "5a6ba1deb9f8c7158582b9b4ba7629faf05e8911bcd6f7e506ed5f41f8df3a2b",
+    "gates": {
+      "doc30": 67,
+      "doc5": 63,
+      "package": 67,
+      "p5": 63,
+      "each_form_doc5": 9,
+      "pool": 67,
+      "p95_ms_below": 2000,
+      "workload": 133
+    },
+    "wait": "PASSIVE",
+    "workers": 2,
+    "intra_threads": 1
+  },
+  "audit": "58a676086ccab3b496a11ea4ccbf062df52500d9351dd86fe27167b0c5708baa",
+  "runner": "74974099811f5cbe374c8541f9e7d481762a2c30607c07e61a11d828fcea44dc"
+}

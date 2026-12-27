@@ -1,0 +1,6387 @@
+{
+  "baseline": "aa122100c65a0d0561426331a632d71d2c962c3f",
+  "scope": "Engineering 70. Development capture, ordered by fixture. No inference timing. Native controls reconstructed with the starting selector. Support references are exact fixture SHA-256 fingerprints, not evidence text.",
+  "rank_order": [
+    "document",
+    "candidate",
+    "package"
+  ],
+  "metric_order": [
+    "document30",
+    "document5",
+    "pool",
+    "package",
+    "passage5"
+  ],
+  "case_ids": [
+    "institution-mission-english",
+    "institution-mission-roman-hi",
+    "parent-trust-native-hi",
+    "parent-trust-roman-mr",
+    "naac-review-native-mr",
+    "naac-review-mixed-hi",
+    "indoor-hall-roman-hi",
+    "indoor-hall-mixed-mr",
+    "aircraft-design-roman-mr",
+    "aircraft-design-english",
+    "robotics-competition-mixed-hi",
+    "robotics-competition-native-hi",
+    "research-workshop-mixed-mr",
+    "research-workshop-native-mr",
+    "hobby-membership-english",
+    "hobby-membership-roman-hi",
+    "startup-support-native-hi",
+    "startup-support-roman-mr",
+    "sponsored-laboratory-native-mr",
+    "sponsored-laboratory-mixed-hi",
+    "autonomy-affiliation-roman-hi",
+    "autonomy-affiliation-mixed-mr",
+    "efficycle-organizer-roman-mr",
+    "efficycle-organizer-english",
+    "question-options-mixed-hi",
+    "question-options-native-hi",
+    "law-publication-mixed-mr",
+    "law-publication-native-mr",
+    "agriculture-publication-english",
+    "agriculture-publication-roman-hi",
+    "hotel-bachelors-native-hi",
+    "hotel-bachelors-roman-mr",
+    "hotel-masters-native-mr",
+    "hotel-masters-mixed-hi",
+    "ews-definition-roman-hi",
+    "ews-definition-mixed-mr",
+    "rotating-internship-roman-mr",
+    "rotating-internship-english",
+    "speech-programme-mixed-hi",
+    "speech-programme-native-hi",
+    "junior-merit-mixed-mr",
+    "junior-merit-native-mr",
+    "craftsman-stipend-english",
+    "craftsman-stipend-roman-hi",
+    "border-domicile-native-hi",
+    "border-domicile-roman-mr",
+    "senior-merit-native-mr",
+    "senior-merit-mixed-hi",
+    "hosteller-benefit-roman-hi",
+    "hosteller-benefit-mixed-mr",
+    "scheduled-caste-freeship-roman-mr",
+    "scheduled-caste-freeship-english",
+    "sbc-course-limit-mixed-hi",
+    "sbc-course-limit-native-hi",
+    "nta-founder-mixed-mr",
+    "nta-founder-native-mr",
+    "site-policy-english",
+    "site-policy-roman-hi",
+    "identity-advisory-native-hi",
+    "identity-advisory-roman-mr",
+    "exam-city-abroad-native-mr",
+    "exam-city-abroad-mixed-hi",
+    "documents-issue-year-roman-hi",
+    "documents-issue-year-mixed-mr",
+    "architecture-scores-roman-mr",
+    "architecture-scores-english",
+    "me-development-mixed-hi",
+    "me-development-native-hi",
+    "engineering-sanction-mixed-mr",
+    "engineering-sanction-native-mr"
+  ],
+  "cases": {
+    "institution-mission-english": {
+      "form": "english",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "620e61f8a4bd5de70ffd05c52f1521d04d9a2d1f80c435be5c97a86700b47dfe",
+          "support_sha256": "deafbc625452963b782a6a0058ab9a754527cc263c77525061177d37336e5001"
+        }
+      ],
+      "opening": [
+        0,
+        319,
+        0
+      ],
+      "opening_path": "budget",
+      "diagnosis": "Campus mission heading competed with department mission headings.",
+      "admission": 245,
+      "before_dedup": 319,
+      "after_dedup": 319,
+      "screened_matches": 1,
+      "final": [
+        0,
+        4,
+        4
+      ]
+    },
+    "institution-mission-roman-hi": {
+      "form": "roman-hi",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "620e61f8a4bd5de70ffd05c52f1521d04d9a2d1f80c435be5c97a86700b47dfe",
+          "support_sha256": "deafbc625452963b782a6a0058ab9a754527cc263c77525061177d37336e5001"
+        }
+      ],
+      "opening": [
+        0,
+        0,
+        0
+      ],
+      "opening_path": "candidate absent",
+      "diagnosis": "Roman Hindi missed the institute-level section in the source window pool.",
+      "admission": 0,
+      "before_dedup": 0,
+      "after_dedup": 0,
+      "screened_matches": 1,
+      "final": [
+        0,
+        3,
+        3
+      ]
+    },
+    "parent-trust-native-hi": {
+      "form": "native-hi",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "95bb82261bdee7a79f05aa59d37d0dcd1519c295c19beb6fb84f02dbe3afb9d5",
+          "support_sha256": "fcaa09e5abea8de1b5f1c78a0ea323e2fbee7d6798f5b43f85766d9905637ee0"
+        }
+      ],
+      "opening": [
+        0,
+        0,
+        0
+      ],
+      "opening_path": "no eligible window",
+      "diagnosis": "No eligible window. A combined heading and parent triggered the personal listing guard.",
+      "admission": 0,
+      "before_dedup": 0,
+      "after_dedup": 0,
+      "screened_matches": 0,
+      "original_only": [
+        0,
+        0,
+        0
+      ],
+      "translation_only": [
+        0,
+        0,
+        0
+      ],
+      "raw_lanes": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "hin_Deva",
+      "live_translated": true,
+      "live_lexical": true,
+      "final": [
+        0,
+        0,
+        0
+      ]
+    },
+    "parent-trust-roman-mr": {
+      "form": "roman-mr",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "95bb82261bdee7a79f05aa59d37d0dcd1519c295c19beb6fb84f02dbe3afb9d5",
+          "support_sha256": "fcaa09e5abea8de1b5f1c78a0ea323e2fbee7d6798f5b43f85766d9905637ee0"
+        }
+      ],
+      "opening": [
+        0,
+        0,
+        0
+      ],
+      "opening_path": "no eligible window",
+      "diagnosis": "No eligible window. The same parent is excluded for Roman Marathi.",
+      "admission": 0,
+      "before_dedup": 0,
+      "after_dedup": 0,
+      "screened_matches": 0,
+      "final": [
+        0,
+        0,
+        0
+      ]
+    },
+    "naac-review-native-mr": {
+      "form": "native-mr",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "7527f435fc066b4d374faf35709a2df0c400b077738844b1e7880a9ed93d85ac",
+          "support_sha256": "15903e7755fd9b77da2eb320be4eeecef8b41c2886599eeb6c3549afdc5c7a52"
+        }
+      ],
+      "opening": [
+        0,
+        0,
+        0
+      ],
+      "opening_path": "candidate absent",
+      "diagnosis": "Native acronym and verification wording failed to surface the official accreditation heading.",
+      "admission": 0,
+      "before_dedup": 0,
+      "after_dedup": 0,
+      "screened_matches": 1,
+      "original_only": [
+        0,
+        0,
+        0
+      ],
+      "translation_only": [
+        22,
+        99,
+        0
+      ],
+      "raw_lanes": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          80
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "mar_Deva",
+      "live_translated": false,
+      "live_lexical": true,
+      "final": [
+        5,
+        3,
+        3
+      ]
+    },
+    "naac-review-mixed-hi": {
+      "form": "mixed-hi",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "7527f435fc066b4d374faf35709a2df0c400b077738844b1e7880a9ed93d85ac",
+          "support_sha256": "15903e7755fd9b77da2eb320be4eeecef8b41c2886599eeb6c3549afdc5c7a52"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "indoor-hall-roman-hi": {
+      "form": "roman-hi",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "698994b24122433f817b16245f3acc581e65f9f15e73cba92ec5a14abf4122a3",
+          "support_sha256": "6ecf5758c6591d8e782a65f2abd8cee43260079d397fdc599c221eb48730b9fc"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "indoor-hall-mixed-mr": {
+      "form": "mixed-mr",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "698994b24122433f817b16245f3acc581e65f9f15e73cba92ec5a14abf4122a3",
+          "support_sha256": "6ecf5758c6591d8e782a65f2abd8cee43260079d397fdc599c221eb48730b9fc"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "aircraft-design-roman-mr": {
+      "form": "roman-mr",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "7dac0a06f583c55ceaf00a7f7bec2f719040e7d3247a852a3143dc04ebf8726b",
+          "support_sha256": "feee829b23aaded8ac9d8f2a13b6c29242da832b1023085d1125dd61306ca7d8"
+        }
+      ],
+      "opening": [
+        1,
+        10,
+        10
+      ],
+      "opening_path": "rank",
+      "diagnosis": "Other windows in the same club description outranked the requested aircraft lifecycle.",
+      "admission": 7,
+      "before_dedup": 10,
+      "after_dedup": 10,
+      "screened_matches": 1,
+      "final": [
+        1,
+        4,
+        4
+      ]
+    },
+    "aircraft-design-english": {
+      "form": "english",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "7dac0a06f583c55ceaf00a7f7bec2f719040e7d3247a852a3143dc04ebf8726b",
+          "support_sha256": "feee829b23aaded8ac9d8f2a13b6c29242da832b1023085d1125dd61306ca7d8"
+        }
+      ],
+      "opening": [
+        1,
+        2,
+        2
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        2,
+        2
+      ]
+    },
+    "robotics-competition-mixed-hi": {
+      "form": "mixed-hi",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "6bb87ec5fc5becbb6632f64751222a9e931956bf93478c53830a0942ff8636ab",
+          "support_sha256": "b1578bfc06c35757bbf5a79be3fe5813f876b739e615959fdf67059ed24d758d"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "robotics-competition-native-hi": {
+      "form": "native-hi",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "6bb87ec5fc5becbb6632f64751222a9e931956bf93478c53830a0942ff8636ab",
+          "support_sha256": "b1578bfc06c35757bbf5a79be3fe5813f876b739e615959fdf67059ed24d758d"
+        }
+      ],
+      "opening": [
+        1,
+        2,
+        2
+      ],
+      "opening_path": "hit",
+      "original_only": [
+        1,
+        2,
+        2
+      ],
+      "translation_only": [
+        1,
+        1,
+        1
+      ],
+      "raw_lanes": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "hin_Deva",
+      "live_translated": true,
+      "live_lexical": true,
+      "final": [
+        1,
+        2,
+        2
+      ]
+    },
+    "research-workshop-mixed-mr": {
+      "form": "mixed-mr",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "60cd30039772450be46ad5e63a4dc9bea7b3d0bc677ebd20163e05f3dc40edb8",
+          "support_sha256": "3870f1d5b6bb59f04bc3f59db00742d22a2cd3f0b9e7e5d3a49f9974af55f0f7"
+        }
+      ],
+      "opening": [
+        1,
+        8,
+        8
+      ],
+      "opening_path": "rank",
+      "diagnosis": "Related workshop material displaced the writing activity.",
+      "admission": 3,
+      "before_dedup": 8,
+      "after_dedup": 8,
+      "screened_matches": 1,
+      "final": [
+        1,
+        3,
+        3
+      ]
+    },
+    "research-workshop-native-mr": {
+      "form": "native-mr",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "60cd30039772450be46ad5e63a4dc9bea7b3d0bc677ebd20163e05f3dc40edb8",
+          "support_sha256": "3870f1d5b6bb59f04bc3f59db00742d22a2cd3f0b9e7e5d3a49f9974af55f0f7"
+        }
+      ],
+      "opening": [
+        30,
+        140,
+        0
+      ],
+      "opening_path": "budget",
+      "diagnosis": "Translation rendered a research cell as a room. The title and activity were split.",
+      "admission": 170,
+      "before_dedup": 140,
+      "after_dedup": 139,
+      "screened_matches": 1,
+      "original_only": [
+        0,
+        0,
+        0
+      ],
+      "translation_only": [
+        23,
+        84,
+        0
+      ],
+      "raw_lanes": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          85
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "mar_Deva",
+      "live_translated": true,
+      "live_lexical": true,
+      "final": [
+        5,
+        4,
+        4
+      ]
+    },
+    "hobby-membership-english": {
+      "form": "english",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "6f01982cdf8d5315955b7257eb1b4f3e27d8eb57cdd6f8f060b6971e2b2d1183",
+          "support_sha256": "1592320dddff5f8654ee7f7eef433ecb8c888c7ba0ef0b6ab56f452fd33298df"
+        }
+      ],
+      "opening": [
+        1,
+        2,
+        2
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        2,
+        2
+      ]
+    },
+    "hobby-membership-roman-hi": {
+      "form": "roman-hi",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "6f01982cdf8d5315955b7257eb1b4f3e27d8eb57cdd6f8f060b6971e2b2d1183",
+          "support_sha256": "1592320dddff5f8654ee7f7eef433ecb8c888c7ba0ef0b6ab56f452fd33298df"
+        }
+      ],
+      "opening": [
+        1,
+        2,
+        2
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        2,
+        2
+      ]
+    },
+    "startup-support-native-hi": {
+      "form": "native-hi",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "d6bb174338b569a2d44c7b0c82700baf3bb667da98b4f2bf0da4e31db080d61b",
+          "support_sha256": "9990d54982b8a7ebc17397d55a2bb17f36b7334121fec447a836281058e29556"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "original_only": [
+        1,
+        1,
+        1
+      ],
+      "translation_only": [
+        1,
+        1,
+        1
+      ],
+      "raw_lanes": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "hin_Deva",
+      "live_translated": true,
+      "live_lexical": true,
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "startup-support-roman-mr": {
+      "form": "roman-mr",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "d6bb174338b569a2d44c7b0c82700baf3bb667da98b4f2bf0da4e31db080d61b",
+          "support_sha256": "9990d54982b8a7ebc17397d55a2bb17f36b7334121fec447a836281058e29556"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "sponsored-laboratory-native-mr": {
+      "form": "native-mr",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "bf4f8801cb169a6ddc48d232bcf970727adb19bcb2d574f189ac1e995761bc52",
+          "support_sha256": "7b3f1f496e225423b8e076eddb634c58e12eee31655d56e202973984a7784670"
+        }
+      ],
+      "opening": [
+        2,
+        2,
+        2
+      ],
+      "opening_path": "hit",
+      "original_only": [
+        0,
+        172,
+        0
+      ],
+      "translation_only": [
+        1,
+        1,
+        1
+      ],
+      "raw_lanes": [
+        [
+          0,
+          124
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "mar_Deva",
+      "live_translated": true,
+      "live_lexical": true,
+      "final": [
+        2,
+        2,
+        2
+      ]
+    },
+    "sponsored-laboratory-mixed-hi": {
+      "form": "mixed-hi",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "bf4f8801cb169a6ddc48d232bcf970727adb19bcb2d574f189ac1e995761bc52",
+          "support_sha256": "7b3f1f496e225423b8e076eddb634c58e12eee31655d56e202973984a7784670"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "autonomy-affiliation-roman-hi": {
+      "form": "roman-hi",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "b662e40c209adc673048b97d2866f92f5edfd021c5ec3d948d3c186240be5945",
+          "support_sha256": "525683d3f0e6e09525e4a2d39c211d605ae9a47e73946d568110e041e1857b47"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "autonomy-affiliation-mixed-mr": {
+      "form": "mixed-mr",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "b662e40c209adc673048b97d2866f92f5edfd021c5ec3d948d3c186240be5945",
+          "support_sha256": "525683d3f0e6e09525e4a2d39c211d605ae9a47e73946d568110e041e1857b47"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "efficycle-organizer-roman-mr": {
+      "form": "roman-mr",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "b4eb61485f5ad54c86b0be6664a728d7a2caa2162708abbfd0633f9a89ce5ff2",
+          "support_sha256": "fd836b787be795d81c7aa710f38a472a27247706412836a19d81b21433cde65f"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "efficycle-organizer-english": {
+      "form": "english",
+      "authority": "MMCOE",
+      "references": [
+        {
+          "version": "b4eb61485f5ad54c86b0be6664a728d7a2caa2162708abbfd0633f9a89ce5ff2",
+          "support_sha256": "fd836b787be795d81c7aa710f38a472a27247706412836a19d81b21433cde65f"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "question-options-mixed-hi": {
+      "form": "mixed-hi",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "27300af8d9056c8af90a6c4348977975adf0b346e2761d234e865a2668d40dcd",
+          "support_sha256": "9f4df6e4bea336c8819222f7082ab073ba52c84dfe1e344053ab8f0ea5faa731"
+        }
+      ],
+      "opening": [
+        1,
+        17,
+        17
+      ],
+      "opening_path": "rank",
+      "diagnosis": "Exam terminology dominated the clause counting answer choices.",
+      "admission": 12,
+      "before_dedup": 17,
+      "after_dedup": 17,
+      "screened_matches": 2,
+      "final": [
+        1,
+        3,
+        3
+      ]
+    },
+    "question-options-native-hi": {
+      "form": "native-hi",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "27300af8d9056c8af90a6c4348977975adf0b346e2761d234e865a2668d40dcd",
+          "support_sha256": "9f4df6e4bea336c8819222f7082ab073ba52c84dfe1e344053ab8f0ea5faa731"
+        }
+      ],
+      "opening": [
+        6,
+        172,
+        0
+      ],
+      "opening_path": "budget",
+      "diagnosis": "The numeric section reference did not survive translation validation. Other exam titles displaced it.",
+      "admission": 168,
+      "before_dedup": 172,
+      "after_dedup": 172,
+      "screened_matches": 2,
+      "original_only": [
+        6,
+        172,
+        0
+      ],
+      "translation_only": null,
+      "raw_lanes": [
+        [
+          0,
+          168
+        ],
+        null
+      ],
+      "previous_validator": false,
+      "numeric_identity": true,
+      "detected": "mar_Deva",
+      "live_translated": true,
+      "live_lexical": true,
+      "final": [
+        5,
+        3,
+        3
+      ]
+    },
+    "law-publication-mixed-mr": {
+      "form": "mixed-mr",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "1f569f28a29ad5725e7030ab84883d0a425df375e0fdbabc428ea4e3eba68b74",
+          "support_sha256": "0af95e25f226da79e4dbbe543fc6ae49f0e69e5944db95fb8ee3b787d82b7508"
+        }
+      ],
+      "opening": [
+        4,
+        4,
+        4
+      ],
+      "opening_path": "hit",
+      "final": [
+        4,
+        4,
+        4
+      ]
+    },
+    "law-publication-native-mr": {
+      "form": "native-mr",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "1f569f28a29ad5725e7030ab84883d0a425df375e0fdbabc428ea4e3eba68b74",
+          "support_sha256": "0af95e25f226da79e4dbbe543fc6ae49f0e69e5944db95fb8ee3b787d82b7508"
+        }
+      ],
+      "opening": [
+        8,
+        100,
+        0
+      ],
+      "opening_path": "budget",
+      "diagnosis": "A brochure listing and the date embedded in the course row ranked separately.",
+      "admission": 153,
+      "before_dedup": 100,
+      "after_dedup": 100,
+      "screened_matches": 3,
+      "original_only": [
+        4,
+        49,
+        0
+      ],
+      "translation_only": [
+        8,
+        38,
+        0
+      ],
+      "raw_lanes": [
+        [
+          0,
+          153
+        ],
+        [
+          0,
+          23
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "mar_Deva",
+      "live_translated": false,
+      "live_lexical": true,
+      "final": [
+        5,
+        4,
+        4
+      ]
+    },
+    "agriculture-publication-english": {
+      "form": "english",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "15c703a406688609fe4d71fd0b1b6e52ce198aadac4ce0cc81bbdcc48e8516e5",
+          "support_sha256": "80446035740189d43b19c386992e15d06589925da11f83a2b382d3b081d39b9e"
+        }
+      ],
+      "opening": [
+        1,
+        2,
+        2
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        2,
+        2
+      ]
+    },
+    "agriculture-publication-roman-hi": {
+      "form": "roman-hi",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "15c703a406688609fe4d71fd0b1b6e52ce198aadac4ce0cc81bbdcc48e8516e5",
+          "support_sha256": "80446035740189d43b19c386992e15d06589925da11f83a2b382d3b081d39b9e"
+        }
+      ],
+      "opening": [
+        1,
+        3,
+        3
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        3,
+        3
+      ]
+    },
+    "hotel-bachelors-native-hi": {
+      "form": "native-hi",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "0eac26b7f2f599797ab627598e0eb212d90959b0a13ea4a2d1468058686e5db6",
+          "support_sha256": "30ea50ca0e8fc3d8199b26ffc3ea77c2d446f02f37cf9ec21e7d7c4fd5c1e0ad"
+        }
+      ],
+      "opening": [
+        3,
+        102,
+        0
+      ],
+      "opening_path": "budget",
+      "diagnosis": "The translated qualification changed parsed scope. Generic degree matches outranked duration.",
+      "admission": 67,
+      "before_dedup": 102,
+      "after_dedup": 102,
+      "screened_matches": 1,
+      "original_only": [
+        3,
+        102,
+        0
+      ],
+      "translation_only": [
+        3,
+        3,
+        3
+      ],
+      "raw_lanes": [
+        [
+          0,
+          67
+        ],
+        [
+          0,
+          65
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "hin_Deva",
+      "live_translated": false,
+      "live_lexical": false,
+      "final": [
+        3,
+        3,
+        3
+      ]
+    },
+    "hotel-bachelors-roman-mr": {
+      "form": "roman-mr",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "0eac26b7f2f599797ab627598e0eb212d90959b0a13ea4a2d1468058686e5db6",
+          "support_sha256": "30ea50ca0e8fc3d8199b26ffc3ea77c2d446f02f37cf9ec21e7d7c4fd5c1e0ad"
+        }
+      ],
+      "opening": [
+        1,
+        2,
+        2
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        2,
+        2
+      ]
+    },
+    "hotel-masters-native-mr": {
+      "form": "native-mr",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "bc7e1e52dd978589804a43ed5f7784f03a16854f2a5388ab006fb4e887b1ea8d",
+          "support_sha256": "3e4ac1785715d8f6bd576aab50f23291704c78a4c72820b23e343f18eeb0a7c6"
+        }
+      ],
+      "opening": [
+        1,
+        17,
+        17
+      ],
+      "opening_path": "rank",
+      "diagnosis": "Exam topic matches displaced the explicit medium field.",
+      "admission": 11,
+      "before_dedup": 17,
+      "after_dedup": 17,
+      "screened_matches": 2,
+      "original_only": [
+        1,
+        21,
+        21
+      ],
+      "translation_only": [
+        1,
+        9,
+        9
+      ],
+      "raw_lanes": [
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "mar_Deva",
+      "live_translated": false,
+      "live_lexical": true,
+      "final": [
+        1,
+        5,
+        5
+      ]
+    },
+    "hotel-masters-mixed-hi": {
+      "form": "mixed-hi",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "bc7e1e52dd978589804a43ed5f7784f03a16854f2a5388ab006fb4e887b1ea8d",
+          "support_sha256": "3e4ac1785715d8f6bd576aab50f23291704c78a4c72820b23e343f18eeb0a7c6"
+        }
+      ],
+      "opening": [
+        2,
+        37,
+        0
+      ],
+      "opening_path": "budget",
+      "diagnosis": "The medium field competed with longer brochure windows.",
+      "admission": 44,
+      "before_dedup": 37,
+      "after_dedup": 37,
+      "screened_matches": 2,
+      "final": [
+        2,
+        5,
+        5
+      ]
+    },
+    "ews-definition-roman-hi": {
+      "form": "roman-hi",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "f6aee890a844ff2461bc2487af85a3d49ac5f0e077649a97ee026edd11db21e9",
+          "support_sha256": "73460e9e6050c8f04b79d70faf585af9d33fdb85e933b963505f0a5eb91199a6"
+        }
+      ],
+      "opening": [
+        1,
+        75,
+        0
+      ],
+      "opening_path": "budget",
+      "diagnosis": "Category occurrences outranked the actual acronym definition.",
+      "admission": 69,
+      "before_dedup": 75,
+      "after_dedup": 75,
+      "screened_matches": 1,
+      "final": [
+        1,
+        3,
+        3
+      ]
+    },
+    "ews-definition-mixed-mr": {
+      "form": "mixed-mr",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "f6aee890a844ff2461bc2487af85a3d49ac5f0e077649a97ee026edd11db21e9",
+          "support_sha256": "73460e9e6050c8f04b79d70faf585af9d33fdb85e933b963505f0a5eb91199a6"
+        }
+      ],
+      "opening": [
+        1,
+        82,
+        0
+      ],
+      "opening_path": "budget",
+      "diagnosis": "The requested definition was buried among other category references.",
+      "admission": 152,
+      "before_dedup": 82,
+      "after_dedup": 82,
+      "screened_matches": 1,
+      "final": [
+        1,
+        3,
+        3
+      ]
+    },
+    "rotating-internship-roman-mr": {
+      "form": "roman-mr",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "44e2ecea20cd3e195ab113528ff2917959f07877046324b40049e1abd55fb462",
+          "support_sha256": "65e013849493da49ffde99a856657d783892e988cd705837ba6327e48996c6c0"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "rotating-internship-english": {
+      "form": "english",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "44e2ecea20cd3e195ab113528ff2917959f07877046324b40049e1abd55fb462",
+          "support_sha256": "65e013849493da49ffde99a856657d783892e988cd705837ba6327e48996c6c0"
+        }
+      ],
+      "opening": [
+        1,
+        3,
+        3
+      ],
+      "opening_path": "date_unresolved",
+      "final": [
+        1,
+        3,
+        3
+      ]
+    },
+    "speech-programme-mixed-hi": {
+      "form": "mixed-hi",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "0e89e9532f9d54060a483a40e07598364d6ae9b8e4279f42443023d2ce43a236",
+          "support_sha256": "6e2d7665ddbde5dd79ab84a07691276c0f567574d726527bd26d262b919736c6"
+        }
+      ],
+      "opening": [
+        1,
+        2,
+        2
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        2,
+        2
+      ]
+    },
+    "speech-programme-native-hi": {
+      "form": "native-hi",
+      "authority": "MAHA_CET",
+      "references": [
+        {
+          "version": "0e89e9532f9d54060a483a40e07598364d6ae9b8e4279f42443023d2ce43a236",
+          "support_sha256": "6e2d7665ddbde5dd79ab84a07691276c0f567574d726527bd26d262b919736c6"
+        }
+      ],
+      "opening": [
+        3,
+        17,
+        17
+      ],
+      "opening_path": "rank",
+      "diagnosis": "The hospital, subject and course code belong to one row. The translated subject was imprecise.",
+      "admission": 664,
+      "before_dedup": 17,
+      "after_dedup": 17,
+      "screened_matches": 1,
+      "original_only": [
+        6,
+        463,
+        0
+      ],
+      "translation_only": [
+        1,
+        1,
+        1
+      ],
+      "raw_lanes": [
+        [
+          0,
+          664
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "mar_Deva",
+      "live_translated": false,
+      "live_lexical": true,
+      "final": [
+        3,
+        3,
+        3
+      ]
+    },
+    "junior-merit-mixed-mr": {
+      "form": "mixed-mr",
+      "authority": "MAHADBT",
+      "references": [
+        {
+          "version": "3ab340a7da27972f3b1950f6b61cfaedfb33b6685c89c2dd33b2c3b494199644",
+          "support_sha256": "422b9ca54ef6725864390fbed9c6e6d208d732b90f540f65fa5f26ad92754358"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "junior-merit-native-mr": {
+      "form": "native-mr",
+      "authority": "MAHADBT",
+      "references": [
+        {
+          "version": "3ab340a7da27972f3b1950f6b61cfaedfb33b6685c89c2dd33b2c3b494199644",
+          "support_sha256": "422b9ca54ef6725864390fbed9c6e6d208d732b90f540f65fa5f26ad92754358"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "original_only": [
+        1,
+        1,
+        1
+      ],
+      "translation_only": null,
+      "raw_lanes": [
+        [
+          0,
+          1
+        ],
+        null
+      ],
+      "previous_validator": false,
+      "numeric_identity": false,
+      "detected": "mar_Deva",
+      "live_translated": false,
+      "live_lexical": false,
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "craftsman-stipend-english": {
+      "form": "english",
+      "authority": "MAHADBT",
+      "references": [
+        {
+          "version": "71620763b9b8ccf090ca7750d9669e09d5f44bb137a08795201f84348606593d",
+          "support_sha256": "0688300b67a49727e9e20e48df61b52bd812e8c11ce5703f91d155ec12a75ebd"
+        }
+      ],
+      "opening": [
+        1,
+        3,
+        3
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        3,
+        3
+      ]
+    },
+    "craftsman-stipend-roman-hi": {
+      "form": "roman-hi",
+      "authority": "MAHADBT",
+      "references": [
+        {
+          "version": "71620763b9b8ccf090ca7750d9669e09d5f44bb137a08795201f84348606593d",
+          "support_sha256": "0688300b67a49727e9e20e48df61b52bd812e8c11ce5703f91d155ec12a75ebd"
+        }
+      ],
+      "opening": [
+        4,
+        5,
+        5
+      ],
+      "opening_path": "hit",
+      "final": [
+        4,
+        5,
+        5
+      ]
+    },
+    "border-domicile-native-hi": {
+      "form": "native-hi",
+      "authority": "MAHADBT",
+      "references": [
+        {
+          "version": "7e0670c28fca653e3fce75a2b901dd871cf7878fb19361c55a8be89150b71245",
+          "support_sha256": "727509920cfb909ba3e7c638c0d12c76cadf1cb8b23ff2712646ac31b998c38d"
+        }
+      ],
+      "opening": [
+        0,
+        0,
+        0
+      ],
+      "opening_path": "candidate absent",
+      "diagnosis": "The named scheme was not connected to its eligibility section in the pool.",
+      "admission": 0,
+      "before_dedup": 0,
+      "after_dedup": 0,
+      "screened_matches": 1,
+      "original_only": [
+        0,
+        0,
+        0
+      ],
+      "translation_only": [
+        5,
+        11,
+        11
+      ],
+      "raw_lanes": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          40
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "hin_Deva",
+      "live_translated": false,
+      "live_lexical": false,
+      "final": [
+        5,
+        3,
+        3
+      ]
+    },
+    "border-domicile-roman-mr": {
+      "form": "roman-mr",
+      "authority": "MAHADBT",
+      "references": [
+        {
+          "version": "7e0670c28fca653e3fce75a2b901dd871cf7878fb19361c55a8be89150b71245",
+          "support_sha256": "727509920cfb909ba3e7c638c0d12c76cadf1cb8b23ff2712646ac31b998c38d"
+        }
+      ],
+      "opening": [
+        3,
+        17,
+        17
+      ],
+      "opening_path": "rank",
+      "diagnosis": "Other sections of similarly named schemes displaced the boundary condition.",
+      "admission": 127,
+      "before_dedup": 17,
+      "after_dedup": 17,
+      "screened_matches": 1,
+      "final": [
+        3,
+        3,
+        3
+      ]
+    },
+    "senior-merit-native-mr": {
+      "form": "native-mr",
+      "authority": "MAHADBT",
+      "references": [
+        {
+          "version": "ae6e52f18853a2ad0878555a64c3dfa25571de6d0e3f8e0339cffebeafeb1b99",
+          "support_sha256": "a794ebcb9d745fac318ccbd02b029e7bb45bda2d705143d8148da3ab244cd02f"
+        }
+      ],
+      "opening": [
+        13,
+        0,
+        0
+      ],
+      "opening_path": "candidate absent",
+      "diagnosis": "The scheme title was present but the benefits section was absent.",
+      "admission": 0,
+      "before_dedup": 0,
+      "after_dedup": 0,
+      "screened_matches": 1,
+      "original_only": [
+        25,
+        0,
+        0
+      ],
+      "translation_only": [
+        1,
+        4,
+        4
+      ],
+      "raw_lanes": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "mar_Deva",
+      "live_translated": false,
+      "live_lexical": true,
+      "final": [
+        5,
+        3,
+        3
+      ]
+    },
+    "senior-merit-mixed-hi": {
+      "form": "mixed-hi",
+      "authority": "MAHADBT",
+      "references": [
+        {
+          "version": "ae6e52f18853a2ad0878555a64c3dfa25571de6d0e3f8e0339cffebeafeb1b99",
+          "support_sha256": "a794ebcb9d745fac318ccbd02b029e7bb45bda2d705143d8148da3ab244cd02f"
+        }
+      ],
+      "opening": [
+        1,
+        3,
+        3
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        3,
+        3
+      ]
+    },
+    "hosteller-benefit-roman-hi": {
+      "form": "roman-hi",
+      "authority": "MAHADBT",
+      "references": [
+        {
+          "version": "d3648b1c26bbd0854f4068c61823635291c3fbed7432d0332bf5577db53ad4c8",
+          "support_sha256": "d6b2298522ab7c00d2169e18e202a268bb246a6bb0097552b471973a514ef823"
+        }
+      ],
+      "opening": [
+        1,
+        3,
+        3
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        3,
+        3
+      ]
+    },
+    "hosteller-benefit-mixed-mr": {
+      "form": "mixed-mr",
+      "authority": "MAHADBT",
+      "references": [
+        {
+          "version": "d3648b1c26bbd0854f4068c61823635291c3fbed7432d0332bf5577db53ad4c8",
+          "support_sha256": "d6b2298522ab7c00d2169e18e202a268bb246a6bb0097552b471973a514ef823"
+        }
+      ],
+      "opening": [
+        1,
+        2,
+        2
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        2,
+        2
+      ]
+    },
+    "scheduled-caste-freeship-roman-mr": {
+      "form": "roman-mr",
+      "authority": "MAHADBT",
+      "references": [
+        {
+          "version": "18092a6b317d522844ae43ef73cf76b591a1331ea09a0c09c57e743d891f8078",
+          "support_sha256": "cd51a6ebf59ce9e1be887f5ca37bc1f2a7896c2708867f0769fc04fe4853cefb"
+        }
+      ],
+      "opening": [
+        1,
+        10,
+        10
+      ],
+      "opening_path": "rank",
+      "diagnosis": "Generic eligibility text outranked the clause naming the companion community.",
+      "admission": 162,
+      "before_dedup": 10,
+      "after_dedup": 10,
+      "screened_matches": 1,
+      "final": [
+        1,
+        3,
+        3
+      ]
+    },
+    "scheduled-caste-freeship-english": {
+      "form": "english",
+      "authority": "MAHADBT",
+      "references": [
+        {
+          "version": "18092a6b317d522844ae43ef73cf76b591a1331ea09a0c09c57e743d891f8078",
+          "support_sha256": "cd51a6ebf59ce9e1be887f5ca37bc1f2a7896c2708867f0769fc04fe4853cefb"
+        }
+      ],
+      "opening": [
+        1,
+        3,
+        3
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        3,
+        3
+      ]
+    },
+    "sbc-course-limit-mixed-hi": {
+      "form": "mixed-hi",
+      "authority": "MAHADBT",
+      "references": [
+        {
+          "version": "a6b212037b374ac3c09f586f5000511a77d732393b9cddab6864713f969d5206",
+          "support_sha256": "64f0c76de9543a3a8e8fa12b377076d0cbc1253e8a62b9249056be760881d93a"
+        }
+      ],
+      "opening": [
+        1,
+        3,
+        3
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        3,
+        3
+      ]
+    },
+    "sbc-course-limit-native-hi": {
+      "form": "native-hi",
+      "authority": "MAHADBT",
+      "references": [
+        {
+          "version": "a6b212037b374ac3c09f586f5000511a77d732393b9cddab6864713f969d5206",
+          "support_sha256": "64f0c76de9543a3a8e8fa12b377076d0cbc1253e8a62b9249056be760881d93a"
+        }
+      ],
+      "opening": [
+        6,
+        0,
+        0
+      ],
+      "opening_path": "candidate absent",
+      "diagnosis": "The scheme heading was found but its course-count restriction was omitted from candidates.",
+      "admission": 0,
+      "before_dedup": 0,
+      "after_dedup": 0,
+      "screened_matches": 1,
+      "original_only": [
+        6,
+        0,
+        0
+      ],
+      "translation_only": [
+        8,
+        41,
+        0
+      ],
+      "raw_lanes": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          28
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "mar_Deva",
+      "live_translated": false,
+      "live_lexical": false,
+      "final": [
+        5,
+        3,
+        3
+      ]
+    },
+    "nta-founder-mixed-mr": {
+      "form": "mixed-mr",
+      "authority": "NTA_JEE",
+      "references": [
+        {
+          "version": "72538fffbfc140a30c1e6d5df19f0aa741c7f209a4b0d4681626081b38531738",
+          "support_sha256": "34ff6e579c0bad533ac0c3f0442c2c614ffd2d42f7438a0b639c7668dd2d3b95"
+        }
+      ],
+      "opening": [
+        13,
+        359,
+        0
+      ],
+      "opening_path": "budget",
+      "diagnosis": "Navigation and exam notices dominated the agency introduction.",
+      "admission": 355,
+      "before_dedup": 359,
+      "after_dedup": 359,
+      "screened_matches": 1,
+      "final": [
+        13,
+        4,
+        4
+      ]
+    },
+    "nta-founder-native-mr": {
+      "form": "native-mr",
+      "authority": "NTA_JEE",
+      "references": [
+        {
+          "version": "72538fffbfc140a30c1e6d5df19f0aa741c7f209a4b0d4681626081b38531738",
+          "support_sha256": "34ff6e579c0bad533ac0c3f0442c2c614ffd2d42f7438a0b639c7668dd2d3b95"
+        }
+      ],
+      "opening": [
+        2,
+        20,
+        20
+      ],
+      "opening_path": "rank",
+      "diagnosis": "The ministry and founding action were outranked by generic institutional text.",
+      "admission": 19,
+      "before_dedup": 20,
+      "after_dedup": 20,
+      "screened_matches": 1,
+      "original_only": [
+        19,
+        276,
+        0
+      ],
+      "translation_only": [
+        2,
+        6,
+        6
+      ],
+      "raw_lanes": [
+        [
+          0,
+          254
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "mar_Deva",
+      "live_translated": true,
+      "live_lexical": true,
+      "final": [
+        2,
+        3,
+        3
+      ]
+    },
+    "site-policy-english": {
+      "form": "english",
+      "authority": "NTA_JEE",
+      "references": [
+        {
+          "version": "210f35f8f04630c160e4387dcf71bb644526c77542e33db168285ed5dde749bb",
+          "support_sha256": "2a2a6fe18ef2e9e1bc77c40ab09dcdc3375297372b01bb7820c69ecd6a3f58d8"
+        }
+      ],
+      "opening": [
+        3,
+        8,
+        8
+      ],
+      "opening_path": "rank",
+      "diagnosis": "Shared footer links outranked the requested policy sequence.",
+      "admission": 27,
+      "before_dedup": 8,
+      "after_dedup": 8,
+      "screened_matches": 1,
+      "final": [
+        3,
+        3,
+        3
+      ]
+    },
+    "site-policy-roman-hi": {
+      "form": "roman-hi",
+      "authority": "NTA_JEE",
+      "references": [
+        {
+          "version": "210f35f8f04630c160e4387dcf71bb644526c77542e33db168285ed5dde749bb",
+          "support_sha256": "2a2a6fe18ef2e9e1bc77c40ab09dcdc3375297372b01bb7820c69ecd6a3f58d8"
+        }
+      ],
+      "opening": [
+        2,
+        10,
+        10
+      ],
+      "opening_path": "rank",
+      "diagnosis": "A repeated policy link did not identify the requested surrounding links.",
+      "admission": 25,
+      "before_dedup": 10,
+      "after_dedup": 10,
+      "screened_matches": 1,
+      "final": [
+        2,
+        3,
+        3
+      ]
+    },
+    "identity-advisory-native-hi": {
+      "form": "native-hi",
+      "authority": "NTA_JEE",
+      "references": [
+        {
+          "version": "2d071165d7a0a01a24aac7e602989b6db8228ae990a41b1c993f72b6156971c7",
+          "support_sha256": "83827d9432722c2b94dd4bdb9400b6b0922f6f8b6b77a91ef93f0876d50555b8"
+        }
+      ],
+      "opening": [
+        2,
+        2,
+        2
+      ],
+      "opening_path": "hit",
+      "original_only": [
+        2,
+        14,
+        14
+      ],
+      "translation_only": [
+        1,
+        1,
+        1
+      ],
+      "raw_lanes": [
+        [
+          0,
+          79
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "hin_Deva",
+      "live_translated": true,
+      "live_lexical": true,
+      "final": [
+        2,
+        2,
+        2
+      ]
+    },
+    "identity-advisory-roman-mr": {
+      "form": "roman-mr",
+      "authority": "NTA_JEE",
+      "references": [
+        {
+          "version": "2d071165d7a0a01a24aac7e602989b6db8228ae990a41b1c993f72b6156971c7",
+          "support_sha256": "83827d9432722c2b94dd4bdb9400b6b0922f6f8b6b77a91ef93f0876d50555b8"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "exam-city-abroad-native-mr": {
+      "form": "native-mr",
+      "authority": "NTA_JEE",
+      "references": [
+        {
+          "version": "3cabb2fbdcb67b32998564bb06ec952b5f1c7bc7ed67a0963295f55a50466bec",
+          "support_sha256": "c6be626d5a6b8fe595bb07cc63bb6263ae1c965dd4c61077e29499a0641a39a3"
+        }
+      ],
+      "opening": [
+        2,
+        2,
+        2
+      ],
+      "opening_path": "hit",
+      "original_only": [
+        3,
+        109,
+        0
+      ],
+      "translation_only": [
+        1,
+        1,
+        1
+      ],
+      "raw_lanes": [
+        [
+          0,
+          98
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "mar_Deva",
+      "live_translated": true,
+      "live_lexical": true,
+      "final": [
+        2,
+        2,
+        2
+      ]
+    },
+    "exam-city-abroad-mixed-hi": {
+      "form": "mixed-hi",
+      "authority": "NTA_JEE",
+      "references": [
+        {
+          "version": "3cabb2fbdcb67b32998564bb06ec952b5f1c7bc7ed67a0963295f55a50466bec",
+          "support_sha256": "c6be626d5a6b8fe595bb07cc63bb6263ae1c965dd4c61077e29499a0641a39a3"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "documents-issue-year-roman-hi": {
+      "form": "roman-hi",
+      "authority": "NTA_JEE",
+      "references": [
+        {
+          "version": "6401fa64326727bb34f671b88530c4277d38dd6ef0de963c251f3be1be285c2a",
+          "support_sha256": "ebe11e6113c891d0fc9524023e5039f99ad1e97e972e45968ec57f97b59bd201"
+        }
+      ],
+      "opening": [
+        3,
+        37,
+        0
+      ],
+      "opening_path": "budget",
+      "diagnosis": "The publication year belongs to the specified application notice, distinct from the session year.",
+      "admission": 38,
+      "before_dedup": 37,
+      "after_dedup": 37,
+      "screened_matches": 1,
+      "final": [
+        3,
+        3,
+        3
+      ]
+    },
+    "documents-issue-year-mixed-mr": {
+      "form": "mixed-mr",
+      "authority": "NTA_JEE",
+      "references": [
+        {
+          "version": "6401fa64326727bb34f671b88530c4277d38dd6ef0de963c251f3be1be285c2a",
+          "support_sha256": "ebe11e6113c891d0fc9524023e5039f99ad1e97e972e45968ec57f97b59bd201"
+        }
+      ],
+      "opening": [
+        1,
+        2,
+        2
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        2,
+        2
+      ]
+    },
+    "architecture-scores-roman-mr": {
+      "form": "roman-mr",
+      "authority": "NTA_JEE",
+      "references": [
+        {
+          "version": "83fbdd607c27a518b9982dc6648743520e842a7ff10932ef3892cc3930a552b2",
+          "support_sha256": "fdc401bf499709ec0191c354677b5ddedefc868af83a67edfe8b92bb5193722a"
+        }
+      ],
+      "opening": [
+        3,
+        11,
+        11
+      ],
+      "opening_path": "rank",
+      "diagnosis": "Generic score announcements outranked the declaration linking two papers to programmes.",
+      "admission": 16,
+      "before_dedup": 11,
+      "after_dedup": 11,
+      "screened_matches": 2,
+      "final": [
+        3,
+        4,
+        4
+      ]
+    },
+    "architecture-scores-english": {
+      "form": "english",
+      "authority": "NTA_JEE",
+      "references": [
+        {
+          "version": "83fbdd607c27a518b9982dc6648743520e842a7ff10932ef3892cc3930a552b2",
+          "support_sha256": "fdc401bf499709ec0191c354677b5ddedefc868af83a67edfe8b92bb5193722a"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "hit",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "me-development-mixed-hi": {
+      "form": "mixed-hi",
+      "authority": "MAHA_FRA",
+      "references": [
+        {
+          "version": "bc4773fc32bc7b6d329e7d69b12748de7122bb3a16e9429dca7c669c4fd7c453",
+          "support_sha256": "cbb41183ad91520fbc7a56c2d8d721d699a5346aec00a511c0d57b6b8e468c2f"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "exact_row",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "me-development-native-hi": {
+      "form": "native-hi",
+      "authority": "MAHA_FRA",
+      "references": [
+        {
+          "version": "bc4773fc32bc7b6d329e7d69b12748de7122bb3a16e9429dca7c669c4fd7c453",
+          "support_sha256": "cbb41183ad91520fbc7a56c2d8d721d699a5346aec00a511c0d57b6b8e468c2f"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "exact_row",
+      "original_only": [
+        1,
+        1,
+        1
+      ],
+      "translation_only": [
+        0,
+        0,
+        0
+      ],
+      "raw_lanes": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "mar_Deva",
+      "live_translated": null,
+      "live_lexical": null,
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "engineering-sanction-mixed-mr": {
+      "form": "mixed-mr",
+      "authority": "MAHA_FRA",
+      "references": [
+        {
+          "version": "d1955c996a92561300eb90645d5a8b9c2cff126bdd5a58c3848bde304dbfb49b",
+          "support_sha256": "9e62465ca704495065a4ac77b1a7eec981b02e55bca22e6b28decc69277df45e"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "exact_row",
+      "final": [
+        1,
+        1,
+        1
+      ]
+    },
+    "engineering-sanction-native-mr": {
+      "form": "native-mr",
+      "authority": "MAHA_FRA",
+      "references": [
+        {
+          "version": "d1955c996a92561300eb90645d5a8b9c2cff126bdd5a58c3848bde304dbfb49b",
+          "support_sha256": "9e62465ca704495065a4ac77b1a7eec981b02e55bca22e6b28decc69277df45e"
+        }
+      ],
+      "opening": [
+        1,
+        1,
+        1
+      ],
+      "opening_path": "exact_row",
+      "original_only": [
+        1,
+        1,
+        1
+      ],
+      "translation_only": [
+        1,
+        1,
+        1
+      ],
+      "raw_lanes": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "previous_validator": true,
+      "numeric_identity": true,
+      "detected": "mar_Deva",
+      "live_translated": null,
+      "live_lexical": null,
+      "final": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "steps": [
+    {
+      "step": "package-42a91856a3",
+      "change": "Field slots and section links",
+      "selector": "42a91856a3f36483a1ad8c2e299ea158fedf865a4434b8baa562a27aed0942a5",
+      "membership": "ed9e5c8f1fa9235dc9218931e6f7bc3e02e0a6fd97eac1cbf48d7880b21fb185",
+      "scores": [
+        64,
+        58,
+        67,
+        66,
+        42
+      ],
+      "native": {
+        "native-hi": 6,
+        "native-mr": 6
+      },
+      "delta": {
+        "document30": {
+          "gain": [],
+          "loss": []
+        },
+        "document5": {
+          "gain": [],
+          "loss": []
+        },
+        "pool": {
+          "gain": [
+            "naac-review-native-mr",
+            "border-domicile-native-hi",
+            "senior-merit-native-mr",
+            "sbc-course-limit-native-hi"
+          ],
+          "loss": []
+        },
+        "package": {
+          "gain": [
+            "naac-review-native-mr",
+            "research-workshop-native-mr",
+            "question-options-native-hi",
+            "law-publication-native-mr",
+            "hotel-bachelors-native-hi",
+            "hotel-masters-mixed-hi",
+            "ews-definition-roman-hi",
+            "ews-definition-mixed-mr",
+            "border-domicile-native-hi",
+            "senior-merit-native-mr",
+            "sbc-course-limit-native-hi",
+            "nta-founder-mixed-mr",
+            "documents-issue-year-roman-hi"
+          ],
+          "loss": []
+        },
+        "passage5": {
+          "gain": [],
+          "loss": []
+        },
+        "native-hi": {
+          "gain": [],
+          "loss": []
+        },
+        "native-mr": {
+          "gain": [],
+          "loss": []
+        }
+      },
+      "ranks": [
+        [
+          0,
+          319,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          6
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          7,
+          7
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          30,
+          7,
+          7
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          8,
+          7,
+          7
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          6,
+          6
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          2,
+          8,
+          8
+        ],
+        [
+          1,
+          9,
+          9
+        ],
+        [
+          1,
+          10,
+          10
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          6,
+          6
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ],
+        [
+          0,
+          8,
+          8
+        ],
+        [
+          3,
+          7,
+          7
+        ],
+        [
+          13,
+          6,
+          6
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          6,
+          9,
+          9
+        ],
+        [
+          13,
+          7,
+          7
+        ],
+        [
+          2,
+          6,
+          6
+        ],
+        [
+          3,
+          6,
+          6
+        ],
+        [
+          2,
+          6,
+          6
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          6,
+          6
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          7,
+          7
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "step": "package-95c190d87f",
+      "change": "Institution-level section preference",
+      "selector": "95c190d87f03e7793d893b6aeb71e2ba473930cbb5a935089b0a849f6f302d70",
+      "membership": "69f055d7b532df9e353152e6124f5a004c5c18a5475fa19e3ce8f6326a6f89fa",
+      "scores": [
+        64,
+        58,
+        68,
+        68,
+        42
+      ],
+      "native": {
+        "native-hi": 6,
+        "native-mr": 6
+      },
+      "delta": {
+        "document30": {
+          "gain": [],
+          "loss": []
+        },
+        "document5": {
+          "gain": [],
+          "loss": []
+        },
+        "pool": {
+          "gain": [
+            "institution-mission-roman-hi"
+          ],
+          "loss": []
+        },
+        "package": {
+          "gain": [
+            "institution-mission-english",
+            "institution-mission-roman-hi"
+          ],
+          "loss": []
+        },
+        "passage5": {
+          "gain": [],
+          "loss": []
+        },
+        "native-hi": {
+          "gain": [],
+          "loss": []
+        },
+        "native-mr": {
+          "gain": [],
+          "loss": []
+        }
+      },
+      "ranks": [
+        [
+          0,
+          7,
+          7
+        ],
+        [
+          0,
+          6,
+          6
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          6
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          7,
+          7
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          30,
+          7,
+          7
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          8,
+          7,
+          7
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          6,
+          6
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          2,
+          8,
+          8
+        ],
+        [
+          1,
+          9,
+          9
+        ],
+        [
+          1,
+          10,
+          10
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          6,
+          6
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ],
+        [
+          0,
+          8,
+          8
+        ],
+        [
+          3,
+          7,
+          7
+        ],
+        [
+          13,
+          6,
+          6
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          6,
+          9,
+          9
+        ],
+        [
+          13,
+          7,
+          7
+        ],
+        [
+          2,
+          6,
+          6
+        ],
+        [
+          3,
+          6,
+          6
+        ],
+        [
+          2,
+          6,
+          6
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          6,
+          6
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          7,
+          7
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "step": "order-bc99a895d0",
+      "change": "Local clause ordering",
+      "selector": "bc99a895d0d815e1aabc4ae68ec34b3392530a3ab54343576ebe81b8560da308",
+      "membership": "69f055d7b532df9e353152e6124f5a004c5c18a5475fa19e3ce8f6326a6f89fa",
+      "scores": [
+        64,
+        58,
+        68,
+        68,
+        63
+      ],
+      "native": {
+        "native-hi": 6,
+        "native-mr": 6
+      },
+      "delta": {
+        "document30": {
+          "gain": [],
+          "loss": []
+        },
+        "document5": {
+          "gain": [],
+          "loss": []
+        },
+        "pool": {
+          "gain": [],
+          "loss": []
+        },
+        "package": {
+          "gain": [],
+          "loss": []
+        },
+        "passage5": {
+          "gain": [
+            "institution-mission-english",
+            "institution-mission-roman-hi",
+            "naac-review-native-mr",
+            "aircraft-design-roman-mr",
+            "research-workshop-mixed-mr",
+            "research-workshop-native-mr",
+            "question-options-mixed-hi",
+            "question-options-native-hi",
+            "law-publication-native-mr",
+            "hotel-bachelors-native-hi",
+            "hotel-masters-native-mr",
+            "hotel-masters-mixed-hi",
+            "ews-definition-roman-hi",
+            "ews-definition-mixed-mr",
+            "speech-programme-native-hi",
+            "border-domicile-native-hi",
+            "senior-merit-native-mr",
+            "scheduled-caste-freeship-roman-mr",
+            "nta-founder-mixed-mr",
+            "nta-founder-native-mr",
+            "site-policy-english",
+            "site-policy-roman-hi",
+            "documents-issue-year-roman-hi",
+            "architecture-scores-roman-mr"
+          ],
+          "loss": [
+            "craftsman-stipend-english",
+            "craftsman-stipend-roman-hi",
+            "hosteller-benefit-roman-hi"
+          ]
+        },
+        "native-hi": {
+          "gain": [],
+          "loss": []
+        },
+        "native-mr": {
+          "gain": [],
+          "loss": []
+        }
+      },
+      "ranks": [
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          30,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          6,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          8,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          2,
+          5,
+          5
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          4,
+          7,
+          7
+        ],
+        [
+          0,
+          5,
+          5
+        ],
+        [
+          3,
+          7,
+          7
+        ],
+        [
+          13,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          6,
+          9,
+          9
+        ],
+        [
+          13,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "step": "order-85758e7ac2",
+      "change": "Condition and periodicity matching",
+      "selector": "85758e7ac213799d9cf94c50db2dfe9045fb376a5ec61f1958d8cbe93f611c22",
+      "membership": "69f055d7b532df9e353152e6124f5a004c5c18a5475fa19e3ce8f6326a6f89fa",
+      "scores": [
+        64,
+        58,
+        68,
+        68,
+        65
+      ],
+      "native": {
+        "native-hi": 6,
+        "native-mr": 6
+      },
+      "delta": {
+        "document30": {
+          "gain": [],
+          "loss": []
+        },
+        "document5": {
+          "gain": [],
+          "loss": []
+        },
+        "pool": {
+          "gain": [],
+          "loss": []
+        },
+        "package": {
+          "gain": [],
+          "loss": []
+        },
+        "passage5": {
+          "gain": [
+            "border-domicile-roman-mr",
+            "sbc-course-limit-native-hi"
+          ],
+          "loss": []
+        },
+        "native-hi": {
+          "gain": [],
+          "loss": []
+        },
+        "native-mr": {
+          "gain": [],
+          "loss": []
+        }
+      },
+      "ranks": [
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          30,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          6,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          8,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          2,
+          5,
+          5
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          4,
+          6,
+          6
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          13,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          6,
+          3,
+          3
+        ],
+        [
+          13,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "step": "order-fe53547e16",
+      "change": "Keep anchors for weak cues and supported periods",
+      "selector": "fe53547e16b35032d17af865aabf031e6c7228ce916c91014c8655072c275e8c",
+      "membership": "69f055d7b532df9e353152e6124f5a004c5c18a5475fa19e3ce8f6326a6f89fa",
+      "scores": [
+        64,
+        58,
+        68,
+        68,
+        68
+      ],
+      "native": {
+        "native-hi": 6,
+        "native-mr": 6
+      },
+      "delta": {
+        "document30": {
+          "gain": [],
+          "loss": []
+        },
+        "document5": {
+          "gain": [],
+          "loss": []
+        },
+        "pool": {
+          "gain": [],
+          "loss": []
+        },
+        "package": {
+          "gain": [],
+          "loss": []
+        },
+        "passage5": {
+          "gain": [
+            "craftsman-stipend-english",
+            "craftsman-stipend-roman-hi",
+            "hosteller-benefit-roman-hi"
+          ],
+          "loss": []
+        },
+        "native-hi": {
+          "gain": [],
+          "loss": []
+        },
+        "native-mr": {
+          "gain": [],
+          "loss": []
+        }
+      },
+      "ranks": [
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          30,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          6,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          8,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          2,
+          5,
+          5
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          13,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          6,
+          3,
+          3
+        ],
+        [
+          13,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "step": "combined-fe53547e16",
+      "change": "Native document corroboration",
+      "selector": "fe53547e16b35032d17af865aabf031e6c7228ce916c91014c8655072c275e8c",
+      "membership": "69f055d7b532df9e353152e6124f5a004c5c18a5475fa19e3ce8f6326a6f89fa",
+      "scores": [
+        66,
+        65,
+        68,
+        68,
+        68
+      ],
+      "native": {
+        "native-hi": 9,
+        "native-mr": 10
+      },
+      "delta": {
+        "document30": {
+          "gain": [
+            "naac-review-native-mr",
+            "border-domicile-native-hi"
+          ],
+          "loss": []
+        },
+        "document5": {
+          "gain": [
+            "naac-review-native-mr",
+            "research-workshop-native-mr",
+            "question-options-native-hi",
+            "law-publication-native-mr",
+            "border-domicile-native-hi",
+            "senior-merit-native-mr",
+            "sbc-course-limit-native-hi"
+          ],
+          "loss": []
+        },
+        "pool": {
+          "gain": [],
+          "loss": []
+        },
+        "package": {
+          "gain": [],
+          "loss": []
+        },
+        "passage5": {
+          "gain": [],
+          "loss": []
+        },
+        "native-hi": {
+          "gain": [
+            "question-options-native-hi",
+            "border-domicile-native-hi",
+            "sbc-course-limit-native-hi"
+          ],
+          "loss": []
+        },
+        "native-mr": {
+          "gain": [
+            "naac-review-native-mr",
+            "research-workshop-native-mr",
+            "law-publication-native-mr",
+            "senior-merit-native-mr"
+          ],
+          "loss": []
+        }
+      },
+      "ranks": [
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          5,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          2,
+          5,
+          5
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          13,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "step": "combined-6ca8299bd1",
+      "change": "Protect dated references and first five windows",
+      "selector": "6ca8299bd1e0b0928fdd582550494ba6863789d6de13fdc86189838302566be5",
+      "membership": "69f055d7b532df9e353152e6124f5a004c5c18a5475fa19e3ce8f6326a6f89fa",
+      "scores": [
+        66,
+        65,
+        68,
+        68,
+        68
+      ],
+      "native": {
+        "native-hi": 9,
+        "native-mr": 10
+      },
+      "delta": {
+        "document30": {
+          "gain": [],
+          "loss": []
+        },
+        "document5": {
+          "gain": [],
+          "loss": []
+        },
+        "pool": {
+          "gain": [],
+          "loss": []
+        },
+        "package": {
+          "gain": [],
+          "loss": []
+        },
+        "passage5": {
+          "gain": [],
+          "loss": []
+        },
+        "native-hi": {
+          "gain": [],
+          "loss": []
+        },
+        "native-mr": {
+          "gain": [],
+          "loss": []
+        }
+      },
+      "ranks": [
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          5,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          2,
+          5,
+          5
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          13,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "step": "combined-5c50750057",
+      "change": "Require body and title signals, fix token boundary",
+      "selector": "5c507500576e65626f1632690cc51efe7f9a0376b19ecf1483b13d21772bcbb8",
+      "membership": "69f055d7b532df9e353152e6124f5a004c5c18a5475fa19e3ce8f6326a6f89fa",
+      "scores": [
+        66,
+        65,
+        68,
+        68,
+        68
+      ],
+      "native": {
+        "native-hi": 9,
+        "native-mr": 10
+      },
+      "delta": {
+        "document30": {
+          "gain": [],
+          "loss": []
+        },
+        "document5": {
+          "gain": [],
+          "loss": []
+        },
+        "pool": {
+          "gain": [],
+          "loss": []
+        },
+        "package": {
+          "gain": [],
+          "loss": []
+        },
+        "passage5": {
+          "gain": [],
+          "loss": []
+        },
+        "native-hi": {
+          "gain": [],
+          "loss": []
+        },
+        "native-mr": {
+          "gain": [],
+          "loss": []
+        }
+      },
+      "ranks": [
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          5,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          2,
+          5,
+          5
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          13,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "step": "combined-904275df44",
+      "change": "Require shared title and clause terms or scheme context",
+      "selector": "904275df4462285c13b00717f4fa5d6edfef7451afed0c1ca3756bcdf17a08f8",
+      "membership": "69f055d7b532df9e353152e6124f5a004c5c18a5475fa19e3ce8f6326a6f89fa",
+      "scores": [
+        66,
+        65,
+        68,
+        68,
+        68
+      ],
+      "native": {
+        "native-hi": 9,
+        "native-mr": 10
+      },
+      "delta": {
+        "document30": {
+          "gain": [],
+          "loss": []
+        },
+        "document5": {
+          "gain": [],
+          "loss": []
+        },
+        "pool": {
+          "gain": [],
+          "loss": []
+        },
+        "package": {
+          "gain": [],
+          "loss": []
+        },
+        "passage5": {
+          "gain": [],
+          "loss": []
+        },
+        "native-hi": {
+          "gain": [],
+          "loss": []
+        },
+        "native-mr": {
+          "gain": [],
+          "loss": []
+        }
+      },
+      "ranks": [
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          5,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          2,
+          5,
+          5
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          13,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "first_live": {
+    "score": [
+      66,
+      64,
+      68,
+      68,
+      68
+    ],
+    "delta_vs_cached": {
+      "document30": {
+        "gain": [],
+        "loss": []
+      },
+      "document5": {
+        "gain": [],
+        "loss": [
+          "question-options-native-hi"
+        ]
+      },
+      "pool": {
+        "gain": [],
+        "loss": []
+      },
+      "package": {
+        "gain": [],
+        "loss": []
+      },
+      "passage5": {
+        "gain": [],
+        "loss": []
+      },
+      "native-hi": {
+        "gain": [],
+        "loss": [
+          "question-options-native-hi"
+        ]
+      },
+      "native-mr": {
+        "gain": [],
+        "loss": []
+      }
+    },
+    "changed_ranks": [
+      "question-options-native-hi"
+    ]
+  },
+  "second_live": {
+    "selector": "5739d5979c05f8993e9034f6f5c25b6ebcd5618ad3641cca6d28709c7711719a",
+    "totals": [
+      66,
+      64,
+      68,
+      68,
+      68
+    ],
+    "delta_vs_first_live": {
+      "document30": {
+        "gain": [],
+        "loss": []
+      },
+      "document5": {
+        "gain": [],
+        "loss": []
+      },
+      "pool": {
+        "gain": [],
+        "loss": []
+      },
+      "package": {
+        "gain": [],
+        "loss": []
+      },
+      "passage5": {
+        "gain": [],
+        "loss": []
+      },
+      "native-hi": {
+        "gain": [],
+        "loss": []
+      },
+      "native-mr": {
+        "gain": [],
+        "loss": []
+      }
+    }
+  },
+  "fresh_confirmation": {
+    "selector": "fdb397f69da30c440132bf5a4017f403b47f8bf4586f844f20c91cfaba7fa205",
+    "scores": [
+      66,
+      65,
+      68,
+      68,
+      68
+    ],
+    "delta_vs_first_live": {
+      "document30": {
+        "gain": [],
+        "loss": []
+      },
+      "document5": {
+        "gain": [
+          "question-options-native-hi"
+        ],
+        "loss": []
+      },
+      "pool": {
+        "gain": [],
+        "loss": []
+      },
+      "package": {
+        "gain": [],
+        "loss": []
+      },
+      "passage5": {
+        "gain": [],
+        "loss": []
+      },
+      "native-hi": {
+        "gain": [
+          "question-options-native-hi"
+        ],
+        "loss": []
+      },
+      "native-mr": {
+        "gain": [],
+        "loss": []
+      }
+    },
+    "delta_vs_opening": {
+      "document30": {
+        "gain": [
+          "naac-review-native-mr",
+          "border-domicile-native-hi"
+        ],
+        "loss": []
+      },
+      "document5": {
+        "gain": [
+          "naac-review-native-mr",
+          "research-workshop-native-mr",
+          "question-options-native-hi",
+          "law-publication-native-mr",
+          "border-domicile-native-hi",
+          "senior-merit-native-mr",
+          "sbc-course-limit-native-hi"
+        ],
+        "loss": []
+      },
+      "pool": {
+        "gain": [
+          "institution-mission-roman-hi",
+          "naac-review-native-mr",
+          "border-domicile-native-hi",
+          "senior-merit-native-mr",
+          "sbc-course-limit-native-hi"
+        ],
+        "loss": []
+      },
+      "package": {
+        "gain": [
+          "institution-mission-english",
+          "institution-mission-roman-hi",
+          "naac-review-native-mr",
+          "research-workshop-native-mr",
+          "question-options-native-hi",
+          "law-publication-native-mr",
+          "hotel-bachelors-native-hi",
+          "hotel-masters-mixed-hi",
+          "ews-definition-roman-hi",
+          "ews-definition-mixed-mr",
+          "border-domicile-native-hi",
+          "senior-merit-native-mr",
+          "sbc-course-limit-native-hi",
+          "nta-founder-mixed-mr",
+          "documents-issue-year-roman-hi"
+        ],
+        "loss": []
+      },
+      "passage5": {
+        "gain": [
+          "institution-mission-english",
+          "institution-mission-roman-hi",
+          "naac-review-native-mr",
+          "aircraft-design-roman-mr",
+          "research-workshop-mixed-mr",
+          "research-workshop-native-mr",
+          "question-options-mixed-hi",
+          "question-options-native-hi",
+          "law-publication-native-mr",
+          "hotel-bachelors-native-hi",
+          "hotel-masters-native-mr",
+          "hotel-masters-mixed-hi",
+          "ews-definition-roman-hi",
+          "ews-definition-mixed-mr",
+          "speech-programme-native-hi",
+          "border-domicile-native-hi",
+          "border-domicile-roman-mr",
+          "senior-merit-native-mr",
+          "scheduled-caste-freeship-roman-mr",
+          "sbc-course-limit-native-hi",
+          "nta-founder-mixed-mr",
+          "nta-founder-native-mr",
+          "site-policy-english",
+          "site-policy-roman-hi",
+          "documents-issue-year-roman-hi",
+          "architecture-scores-roman-mr"
+        ],
+        "loss": []
+      },
+      "native-hi": {
+        "gain": [
+          "question-options-native-hi",
+          "border-domicile-native-hi",
+          "sbc-course-limit-native-hi"
+        ],
+        "loss": []
+      },
+      "native-mr": {
+        "gain": [
+          "naac-review-native-mr",
+          "research-workshop-native-mr",
+          "law-publication-native-mr",
+          "senior-merit-native-mr"
+        ],
+        "loss": []
+      }
+    },
+    "same_candidates_as_first_live": true
+  },
+  "comparisons": {
+    "latest": {
+      "first": [
+        64,
+        58,
+        63,
+        53,
+        42
+      ],
+      "last": [
+        66,
+        65,
+        68,
+        68,
+        68
+      ],
+      "delta": {
+        "document30": {
+          "gain": [
+            "naac-review-native-mr",
+            "border-domicile-native-hi"
+          ],
+          "loss": []
+        },
+        "document5": {
+          "gain": [
+            "naac-review-native-mr",
+            "research-workshop-native-mr",
+            "question-options-native-hi",
+            "law-publication-native-mr",
+            "border-domicile-native-hi",
+            "senior-merit-native-mr",
+            "sbc-course-limit-native-hi"
+          ],
+          "loss": []
+        },
+        "pool": {
+          "gain": [
+            "institution-mission-roman-hi",
+            "naac-review-native-mr",
+            "border-domicile-native-hi",
+            "senior-merit-native-mr",
+            "sbc-course-limit-native-hi"
+          ],
+          "loss": []
+        },
+        "package": {
+          "gain": [
+            "institution-mission-english",
+            "institution-mission-roman-hi",
+            "naac-review-native-mr",
+            "research-workshop-native-mr",
+            "question-options-native-hi",
+            "law-publication-native-mr",
+            "hotel-bachelors-native-hi",
+            "hotel-masters-mixed-hi",
+            "ews-definition-roman-hi",
+            "ews-definition-mixed-mr",
+            "border-domicile-native-hi",
+            "senior-merit-native-mr",
+            "sbc-course-limit-native-hi",
+            "nta-founder-mixed-mr",
+            "documents-issue-year-roman-hi"
+          ],
+          "loss": []
+        },
+        "passage5": {
+          "gain": [
+            "institution-mission-english",
+            "institution-mission-roman-hi",
+            "naac-review-native-mr",
+            "aircraft-design-roman-mr",
+            "research-workshop-mixed-mr",
+            "research-workshop-native-mr",
+            "question-options-mixed-hi",
+            "question-options-native-hi",
+            "law-publication-native-mr",
+            "hotel-bachelors-native-hi",
+            "hotel-masters-native-mr",
+            "hotel-masters-mixed-hi",
+            "ews-definition-roman-hi",
+            "ews-definition-mixed-mr",
+            "speech-programme-native-hi",
+            "border-domicile-native-hi",
+            "border-domicile-roman-mr",
+            "senior-merit-native-mr",
+            "scheduled-caste-freeship-roman-mr",
+            "sbc-course-limit-native-hi",
+            "nta-founder-mixed-mr",
+            "nta-founder-native-mr",
+            "site-policy-english",
+            "site-policy-roman-hi",
+            "documents-issue-year-roman-hi",
+            "architecture-scores-roman-mr"
+          ],
+          "loss": []
+        }
+      }
+    },
+    "confirmation": {
+      "first": [
+        67,
+        66,
+        68,
+        67,
+        64
+      ],
+      "last": [
+        67,
+        66,
+        68,
+        67,
+        64
+      ],
+      "delta": {
+        "document30": {
+          "gain": [],
+          "loss": []
+        },
+        "document5": {
+          "gain": [],
+          "loss": []
+        },
+        "pool": {
+          "gain": [],
+          "loss": []
+        },
+        "package": {
+          "gain": [],
+          "loss": []
+        },
+        "passage5": {
+          "gain": [],
+          "loss": []
+        }
+      }
+    },
+    "older": {
+      "first": [
+        70,
+        67,
+        69,
+        69,
+        64
+      ],
+      "last": [
+        70,
+        67,
+        69,
+        69,
+        64
+      ],
+      "delta": {
+        "document30": {
+          "gain": [],
+          "loss": []
+        },
+        "document5": {
+          "gain": [],
+          "loss": []
+        },
+        "pool": {
+          "gain": [],
+          "loss": []
+        },
+        "package": {
+          "gain": [],
+          "loss": []
+        },
+        "passage5": {
+          "gain": [],
+          "loss": []
+        }
+      }
+    },
+    "pilot": {
+      "first": [
+        41,
+        40,
+        40,
+        40,
+        39
+      ],
+      "last": [
+        41,
+        40,
+        40,
+        40,
+        39
+      ],
+      "delta": {
+        "document30": {
+          "gain": [],
+          "loss": []
+        },
+        "document5": {
+          "gain": [],
+          "loss": []
+        },
+        "pool": {
+          "gain": [],
+          "loss": []
+        },
+        "package": {
+          "gain": [],
+          "loss": []
+        },
+        "passage5": {
+          "gain": [],
+          "loss": []
+        }
+      }
+    },
+    "probe": {
+      "first": [
+        12,
+        11,
+        13,
+        9,
+        8
+      ],
+      "last": [
+        12,
+        11,
+        13,
+        10,
+        7
+      ],
+      "delta": {
+        "document30": {
+          "gain": [],
+          "loss": []
+        },
+        "document5": {
+          "gain": [],
+          "loss": []
+        },
+        "pool": {
+          "gain": [],
+          "loss": []
+        },
+        "package": {
+          "gain": [
+            "unused-10"
+          ],
+          "loss": []
+        },
+        "passage5": {
+          "gain": [],
+          "loss": [
+            "unused-04"
+          ]
+        }
+      }
+    },
+    "new": {
+      "first": [
+        13,
+        10,
+        13,
+        9,
+        5
+      ],
+      "last": [
+        13,
+        10,
+        13,
+        8,
+        4
+      ],
+      "delta": {
+        "document30": {
+          "gain": [],
+          "loss": []
+        },
+        "document5": {
+          "gain": [],
+          "loss": []
+        },
+        "pool": {
+          "gain": [],
+          "loss": []
+        },
+        "package": {
+          "gain": [],
+          "loss": [
+            "clause-08"
+          ]
+        },
+        "passage5": {
+          "gain": [],
+          "loss": [
+            "clause-06"
+          ]
+        }
+      }
+    }
+  }
+}
