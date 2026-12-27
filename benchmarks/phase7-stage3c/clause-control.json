@@ -1,0 +1,3883 @@
+{
+  "total": {
+    "doc30": 67,
+    "doc5": 66,
+    "package": 67,
+    "p1": 39,
+    "p5": 64,
+    "cases": 70,
+    "pool": 68,
+    "privacy": 0,
+    "source_conflicts": 0
+  },
+  "authority": {
+    "MAHADBT": {
+      "doc30": 14,
+      "doc5": 13,
+      "package": 14,
+      "p1": 2,
+      "p5": 13,
+      "cases": 14,
+      "pool": 14,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "MAHA_CET": {
+      "doc30": 16,
+      "doc5": 16,
+      "package": 16,
+      "p1": 12,
+      "p5": 16,
+      "cases": 16,
+      "pool": 16,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "MAHA_FRA": {
+      "doc30": 4,
+      "doc5": 4,
+      "package": 4,
+      "p1": 4,
+      "p5": 4,
+      "cases": 4,
+      "pool": 4,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "MMCOE": {
+      "doc30": 29,
+      "doc5": 29,
+      "package": 29,
+      "p1": 18,
+      "p5": 27,
+      "cases": 32,
+      "pool": 30,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "NTA_JEE": {
+      "doc30": 4,
+      "doc5": 4,
+      "package": 4,
+      "p1": 3,
+      "p5": 4,
+      "cases": 4,
+      "pool": 4,
+      "privacy": 0,
+      "source_conflicts": 0
+    }
+  },
+  "form": {
+    "english": {
+      "doc30": 10,
+      "doc5": 10,
+      "package": 10,
+      "p1": 7,
+      "p5": 10,
+      "cases": 10,
+      "pool": 10,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "mixed-hi": {
+      "doc30": 10,
+      "doc5": 10,
+      "package": 10,
+      "p1": 9,
+      "p5": 10,
+      "cases": 10,
+      "pool": 10,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "mixed-mr": {
+      "doc30": 9,
+      "doc5": 9,
+      "package": 9,
+      "p1": 7,
+      "p5": 9,
+      "cases": 10,
+      "pool": 9,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "native-hi": {
+      "doc30": 9,
+      "doc5": 8,
+      "package": 9,
+      "p1": 1,
+      "p5": 8,
+      "cases": 10,
+      "pool": 10,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "native-mr": {
+      "doc30": 10,
+      "doc5": 10,
+      "package": 10,
+      "p1": 3,
+      "p5": 8,
+      "cases": 10,
+      "pool": 10,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "roman-hi": {
+      "doc30": 9,
+      "doc5": 9,
+      "package": 9,
+      "p1": 6,
+      "p5": 9,
+      "cases": 10,
+      "pool": 9,
+      "privacy": 0,
+      "source_conflicts": 0
+    },
+    "roman-mr": {
+      "doc30": 10,
+      "doc5": 10,
+      "package": 10,
+      "p1": 6,
+      "p5": 10,
+      "cases": 10,
+      "pool": 10,
+      "privacy": 0,
+      "source_conflicts": 0
+    }
+  },
+  "gates": {
+    "doc30": true,
+    "doc5": true,
+    "package": true,
+    "p5": true,
+    "each_form_doc5": false,
+    "scope_and_privacy": true,
+    "no_errors": true,
+    "pool": true
+  },
+  "ms": {
+    "median": 395.87,
+    "p95": 1635.41
+  },
+  "rows": [
+    {
+      "id": "compute-rig-english",
+      "authority": "MMCOE",
+      "form": "english",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 281.66,
+      "client_cpu_ms": 359.38,
+      "trace": {
+        "decision": "clauses",
+        "pool": 256,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          38.48,
+          1,
+          7,
+          3,
+          2.28,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 256,
+        "size": 24
+      }
+    },
+    {
+      "id": "compute-rig-roman-hi",
+      "authority": "MMCOE",
+      "form": "roman-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 229.6,
+      "client_cpu_ms": 328.12,
+      "trace": {
+        "decision": "clauses",
+        "pool": 288,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          32.74,
+          1,
+          8,
+          1,
+          2.28,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 288,
+        "size": 24
+      }
+    },
+    {
+      "id": "power-lab-native-hi",
+      "authority": "MMCOE",
+      "form": "native-hi",
+      "document_rank": 2,
+      "passage_rank": 2,
+      "pool_rank": 2,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1178.82,
+      "client_cpu_ms": 1515.62,
+      "trace": {
+        "decision": "clauses",
+        "pool": 636,
+        "translated": true,
+        "lexical": true
+      },
+      "path": {
+        "original": 2,
+        "alternate": 1,
+        "siblings": 0,
+        "admitted": 2,
+        "ordered": 2,
+        "unique": 2,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          36.27,
+          2,
+          7,
+          2,
+          5.9,
+          1,
+          true
+        ],
+        "above": [
+          [
+            35.5,
+            1,
+            6,
+            2,
+            6.0,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 636,
+        "size": 24
+      }
+    },
+    {
+      "id": "power-lab-roman-mr",
+      "authority": "MMCOE",
+      "form": "roman-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 282.02,
+      "client_cpu_ms": 406.25,
+      "trace": {
+        "decision": "clauses",
+        "pool": 881,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          26.95,
+          1,
+          5,
+          0,
+          5.9,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 881,
+        "size": 24
+      }
+    },
+    {
+      "id": "placement-objective-native-mr",
+      "authority": "MMCOE",
+      "form": "native-mr",
+      "document_rank": 5,
+      "passage_rank": 10,
+      "pool_rank": 10,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1983.36,
+      "client_cpu_ms": 2765.62,
+      "trace": {
+        "decision": "clauses",
+        "pool": 1004,
+        "translated": true,
+        "lexical": true
+      },
+      "path": {
+        "original": 13,
+        "alternate": 6,
+        "siblings": 0,
+        "admitted": 12,
+        "ordered": 10,
+        "unique": 10,
+        "eligible": 1,
+        "end": "rank",
+        "support": [
+          21.12,
+          12,
+          6,
+          2,
+          0.0,
+          1,
+          true
+        ],
+        "above": [
+          [
+            18.53,
+            1,
+            2,
+            2,
+            0.0,
+            1,
+            false
+          ],
+          [
+            25.63,
+            2,
+            4,
+            2,
+            2.28,
+            1,
+            false
+          ],
+          [
+            25.8,
+            10,
+            2,
+            3,
+            2.95,
+            1,
+            false
+          ],
+          [
+            21.54,
+            33,
+            1,
+            3,
+            2.95,
+            1,
+            false
+          ],
+          [
+            21.23,
+            46,
+            1,
+            3,
+            2.95,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 1004,
+        "size": 24
+      },
+      "windows": {
+        "support": [
+          "02386d531221",
+          "4ab40cc79376",
+          0,
+          589
+        ],
+        "leading": [
+          [
+            "69ad78d13540",
+            "46b705f06616",
+            0,
+            680
+          ],
+          [
+            "a67af0bfc040",
+            "c2ab672092f2",
+            0,
+            479
+          ],
+          [
+            "75a7027c63a0",
+            "243d93d4e391",
+            0,
+            305
+          ],
+          [
+            "75a7027c63a0",
+            "6cbaedcee20d",
+            491,
+            1166
+          ],
+          [
+            "75a7027c63a0",
+            "6cbaedcee20d",
+            0,
+            672
+          ]
+        ]
+      }
+    },
+    {
+      "id": "placement-objective-mixed-hi",
+      "authority": "MMCOE",
+      "form": "mixed-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1132.63,
+      "client_cpu_ms": 1203.12,
+      "trace": {
+        "decision": "clauses",
+        "pool": 443,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          17.08,
+          1,
+          4,
+          0,
+          1.76,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 443,
+        "size": 24
+      }
+    },
+    {
+      "id": "reporting-hours-roman-hi",
+      "authority": "MMCOE",
+      "form": "roman-hi",
+      "document_rank": 0,
+      "passage_rank": 0,
+      "pool_rank": 0,
+      "expected_status": "available",
+      "status": "no_match",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 686.38,
+      "client_cpu_ms": 812.5,
+      "trace": {
+        "decision": "no_verified_evidence"
+      },
+      "path": {
+        "original": 0,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 0,
+        "ordered": 0,
+        "unique": 0,
+        "eligible": 1,
+        "end": "no_verified_evidence"
+      },
+      "windows": {}
+    },
+    {
+      "id": "reporting-hours-mixed-mr",
+      "authority": "MMCOE",
+      "form": "mixed-mr",
+      "document_rank": 0,
+      "passage_rank": 0,
+      "pool_rank": 0,
+      "expected_status": "available",
+      "status": "no_match",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 593.06,
+      "client_cpu_ms": 734.38,
+      "trace": {
+        "decision": "no_verified_evidence"
+      },
+      "path": {
+        "original": 0,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 0,
+        "ordered": 0,
+        "unique": 0,
+        "eligible": 1,
+        "end": "no_verified_evidence"
+      },
+      "windows": {}
+    },
+    {
+      "id": "automation-kit-roman-mr",
+      "authority": "MMCOE",
+      "form": "roman-mr",
+      "document_rank": 1,
+      "passage_rank": 3,
+      "pool_rank": 3,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 219.51,
+      "client_cpu_ms": 328.12,
+      "trace": {
+        "decision": "clauses",
+        "pool": 258,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 3,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 3,
+        "ordered": 3,
+        "unique": 3,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          19.3,
+          3,
+          4,
+          0,
+          1.39,
+          1,
+          true
+        ],
+        "above": [
+          [
+            18.72,
+            1,
+            4,
+            0,
+            1.39,
+            1,
+            true
+          ],
+          [
+            18.37,
+            2,
+            4,
+            0,
+            1.45,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 258,
+        "size": 24
+      }
+    },
+    {
+      "id": "automation-kit-english",
+      "authority": "MMCOE",
+      "form": "english",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 240.8,
+      "client_cpu_ms": 343.75,
+      "trace": {
+        "decision": "clauses",
+        "pool": 302,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          23.01,
+          1,
+          4,
+          0,
+          3.58,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 302,
+        "size": 24
+      }
+    },
+    {
+      "id": "programming-workshop-mixed-hi",
+      "authority": "MMCOE",
+      "form": "mixed-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 314.07,
+      "client_cpu_ms": 437.5,
+      "trace": {
+        "decision": "clauses",
+        "pool": 81,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 25,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 2,
+        "end": "hit",
+        "support": [
+          28.86,
+          1,
+          3,
+          3,
+          1.65,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 81,
+        "size": 24
+      }
+    },
+    {
+      "id": "programming-workshop-native-hi",
+      "authority": "MMCOE",
+      "form": "native-hi",
+      "document_rank": 4,
+      "passage_rank": 3,
+      "pool_rank": 3,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1153.49,
+      "client_cpu_ms": 1546.88,
+      "trace": {
+        "decision": "clauses",
+        "pool": 703,
+        "translated": true,
+        "lexical": true
+      },
+      "path": {
+        "original": 0,
+        "alternate": 25,
+        "siblings": 0,
+        "admitted": 26,
+        "ordered": 3,
+        "unique": 3,
+        "eligible": 2,
+        "end": "hit",
+        "support": [
+          26.65,
+          26,
+          3,
+          4,
+          1.65,
+          1,
+          true
+        ],
+        "above": [
+          [
+            16.53,
+            1,
+            1,
+            2,
+            0.0,
+            1,
+            false
+          ],
+          [
+            10.44,
+            2,
+            1,
+            1,
+            0.0,
+            2,
+            false
+          ]
+        ],
+        "before_dedup": 703,
+        "size": 24
+      }
+    },
+    {
+      "id": "competition-format-mixed-mr",
+      "authority": "MMCOE",
+      "form": "mixed-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 326.05,
+      "client_cpu_ms": 468.75,
+      "trace": {
+        "decision": "clauses",
+        "pool": 450,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          24.22,
+          1,
+          5,
+          0,
+          2.28,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 450,
+        "size": 24
+      }
+    },
+    {
+      "id": "competition-format-native-mr",
+      "authority": "MMCOE",
+      "form": "native-mr",
+      "document_rank": 2,
+      "passage_rank": 2,
+      "pool_rank": 2,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1007.48,
+      "client_cpu_ms": 1437.5,
+      "trace": {
+        "decision": "clauses",
+        "pool": 956,
+        "translated": true,
+        "lexical": true
+      },
+      "path": {
+        "original": 54,
+        "alternate": 1,
+        "siblings": 0,
+        "admitted": 2,
+        "ordered": 2,
+        "unique": 2,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          26.77,
+          2,
+          7,
+          0,
+          2.28,
+          1,
+          true
+        ],
+        "above": [
+          [
+            14.74,
+            1,
+            3,
+            0,
+            0.0,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 956,
+        "size": 24
+      }
+    },
+    {
+      "id": "formula-result-english",
+      "authority": "MMCOE",
+      "form": "english",
+      "document_rank": 1,
+      "passage_rank": 2,
+      "pool_rank": 2,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 272.58,
+      "client_cpu_ms": 390.62,
+      "trace": {
+        "decision": "clauses",
+        "pool": 548,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 2,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 2,
+        "ordered": 2,
+        "unique": 2,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          19.01,
+          2,
+          3,
+          0,
+          2.35,
+          1,
+          true
+        ],
+        "above": [
+          [
+            17.53,
+            1,
+            2,
+            0,
+            2.35,
+            1,
+            true
+          ]
+        ],
+        "before_dedup": 548,
+        "size": 24
+      }
+    },
+    {
+      "id": "formula-result-roman-hi",
+      "authority": "MMCOE",
+      "form": "roman-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 235.01,
+      "client_cpu_ms": 375.0,
+      "trace": {
+        "decision": "clauses",
+        "pool": 377,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          22.32,
+          1,
+          4,
+          0,
+          2.35,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 377,
+        "size": 24
+      }
+    },
+    {
+      "id": "meal-service-native-hi",
+      "authority": "MMCOE",
+      "form": "native-hi",
+      "document_rank": 1,
+      "passage_rank": 2,
+      "pool_rank": 2,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1213.92,
+      "client_cpu_ms": 1656.25,
+      "trace": {
+        "decision": "clauses",
+        "pool": 1114,
+        "translated": true,
+        "lexical": true
+      },
+      "path": {
+        "original": 4,
+        "alternate": 1,
+        "siblings": 0,
+        "admitted": 2,
+        "ordered": 2,
+        "unique": 2,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          21.23,
+          2,
+          3,
+          0,
+          2.45,
+          1,
+          true
+        ],
+        "above": [
+          [
+            14.58,
+            1,
+            1,
+            0,
+            2.45,
+            1,
+            true
+          ]
+        ],
+        "before_dedup": 1114,
+        "size": 24
+      }
+    },
+    {
+      "id": "meal-service-roman-mr",
+      "authority": "MMCOE",
+      "form": "roman-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 395.41,
+      "client_cpu_ms": 484.38,
+      "trace": {
+        "decision": "clauses",
+        "pool": 870,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          14.76,
+          1,
+          1,
+          0,
+          2.45,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 870,
+        "size": 24
+      }
+    },
+    {
+      "id": "immersive-users-native-mr",
+      "authority": "MMCOE",
+      "form": "native-mr",
+      "document_rank": 2,
+      "passage_rank": 7,
+      "pool_rank": 7,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1486.14,
+      "client_cpu_ms": 1750.0,
+      "trace": {
+        "decision": "clauses",
+        "pool": 787,
+        "translated": true,
+        "lexical": true
+      },
+      "path": {
+        "original": 0,
+        "alternate": 53,
+        "siblings": 0,
+        "admitted": 105,
+        "ordered": 7,
+        "unique": 7,
+        "eligible": 1,
+        "end": "rank",
+        "support": [
+          12.91,
+          105,
+          1,
+          2,
+          1.37,
+          1,
+          true
+        ],
+        "above": [
+          [
+            17.18,
+            1,
+            2,
+            1,
+            0.0,
+            1,
+            false
+          ],
+          [
+            23.5,
+            2,
+            3,
+            2,
+            1.37,
+            1,
+            true
+          ],
+          [
+            20.21,
+            4,
+            4,
+            2,
+            0.0,
+            1,
+            false
+          ],
+          [
+            19.73,
+            12,
+            4,
+            2,
+            0.0,
+            1,
+            false
+          ],
+          [
+            19.62,
+            8,
+            4,
+            2,
+            0.0,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 787,
+        "size": 24
+      },
+      "windows": {
+        "support": [
+          "4ba9bd9bed6b",
+          "f4c7e9d5b59b",
+          0,
+          292
+        ],
+        "leading": [
+          [
+            "9948d46ba305",
+            "22da2b3f7b06",
+            0,
+            712
+          ],
+          [
+            "4ba9bd9bed6b",
+            "96113e193341",
+            0,
+            243
+          ],
+          [
+            "b6da35cb1aab",
+            "82d1bf8c29aa",
+            0,
+            1757
+          ],
+          [
+            "08d4c2c64645",
+            "d5d46f9f2fd1",
+            0,
+            647
+          ],
+          [
+            "3fdcca106c6e",
+            "50bceabe0c60",
+            0,
+            710
+          ]
+        ]
+      }
+    },
+    {
+      "id": "immersive-users-mixed-hi",
+      "authority": "MMCOE",
+      "form": "mixed-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 418.77,
+      "client_cpu_ms": 421.88,
+      "trace": {
+        "decision": "clauses",
+        "pool": 447,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          31.41,
+          1,
+          4,
+          1,
+          5.67,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 447,
+        "size": 24
+      }
+    },
+    {
+      "id": "sponsor-pdc-roman-hi",
+      "authority": "MMCOE",
+      "form": "roman-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 417.75,
+      "client_cpu_ms": 421.88,
+      "trace": {
+        "decision": "clauses",
+        "pool": 669,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          17.96,
+          1,
+          5,
+          0,
+          1.17,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 669,
+        "size": 24
+      }
+    },
+    {
+      "id": "sponsor-pdc-mixed-mr",
+      "authority": "MMCOE",
+      "form": "mixed-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 195.73,
+      "client_cpu_ms": 281.25,
+      "trace": {
+        "decision": "clauses",
+        "pool": 497,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          24.68,
+          1,
+          5,
+          0,
+          4.05,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 497,
+        "size": 24
+      }
+    },
+    {
+      "id": "security-training-roman-mr",
+      "authority": "MMCOE",
+      "form": "roman-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 312.79,
+      "client_cpu_ms": 265.62,
+      "trace": {
+        "decision": "clauses",
+        "pool": 339,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          25.24,
+          1,
+          6,
+          0,
+          3.49,
+          2,
+          true
+        ],
+        "above": [],
+        "before_dedup": 339,
+        "size": 24
+      }
+    },
+    {
+      "id": "security-training-english",
+      "authority": "MMCOE",
+      "form": "english",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 253.51,
+      "client_cpu_ms": 359.38,
+      "trace": {
+        "decision": "clauses",
+        "pool": 354,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          31.72,
+          1,
+          7,
+          1,
+          3.49,
+          2,
+          true
+        ],
+        "above": [],
+        "before_dedup": 354,
+        "size": 24
+      }
+    },
+    {
+      "id": "indoor-air-mixed-hi",
+      "authority": "MMCOE",
+      "form": "mixed-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 331.81,
+      "client_cpu_ms": 468.75,
+      "trace": {
+        "decision": "clauses",
+        "pool": 460,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          21.72,
+          1,
+          3,
+          0,
+          4.57,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 460,
+        "size": 24
+      }
+    },
+    {
+      "id": "indoor-air-native-hi",
+      "authority": "MMCOE",
+      "form": "native-hi",
+      "document_rank": 0,
+      "passage_rank": 0,
+      "pool_rank": 205,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1470.35,
+      "client_cpu_ms": 1921.88,
+      "trace": {
+        "decision": "clauses",
+        "pool": 1126,
+        "translated": true,
+        "lexical": true
+      },
+      "path": {
+        "original": 0,
+        "alternate": 71,
+        "siblings": 0,
+        "admitted": 141,
+        "ordered": 205,
+        "unique": 205,
+        "eligible": 1,
+        "end": "budget",
+        "support": [
+          1.94,
+          141,
+          1,
+          0,
+          0.0,
+          1,
+          true
+        ],
+        "above": [
+          [
+            12.1,
+            1,
+            2,
+            0,
+            0.0,
+            1,
+            false
+          ],
+          [
+            16.69,
+            2,
+            2,
+            0,
+            3.51,
+            1,
+            false
+          ],
+          [
+            8.48,
+            3,
+            2,
+            0,
+            0.0,
+            1,
+            false
+          ],
+          [
+            11.93,
+            4,
+            3,
+            0,
+            0.0,
+            1,
+            false
+          ],
+          [
+            9.6,
+            10,
+            2,
+            0,
+            0.0,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 1126,
+        "size": 24
+      },
+      "windows": {
+        "support": [
+          "61804c2e4daf",
+          "1d78f1608e42",
+          0,
+          460
+        ],
+        "leading": [
+          [
+            "a678c055b147",
+            "23eb882eb156",
+            476,
+            1092
+          ],
+          [
+            "6a10be6a1730",
+            "5d779e210d2a",
+            0,
+            217
+          ],
+          [
+            "9948d46ba305",
+            "22be17bf9463",
+            0,
+            671
+          ],
+          [
+            "a678c055b147",
+            "be00af1defdf",
+            0,
+            714
+          ],
+          [
+            "a678c055b147",
+            "48795d11b723",
+            859,
+            1524
+          ]
+        ]
+      }
+    },
+    {
+      "id": "developer-group-mixed-mr",
+      "authority": "MMCOE",
+      "form": "mixed-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 280.64,
+      "client_cpu_ms": 390.62,
+      "trace": {
+        "decision": "clauses",
+        "pool": 270,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          23.86,
+          1,
+          6,
+          0,
+          1.37,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 270,
+        "size": 24
+      }
+    },
+    {
+      "id": "developer-group-native-mr",
+      "authority": "MMCOE",
+      "form": "native-mr",
+      "document_rank": 2,
+      "passage_rank": 2,
+      "pool_rank": 2,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 996.98,
+      "client_cpu_ms": 1406.25,
+      "trace": {
+        "decision": "clauses",
+        "pool": 827,
+        "translated": true,
+        "lexical": true
+      },
+      "path": {
+        "original": 22,
+        "alternate": 1,
+        "siblings": 0,
+        "admitted": 2,
+        "ordered": 2,
+        "unique": 2,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          19.52,
+          2,
+          5,
+          0,
+          1.37,
+          1,
+          true
+        ],
+        "above": [
+          [
+            12.88,
+            1,
+            2,
+            0,
+            1.15,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 827,
+        "size": 24
+      }
+    },
+    {
+      "id": "data-science-start-english",
+      "authority": "MMCOE",
+      "form": "english",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 304.09,
+      "client_cpu_ms": 421.88,
+      "trace": {
+        "decision": "clauses",
+        "pool": 473,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          25.11,
+          1,
+          8,
+          0,
+          3.52,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 473,
+        "size": 24
+      }
+    },
+    {
+      "id": "data-science-start-roman-hi",
+      "authority": "MMCOE",
+      "form": "roman-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 359.16,
+      "client_cpu_ms": 484.38,
+      "trace": {
+        "decision": "clauses",
+        "pool": 463,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          20.04,
+          1,
+          5,
+          0,
+          3.52,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 463,
+        "size": 24
+      }
+    },
+    {
+      "id": "association-events-native-hi",
+      "authority": "MMCOE",
+      "form": "native-hi",
+      "document_rank": 2,
+      "passage_rank": 2,
+      "pool_rank": 2,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1472.95,
+      "client_cpu_ms": 1859.38,
+      "trace": {
+        "decision": "clauses",
+        "pool": 632,
+        "translated": true,
+        "lexical": true
+      },
+      "path": {
+        "original": 109,
+        "alternate": 1,
+        "siblings": 0,
+        "admitted": 2,
+        "ordered": 2,
+        "unique": 2,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          28.29,
+          2,
+          5,
+          2,
+          2.28,
+          1,
+          true
+        ],
+        "above": [
+          [
+            11.57,
+            1,
+            1,
+            0,
+            1.42,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 632,
+        "size": 24
+      }
+    },
+    {
+      "id": "association-events-roman-mr",
+      "authority": "MMCOE",
+      "form": "roman-mr",
+      "document_rank": 1,
+      "passage_rank": 5,
+      "pool_rank": 5,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 456.84,
+      "client_cpu_ms": 531.25,
+      "trace": {
+        "decision": "clauses",
+        "pool": 513,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 66,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 66,
+        "ordered": 5,
+        "unique": 5,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          11.62,
+          66,
+          1,
+          1,
+          2.28,
+          1,
+          true
+        ],
+        "above": [
+          [
+            20.96,
+            1,
+            2,
+            1,
+            2.28,
+            1,
+            true
+          ],
+          [
+            14.83,
+            2,
+            2,
+            1,
+            0.0,
+            1,
+            false
+          ],
+          [
+            14.23,
+            3,
+            2,
+            1,
+            0.0,
+            1,
+            false
+          ],
+          [
+            11.82,
+            71,
+            1,
+            1,
+            2.28,
+            1,
+            true
+          ]
+        ],
+        "before_dedup": 513,
+        "size": 24
+      }
+    },
+    {
+      "id": "assistance-centre-native-mr",
+      "authority": "MAHA_CET",
+      "form": "native-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1583.55,
+      "client_cpu_ms": 1937.5,
+      "trace": {
+        "decision": "clauses",
+        "pool": 602,
+        "translated": true,
+        "lexical": true
+      },
+      "path": {
+        "original": 1,
+        "alternate": 1,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 6,
+        "end": "hit",
+        "support": [
+          28.55,
+          1,
+          6,
+          1,
+          4.92,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 602,
+        "size": 24
+      }
+    },
+    {
+      "id": "assistance-centre-mixed-hi",
+      "authority": "MAHA_CET",
+      "form": "mixed-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 403.96,
+      "client_cpu_ms": 500.0,
+      "trace": {
+        "decision": "clauses",
+        "pool": 441,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 6,
+        "end": "hit",
+        "support": [
+          18.91,
+          1,
+          4,
+          0,
+          3.24,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 441,
+        "size": 24
+      }
+    },
+    {
+      "id": "admission-helpline-roman-hi",
+      "authority": "MAHA_CET",
+      "form": "roman-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 317.57,
+      "client_cpu_ms": 421.88,
+      "trace": {
+        "decision": "clauses",
+        "pool": 525,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          18.14,
+          1,
+          3,
+          0,
+          2.23,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 525,
+        "size": 24
+      }
+    },
+    {
+      "id": "admission-helpline-mixed-mr",
+      "authority": "MAHA_CET",
+      "form": "mixed-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 259.7,
+      "client_cpu_ms": 375.0,
+      "trace": {
+        "decision": "clauses",
+        "pool": 500,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          18.14,
+          1,
+          3,
+          0,
+          2.23,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 500,
+        "size": 24
+      }
+    },
+    {
+      "id": "portal-agriculture-roman-mr",
+      "authority": "MAHA_CET",
+      "form": "roman-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 491.83,
+      "client_cpu_ms": 546.88,
+      "trace": {
+        "decision": "clauses",
+        "pool": 532,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          23.13,
+          1,
+          5,
+          0,
+          3.43,
+          2,
+          true
+        ],
+        "above": [],
+        "before_dedup": 532,
+        "size": 24
+      }
+    },
+    {
+      "id": "portal-agriculture-english",
+      "authority": "MAHA_CET",
+      "form": "english",
+      "document_rank": 3,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 643.48,
+      "client_cpu_ms": 734.38,
+      "trace": {
+        "decision": "clauses",
+        "pool": 21,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 0,
+        "alternate": 0,
+        "siblings": 1,
+        "admitted": 13,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          26.37,
+          13,
+          4,
+          0,
+          3.43,
+          2,
+          true
+        ],
+        "above": [],
+        "before_dedup": 21,
+        "size": 21
+      }
+    },
+    {
+      "id": "integrated-registration-mixed-hi",
+      "authority": "MAHA_CET",
+      "form": "mixed-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 325.16,
+      "client_cpu_ms": 421.88,
+      "trace": {
+        "decision": "clauses",
+        "pool": 688,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          58.72,
+          1,
+          12,
+          2,
+          6.68,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 688,
+        "size": 24
+      }
+    },
+    {
+      "id": "integrated-registration-native-hi",
+      "authority": "MAHA_CET",
+      "form": "native-hi",
+      "document_rank": 4,
+      "passage_rank": 4,
+      "pool_rank": 4,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1459.94,
+      "client_cpu_ms": 1734.38,
+      "trace": {
+        "decision": "clauses",
+        "pool": 681,
+        "translated": false,
+        "lexical": true
+      },
+      "path": {
+        "original": 106,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 106,
+        "ordered": 4,
+        "unique": 4,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          25.89,
+          106,
+          4,
+          2,
+          4.05,
+          1,
+          true
+        ],
+        "above": [
+          [
+            22.79,
+            1,
+            4,
+            1,
+            2.64,
+            1,
+            false
+          ],
+          [
+            11.79,
+            2,
+            3,
+            0,
+            1.17,
+            1,
+            false
+          ],
+          [
+            26.46,
+            84,
+            5,
+            2,
+            4.05,
+            1,
+            true
+          ]
+        ],
+        "before_dedup": 681,
+        "size": 24
+      }
+    },
+    {
+      "id": "lateral-vacancy-mixed-mr",
+      "authority": "MAHA_CET",
+      "form": "mixed-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 304.3,
+      "client_cpu_ms": 453.12,
+      "trace": {
+        "decision": "clauses",
+        "pool": 519,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          26.56,
+          1,
+          7,
+          0,
+          2.01,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 519,
+        "size": 24
+      }
+    },
+    {
+      "id": "lateral-vacancy-native-mr",
+      "authority": "MAHA_CET",
+      "form": "native-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1241.05,
+      "client_cpu_ms": 1656.25,
+      "trace": {
+        "decision": "clauses",
+        "pool": 483,
+        "translated": true,
+        "lexical": true
+      },
+      "path": {
+        "original": 1,
+        "alternate": 1,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          35.34,
+          1,
+          10,
+          1,
+          2.01,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 483,
+        "size": 24
+      }
+    },
+    {
+      "id": "agri-login-english",
+      "authority": "MAHA_CET",
+      "form": "english",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 376.23,
+      "client_cpu_ms": 468.75,
+      "trace": {
+        "decision": "clauses",
+        "pool": 526,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 3,
+        "end": "hit",
+        "support": [
+          27.49,
+          1,
+          7,
+          1,
+          2.48,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 526,
+        "size": 24
+      }
+    },
+    {
+      "id": "agri-login-roman-hi",
+      "authority": "MAHA_CET",
+      "form": "roman-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 342.98,
+      "client_cpu_ms": 484.38,
+      "trace": {
+        "decision": "clauses",
+        "pool": 596,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 3,
+        "end": "hit",
+        "support": [
+          20.93,
+          1,
+          5,
+          0,
+          2.48,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 596,
+        "size": 24
+      }
+    },
+    {
+      "id": "state-education-native-hi",
+      "authority": "MAHA_CET",
+      "form": "native-hi",
+      "document_rank": 3,
+      "passage_rank": 5,
+      "pool_rank": 5,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1677.84,
+      "client_cpu_ms": 1984.38,
+      "trace": {
+        "decision": "clauses",
+        "pool": 565,
+        "translated": false,
+        "lexical": true
+      },
+      "path": {
+        "original": 288,
+        "alternate": 0,
+        "siblings": 1,
+        "admitted": 288,
+        "ordered": 5,
+        "unique": 5,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          15.28,
+          288,
+          1,
+          0,
+          2.97,
+          3,
+          true
+        ],
+        "above": [
+          [
+            18.79,
+            285,
+            2,
+            0,
+            2.97,
+            1,
+            true
+          ],
+          [
+            17.6,
+            1,
+            5,
+            0,
+            1.79,
+            1,
+            false
+          ],
+          [
+            16.44,
+            108,
+            1,
+            0,
+            2.97,
+            1,
+            true
+          ],
+          [
+            16.42,
+            2,
+            5,
+            0,
+            1.71,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 565,
+        "size": 24
+      }
+    },
+    {
+      "id": "state-education-roman-mr",
+      "authority": "MAHA_CET",
+      "form": "roman-mr",
+      "document_rank": 4,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1046.5,
+      "client_cpu_ms": 1109.38,
+      "trace": {
+        "decision": "clauses",
+        "pool": 155,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 0,
+        "alternate": 0,
+        "siblings": 1,
+        "admitted": 147,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          19.26,
+          147,
+          3,
+          0,
+          1.84,
+          3,
+          true
+        ],
+        "above": [],
+        "before_dedup": 155,
+        "size": 24
+      }
+    },
+    {
+      "id": "nursing-registration-native-mr",
+      "authority": "MAHA_CET",
+      "form": "native-mr",
+      "document_rank": 4,
+      "passage_rank": 5,
+      "pool_rank": 5,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1416.23,
+      "client_cpu_ms": 1906.25,
+      "trace": {
+        "decision": "clauses",
+        "pool": 810,
+        "translated": true,
+        "lexical": true
+      },
+      "path": {
+        "original": 66,
+        "alternate": 68,
+        "siblings": 0,
+        "admitted": 86,
+        "ordered": 5,
+        "unique": 5,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          25.77,
+          86,
+          8,
+          2,
+          0.77,
+          1,
+          true
+        ],
+        "above": [
+          [
+            21.04,
+            1,
+            4,
+            1,
+            2.41,
+            1,
+            false
+          ],
+          [
+            21.18,
+            2,
+            4,
+            1,
+            2.41,
+            1,
+            false
+          ],
+          [
+            26.34,
+            93,
+            8,
+            3,
+            0.73,
+            1,
+            false
+          ],
+          [
+            26.15,
+            288,
+            5,
+            4,
+            0.0,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 810,
+        "size": 24
+      }
+    },
+    {
+      "id": "nursing-registration-mixed-hi",
+      "authority": "MAHA_CET",
+      "form": "mixed-hi",
+      "document_rank": 3,
+      "passage_rank": 3,
+      "pool_rank": 3,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 419.07,
+      "client_cpu_ms": 546.88,
+      "trace": {
+        "decision": "clauses",
+        "pool": 599,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 7,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 7,
+        "ordered": 3,
+        "unique": 3,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          23.83,
+          7,
+          7,
+          1,
+          1.98,
+          1,
+          true
+        ],
+        "above": [
+          [
+            29.05,
+            1,
+            8,
+            1,
+            2.84,
+            1,
+            false
+          ],
+          [
+            24.2,
+            2,
+            8,
+            0,
+            3.58,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 599,
+        "size": 24
+      }
+    },
+    {
+      "id": "vjnt-renewal-roman-hi",
+      "authority": "MAHADBT",
+      "form": "roman-hi",
+      "document_rank": 2,
+      "passage_rank": 2,
+      "pool_rank": 2,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 454.78,
+      "client_cpu_ms": 500.0,
+      "trace": {
+        "decision": "clauses",
+        "pool": 1108,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 2,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 2,
+        "ordered": 2,
+        "unique": 2,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          28.68,
+          2,
+          4,
+          2,
+          1.23,
+          1,
+          true
+        ],
+        "above": [
+          [
+            13.81,
+            1,
+            2,
+            0,
+            2.6,
+            2,
+            false
+          ]
+        ],
+        "before_dedup": 1108,
+        "size": 24
+      }
+    },
+    {
+      "id": "vjnt-renewal-mixed-mr",
+      "authority": "MAHADBT",
+      "form": "mixed-mr",
+      "document_rank": 3,
+      "passage_rank": 4,
+      "pool_rank": 4,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 410.86,
+      "client_cpu_ms": 468.75,
+      "trace": {
+        "decision": "clauses",
+        "pool": 971,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 154,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 154,
+        "ordered": 4,
+        "unique": 4,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          24.21,
+          154,
+          3,
+          3,
+          1.23,
+          1,
+          true
+        ],
+        "above": [
+          [
+            23.78,
+            1,
+            2,
+            2,
+            2.6,
+            2,
+            false
+          ],
+          [
+            26.69,
+            2,
+            3,
+            3,
+            0.0,
+            1,
+            false
+          ],
+          [
+            29.13,
+            17,
+            2,
+            3,
+            2.6,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 971,
+        "size": 24
+      }
+    },
+    {
+      "id": "research-grant-roman-mr",
+      "authority": "MAHADBT",
+      "form": "roman-mr",
+      "document_rank": 3,
+      "passage_rank": 4,
+      "pool_rank": 4,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 386.28,
+      "client_cpu_ms": 515.62,
+      "trace": {
+        "decision": "clauses",
+        "pool": 977,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 0,
+        "alternate": 0,
+        "siblings": 20,
+        "admitted": 971,
+        "ordered": 4,
+        "unique": 4,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          26.24,
+          971,
+          2,
+          4,
+          1.82,
+          1,
+          true
+        ],
+        "above": [
+          [
+            15.81,
+            1,
+            3,
+            0,
+            0.96,
+            1,
+            false
+          ],
+          [
+            24.43,
+            2,
+            2,
+            3,
+            0.89,
+            1,
+            false
+          ],
+          [
+            26.66,
+            15,
+            2,
+            4,
+            0.89,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 977,
+        "size": 24
+      }
+    },
+    {
+      "id": "research-grant-english",
+      "authority": "MAHADBT",
+      "form": "english",
+      "document_rank": 3,
+      "passage_rank": 3,
+      "pool_rank": 3,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 387.43,
+      "client_cpu_ms": 484.38,
+      "trace": {
+        "decision": "clauses",
+        "pool": 836,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 663,
+        "alternate": 0,
+        "siblings": 3,
+        "admitted": 632,
+        "ordered": 3,
+        "unique": 3,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          19.46,
+          632,
+          2,
+          2,
+          1.82,
+          1,
+          true
+        ],
+        "above": [
+          [
+            15.81,
+            1,
+            3,
+            0,
+            0.96,
+            1,
+            false
+          ],
+          [
+            8.1,
+            2,
+            2,
+            0,
+            0.96,
+            52,
+            false
+          ]
+        ],
+        "before_dedup": 836,
+        "size": 24
+      }
+    },
+    {
+      "id": "science-eligibility-mixed-hi",
+      "authority": "MAHADBT",
+      "form": "mixed-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 396.33,
+      "client_cpu_ms": 531.25,
+      "trace": {
+        "decision": "clauses",
+        "pool": 922,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 3,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          58.93,
+          1,
+          9,
+          4,
+          8.24,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 922,
+        "size": 24
+      }
+    },
+    {
+      "id": "science-eligibility-native-hi",
+      "authority": "MAHADBT",
+      "form": "native-hi",
+      "document_rank": 4,
+      "passage_rank": 3,
+      "pool_rank": 3,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1791.94,
+      "client_cpu_ms": 2203.12,
+      "trace": {
+        "decision": "clauses",
+        "pool": 919,
+        "translated": false,
+        "lexical": true
+      },
+      "path": {
+        "original": 16,
+        "alternate": 0,
+        "siblings": 3,
+        "admitted": 16,
+        "ordered": 3,
+        "unique": 3,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          51.87,
+          16,
+          9,
+          3,
+          10.01,
+          1,
+          true
+        ],
+        "above": [
+          [
+            36.57,
+            1,
+            3,
+            3,
+            4.34,
+            1,
+            false
+          ],
+          [
+            28.14,
+            2,
+            2,
+            3,
+            1.77,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 919,
+        "size": 24
+      }
+    },
+    {
+      "id": "university-award-mixed-mr",
+      "authority": "MAHADBT",
+      "form": "mixed-mr",
+      "document_rank": 2,
+      "passage_rank": 3,
+      "pool_rank": 3,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 331.29,
+      "client_cpu_ms": 421.88,
+      "trace": {
+        "decision": "clauses",
+        "pool": 977,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 24,
+        "alternate": 0,
+        "siblings": 2,
+        "admitted": 24,
+        "ordered": 3,
+        "unique": 3,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          25.83,
+          24,
+          3,
+          1,
+          4.7,
+          1,
+          true
+        ],
+        "above": [
+          [
+            10.8,
+            1,
+            1,
+            0,
+            1.1,
+            1,
+            false
+          ],
+          [
+            10.24,
+            2,
+            1,
+            0,
+            1.1,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 977,
+        "size": 24
+      }
+    },
+    {
+      "id": "university-award-native-mr",
+      "authority": "MAHADBT",
+      "form": "native-mr",
+      "document_rank": 4,
+      "passage_rank": 3,
+      "pool_rank": 3,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1194.85,
+      "client_cpu_ms": 1593.75,
+      "trace": {
+        "decision": "clauses",
+        "pool": 1085,
+        "translated": true,
+        "lexical": true
+      },
+      "path": {
+        "original": 706,
+        "alternate": 40,
+        "siblings": 2,
+        "admitted": 56,
+        "ordered": 3,
+        "unique": 3,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          24.94,
+          56,
+          3,
+          1,
+          4.7,
+          1,
+          true
+        ],
+        "above": [
+          [
+            16.75,
+            1,
+            2,
+            1,
+            1.78,
+            2,
+            false
+          ],
+          [
+            17.75,
+            2,
+            3,
+            0,
+            0.96,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 1085,
+        "size": 24
+      }
+    },
+    {
+      "id": "pg-allowance-english",
+      "authority": "MAHADBT",
+      "form": "english",
+      "document_rank": 1,
+      "passage_rank": 3,
+      "pool_rank": 3,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 343.83,
+      "client_cpu_ms": 468.75,
+      "trace": {
+        "decision": "clauses",
+        "pool": 700,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 13,
+        "alternate": 0,
+        "siblings": 6,
+        "admitted": 10,
+        "ordered": 3,
+        "unique": 3,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          36.8,
+          10,
+          2,
+          3,
+          5.6,
+          1,
+          true
+        ],
+        "above": [
+          [
+            31.09,
+            1,
+            4,
+            0,
+            5.6,
+            1,
+            true
+          ],
+          [
+            31.27,
+            2,
+            3,
+            1,
+            5.6,
+            1,
+            true
+          ]
+        ],
+        "before_dedup": 700,
+        "size": 24
+      }
+    },
+    {
+      "id": "pg-allowance-roman-hi",
+      "authority": "MAHADBT",
+      "form": "roman-hi",
+      "document_rank": 4,
+      "passage_rank": 3,
+      "pool_rank": 3,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 389.43,
+      "client_cpu_ms": 500.0,
+      "trace": {
+        "decision": "clauses",
+        "pool": 939,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 190,
+        "alternate": 0,
+        "siblings": 11,
+        "admitted": 190,
+        "ordered": 3,
+        "unique": 3,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          10.64,
+          190,
+          1,
+          1,
+          1.27,
+          1,
+          true
+        ],
+        "above": [
+          [
+            8.0,
+            1,
+            0,
+            0,
+            0.0,
+            1,
+            false
+          ],
+          [
+            5.66,
+            2,
+            1,
+            0,
+            1.79,
+            54,
+            false
+          ]
+        ],
+        "before_dedup": 939,
+        "size": 24
+      }
+    },
+    {
+      "id": "technical-cap-native-hi",
+      "authority": "MAHADBT",
+      "form": "native-hi",
+      "document_rank": 6,
+      "passage_rank": 18,
+      "pool_rank": 18,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1298.39,
+      "client_cpu_ms": 1593.75,
+      "trace": {
+        "decision": "clauses",
+        "pool": 1107,
+        "translated": false,
+        "lexical": true
+      },
+      "path": {
+        "original": 0,
+        "alternate": 0,
+        "siblings": 23,
+        "admitted": 1102,
+        "ordered": 18,
+        "unique": 18,
+        "eligible": 2,
+        "end": "rank",
+        "support": [
+          24.59,
+          1102,
+          5,
+          0,
+          8.2,
+          1,
+          true
+        ],
+        "above": [
+          [
+            17.86,
+            1,
+            7,
+            0,
+            0.0,
+            1,
+            false
+          ],
+          [
+            17.15,
+            2,
+            7,
+            0,
+            0.0,
+            1,
+            false
+          ],
+          [
+            34.96,
+            1092,
+            7,
+            1,
+            8.42,
+            1,
+            false
+          ],
+          [
+            34.82,
+            1096,
+            7,
+            1,
+            8.38,
+            1,
+            false
+          ],
+          [
+            32.15,
+            1080,
+            7,
+            0,
+            9.88,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 1107,
+        "size": 24
+      },
+      "windows": {
+        "support": [
+          "d451417ef971",
+          "4dd070e1e255",
+          0,
+          575
+        ],
+        "leading": [
+          [
+            "9948d46ba305",
+            "be5fb20025c3",
+            0,
+            809
+          ],
+          [
+            "9948d46ba305",
+            "db91accedc9b",
+            0,
+            444
+          ],
+          [
+            "e07ac5198dc7",
+            "a826848efafe",
+            0,
+            473
+          ],
+          [
+            "7e0670c28fca",
+            "fe858fadbf4c",
+            0,
+            519
+          ],
+          [
+            "28a6d0ca0e69",
+            "f0033a95efa1",
+            0,
+            463
+          ]
+        ]
+      }
+    },
+    {
+      "id": "technical-cap-roman-mr",
+      "authority": "MAHADBT",
+      "form": "roman-mr",
+      "document_rank": 3,
+      "passage_rank": 4,
+      "pool_rank": 4,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 462.81,
+      "client_cpu_ms": 562.5,
+      "trace": {
+        "decision": "clauses",
+        "pool": 1082,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 172,
+        "alternate": 0,
+        "siblings": 1,
+        "admitted": 168,
+        "ordered": 4,
+        "unique": 4,
+        "eligible": 2,
+        "end": "hit",
+        "support": [
+          22.67,
+          168,
+          3,
+          1,
+          6.26,
+          1,
+          true
+        ],
+        "above": [
+          [
+            17.97,
+            1,
+            4,
+            0,
+            3.28,
+            2,
+            false
+          ],
+          [
+            14.17,
+            2,
+            4,
+            0,
+            1.75,
+            2,
+            false
+          ],
+          [
+            24.88,
+            14,
+            4,
+            0,
+            6.26,
+            1,
+            true
+          ]
+        ],
+        "before_dedup": 1082,
+        "size": 24
+      }
+    },
+    {
+      "id": "art-income-native-mr",
+      "authority": "MAHADBT",
+      "form": "native-mr",
+      "document_rank": 2,
+      "passage_rank": 2,
+      "pool_rank": 2,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1696.67,
+      "client_cpu_ms": 1875.0,
+      "trace": {
+        "decision": "clauses",
+        "pool": 1441,
+        "translated": true,
+        "lexical": true
+      },
+      "path": {
+        "original": 194,
+        "alternate": 1,
+        "siblings": 1,
+        "admitted": 2,
+        "ordered": 2,
+        "unique": 2,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          62.03,
+          2,
+          7,
+          3,
+          15.34,
+          1,
+          true
+        ],
+        "above": [
+          [
+            27.26,
+            1,
+            9,
+            0,
+            0.0,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 1441,
+        "size": 24
+      }
+    },
+    {
+      "id": "art-income-mixed-hi",
+      "authority": "MAHADBT",
+      "form": "mixed-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 318.25,
+      "client_cpu_ms": 406.25,
+      "trace": {
+        "decision": "clauses",
+        "pool": 985,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 1,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          45.86,
+          1,
+          6,
+          1,
+          12.29,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 985,
+        "size": 24
+      }
+    },
+    {
+      "id": "jee-advisory-roman-hi",
+      "authority": "NTA_JEE",
+      "form": "roman-hi",
+      "document_rank": 2,
+      "passage_rank": 3,
+      "pool_rank": 3,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 330.16,
+      "client_cpu_ms": 437.5,
+      "trace": {
+        "decision": "clauses",
+        "pool": 279,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 3,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 3,
+        "ordered": 3,
+        "unique": 3,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          29.2,
+          3,
+          7,
+          0,
+          5.73,
+          1,
+          true
+        ],
+        "above": [
+          [
+            29.11,
+            1,
+            8,
+            0,
+            4.41,
+            1,
+            false
+          ],
+          [
+            26.16,
+            2,
+            7,
+            0,
+            4.41,
+            1,
+            false
+          ]
+        ],
+        "before_dedup": 279,
+        "size": 24
+      }
+    },
+    {
+      "id": "jee-advisory-mixed-mr",
+      "authority": "NTA_JEE",
+      "form": "mixed-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 347.08,
+      "client_cpu_ms": 406.25,
+      "trace": {
+        "decision": "clauses",
+        "pool": 303,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 1,
+        "end": "hit",
+        "support": [
+          32.91,
+          1,
+          8,
+          0,
+          5.73,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 303,
+        "size": 24
+      }
+    },
+    {
+      "id": "jee-april-roman-mr",
+      "authority": "NTA_JEE",
+      "form": "roman-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 255.28,
+      "client_cpu_ms": 375.0,
+      "trace": {
+        "decision": "clauses",
+        "pool": 286,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 3,
+        "end": "hit",
+        "support": [
+          31.45,
+          1,
+          8,
+          0,
+          3.47,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 286,
+        "size": 24
+      }
+    },
+    {
+      "id": "jee-april-english",
+      "authority": "NTA_JEE",
+      "form": "english",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 287.67,
+      "client_cpu_ms": 421.88,
+      "trace": {
+        "decision": "clauses",
+        "pool": 265,
+        "translated": false,
+        "lexical": false
+      },
+      "path": {
+        "original": 1,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 1,
+        "ordered": 1,
+        "unique": 1,
+        "eligible": 3,
+        "end": "hit",
+        "support": [
+          47.2,
+          1,
+          12,
+          1,
+          7.08,
+          1,
+          true
+        ],
+        "above": [],
+        "before_dedup": 265,
+        "size": 24
+      }
+    },
+    {
+      "id": "mba-split-mixed-hi",
+      "authority": "MAHA_FRA",
+      "form": "mixed-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 32.75,
+      "client_cpu_ms": 0.0,
+      "trace": {
+        "decision": "exact_row"
+      },
+      "path": {
+        "original": 0,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 0,
+        "ordered": 0,
+        "unique": 0,
+        "eligible": 0,
+        "end": "exact_row"
+      }
+    },
+    {
+      "id": "mba-split-native-hi",
+      "authority": "MAHA_FRA",
+      "form": "native-hi",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 1156.6,
+      "client_cpu_ms": 1125.0,
+      "trace": {
+        "decision": "exact_row"
+      },
+      "path": {
+        "original": 0,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 0,
+        "ordered": 0,
+        "unique": 0,
+        "eligible": 0,
+        "end": "exact_row"
+      }
+    },
+    {
+      "id": "engineering-total-mixed-mr",
+      "authority": "MAHA_FRA",
+      "form": "mixed-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 28.47,
+      "client_cpu_ms": 15.62,
+      "trace": {
+        "decision": "exact_row"
+      },
+      "path": {
+        "original": 0,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 0,
+        "ordered": 0,
+        "unique": 0,
+        "eligible": 0,
+        "end": "exact_row"
+      }
+    },
+    {
+      "id": "engineering-total-native-mr",
+      "authority": "MAHA_FRA",
+      "form": "native-mr",
+      "document_rank": 1,
+      "passage_rank": 1,
+      "pool_rank": 1,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "latency_ms": 970.01,
+      "client_cpu_ms": 937.5,
+      "trace": {
+        "decision": "exact_row"
+      },
+      "path": {
+        "original": 0,
+        "alternate": 0,
+        "siblings": 0,
+        "admitted": 0,
+        "ordered": 0,
+        "unique": 0,
+        "eligible": 0,
+        "end": "exact_row"
+      }
+    }
+  ],
+  "changed_ranks": [],
+  "identity": {
+    "core": "17c7beddbca212cb679bb190676cbd69839389ccf674d4273d5865186863afe5",
+    "selection": "3bf16163d9a0298e97089a7f2621bd00109b40a5c2ec8943f1be3e0b3e6b1b9c",
+    "fixtures": {
+      "selection-confirmation": "384e17759975ea4203f93d9706c7205449c58d893572722daaf18e928b5adb57",
+      "unused-probe": "c4dffd7410714a1f063b289179062c512ebd9947256ba54eaf6a85a4a952902c",
+      "engineering-confirmation": "29264984913c7690350a5c71c9dc65fbba38bf431d95c82dd611e8953e5a85e4",
+      "fresh-confirmation": "b4a3185ac06e923bd0a8dead49bbab7f6d99b129c4a698e96ebd636e9b287686",
+      "pilot-fixture": "cbdb8c7602458da2f81b44daaa9218702266182a39349286a2f161434a16d780",
+      "clause-probe": "ee40143f5b068a4478d3f64145d54fd555473f5599f5114b8c68f05b21fb3a50"
+    },
+    "driver": "5a6ba1deb9f8c7158582b9b4ba7629faf05e8911bcd6f7e506ed5f41f8df3a2b",
+    "gates": {
+      "doc30": 67,
+      "doc5": 63,
+      "package": 67,
+      "p5": 63,
+      "each_form_doc5": 9,
+      "pool": 67,
+      "p95_ms_below": 2000,
+      "workload": 133
+    },
+    "wait": "PASSIVE",
+    "workers": 2,
+    "intra_threads": 1
+  },
+  "snapshot_matches": true,
+  "pool_after": 0
+}

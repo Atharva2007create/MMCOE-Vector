@@ -1,0 +1,497 @@
+{
+  "basis": "Shared screened archive. Lanes and translations reused. Quality only.",
+  "bounded": [
+    {
+      "id": "clause-01",
+      "authority": "MAHA_CET",
+      "form": "english",
+      "document_rank": 2,
+      "passage_rank": 0,
+      "pool_rank": 28,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 615
+      }
+    },
+    {
+      "id": "clause-02",
+      "authority": "MMCOE",
+      "form": "native-hi",
+      "document_rank": 27,
+      "passage_rank": 0,
+      "pool_rank": 283,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "bounded",
+        "translated": true,
+        "pool": 637
+      }
+    },
+    {
+      "id": "clause-03",
+      "authority": "MMCOE",
+      "form": "native-mr",
+      "document_rank": 3,
+      "passage_rank": 9,
+      "pool_rank": 9,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "bounded",
+        "translated": true,
+        "pool": 894
+      }
+    },
+    {
+      "id": "clause-04",
+      "authority": "MMCOE",
+      "form": "roman-hi",
+      "document_rank": 4,
+      "passage_rank": 7,
+      "pool_rank": 7,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 314
+      }
+    },
+    {
+      "id": "clause-05",
+      "authority": "MAHADBT",
+      "form": "roman-mr",
+      "document_rank": 16,
+      "passage_rank": 0,
+      "pool_rank": 0,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 943
+      }
+    },
+    {
+      "id": "clause-06",
+      "authority": "MAHADBT",
+      "form": "mixed-hi",
+      "document_rank": 10,
+      "passage_rank": 0,
+      "pool_rank": 65,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 854
+      }
+    },
+    {
+      "id": "clause-07",
+      "authority": "MAHADBT",
+      "form": "mixed-mr",
+      "document_rank": 15,
+      "passage_rank": 0,
+      "pool_rank": 91,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 1082
+      }
+    },
+    {
+      "id": "clause-08",
+      "authority": "MAHADBT",
+      "form": "english",
+      "document_rank": 28,
+      "passage_rank": 0,
+      "pool_rank": 794,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 883
+      }
+    },
+    {
+      "id": "clause-09",
+      "authority": "MAHADBT",
+      "form": "native-hi",
+      "document_rank": 21,
+      "passage_rank": 0,
+      "pool_rank": 554,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 724
+      }
+    },
+    {
+      "id": "clause-10",
+      "authority": "MAHADBT",
+      "form": "native-mr",
+      "document_rank": 0,
+      "passage_rank": 0,
+      "pool_rank": 464,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 811
+      }
+    },
+    {
+      "id": "clause-11",
+      "authority": "MAHADBT",
+      "form": "roman-hi",
+      "document_rank": 16,
+      "passage_rank": 0,
+      "pool_rank": 0,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 1079
+      }
+    },
+    {
+      "id": "clause-12",
+      "authority": "MAHADBT",
+      "form": "roman-mr",
+      "document_rank": 0,
+      "passage_rank": 0,
+      "pool_rank": 0,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 833
+      }
+    },
+    {
+      "id": "clause-13",
+      "authority": "MAHADBT",
+      "form": "mixed-hi",
+      "document_rank": 2,
+      "passage_rank": 4,
+      "pool_rank": 4,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 1046
+      }
+    },
+    {
+      "id": "clause-14",
+      "authority": "MAHADBT",
+      "form": "mixed-mr",
+      "document_rank": 9,
+      "passage_rank": 7,
+      "pool_rank": 7,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "bounded",
+        "translated": false,
+        "pool": 1049
+      }
+    }
+  ],
+  "screened_specialist": [
+    {
+      "id": "clause-01",
+      "authority": "MAHA_CET",
+      "form": "english",
+      "document_rank": 2,
+      "passage_rank": 0,
+      "pool_rank": 26,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "joint",
+        "pairs": 18,
+        "pool": 615,
+        "translated": false
+      }
+    },
+    {
+      "id": "clause-02",
+      "authority": "MMCOE",
+      "form": "native-hi",
+      "document_rank": 0,
+      "passage_rank": 0,
+      "pool_rank": 283,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "joint",
+        "pairs": 18,
+        "pool": 637,
+        "translated": true
+      }
+    },
+    {
+      "id": "clause-03",
+      "authority": "MMCOE",
+      "form": "native-mr",
+      "document_rank": 3,
+      "passage_rank": 5,
+      "pool_rank": 5,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "joint",
+        "pairs": 18,
+        "pool": 894,
+        "translated": true
+      }
+    },
+    {
+      "id": "clause-04",
+      "authority": "MMCOE",
+      "form": "roman-hi",
+      "document_rank": 4,
+      "passage_rank": 10,
+      "pool_rank": 10,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "joint",
+        "pairs": 18,
+        "pool": 314,
+        "translated": false
+      }
+    },
+    {
+      "id": "clause-05",
+      "authority": "MAHADBT",
+      "form": "roman-mr",
+      "document_rank": 16,
+      "passage_rank": 0,
+      "pool_rank": 0,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "joint",
+        "pairs": 18,
+        "pool": 943,
+        "translated": false
+      }
+    },
+    {
+      "id": "clause-06",
+      "authority": "MAHADBT",
+      "form": "mixed-hi",
+      "document_rank": 11,
+      "passage_rank": 0,
+      "pool_rank": 65,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "joint",
+        "pairs": 18,
+        "pool": 854,
+        "translated": false
+      }
+    },
+    {
+      "id": "clause-07",
+      "authority": "MAHADBT",
+      "form": "mixed-mr",
+      "document_rank": 15,
+      "passage_rank": 0,
+      "pool_rank": 91,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "joint",
+        "pairs": 18,
+        "pool": 1082,
+        "translated": false
+      }
+    },
+    {
+      "id": "clause-08",
+      "authority": "MAHADBT",
+      "form": "english",
+      "document_rank": 0,
+      "passage_rank": 0,
+      "pool_rank": 794,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "joint",
+        "pairs": 18,
+        "pool": 883,
+        "translated": false
+      }
+    },
+    {
+      "id": "clause-09",
+      "authority": "MAHADBT",
+      "form": "native-hi",
+      "document_rank": 5,
+      "passage_rank": 4,
+      "pool_rank": 4,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "joint",
+        "pairs": 18,
+        "pool": 1059,
+        "translated": true
+      }
+    },
+    {
+      "id": "clause-10",
+      "authority": "MAHADBT",
+      "form": "native-mr",
+      "document_rank": 8,
+      "passage_rank": 0,
+      "pool_rank": 34,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "joint",
+        "pairs": 18,
+        "pool": 1185,
+        "translated": true
+      }
+    },
+    {
+      "id": "clause-11",
+      "authority": "MAHADBT",
+      "form": "roman-hi",
+      "document_rank": 21,
+      "passage_rank": 0,
+      "pool_rank": 0,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "joint",
+        "pairs": 18,
+        "pool": 1079,
+        "translated": false
+      }
+    },
+    {
+      "id": "clause-12",
+      "authority": "MAHADBT",
+      "form": "roman-mr",
+      "document_rank": 0,
+      "passage_rank": 0,
+      "pool_rank": 0,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "joint",
+        "pairs": 18,
+        "pool": 833,
+        "translated": false
+      }
+    },
+    {
+      "id": "clause-13",
+      "authority": "MAHADBT",
+      "form": "mixed-hi",
+      "document_rank": 2,
+      "passage_rank": 5,
+      "pool_rank": 5,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "joint",
+        "pairs": 18,
+        "pool": 1046,
+        "translated": false
+      }
+    },
+    {
+      "id": "clause-14",
+      "authority": "MAHADBT",
+      "form": "mixed-mr",
+      "document_rank": 5,
+      "passage_rank": 5,
+      "pool_rank": 5,
+      "expected_status": "available",
+      "status": "available",
+      "privacy_failure": false,
+      "source_conflict": false,
+      "trace": {
+        "decision": "joint",
+        "pairs": 18,
+        "pool": 1049,
+        "translated": false
+      }
+    }
+  ]
+}

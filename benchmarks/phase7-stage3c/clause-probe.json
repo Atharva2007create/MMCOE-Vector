@@ -1,0 +1,243 @@
+{
+  "cases": [
+    {
+      "id": "clause-01",
+      "family": "E-scrutiny devices",
+      "form": "english",
+      "authority": "MAHA_CET",
+      "query": "In the Maharashtra ME 2026-27 important dates document, which devices are allowed when uploading scanned documents for e-scrutiny?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "eb50cbd77060d673c19ef6544f5f296bbd011041b280a1ae13a8c3cfe321a01e",
+            "url": "https://me2026.mahacet.org/StaticPages/frmImportantDates",
+            "chunk_id": "c89d5dfc4d1becadc30cfd4dc97f34404dff46647b127ba2076f9e4dc7609141",
+            "passage": "upload the required documents from any computer/smartphone connected to internet from anywhere"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clause-02",
+      "family": "IoT equipment",
+      "form": "native-hi",
+      "authority": "MMCOE",
+      "query": "एमएमसीओई में कृत्रिम बुद्धिमत्ता और डेटा विज्ञान विभाग की इंटरनेट ऑफ थिंग्स प्रयोगशाला का कमरा नंबर क्या है?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "3d3a1190c2fcab5a4769cb453c5b3fc32a317794a75faa5891cc2bce50bf0839",
+            "url": "https://mmcoe.edu.in/departments/ai-ds/learning-infrastructure/labs/",
+            "chunk_id": "310f13810f2f4d21b60f45d9d24cba0ddabe6193cf252d879e4557495284835b",
+            "passage": "IOT Lab Lab no: 608A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clause-03",
+      "family": "Motor controls",
+      "form": "native-mr",
+      "authority": "MMCOE",
+      "query": "महाविद्यालयाच्या विद्युत अभियांत्रिकी प्रयोगशाळेत स्वतंत्र उत्तेजित डीसी मोटरच्या गती नियंत्रणासाठी कोणत्या प्रकारचे प्रायोगिक किट आहे?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "54e944aaad1265c20732f71388f62920988975ef90e96f1b3a1a7a596d21b924",
+            "url": "https://mmcoe.edu.in/departments/electrical/learning-infrastructure-labs/",
+            "chunk_id": "3bd1e5a09d7458734801817ad645296d4f93e647def85e95b89641284fd0cfe0",
+            "passage": "Experimental Kit for Study of Closed Loop Speed Control of Separately Excited DC Motor"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clause-04",
+      "family": "Project lab",
+      "form": "roman-hi",
+      "authority": "MMCOE",
+      "query": "MMCOE computer department ki Software aur Project Lab ka room number kya hai?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "5e197f7173b3f575516f89add371f07738d1819e4eb63c913da17eb5c62c4401",
+            "url": "https://mmcoe.edu.in/departments/computer/learning-infrastructure/labs/",
+            "chunk_id": "9e9d2cf5de2ea20165a5bf8d08c0918213df92fcab793af0238b973527923775",
+            "passage": "Software & Project Lab Lab no: MB 504"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clause-05",
+      "family": "ST stipend groups",
+      "form": "roman-mr",
+      "authority": "MAHADBT",
+      "query": "MahaDBT var ST post matric scholarship chya group 2 sathi vasatigruhat rahanare ani day scholars yana dar mahinyala kiti milte?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "24577e436fc7dc5bfebeed9ee47f3ba1a95d09af9f88a788f245cf9ee88ef4d8",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A668ED132B54E2162E54C475F826D85C79DA948301E5F7772",
+            "chunk_id": "8326e4787ce676a48ac4e9596e5ae254ab162abe5b3df4e983c39e268518539f",
+            "passage": "Group 2 :820/530Rs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clause-06",
+      "family": "SC merit",
+      "form": "mixed-hi",
+      "authority": "MAHADBT",
+      "query": "MahaDBT की SC scholarship में 11वीं या 12वीं में पढ़ रहे students को दसवीं में कितने प्रतिशत चाहिए?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "2e99887e27db6447d4910ace88bbd988528587a7d24e7adae53e7f85fcb0d63e",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ADF0B5B3136AAAD4C06BEFD7079D45EBAADC7F5BA9DCAA1F3",
+            "chunk_id": "98534aebad11872a47a854215b1a7945746c489ba508846174095842952473cd",
+            "passage": "Students should secure 75% and above in 10th"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clause-07",
+      "family": "Junior college concession",
+      "form": "mixed-mr",
+      "authority": "MAHADBT",
+      "query": "MahaDBT वर VJNT आणि SBC साठी junior college च्या scholarship मध्ये income limit आहे का?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "335fc3e854e333a8eef241069c4bf17078cf2d20a0162226733e94441a98de2f",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A91E82A5FCFBAAB0483ADB704B47ED161F43EE2545EC67678",
+            "chunk_id": "59379c6d999a2d9e2d08243a5140b65e4d5afda8c65decbb5b32a14432d126e6",
+            "passage": "There will be no income limit for this Scholarship"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clause-08",
+      "family": "Disability threshold",
+      "form": "english",
+      "authority": "MAHADBT",
+      "query": "Under the MahaDBT scholarship for students with disabilities, what is the minimum disability percentage?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "3c86fc24ee5a217227d04be3c8ee9f4bb7c97d339c775f57642699a2440a0db4",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ABCC44582035F06CB9B6B2704869FE16E9E8F561A36261D4D",
+            "chunk_id": "69549760abed9800b40b7c8380db3a77cfe047c0d3792367213561c3102bfdec",
+            "passage": "Student should be disable. (40% or above)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clause-09",
+      "family": "Divisional awards",
+      "form": "native-hi",
+      "authority": "MAHADBT",
+      "query": "महाडीबीटी पर बारहवीं के बाद आठ विभागीय बोर्डों के लिए उच्च माध्यमिक स्तर की छात्रवृत्ति में हर बोर्ड से कितने विद्यार्थियों का चयन होता है?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "59db949a2fd8f304285edf5fac2d30c8a9c06fc657c88aac439f342fb0edea11",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AE6CC3420B0C53DCEB5F351B3D2A9E2CDC4ABAD8058B38786",
+            "chunk_id": "e03d8e0b3955af3cd9ced57b8e35e64530818cc1399373cce32f45b7efc1571a",
+            "passage": "From Each Divisional Board 15 Students. For Eight Divisional Board Total 120 Students."
+          }
+        ]
+      }
+    },
+    {
+      "id": "clause-10",
+      "family": "Science awards",
+      "form": "native-mr",
+      "authority": "MAHADBT",
+      "query": "महाडीबीटीच्या विज्ञान पदवी शिष्यवृत्तीत गणित आणि भौतिकशास्त्र या विषयांना प्रत्येकी किती जागा मंजूर आहेत?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "6c2e6f8c8ee3bb857acb0cd1a9322718629c35888ec139623172b3f3d71ac040",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AE50D4D8851DF49C43E0ED43F316413C64DC359D08045E4DB",
+            "chunk_id": "3d4513c8b4ac80dda9b55152b5950e4981689e9d606fbef46c4ff933aeabce40",
+            "passage": "Sanction Set-100 (Maths 50 and Physics 50)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clause-11",
+      "family": "Ex-service family",
+      "form": "roman-hi",
+      "authority": "MAHADBT",
+      "query": "MahaDBT par ex-servicemen ke bachchon ki education concession ke liye kaunse tarah ke colleges maanya hain?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "87cec0f0a44bc2c174960de41eccdb2f8b158f3a6714b9498971b5eba688b88d",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A7909EC2FB46546FC0ADC6852AEB8D3556C79D437D47E3A55",
+            "chunk_id": "6853eb7894ed3b02ab2256ee1023345c53cc1a559e5f06bcf14de501d9c7860f",
+            "passage": "Only government and aided college"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clause-12",
+      "family": "Government school award",
+      "form": "roman-mr",
+      "authority": "MAHADBT",
+      "query": "MahaDBT var shaskiya Vidyaniketan shishyavruttisathi dahavit kiman kiti takke lagtat?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "e6a13e2ce9a82c713fcd88cc35d61bc6bb35ce4fc15d0621deebf59b3fa298ac",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A63C8EB5C6B8591A03ACAAA73B08A2E9A0140E826A54AE104",
+            "chunk_id": "7a34eb6b249be1b30dd6002cb6100935fd5d18ae3585fa31e330204e318cb7c0",
+            "passage": "Need to get 60% marks in 10th standard."
+          }
+        ]
+      }
+    },
+    {
+      "id": "clause-13",
+      "family": "Training seats",
+      "form": "mixed-hi",
+      "authority": "MAHADBT",
+      "query": "MahaDBT पर SEBC और EWS की vocational training fee reimbursement के लिए government ITI में किस scheme की seats बताई गई हैं?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "e8e88cdce561e864cd886a49aa4818face1f1fca5ebb43745c0c4d508d3822d1",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A6CA0A2358C3CEC1D64ECE777FC5CDB517A5E9878CFC6ACBD",
+            "chunk_id": "1e5bcf14d5dfdcb5bf09fa021c30b3f345a7b459c94e5b643473e255c94c4f5c",
+            "passage": "Socially and Educationally backward class and Open Category (Economically Weaker Section) students and admitted to the seats under PPP scheme in Government ITIs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clause-14",
+      "family": "OBC renewal",
+      "form": "mixed-mr",
+      "authority": "MAHADBT",
+      "query": "MahaDBT च्या OBC renewal policy नुसार वर्षात fail झाल्यास त्या वर्षाचे reimbursement मिळते का?",
+      "expect": {
+        "evidence": [
+          {
+            "version_id": "e7834820cd8c5afee7a50d24cf61af9c7efd2b1fef091ba8003af4d273abc07c",
+            "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AB02E984835E89FEFDB316E301CE6A991F41C5D42B01A7D7E",
+            "chunk_id": "a2f5c1e5f3360945cc874f4dd6036ea653bbd892c38e50202e9eb217ba72591c",
+            "passage": "In case of OBC if Applicant fails for a year then the Applicant is not paid any reimbursement for that particular year."
+          }
+        ]
+      }
+    }
+  ],
+  "basis": "One engineering diagnostic across previously unused source versions. Two examples per form, three authorities. Related topics and repeated archive language exist. No independence or threshold rescaling."
+}
