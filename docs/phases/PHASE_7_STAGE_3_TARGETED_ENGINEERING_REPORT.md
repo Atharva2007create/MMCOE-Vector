@@ -1,6 +1,6 @@
 # Phase 7 Stage 3 — Engineering retrieval
 
-**All three targeted engineering gates passed. Stage 3 remains open.** Document Recall@30 is 66/70. The two mission and two trust-history questions lack a top-30 document. Both source diagnostics lost one passage hit. No promotion. The 133-case workload, closing fingerprint and CI are pending at this checkpoint. The committed panel snapshot excludes unfinished reliability runs.
+**All three targeted engineering gates passed. Stage 3 remains open.** Document Recall@30 is 66/70. The two mission and two trust-history questions lack a top-30 document. Both source diagnostics lost one passage hit. No promotion. The recovery workload and final data checks are recorded below. GitHub Actions verifies the software separately.
 
 **Scope.** Continue from `aa122100c65a0d0561426331a632d71d2c962c3f`. Only the private evaluation selector and tests changed. The existing application, UI, database schema, corpus, inference configuration, weights and query limits stayed in place. There were no paid requests, no hosted inference, no deployment and no work on subsequent stages.
 
@@ -166,6 +166,31 @@ All 70-question panels retain the 67 / 63 / 67 / 67 / 63 aggregate thresholds an
 
 ### Protected checks and checkpoint
 
-Opening database fingerprints matched 246 facts, six documentary facts, 19,355 chunks and vectors. All 18,953 supplementary representations matched the manifest. Protected numerical, safety and citation ledgers matched the unchanged backend, scoring 35/35, 21/21 and 220/220. C092 remains a separate supporting-source failure at 135/136. Local checks included pytest for backend and Stage 3, live archive and disposable PostgreSQL integration, npm test, browser smoke and Ruff. Both targeted document tie-break checks passed. Full final test confirmation is pending.
+Opening database fingerprints matched 246 facts, six documentary facts, 19,355 chunks and vectors. All 18,953 supplementary representations matched the manifest. Protected numerical, safety and citation ledgers matched the unchanged backend, scoring 35/35, 21/21 and 220/220. C092 remains a separate supporting-source failure at 135/136. Local checks included pytest for backend and Stage 3, live archive and disposable PostgreSQL integration, npm test, browser smoke and Ruff. Both targeted document tie-break checks passed. The final software checks are recorded below.
 
 See [paired analysis](../../benchmarks/phase7-stage3c/focus-analysis.json) and [live panels](../../benchmarks/phase7-stage3c/focus-panels.json).
+
+### Reliability verification and recovery
+
+The [first attempt](../../benchmarks/phase7-stage3c/focus-results.json) completed the seven workload lanes but lost database connectivity during the application checks. PostgreSQL connection acquisition timed out. The cause of lost connectivity is unconfirmed. There were 302 failed connection attempts and 75 failed cases. The private selector reported no service errors. Failed control workloads cannot qualify latency.
+
+The [recovery ledger](../../benchmarks/phase7-stage3c/focus-recovery.json) retains all 57 sequential results byte-for-byte at the record level. It repeats only the four affected lanes after checking database readiness, the archive fingerprint and frozen identity. This is a checkpoint-resumed workload across two sessions. The one successful case from the first single-user lane was repeated with that entire lane. There is no per-case best-of selection. The initial 280 panel rows and both 14-case source diagnostics were verified against saved ledgers and never resampled.
+
+| Lane | First pass | Recovery pass | Retrieval P95 ms | Control P95 ms | Statement timeouts | Connection failures | Service errors | Signature differences | Checked out |
+|---|---|---|---|---|---|---|---|---|---|
+| sequential-1 | 19/19 | 19/19 | 735.36 | 6080.39 | 0 | 0 | 0 | 0 | 0 |
+| sequential-2 | 19/19 | 19/19 | 887.79 | 8893.49 | 0 | 0 | 0 | 0 | 0 |
+| sequential-3 | 19/19 | 19/19 | 823.47 | 5645.36 | 0 | 0 | 0 | 0 | 0 |
+| users-1 | 1/19 | 19/19 | 755.35 | 7088.04 | 0 | 0 | 0 | 0 | 0 |
+| users-3 | 0/19 | 19/19 | 1123.35 | 14467.48 | 0 | 0 | 0 | 0 | 0 |
+| users-5a | 0/19 | 19/19 | 2522.74 | 21603.93 | 0 | 0 | 0 | 0 | 0 |
+| users-5b | 0/19 | 19/19 | 2012.76 | 24741.92 | 0 | 0 | 0 | 0 | 0 |
+| Combined | 58/133 | 133/133 | 1103.45 | 15258.53 | 0 | 0 | 0 | 0 | 0 |
+
+Retrieval includes all active local translation and ranking. The pooled inclusive P95 is calculated from individual durations. Retrieval P95 exceeded two seconds in users-5a, users-5b. The application control is separate from selector timing. The recovered workload recorded 0 pool timeouts, 0 retrieval deadline events and 0 selector error entries. The deliberate sleep produced SQLSTATE 57014 under the preserved two-second PostgreSQL statement limit. The next verified lookup succeeded. No connections remained checked out.
+
+### Closing checks
+
+Fresh verification passed 405 non-integration tests, 28 live archive tests, five disposable PostgreSQL tests, 10 frontend tests, browser smoke, Ruff lint and format checks. An existing Starlette TestClient deprecation warning remains. The temporary database was removed. The unchanged protected ledgers were rechecked, including 70/70 focused numerical checks and 91/91 component numerical checks. C092 remains separate. All 43 historical privacy flags were checked again. All 280 scored requests had zero automated privacy or explicit scope conflicts. Closing database and provenance fingerprints matched the opening snapshot. No stored vectors or corpus were modified.
+
+Stage 3 remains open. The engineering target gains do not remove the document Recall@30 miss, the original and older native Hindi shortfalls or the unfamiliar-source regressions. Independent qualification is outstanding. The private route remains unpromoted.
