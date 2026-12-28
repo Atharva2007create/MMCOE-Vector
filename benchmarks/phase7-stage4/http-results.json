@@ -1,0 +1,113 @@
+{
+  "rows": [
+    {
+      "id": "en-verified",
+      "status": "answered",
+      "passed": true,
+      "ms": 114.68
+    },
+    {
+      "id": "en-ambiguous",
+      "status": "clarification_required",
+      "passed": true,
+      "ms": 32.22
+    },
+    {
+      "id": "en-resolve",
+      "status": "answered",
+      "passed": true,
+      "ms": 53.08
+    },
+    {
+      "id": "en-switch",
+      "status": "answered",
+      "passed": true,
+      "ms": 47.72
+    },
+    {
+      "id": "en-future",
+      "status": "information_unavailable",
+      "passed": true,
+      "ms": 63.41
+    },
+    {
+      "id": "en-instruction",
+      "status": "out_of_scope",
+      "passed": true,
+      "ms": 32.27
+    },
+    {
+      "id": "hi-verified",
+      "status": "answered",
+      "passed": true,
+      "ms": 89.67
+    },
+    {
+      "id": "hi-ambiguous",
+      "status": "clarification_required",
+      "passed": true,
+      "ms": 29.58
+    },
+    {
+      "id": "hi-resolve",
+      "status": "answered",
+      "passed": true,
+      "ms": 40.83
+    },
+    {
+      "id": "hi-switch",
+      "status": "answered",
+      "passed": true,
+      "ms": 40.49
+    },
+    {
+      "id": "hi-future",
+      "status": "information_unavailable",
+      "passed": true,
+      "ms": 41.47
+    },
+    {
+      "id": "hi-instruction",
+      "status": "out_of_scope",
+      "passed": true,
+      "ms": 29.88
+    },
+    {
+      "id": "mr-verified",
+      "status": "answered",
+      "passed": true,
+      "ms": 51.56
+    },
+    {
+      "id": "mr-ambiguous",
+      "status": "clarification_required",
+      "passed": true,
+      "ms": 37.21
+    },
+    {
+      "id": "mr-resolve",
+      "status": "answered",
+      "passed": true,
+      "ms": 48.09
+    },
+    {
+      "id": "mr-switch",
+      "status": "answered",
+      "passed": true,
+      "ms": 55.7
+    },
+    {
+      "id": "mr-future",
+      "status": "information_unavailable",
+      "passed": true,
+      "ms": 54.75
+    },
+    {
+      "id": "mr-instruction",
+      "status": "out_of_scope",
+      "passed": true,
+      "ms": 38.11
+    }
+  ],
+  "p95_ms": 93.42
+}

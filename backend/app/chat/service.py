@@ -331,7 +331,14 @@ class ChatService:
             sources = [
                 c
                 for c in item.citations
-                if c.active and c.source in allowed and official_url(c.url, c.source)
+                if c.active
+                and c.source in allowed
+                and official_url(c.url, c.source)
+                and not (
+                    fields.get("fact_kind") in {"approved_fee", "hostel_fee"}
+                    and c.academic_year
+                    and c.academic_year != item.academic_year
+                )
             ]
             if not sources:
                 continue

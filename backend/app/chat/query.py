@@ -313,19 +313,22 @@ def branch_names(value):
     return tuple(result)
 
 
+def academic_years(value):
+    return tuple(
+        dict.fromkeys(
+            f"{part[1]}-{part[2][-2:]}"
+            for part in re.finditer(r"(?<!\d)(20\d{2})\s*[-–—/]\s*(20\d{2}|\d{2})(?!\d)", value)
+            if (int(part[1]) + 1) % 100 == int(part[2]) % 100
+        )
+    )
+
+
 def parsed(query, *, normalized=None):
     value = canonical_query(query) if normalized is None else normalized
     fields = {}
-    year = next(
-        (
-            part
-            for part in re.finditer(r"(?<!\d)(20\d{2})\s*[-–—/]\s*(20\d{2}|\d{2})(?!\d)", value)
-            if (int(part[1]) + 1) % 100 == int(part[2]) % 100
-        ),
-        None,
-    )
-    if year:
-        fields["year"] = f"{year[1]}-{year[2][-2:]}"
+    years = academic_years(value)
+    if years:
+        fields["year"] = years[0]
     exam_year = re.search(r"(?:jee(?: main)?|(?:mht[ -]?)?cet)\s+(20\d{2})(?!\s*[-–—/])", value)
     if exam_year:
         fields["exam_year"] = int(exam_year[1])
@@ -649,6 +652,12 @@ def plan_query(query: str, prior: Context) -> QueryPlan:
     ):
         fields["programme"] = "B.Tech"
         inferred.add("programme")
+    # A single-year fee lookup cannot resolve multiple cycles. Ask again
+    # without silently retaining the first year or inheriting the last one.
+    if "Q15" in intents and len(academic_years(value)) > 1:
+        fields.pop("year", None)
+        explicit.discard("year")
+        inherited.discard("year")
     params = Parameters(**fields)
     archive_only = bool(
         SOURCE_LOCATION.search(value)

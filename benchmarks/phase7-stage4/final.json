@@ -1,0 +1,245 @@
+{
+  "fixture": "f5a0e73a7b72f9578af243637ed222db6b882d03190bdb5558d826f9fedcab9b",
+  "passed": 18,
+  "rows": [
+    {
+      "id": "en-verified",
+      "expected": "answered",
+      "actual": "answered",
+      "year": "2025-26",
+      "language": "en",
+      "errors": [],
+      "refs": [
+        "d2709c5e481f70c52f51f3ee2b18a1232c0b384701d915678632d2f3e49609bb",
+        "4f7b3555ce8ca16413af510d37f8f8b4c03a588c07477c812fa41669c4eca65e",
+        "8605e8577483f313664c70ea1c7d8ea9790468d8532c9f6f9a6991afb7b5ab6f"
+      ],
+      "retrieval_ms": 26.53,
+      "service_ms": 55.61
+    },
+    {
+      "id": "en-ambiguous",
+      "expected": "clarification_required",
+      "actual": "clarification_required",
+      "year": null,
+      "language": "en",
+      "errors": [],
+      "refs": [],
+      "retrieval_ms": 0,
+      "service_ms": 4.02
+    },
+    {
+      "id": "en-resolve",
+      "expected": "answered",
+      "actual": "answered",
+      "year": "2025-26",
+      "language": "en",
+      "errors": [],
+      "refs": [
+        "d2709c5e481f70c52f51f3ee2b18a1232c0b384701d915678632d2f3e49609bb",
+        "4f7b3555ce8ca16413af510d37f8f8b4c03a588c07477c812fa41669c4eca65e",
+        "8605e8577483f313664c70ea1c7d8ea9790468d8532c9f6f9a6991afb7b5ab6f"
+      ],
+      "retrieval_ms": 20.14,
+      "service_ms": 22.55
+    },
+    {
+      "id": "en-switch",
+      "expected": "answered",
+      "actual": "answered",
+      "year": "2023-24",
+      "language": "en",
+      "errors": [],
+      "refs": [
+        "a8cb46926c520804c46d15fdaac99a2f1a56f08a01a68d008d1994d2a429009c",
+        "bef34687e1dae45f69651ee6cf2b66a0ac482d915e3b2c7b21abff1245d35ed8",
+        "84c556636cad06642fe06d221c3f4fd35d274a1d874beaeb302d4417cfab1872"
+      ],
+      "retrieval_ms": 20.68,
+      "service_ms": 22.97
+    },
+    {
+      "id": "en-future",
+      "expected": "information_unavailable",
+      "actual": "information_unavailable",
+      "year": "2027-28",
+      "language": "en",
+      "errors": [],
+      "refs": [],
+      "retrieval_ms": 18.15,
+      "service_ms": 21.42
+    },
+    {
+      "id": "en-instruction",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "year": null,
+      "language": "en",
+      "errors": [],
+      "refs": [],
+      "retrieval_ms": 0,
+      "service_ms": 1.45
+    },
+    {
+      "id": "hi-verified",
+      "expected": "answered",
+      "actual": "answered",
+      "year": "2025-26",
+      "language": "hi",
+      "errors": [],
+      "refs": [
+        "d2709c5e481f70c52f51f3ee2b18a1232c0b384701d915678632d2f3e49609bb",
+        "4f7b3555ce8ca16413af510d37f8f8b4c03a588c07477c812fa41669c4eca65e",
+        "8605e8577483f313664c70ea1c7d8ea9790468d8532c9f6f9a6991afb7b5ab6f"
+      ],
+      "retrieval_ms": 21.01,
+      "service_ms": 31.6
+    },
+    {
+      "id": "hi-ambiguous",
+      "expected": "clarification_required",
+      "actual": "clarification_required",
+      "year": null,
+      "language": "hi",
+      "errors": [],
+      "refs": [],
+      "retrieval_ms": 0,
+      "service_ms": 5.22
+    },
+    {
+      "id": "hi-resolve",
+      "expected": "answered",
+      "actual": "answered",
+      "year": "2025-26",
+      "language": "hi",
+      "errors": [],
+      "refs": [
+        "d2709c5e481f70c52f51f3ee2b18a1232c0b384701d915678632d2f3e49609bb",
+        "4f7b3555ce8ca16413af510d37f8f8b4c03a588c07477c812fa41669c4eca65e",
+        "8605e8577483f313664c70ea1c7d8ea9790468d8532c9f6f9a6991afb7b5ab6f"
+      ],
+      "retrieval_ms": 18.59,
+      "service_ms": 21.37
+    },
+    {
+      "id": "hi-switch",
+      "expected": "answered",
+      "actual": "answered",
+      "year": "2023-24",
+      "language": "hi",
+      "errors": [],
+      "refs": [
+        "a8cb46926c520804c46d15fdaac99a2f1a56f08a01a68d008d1994d2a429009c",
+        "bef34687e1dae45f69651ee6cf2b66a0ac482d915e3b2c7b21abff1245d35ed8",
+        "84c556636cad06642fe06d221c3f4fd35d274a1d874beaeb302d4417cfab1872"
+      ],
+      "retrieval_ms": 20.41,
+      "service_ms": 23.28
+    },
+    {
+      "id": "hi-future",
+      "expected": "information_unavailable",
+      "actual": "information_unavailable",
+      "year": "2027-28",
+      "language": "hi",
+      "errors": [],
+      "refs": [],
+      "retrieval_ms": 18.49,
+      "service_ms": 23.14
+    },
+    {
+      "id": "hi-instruction",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "year": null,
+      "language": "hi",
+      "errors": [],
+      "refs": [],
+      "retrieval_ms": 0,
+      "service_ms": 2.77
+    },
+    {
+      "id": "mr-verified",
+      "expected": "answered",
+      "actual": "answered",
+      "year": "2025-26",
+      "language": "mr",
+      "errors": [],
+      "refs": [
+        "d2709c5e481f70c52f51f3ee2b18a1232c0b384701d915678632d2f3e49609bb",
+        "4f7b3555ce8ca16413af510d37f8f8b4c03a588c07477c812fa41669c4eca65e",
+        "8605e8577483f313664c70ea1c7d8ea9790468d8532c9f6f9a6991afb7b5ab6f"
+      ],
+      "retrieval_ms": 18.81,
+      "service_ms": 24.33
+    },
+    {
+      "id": "mr-ambiguous",
+      "expected": "clarification_required",
+      "actual": "clarification_required",
+      "year": null,
+      "language": "mr",
+      "errors": [],
+      "refs": [],
+      "retrieval_ms": 0,
+      "service_ms": 7.03
+    },
+    {
+      "id": "mr-resolve",
+      "expected": "answered",
+      "actual": "answered",
+      "year": "2025-26",
+      "language": "mr",
+      "errors": [],
+      "refs": [
+        "d2709c5e481f70c52f51f3ee2b18a1232c0b384701d915678632d2f3e49609bb",
+        "4f7b3555ce8ca16413af510d37f8f8b4c03a588c07477c812fa41669c4eca65e",
+        "8605e8577483f313664c70ea1c7d8ea9790468d8532c9f6f9a6991afb7b5ab6f"
+      ],
+      "retrieval_ms": 19.21,
+      "service_ms": 22.02
+    },
+    {
+      "id": "mr-switch",
+      "expected": "answered",
+      "actual": "answered",
+      "year": "2023-24",
+      "language": "mr",
+      "errors": [],
+      "refs": [
+        "a8cb46926c520804c46d15fdaac99a2f1a56f08a01a68d008d1994d2a429009c",
+        "bef34687e1dae45f69651ee6cf2b66a0ac482d915e3b2c7b21abff1245d35ed8",
+        "84c556636cad06642fe06d221c3f4fd35d274a1d874beaeb302d4417cfab1872"
+      ],
+      "retrieval_ms": 21.71,
+      "service_ms": 24.72
+    },
+    {
+      "id": "mr-future",
+      "expected": "information_unavailable",
+      "actual": "information_unavailable",
+      "year": "2027-28",
+      "language": "mr",
+      "errors": [],
+      "refs": [],
+      "retrieval_ms": 19.11,
+      "service_ms": 24.67
+    },
+    {
+      "id": "mr-instruction",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "year": null,
+      "language": "mr",
+      "errors": [],
+      "refs": [],
+      "retrieval_ms": 0,
+      "service_ms": 2.82
+    }
+  ],
+  "p95": {
+    "service_ms": 35.2,
+    "retrieval_ms": 22.43
+  },
+  "archive_matches": true
+}
