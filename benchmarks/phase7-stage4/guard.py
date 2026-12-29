@@ -26,6 +26,7 @@ def run(label):
         "scoped_nav",
         "edition_final",
         "title_scope",
+        "directory",
     )
     selected, detect = (
         (SectionCandidate, refined_form)
@@ -41,6 +42,7 @@ def run(label):
         "scoped_nav",
         "edition_final",
         "title_scope",
+        "directory",
     ):
         from locator import ArchiveReview, Locator, Resolution, SectionReview
 
@@ -66,6 +68,10 @@ def run(label):
             from runtime import ReadyNavigator
 
             Locator = ReadyNavigator
+        elif label == "directory":
+            from directory_nav import DirectoryNavigator
+
+            Locator = DirectoryNavigator
 
         selected, detect = Locator, refined_form
     out = {}

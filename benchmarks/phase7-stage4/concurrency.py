@@ -13,6 +13,7 @@ from unittest.mock import patch
 from app.chat import service
 from app.knowledge.execution import LOGGER, request_window
 from candidate import refined_form
+from directory_nav import DirectoryNavigator
 from edition import EditionNavigator
 from locator import ArchiveReview, Locator, Resolution, SectionReview
 from navigator import Navigator, ScopedNavigator
@@ -150,14 +151,16 @@ def run(label):
             if path.exists():
                 raise FileExistsError(path)
             start = perf_counter()
-            if label == "title_scope":
+            if label in ("title_scope", "directory"):
                 ReadyNavigator.prepare()
             startup_ms = (perf_counter() - start) * 1000
             result = repeat(
                 engine,
                 questions,
                 ref,
-                ReadyNavigator
+                DirectoryNavigator
+                if label == "directory"
+                else ReadyNavigator
                 if label == "title_scope"
                 else EditionNavigator
                 if label == "edition_final"
@@ -173,7 +176,7 @@ def run(label):
                 if label == "clauses"
                 else Locator,
             )
-            if label == "title_scope":
+            if label in ("title_scope", "directory"):
                 result["model_startup_ms"] = round(startup_ms, 2)
             with path.open("x") as f:
                 json.dump(result, f, indent=2)
