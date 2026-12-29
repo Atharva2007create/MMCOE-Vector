@@ -1,0 +1,281 @@
+[
+  {
+    "id": "grounding-04",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 3,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 53.02
+  },
+  {
+    "id": "grounding-06",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 7,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 36.9
+  },
+  {
+    "id": "grounding-07",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 64,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 145.77
+  },
+  {
+    "id": "grounding-08",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 64,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 62.93
+  },
+  {
+    "id": "grounding-09",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 14,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 42.08
+  },
+  {
+    "id": "grounding-10",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 3,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 37.66
+  },
+  {
+    "id": "grounding-15",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 9,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 31.43
+  },
+  {
+    "id": "grounding-16",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 3,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 27.88
+  },
+  {
+    "id": "grounding-18",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 3,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 29.76
+  },
+  {
+    "id": "grounding-19",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 5,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 29.99
+  },
+  {
+    "id": "grounding-22",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 14,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 34.22
+  },
+  {
+    "id": "grounding-24",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 3,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 28.91
+  },
+  {
+    "id": "grounding-29",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 17,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 41.35
+  },
+  {
+    "id": "grounding-31",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 4,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 35.62
+  },
+  {
+    "id": "grounding-32",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 64,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 245.88
+  },
+  {
+    "id": "grounding-39",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 4,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 39.94
+  },
+  {
+    "id": "grounding-42",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 32,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 63.99
+  },
+  {
+    "id": "grounding-46",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 64,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 164.75
+  },
+  {
+    "id": "grounding-51",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 9,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 30.55
+  },
+  {
+    "id": "grounding-53",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 4,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 31.39
+  },
+  {
+    "id": "grounding-56",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 41,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 52.36
+  },
+  {
+    "id": "grounding-60",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 10,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 42.43
+  },
+  {
+    "id": "grounding-61",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 1,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 25.84
+  },
+  {
+    "id": "grounding-62",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 3,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 27.23
+  },
+  {
+    "id": "grounding-63",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 9,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 54.08
+  },
+  {
+    "id": "grounding-64",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 9,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 31.14
+  },
+  {
+    "id": "grounding-65",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 26,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 84.99
+  },
+  {
+    "id": "grounding-66",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 64,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 203.52
+  },
+  {
+    "id": "grounding-67",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 6,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 35.78
+  },
+  {
+    "id": "grounding-69",
+    "strict_claim": false,
+    "status": "available",
+    "rows": 9,
+    "in_bounded_read": true,
+    "selected_literal": false,
+    "ms": 55.36
+  },
+  {
+    "id": "grounding-70",
+    "strict_claim": true,
+    "status": "available",
+    "rows": 64,
+    "in_bounded_read": true,
+    "selected_literal": true,
+    "ms": 45.91
+  }
+]

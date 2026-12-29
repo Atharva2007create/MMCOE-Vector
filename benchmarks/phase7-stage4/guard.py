@@ -1,0 +1,83 @@
+"""Private protected checks using the same candidate and an isolated process."""
+
+import json
+import sys
+from unittest.mock import patch
+
+import check
+from app.chat import evaluate, multilingual_evaluate, service
+from app.knowledge.retrieval import KnowledgeService
+from candidate import Candidate, SectionCandidate, classify, refined_form
+from paired import HERE, rc
+
+sys.path.insert(0, str(HERE.parent / "phase7j"))
+import protected
+
+
+def run(label):
+    assert label in ("section", "trial")
+    selected, detect = (
+        (SectionCandidate, refined_form)
+        if label == "section"
+        else (Candidate, classify)
+    )
+    out = {}
+
+    def save(_path, result):
+        out.update(result)
+
+    def record(original, phase):
+        def wrapper(engine):
+            data = original(engine)
+            rows = data["results" if phase == 3 else "rows"]
+            failures = []
+            for i, r in enumerate(rows, 1):
+                if phase == 3:
+                    checks = r["checks"]
+                else:
+                    checks = {
+                        k: r[k]
+                        for k in (
+                            "detected",
+                            "detected_form",
+                            "intent",
+                            "language",
+                            "parameter",
+                            "factual",
+                            "fully_localised",
+                        )
+                    }
+                if not all(checks.values()):
+                    failures.append([i, [k for k, v in checks.items() if not v]])
+            out[f"p{phase}_mismatches"] = failures
+            return data
+
+        return wrapper
+
+    with (
+        patch.object(evaluate, "evaluate", record(evaluate.evaluate, 3)),
+        patch.object(
+            multilingual_evaluate,
+            "deterministic",
+            record(multilingual_evaluate.deterministic, 4),
+        ),
+        patch.object(service, "detect", detect),
+        patch.object(KnowledgeService, "calls", [], create=True),
+        patch.object(evaluate, "ChatService", selected),
+        patch.object(multilingual_evaluate, "ChatService", selected),
+        patch.object(check, "ChatService", selected),
+        patch.object(protected, "save", save),
+    ):
+        assert rc.Settings().intelligence_route == "baseline"
+        protected.main()
+        focused = check.evaluate()
+        out["focused"] = [focused["passed"], len(focused["rows"])]
+        out["focused_failures"] = [x["id"] for x in focused["rows"] if x["errors"]]
+        out["focused_p95"] = focused["p95"]
+        out["route"] = "offline candidate on baseline"
+        with (HERE / f"{label}-protected.json").open("x") as f:
+            json.dump(out, f, indent=2)
+
+
+if __name__ == "__main__":
+    run(sys.argv[1])
