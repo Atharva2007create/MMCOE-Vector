@@ -106,3 +106,66 @@ def test_same_version_context():
 )
 def test_current_decision_is_not_navigation(query):
     assert FACT.search(query)
+
+
+def test_options_preserve_year_and_reject_competing_editions():
+    from locator import department_options
+
+    other = replace(
+        PAGE,
+        version="two",
+        url=PAGE.url.replace("mechanical", "computer"),
+        academic_year=None,
+    )
+    out = department_options([(PAGE, True), (other, True)])
+    assert [label for label, _ in out] == ["COMPUTER (undated)", "MECHANICAL (2024-25)"]
+    assert not department_options([(PAGE, True), (replace(PAGE, version="two"), True)])
+    assert not department_options(
+        [(PAGE, True), (replace(other, section="Different"), True)]
+    )
+    assert not department_options(
+        [(PAGE, True), (replace(other, source="MAHA_CET"), True)]
+    )
+
+
+def test_options_require_unspecified_department():
+    index = {"robotics": [("robotics", "laboratory", PAGE)]}
+    options = []
+    assert (
+        match(
+            index,
+            "Laboratory in Robotics",
+            Parameters(branches=("Electrical Engineering",)),
+            {"matches": {}},
+            options,
+        )
+        is None
+    )
+    assert not options
+
+
+def test_context_stays_with_its_own_evidence(monkeypatch):
+    from locator import distinct_clauses
+
+    item = row("Annual robotics programme\nOpening session\nFinal workshop", "a")
+    monkeypatch.setattr(
+        "locator.highlights", lambda rows, query: [("Final workshop", item)]
+    )
+    assert list(distinct_clauses([item], "workshop")) == [
+        ("Annual robotics programme Opening session […] Final workshop", item)
+    ]
+
+
+def test_distinct_clauses_are_bounded_and_exclude_contacts():
+    from locator import distinct_clauses
+
+    rows = [
+        row("Introduction to campus groups", "a"),
+        row("Eligibility for annual club elections", "b"),
+        row("Eligibility for annual club elections", "c"),
+        row("Laboratory\ncontact@example.invalid", "d"),
+    ]
+    out = list(distinct_clauses(rows, "campus groups"))
+    assert len(out) <= 4 and sum(len(s) for s, _ in out) <= 2100
+    assert sum("Eligibility" in s for s, _ in out) == 1
+    assert all("@" not in s for s, _ in out)

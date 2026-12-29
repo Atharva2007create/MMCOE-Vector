@@ -133,7 +133,7 @@ def applicable(e, p, q):
     return None
 
 
-def match(index, q, p, log):
+def match(index, q, p, log, alternatives=None):
     norm = " " + title_key(q) + " "
     found = {}
     for term in set(norm.split()):
@@ -171,6 +171,8 @@ def match(index, q, p, log):
             if e.academic_year == p.year or p.year in e.title
         ]
     if len(active) != 1:
+        if alternatives is not None and active:
+            alternatives.extend(active)
         log["reason"] = "ambiguous" if active else "scope"
         return None
     return active[0]
@@ -333,7 +335,160 @@ def fetch(engine, method, fn):
     return None if result.availability == "service_unavailable" else result.results
 
 
+def department_options(options):
+    """Only list different, explicitly named department paths for a single title."""
+    if not 2 <= len(options) <= 8:
+        return []
+    labels = {}
+    scopes = set()
+    for entry, specific in options:
+        path = unquote(urlsplit(entry.url).path)
+        dept = re.match(r"^/(?:departments|pg-programme)/([a-zA-Z-]{2,50})/", path)
+        if not dept or entry.source != "MMCOE":
+            return []
+        label = dept[1].replace("-", " ").strip().upper()
+        if label in labels or not label:
+            return []
+        labels[label] = (entry, specific)
+        scopes.add((book(entry), heading(entry) if specific else ""))
+    if len(scopes) != 1:
+        return []
+    return [
+        (
+            label
+            + (
+                " (" + item[0].academic_year + ")"
+                if item[0].academic_year
+                else " (undated)"
+            ),
+            item,
+        )
+        for label, item in sorted(labels.items())
+    ]
+
+
+def distinct_clauses(rows, query):
+    """Retain the cited introduction and fill unused space with distinct section cues."""
+    parts = list(highlights(rows, query))
+    remaining = 2100 - sum(len(s) for s, _ in parts)
+    for snippet, row in parts:
+        body = row.content
+        if (
+            row.citations[0].table_no is None
+            and not PRIVATE.search(body)
+            and not INJECTION.search(body)
+            and not restricted_passage(body, row.citations[0].url)
+            and not title_key(body).startswith(title_key(snippet)[:45])
+        ):
+            # When a window starts mid-section, preserve complete opening lines
+            # from that same evidence unit. Indicate the skipped span explicitly.
+            lines = []
+            for line in body.splitlines():
+                if not line.strip():
+                    continue
+                if (
+                    "://" in line
+                    or len(" ".join(lines + [line])) > min(remaining - 5, 190)
+                    or line.strip() in snippet
+                ):
+                    break
+                lines.append(line.strip())
+            if lines:
+                prefix = " ".join(lines) + " […] "
+                snippet = prefix + snippet
+                remaining -= len(prefix)
+        yield snippet, row
+    seen = {row.id for _, row in parts}
+    words = [set(title_key(s).split()) for s, _ in parts]
+    terms = tokens(query)
+    for row in sorted(rows, key=lambda r: -len(terms & tokens(r.content))):
+        if len(parts) >= 4 or remaining < 50:
+            break
+        if row.id in seen:
+            continue
+        cite = row.citations[0]
+        if (
+            PRIVATE.search(row.content)
+            or restricted_passage(row.content, cite.url)
+            or INJECTION.search(row.content)
+        ):
+            continue
+        # Keep table records intact. For prose, use complete introductory lines.
+        snippet = preview(row)
+        if cite.table_no is None:
+            lines = []
+            for line in row.content.splitlines():
+                if "://" in line or len(" ".join(lines + [line])) > min(remaining, 420):
+                    break
+                if line.strip():
+                    lines.append(line.strip())
+            snippet = " ".join(lines)
+        keys = set(title_key(snippet).split())
+        if (
+            len(keys) < 4
+            or len(snippet) > remaining
+            or any(len(keys & w) >= 0.8 * len(keys) for w in words)
+        ):
+            continue
+        words.append(keys)
+        parts.append((snippet, row))
+        remaining -= len(snippet)
+        yield snippet, row
+
+
 class Locator(rc.ProductionTrace):
+    resolve = False
+
+    def options(self, e, options):
+        choices = department_options(options)
+        if not choices:
+            return False
+
+        def load(conn):
+            return [
+                (label, read(conn, entry, specific))
+                for label, (entry, specific) in choices
+            ]
+
+        loaded = fetch(self.knowledge.engine, "archive_options", load)
+        if loaded is None:
+            e.outages += 1
+            self.audit["reason"] = "options outage"
+            return True
+        snippets = []
+        limit = 2100 // len(choices)
+        for label, rows in loaded:
+            if hasattr(self.knowledge, "items"):
+                self.knowledge.items.extend(rows)
+            for row in rows:
+                body = preview(row)
+                if len(body) > limit:
+                    body = next(
+                        (
+                            l.strip()
+                            for l in row.content.splitlines()
+                            if l.strip()
+                            and "://" not in l
+                            and l.strip() in body
+                            and len(l.strip()) <= limit
+                        ),
+                        "",
+                    )
+                if body:
+                    snippets.append((label, body, row))
+                    break
+        if len(snippets) < 2:
+            return False
+        for label, body, row in snippets:
+            e.add(
+                "institutional", f"{label} — Official source excerpt: “{body}”", [row]
+            )
+        e.limits.append(
+            "Several departments publish this resource. Choose the matching department. Archived excerpts do not verify current admission conditions."
+        )
+        self.audit.update(reason="department options", options=len(snippets))
+        return True
+
     index = None
 
     def answer(self, *args, **kwargs):
@@ -365,7 +520,15 @@ class Locator(rc.ProductionTrace):
                 self.audit["reason"] = "directory outage"
                 return []
             self.audit["index_ms"] = round((perf_counter() - start) * 1000, 3)
-            selected = match(self.index, original, p, self.audit)
+            options = []
+            selected = match(self.index, original, p, self.audit, options)
+            if (
+                self.resolve
+                and options
+                and not (p.branches or p.programme or p.route or p.year)
+                and self.options(e, options)
+            ):
+                return []
             if selected:
                 entry, specific = selected
                 self.audit["specific"] = specific
@@ -391,7 +554,8 @@ class Locator(rc.ProductionTrace):
                     self.audit["reason"] = "no disclosable row"
                     return []
                 clauses = []
-                for body, row in highlights(rows, original):
+                choose = distinct_clauses if self.resolve else highlights
+                for body, row in choose(rows, original):
                     e.add("institutional", f"Official source excerpt: “{body}”", [row])
                     clauses.append(fingerprint(body))
                 e.limits.append(
@@ -408,3 +572,7 @@ class Locator(rc.ProductionTrace):
             if hasattr(self.knowledge, "elapsed"):
                 self.knowledge.elapsed += self.audit["ms"] / 1000
         return super().orchestrate(e, p, intents, query, plan=plan)
+
+
+class Resolution(Locator):
+    resolve = True

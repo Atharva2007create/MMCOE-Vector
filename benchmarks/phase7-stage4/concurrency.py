@@ -12,7 +12,7 @@ from unittest.mock import patch
 from app.chat import service
 from app.knowledge.execution import LOGGER, request_window
 from candidate import refined_form
-from locator import Locator
+from locator import Locator, Resolution
 from replay import HERE, Capture, rc
 from sqlalchemy import text
 
@@ -42,12 +42,12 @@ def p95(values):
     )
 
 
-def repeat(engine, questions, reference):
+def repeat(engine, questions, reference, selector=Locator):
     barrier = Barrier(5, timeout=90)
 
     def worker(batch):
         trace = Capture(engine)
-        app = Locator(trace, rc.Settings())
+        app = selector(trace, rc.Settings())
         barrier.wait()
         out = []
         for row in batch:
@@ -145,7 +145,9 @@ def run(label):
             path = HERE / f"{label}-five-{i + 1}.json"
             if path.exists():
                 raise FileExistsError(path)
-            result = repeat(engine, questions, ref)
+            result = repeat(
+                engine, questions, ref, Resolution if label == "clauses" else Locator
+            )
             with path.open("x") as f:
                 json.dump(result, f, indent=2)
     engine.dispose()

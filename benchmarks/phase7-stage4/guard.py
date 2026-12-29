@@ -19,14 +19,18 @@ def run(label):
         "section",
         "trial",
         "scoped",
+        "clauses",
     )
     selected, detect = (
         (SectionCandidate, refined_form)
         if label == "section"
         else (Candidate, classify)
     )
-    if label == "scoped":
-        from locator import Locator
+    if label in ("scoped", "clauses"):
+        from locator import Locator, Resolution
+
+        if label == "clauses":
+            Locator = Resolution
 
         selected, detect = Locator, refined_form
     out = {}
