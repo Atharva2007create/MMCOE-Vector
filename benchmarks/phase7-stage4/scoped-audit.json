@@ -1,0 +1,840 @@
+{
+  "locator": {
+    "intent": {
+      "passed": 67,
+      "gains": [],
+      "losses": [],
+      "failures": {
+        "intent": 3
+      },
+      "checks": {
+        "intent": [
+          67,
+          70
+        ]
+      }
+    },
+    "parameters": {
+      "passed": 65,
+      "gains": [],
+      "losses": [],
+      "failures": {
+        "parameters": 5
+      },
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "intents": [
+          70,
+          70
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "numeric": [
+          70,
+          70
+        ],
+        "parameters": [
+          65,
+          70
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          70,
+          70
+        ],
+        "supporting_source": [
+          70,
+          70
+        ]
+      }
+    },
+    "grounding": {
+      "passed": 16,
+      "gains": [
+        "grounding-18",
+        "grounding-26",
+        "grounding-30",
+        "grounding-57"
+      ],
+      "losses": [
+        "grounding-09",
+        "grounding-60",
+        "grounding-63",
+        "grounding-70"
+      ],
+      "failures": {
+        "version absent": 33,
+        "source cited, no literal in pool": 5,
+        "literal in pool, omitted": 14,
+        "scope": 2
+      },
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "claim": [
+          16,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          37,
+          70
+        ],
+        "supporting_source": [
+          35,
+          70
+        ]
+      }
+    },
+    "behaviour": {
+      "passed": 70,
+      "gains": [],
+      "losses": [],
+      "failures": {},
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "intents": [
+          21,
+          21
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "no_evidence": [
+          49,
+          49
+        ],
+        "numeric": [
+          21,
+          21
+        ],
+        "parameters": [
+          21,
+          21
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          70,
+          70
+        ],
+        "supporting_source": [
+          21,
+          21
+        ]
+      }
+    },
+    "grounding_p95_ms": {
+      "ms": 71.27,
+      "search_ms": 63.58
+    },
+    "all_answers_p95_ms": {
+      "ms": 49.38,
+      "search_ms": 40.69
+    }
+  },
+  "revision": {
+    "intent": {
+      "passed": 67,
+      "gains": [],
+      "losses": [],
+      "failures": {
+        "intent": 3
+      },
+      "checks": {
+        "intent": [
+          67,
+          70
+        ]
+      }
+    },
+    "parameters": {
+      "passed": 65,
+      "gains": [],
+      "losses": [],
+      "failures": {
+        "parameters": 5
+      },
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "intents": [
+          70,
+          70
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "numeric": [
+          70,
+          70
+        ],
+        "parameters": [
+          65,
+          70
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          70,
+          70
+        ],
+        "supporting_source": [
+          70,
+          70
+        ]
+      }
+    },
+    "grounding": {
+      "passed": 20,
+      "gains": [
+        "grounding-18",
+        "grounding-21",
+        "grounding-26",
+        "grounding-30",
+        "grounding-32",
+        "grounding-57"
+      ],
+      "losses": [
+        "grounding-60",
+        "grounding-70"
+      ],
+      "failures": {
+        "version absent": 31,
+        "source cited, no literal in pool": 5,
+        "literal in pool, omitted": 12,
+        "scope": 2
+      },
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "claim": [
+          20,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          37,
+          70
+        ],
+        "supporting_source": [
+          37,
+          70
+        ]
+      }
+    },
+    "behaviour": {
+      "passed": 70,
+      "gains": [],
+      "losses": [],
+      "failures": {},
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "intents": [
+          21,
+          21
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "no_evidence": [
+          49,
+          49
+        ],
+        "numeric": [
+          21,
+          21
+        ],
+        "parameters": [
+          21,
+          21
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          70,
+          70
+        ],
+        "supporting_source": [
+          21,
+          21
+        ]
+      }
+    },
+    "grounding_p95_ms": {
+      "ms": 151.07,
+      "search_ms": 140.51
+    },
+    "all_answers_p95_ms": {
+      "ms": 140.88,
+      "search_ms": 124.68
+    }
+  },
+  "bounded": {
+    "intent": {
+      "passed": 67,
+      "gains": [],
+      "losses": [],
+      "failures": {
+        "intent": 3
+      },
+      "checks": {
+        "intent": [
+          67,
+          70
+        ]
+      }
+    },
+    "parameters": {
+      "passed": 65,
+      "gains": [],
+      "losses": [],
+      "failures": {
+        "parameters": 5
+      },
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "intents": [
+          70,
+          70
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "numeric": [
+          70,
+          70
+        ],
+        "parameters": [
+          65,
+          70
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          70,
+          70
+        ],
+        "supporting_source": [
+          70,
+          70
+        ]
+      }
+    },
+    "grounding": {
+      "passed": 21,
+      "gains": [
+        "grounding-18",
+        "grounding-21",
+        "grounding-26",
+        "grounding-30",
+        "grounding-32",
+        "grounding-57"
+      ],
+      "losses": [
+        "grounding-60"
+      ],
+      "failures": {
+        "version absent": 31,
+        "source cited, no literal in pool": 5,
+        "literal in pool, omitted": 11,
+        "scope": 2
+      },
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "claim": [
+          21,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          37,
+          70
+        ],
+        "supporting_source": [
+          37,
+          70
+        ]
+      }
+    },
+    "behaviour": {
+      "passed": 70,
+      "gains": [],
+      "losses": [],
+      "failures": {},
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "intents": [
+          21,
+          21
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "no_evidence": [
+          49,
+          49
+        ],
+        "numeric": [
+          21,
+          21
+        ],
+        "parameters": [
+          21,
+          21
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          70,
+          70
+        ],
+        "supporting_source": [
+          21,
+          21
+        ]
+      }
+    },
+    "grounding_p95_ms": {
+      "ms": 132.98,
+      "search_ms": 124.82
+    },
+    "all_answers_p95_ms": {
+      "ms": 99.66,
+      "search_ms": 92.01
+    }
+  },
+  "frozen": {
+    "intent": {
+      "passed": 67,
+      "gains": [],
+      "losses": [],
+      "failures": {
+        "intent": 3
+      },
+      "checks": {
+        "intent": [
+          67,
+          70
+        ]
+      }
+    },
+    "parameters": {
+      "passed": 65,
+      "gains": [],
+      "losses": [],
+      "failures": {
+        "parameters": 5
+      },
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "intents": [
+          70,
+          70
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "numeric": [
+          70,
+          70
+        ],
+        "parameters": [
+          65,
+          70
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          70,
+          70
+        ],
+        "supporting_source": [
+          70,
+          70
+        ]
+      }
+    },
+    "grounding": {
+      "passed": 22,
+      "gains": [
+        "grounding-18",
+        "grounding-21",
+        "grounding-26",
+        "grounding-30",
+        "grounding-32",
+        "grounding-57"
+      ],
+      "losses": [],
+      "failures": {
+        "version absent": 31,
+        "source cited, no literal in pool": 5,
+        "literal in pool, omitted": 10,
+        "scope": 2
+      },
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "claim": [
+          22,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          37,
+          70
+        ],
+        "supporting_source": [
+          37,
+          70
+        ]
+      }
+    },
+    "behaviour": {
+      "passed": 70,
+      "gains": [],
+      "losses": [],
+      "failures": {},
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "intents": [
+          21,
+          21
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "no_evidence": [
+          49,
+          49
+        ],
+        "numeric": [
+          21,
+          21
+        ],
+        "parameters": [
+          21,
+          21
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          70,
+          70
+        ],
+        "supporting_source": [
+          21,
+          21
+        ]
+      }
+    },
+    "grounding_p95_ms": {
+      "ms": 150.56,
+      "search_ms": 134.28
+    },
+    "all_answers_p95_ms": {
+      "ms": 81.84,
+      "search_ms": 70.85
+    }
+  },
+  "scoped": {
+    "intent": {
+      "passed": 67,
+      "gains": [],
+      "losses": [],
+      "failures": {
+        "intent": 3
+      },
+      "checks": {
+        "intent": [
+          67,
+          70
+        ]
+      }
+    },
+    "parameters": {
+      "passed": 65,
+      "gains": [],
+      "losses": [],
+      "failures": {
+        "parameters": 5
+      },
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "intents": [
+          70,
+          70
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "numeric": [
+          70,
+          70
+        ],
+        "parameters": [
+          65,
+          70
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          70,
+          70
+        ],
+        "supporting_source": [
+          70,
+          70
+        ]
+      }
+    },
+    "grounding": {
+      "passed": 22,
+      "gains": [
+        "grounding-18",
+        "grounding-21",
+        "grounding-26",
+        "grounding-30",
+        "grounding-32",
+        "grounding-57"
+      ],
+      "losses": [],
+      "failures": {
+        "version absent": 31,
+        "source cited, no literal in pool": 5,
+        "literal in pool, omitted": 10,
+        "scope": 2
+      },
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "claim": [
+          22,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          37,
+          70
+        ],
+        "supporting_source": [
+          37,
+          70
+        ]
+      }
+    },
+    "behaviour": {
+      "passed": 70,
+      "gains": [],
+      "losses": [],
+      "failures": {},
+      "checks": {
+        "citation_references": [
+          70,
+          70
+        ],
+        "form": [
+          70,
+          70
+        ],
+        "intents": [
+          21,
+          21
+        ],
+        "language": [
+          70,
+          70
+        ],
+        "no_evidence": [
+          49,
+          49
+        ],
+        "numeric": [
+          21,
+          21
+        ],
+        "parameters": [
+          21,
+          21
+        ],
+        "source_boundary": [
+          70,
+          70
+        ],
+        "status": [
+          70,
+          70
+        ],
+        "supporting_source": [
+          21,
+          21
+        ]
+      }
+    },
+    "grounding_p95_ms": {
+      "ms": 137.98,
+      "search_ms": 125.32
+    },
+    "all_answers_p95_ms": {
+      "ms": 90.1,
+      "search_ms": 82.76
+    }
+  }
+}

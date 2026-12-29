@@ -37,8 +37,19 @@ def run(label):
     trace = Capture(engine)
     assert rc.Settings().intelligence_route == "baseline"
     cls = rc.ProductionTrace
-    if label not in ("control", "trial", "section"):
+    if label not in (
+        "control",
+        "trial",
+        "section",
+        "scoped",
+    ):
         raise ValueError(label)
+    if label == "scoped":
+        from candidate import refined_form
+        from locator import Locator
+
+        cls = Locator
+        service.detect = refined_form
     if label == "section":
         from candidate import SectionCandidate, refined_form
 
@@ -131,6 +142,8 @@ def run(label):
                 "ms": r.get("latency_ms"),
                 "checks": r["checks"],
             }
+            if row["component"] != "intent" and hasattr(s, "audit"):
+                result["audit"] = s.audit
             print(json.dumps(result), file=out, flush=True)
             if row["component"] == "grounding":
                 print(

@@ -15,12 +15,20 @@ import protected
 
 
 def run(label):
-    assert label in ("section", "trial")
+    assert label in (
+        "section",
+        "trial",
+        "scoped",
+    )
     selected, detect = (
         (SectionCandidate, refined_form)
         if label == "section"
         else (Candidate, classify)
     )
+    if label == "scoped":
+        from locator import Locator
+
+        selected, detect = Locator, refined_form
     out = {}
 
     def save(_path, result):
