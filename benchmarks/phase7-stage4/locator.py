@@ -44,7 +44,7 @@ FACT = re.compile(
 )
 PROGRAMS = (r"\bmba\b", r"\bm\s*tech\b", r"\bb\s*tech\b", r"\bmca\b")
 SOURCES = DOC_AUTHORITY["institution"] | DOC_AUTHORITY["admission"]
-DIRECTORY = text(f"""SELECT DISTINCT v.id,v.title,r.url,r.source_id,v.academic_year,e.section,v.review_status
+DIRECTORY = text(f"""SELECT DISTINCT v.id,v.title,r.url,r.source_id,v.academic_year,e.section,v.review_status,v.final_url
 FROM kb_evidence e {EVIDENCE_JOIN} WHERE v.active AND e.active AND e.chunk_id IS NOT NULL
 AND v.review_status IN ('UNVERIFIED','PARTIALLY_VERIFIED','VERIFIED')
 AND r.source_id IN ('MMCOE','MAHA_CET') LIMIT 4097""")
@@ -70,6 +70,7 @@ class Entry:
     academic_year: str | None
     section: str | None
     status: str
+    final_url: str | None = None
 
 
 def heading(e):
@@ -133,7 +134,7 @@ def applicable(e, p, q):
     return None
 
 
-def match(index, q, p, log, alternatives=None):
+def match(index, q, p, log, alternatives=None, *, corroborate=None):
     norm = " " + title_key(q) + " "
     found = {}
     for term in set(norm.split()):
@@ -168,7 +169,8 @@ def match(index, q, p, log, alternatives=None):
         active = [
             (e, exact)
             for e, exact in active
-            if e.academic_year == p.year or p.year in e.title
+            if e.academic_year == p.year
+            or (corroborate(e, p.year) if corroborate else p.year in e.title)
         ]
     if len(active) != 1:
         if alternatives is not None and active:
@@ -512,6 +514,7 @@ class Locator(rc.ProductionTrace):
 
     resolve = False
 
+    resolve_match = staticmethod(match)
     choices = staticmethod(archive_choices)
     select = staticmethod(distinct_clauses)
 
@@ -630,7 +633,7 @@ class Locator(rc.ProductionTrace):
                 return []
             self.audit["index_ms"] = round((perf_counter() - start) * 1000, 3)
             options = []
-            selected = match(self.index, original, p, self.audit, options)
+            selected = self.resolve_match(self.index, original, p, self.audit, options)
             if (
                 self.resolve
                 and options

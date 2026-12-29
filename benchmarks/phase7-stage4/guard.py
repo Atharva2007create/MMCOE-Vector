@@ -24,13 +24,22 @@ def run(label):
         "verified",
         "navigator",
         "scoped_nav",
+        "edition_final",
     )
     selected, detect = (
         (SectionCandidate, refined_form)
         if label == "section"
         else (Candidate, classify)
     )
-    if label in ("scoped", "clauses", "review", "verified", "navigator", "scoped_nav"):
+    if label in (
+        "scoped",
+        "clauses",
+        "review",
+        "verified",
+        "navigator",
+        "scoped_nav",
+        "edition_final",
+    ):
         from locator import ArchiveReview, Locator, Resolution, SectionReview
 
         if label == "clauses":
@@ -47,6 +56,10 @@ def run(label):
             from navigator import ScopedNavigator
 
             Locator = ScopedNavigator
+        elif label == "edition_final":
+            from edition import EditionNavigator
+
+            Locator = EditionNavigator
 
         selected, detect = Locator, refined_form
     out = {}

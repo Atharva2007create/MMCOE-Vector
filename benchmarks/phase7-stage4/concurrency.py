@@ -12,6 +12,7 @@ from unittest.mock import patch
 from app.chat import service
 from app.knowledge.execution import LOGGER, request_window
 from candidate import refined_form
+from edition import EditionNavigator
 from locator import ArchiveReview, Locator, Resolution, SectionReview
 from navigator import Navigator, ScopedNavigator
 from replay import HERE, Capture, rc
@@ -150,7 +151,9 @@ def run(label):
                 engine,
                 questions,
                 ref,
-                ScopedNavigator
+                EditionNavigator
+                if label == "edition_final"
+                else ScopedNavigator
                 if label == "scoped_nav"
                 else Navigator
                 if label == "navigator"

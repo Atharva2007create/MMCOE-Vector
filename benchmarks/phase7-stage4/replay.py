@@ -47,9 +47,18 @@ def run(label):
         "verified",
         "navigator",
         "scoped_nav",
+        "edition_final",
     ):
         raise ValueError(label)
-    if label in ("scoped", "clauses", "review", "verified", "navigator", "scoped_nav"):
+    if label in (
+        "scoped",
+        "clauses",
+        "review",
+        "verified",
+        "navigator",
+        "scoped_nav",
+        "edition_final",
+    ):
         from candidate import refined_form
         from locator import ArchiveReview, Locator, Resolution, SectionReview
 
@@ -67,6 +76,10 @@ def run(label):
             from navigator import ScopedNavigator
 
             Locator = ScopedNavigator
+        elif label == "edition_final":
+            from edition import EditionNavigator
+
+            Locator = EditionNavigator
 
         cls = Locator
         service.detect = refined_form
