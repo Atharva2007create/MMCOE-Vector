@@ -436,17 +436,90 @@ def distinct_clauses(rows, query):
         yield snippet, row
 
 
+def compact_preview(row, limit):
+    """Use consecutive complete lines within the already cleared preview."""
+    body = preview(row)
+    if len(body) <= limit:
+        return body
+    if row.citations[0].table_no is not None:
+        return ""
+    lines = []
+    for line in row.content.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        if line not in body or "://" in line or len(" ".join(lines + [line])) > limit:
+            break
+        lines.append(line)
+    return " ".join(lines)
+
+
+def verified_rows(conn, entry, specific):
+    rows = read(conn, entry, specific)
+    # A section that repeats the document title is often just a cover.
+    # Descend only into unsectioned table records from the same active edition.
+    if specific and heading(entry) == book(entry) and len(rows) < 8:
+        ids = {r.id for r in rows}
+        rows.extend(
+            r
+            for r in read(conn, entry, False)
+            if r.id not in ids
+            and not r.citations[0].section
+            and r.citations[0].table_no is not None
+        )
+    return [
+        r
+        for r in rows[:16]
+        if (
+            not r.citations[0].resolved_url
+            or official_url(r.citations[0].resolved_url, entry.source)
+        )
+    ]
+
+
+def archive_choices(options, year):
+    if not year:
+        return department_options(options)
+    # Same named section on alternate official paths for one explicit cycle.
+    if len(options) != 2 or len({e.url for e, _ in options}) != 2:
+        return []
+    if len({(book(e), heading(e)) for e, _ in options}) != 1:
+        return []
+    result = []
+    for e, specific in options:
+        path = urlsplit(e.url).path
+        if (
+            not specific
+            or not heading(e)
+            or e.source != "MMCOE"
+            or e.academic_year != year
+            or not compatible_academic_year(e, year)
+            or not re.fullmatch(r"/[a-zA-Z0-9-]{2,45}/?", path)
+        ):
+            return []
+        result.append((year + " " + path, (e, specific)))
+    return sorted(result, key=lambda x: x[0])
+
+
 class Locator(rc.ProductionTrace):
+    section_context = False
+    expanded = False
+    read_section = staticmethod(read)
+
     resolve = False
 
-    def options(self, e, options):
-        choices = department_options(options)
+    def options(self, e, options, year=None):
+        choices = (
+            archive_choices(options, year)
+            if self.expanded
+            else department_options(options)
+        )
         if not choices:
             return False
 
         def load(conn):
             return [
-                (label, read(conn, entry, specific))
+                (label, self.read_section(conn, entry, specific))
                 for label, (entry, specific) in choices
             ]
 
@@ -460,6 +533,22 @@ class Locator(rc.ProductionTrace):
         for label, rows in loaded:
             if hasattr(self.knowledge, "items"):
                 self.knowledge.items.extend(rows)
+            if self.expanded:
+                # Keep the introduction and an intact table example under separate citations.
+                available = limit
+                kinds = set()
+                for row in rows:
+                    kind = row.citations[0].table_no is not None
+                    if kind in kinds and not (
+                        self.section_context and year and not kind
+                    ):
+                        continue
+                    snippet = compact_preview(row, available)
+                    if snippet:
+                        snippets.append((label, snippet, row))
+                        kinds.add(kind)
+                        available -= len(snippet)
+                continue
             for row in rows:
                 body = preview(row)
                 if len(body) > limit:
@@ -477,14 +566,16 @@ class Locator(rc.ProductionTrace):
                 if body:
                     snippets.append((label, body, row))
                     break
-        if len(snippets) < 2:
+        if len({label for label, _, _ in snippets}) < 2:
             return False
         for label, body, row in snippets:
             e.add(
                 "institutional", f"{label} — Official source excerpt: “{body}”", [row]
             )
         e.limits.append(
-            "Several departments publish this resource. Choose the matching department. Archived excerpts do not verify current admission conditions."
+            "Multiple archived paths match this cycle. Confirm the edition before use. These excerpts do not verify current admissions."
+            if year
+            else "Several departments publish this resource. Choose the matching department. Archived excerpts do not verify current admission conditions."
         )
         self.audit.update(reason="department options", options=len(snippets))
         return True
@@ -525,8 +616,13 @@ class Locator(rc.ProductionTrace):
             if (
                 self.resolve
                 and options
-                and not (p.branches or p.programme or p.route or p.year)
-                and self.options(e, options)
+                and not (
+                    p.branches
+                    or p.programme
+                    or p.route
+                    or (p.year and not self.expanded)
+                )
+                and self.options(e, options, p.year)
             ):
                 return []
             if selected:
@@ -536,7 +632,7 @@ class Locator(rc.ProductionTrace):
                 rows = fetch(
                     self.knowledge.engine,
                     "archive_section",
-                    lambda conn: read(conn, entry, specific),
+                    lambda conn: self.read_section(conn, entry, specific),
                 )
                 self.audit["read_ms"] = round((perf_counter() - mark) * 1000, 3)
                 if rows is None:
@@ -576,3 +672,33 @@ class Locator(rc.ProductionTrace):
 
 class Resolution(Locator):
     resolve = True
+
+
+class ArchiveReview(Resolution):
+    expanded = True
+    read_section = staticmethod(verified_rows)
+
+
+def navigation_alias(query):
+    # Normalise only an explicit Roman Marathi request for a section within
+    # a distinct named resource. Preserve the original safety-bearing text.
+    marker = re.search(r"\badhik(?:ru|ri)t\s+page\s+kuthe\b", query, re.IGNORECASE)
+    if marker:
+        label = re.sub(
+            r"\b(?:cha|chi|che)\s*$", "", query[: marker.start()], flags=re.IGNORECASE
+        )
+        parts = re.split(r"\s+in\s+", label, flags=re.IGNORECASE)
+        if (
+            len(parts) == 2
+            and all(len(title_key(x).split()) >= 2 for x in parts)
+            and title_key(parts[0]) != title_key(parts[1])
+        ):
+            return query + " (official page)"
+    return query
+
+
+class SectionReview(ArchiveReview):
+    section_context = True
+
+    def answer(self, query, *args, **kwargs):
+        return super().answer(navigation_alias(query), *args, **kwargs)

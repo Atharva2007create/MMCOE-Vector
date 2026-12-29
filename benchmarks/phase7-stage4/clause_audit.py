@@ -9,9 +9,9 @@ from replay import HERE, key, rc
 from sqlalchemy import text
 
 
-def main():
-    prior = read("scoped")
-    current = read("clauses")
+def main(previous="scoped", label="clauses"):
+    prior = read(previous)
+    current = read(label)
     assert len(current) == 280
     paired = []
     for a, b in zip(prior, current, strict=True):
@@ -82,7 +82,7 @@ def main():
         summary["reviews"],
         [k for k, v in cases.items() if v["unconfirmed_links"]],
     )
-    with (HERE / "clauses-audit.json").open("x") as f:
+    with (HERE / f"{label}-audit.json").open("x") as f:
         json.dump(summary, f, indent=2)
 
 

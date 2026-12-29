@@ -169,3 +169,59 @@ def test_distinct_clauses_are_bounded_and_exclude_contacts():
     assert len(out) <= 4 and sum(len(s) for s, _ in out) <= 2100
     assert sum("Eligibility" in s for s, _ in out) == 1
     assert all("@" not in s for s, _ in out)
+
+
+def test_archive_path_choices_require_year_and_heading():
+    from locator import archive_choices
+
+    a = replace(PAGE, url="https://mmcoe.edu.in/labs/")
+    b = replace(a, version="second", url="https://mmcoe.edu.in/labs-2/")
+    assert len(archive_choices([(a, True), (b, True)], "2024-25")) == 2
+    assert not archive_choices([(a, True), (b, True)], "2025-26")
+    assert not archive_choices(
+        [(a, True), (replace(b, section="Other"), True)], "2024-25"
+    )
+    assert not archive_choices([(a, True), (b, False)], "2024-25")
+
+
+def test_compact_lines_and_intact_rows():
+    from locator import compact_preview
+
+    item = row("Intro\nSummary\n" + "Detail " * 30, "one")
+    assert compact_preview(item, 20) == "Intro Summary"
+    item.citations[0].table_no = 1
+    assert not compact_preview(item, 20)
+    assert not compact_preview(row("contact@example.invalid", "two"), 20)
+
+
+def test_navigation_only_for_distinct_sections():
+    from locator import navigation_alias
+
+    request = "Research Activities in Computer Department cha adhikrut page kuthe aahe?"
+    assert navigation_alias(request) == request + " (official page)"
+    generic = "Other links in Other links cha adhikrut page kuthe aahe?"
+    assert navigation_alias(generic) == generic
+    assert navigation_alias("Am I eligible?") == "Am I eligible?"
+
+
+def test_parent_read_rejects_foreign_redirect_and_other_sections(monkeypatch):
+    from locator import verified_rows
+
+    parent = replace(PAGE, section="Robotics")
+    items = [
+        row("Robotics", "a"),
+        row("Published table", "b"),
+        row("Other section", "c"),
+        row("Redirect", "d"),
+    ]
+    for item in items:
+        cite = item.citations[0]
+        cite.resolved_url = PAGE.url
+        cite.table_no = 1
+        cite.section = None
+    items[2].citations[0].section = "Other"
+    items[3].citations[0].resolved_url = "https://example.invalid/"
+    monkeypatch.setattr(
+        "locator.read", lambda conn, entry, specific: items[:1] if specific else items
+    )
+    assert verified_rows(None, parent, True) == items[:2]

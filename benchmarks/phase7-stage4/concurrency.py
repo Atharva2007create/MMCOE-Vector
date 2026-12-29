@@ -12,7 +12,7 @@ from unittest.mock import patch
 from app.chat import service
 from app.knowledge.execution import LOGGER, request_window
 from candidate import refined_form
-from locator import Locator, Resolution
+from locator import ArchiveReview, Locator, Resolution, SectionReview
 from replay import HERE, Capture, rc
 from sqlalchemy import text
 
@@ -146,7 +146,16 @@ def run(label):
             if path.exists():
                 raise FileExistsError(path)
             result = repeat(
-                engine, questions, ref, Resolution if label == "clauses" else Locator
+                engine,
+                questions,
+                ref,
+                SectionReview
+                if label == "verified"
+                else ArchiveReview
+                if label == "review"
+                else Resolution
+                if label == "clauses"
+                else Locator,
             )
             with path.open("x") as f:
                 json.dump(result, f, indent=2)

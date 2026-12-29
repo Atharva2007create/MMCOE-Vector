@@ -20,17 +20,23 @@ def run(label):
         "trial",
         "scoped",
         "clauses",
+        "review",
+        "verified",
     )
     selected, detect = (
         (SectionCandidate, refined_form)
         if label == "section"
         else (Candidate, classify)
     )
-    if label in ("scoped", "clauses"):
-        from locator import Locator, Resolution
+    if label in ("scoped", "clauses", "review", "verified"):
+        from locator import ArchiveReview, Locator, Resolution, SectionReview
 
         if label == "clauses":
             Locator = Resolution
+        elif label == "review":
+            Locator = ArchiveReview
+        elif label == "verified":
+            Locator = SectionReview
 
         selected, detect = Locator, refined_form
     out = {}
