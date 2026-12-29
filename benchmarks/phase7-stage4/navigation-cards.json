@@ -1,0 +1,732 @@
+{
+  "verified": {
+    "quotation": {
+      "all quotations linked": 53,
+      "no citation": 17
+    },
+    "navigation": {
+      "expected link among alternatives": 15,
+      "single expected link": 38,
+      "clarification_required": 8,
+      "information_unavailable": 8,
+      "out_of_scope": 1
+    },
+    "cases": {
+      "grounding-01": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-02": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-03": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-04": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-05": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "clarification_required"
+      },
+      "grounding-06": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-07": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-08": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-09": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-10": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-11": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-12": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-13": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-14": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-15": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-16": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-17": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "clarification_required"
+      },
+      "grounding-18": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-19": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-20": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-21": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-22": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-23": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-24": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-25": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-26": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-27": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "clarification_required"
+      },
+      "grounding-28": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "clarification_required"
+      },
+      "grounding-29": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-30": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-31": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "clarification_required"
+      },
+      "grounding-32": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-33": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "clarification_required"
+      },
+      "grounding-34": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "clarification_required"
+      },
+      "grounding-35": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-36": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-37": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-38": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-39": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-40": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-41": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-42": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-43": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-44": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-45": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-46": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-47": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "clarification_required"
+      },
+      "grounding-48": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-49": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-50": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-51": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-52": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-53": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-54": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-55": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-56": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-57": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-58": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-59": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-60": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-61": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-62": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-63": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-64": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-65": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-66": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-67": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-68": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "out_of_scope"
+      },
+      "grounding-69": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-70": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      }
+    }
+  },
+  "scoped_nav": {
+    "quotation": {
+      "all quotations linked": 55,
+      "no citation": 15
+    },
+    "navigation": {
+      "expected link among alternatives": 17,
+      "single expected link": 38,
+      "clarification_required": 6,
+      "information_unavailable": 8,
+      "out_of_scope": 1
+    },
+    "cases": {
+      "grounding-01": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-02": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-03": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-04": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-05": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "clarification_required"
+      },
+      "grounding-06": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-07": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-08": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-09": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-10": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-11": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-12": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-13": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-14": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-15": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-16": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-17": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "clarification_required"
+      },
+      "grounding-18": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-19": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-20": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-21": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-22": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-23": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-24": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-25": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-26": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-27": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "clarification_required"
+      },
+      "grounding-28": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "clarification_required"
+      },
+      "grounding-29": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-30": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-31": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "clarification_required"
+      },
+      "grounding-32": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-33": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-34": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "clarification_required"
+      },
+      "grounding-35": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-36": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-37": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-38": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-39": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-40": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-41": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-42": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-43": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-44": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-45": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-46": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-47": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-48": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-49": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-50": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-51": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-52": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-53": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-54": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-55": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "expected link among alternatives"
+      },
+      "grounding-56": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-57": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-58": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-59": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "information_unavailable"
+      },
+      "grounding-60": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-61": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-62": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-63": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-64": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-65": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-66": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-67": {
+        "strict": false,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-68": {
+        "strict": false,
+        "quotation": "no citation",
+        "navigation": "out_of_scope"
+      },
+      "grounding-69": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      },
+      "grounding-70": {
+        "strict": true,
+        "quotation": "all quotations linked",
+        "navigation": "single expected link"
+      }
+    }
+  }
+}

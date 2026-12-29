@@ -13,6 +13,7 @@ from app.chat import service
 from app.knowledge.execution import LOGGER, request_window
 from candidate import refined_form
 from locator import ArchiveReview, Locator, Resolution, SectionReview
+from navigator import Navigator, ScopedNavigator
 from replay import HERE, Capture, rc
 from sqlalchemy import text
 
@@ -149,7 +150,11 @@ def run(label):
                 engine,
                 questions,
                 ref,
-                SectionReview
+                ScopedNavigator
+                if label == "scoped_nav"
+                else Navigator
+                if label == "navigator"
+                else SectionReview
                 if label == "verified"
                 else ArchiveReview
                 if label == "review"

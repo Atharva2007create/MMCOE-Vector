@@ -291,8 +291,12 @@ def read(conn, e, specific):
             "heading": e.section,
         },
     )
+    return safe_results(rows.mappings(), e)
+
+
+def safe_results(rows, e):
     result = []
-    for r in rows.mappings():
+    for r in rows:
         if INJECTION.search(r["body"]) or restricted_passage(r["body"], e.url):
             continue
         c = Citation.model_validate(r)
@@ -508,9 +512,23 @@ class Locator(rc.ProductionTrace):
 
     resolve = False
 
+    choices = staticmethod(archive_choices)
+    select = staticmethod(distinct_clauses)
+
+    def cite(self, e, label, body, row):
+        prefix = f"{label} — " if label else ""
+        e.add("institutional", f"{prefix}Official source excerpt: “{body}”", [row])
+
+    option_excerpt = staticmethod(compact_preview)
+
+    def may_list(self, p, options):
+        return not (
+            p.branches or p.programme or p.route or (p.year and not self.expanded)
+        )
+
     def options(self, e, options, year=None):
         choices = (
-            archive_choices(options, year)
+            self.choices(options, year)
             if self.expanded
             else department_options(options)
         )
@@ -543,7 +561,7 @@ class Locator(rc.ProductionTrace):
                         self.section_context and year and not kind
                     ):
                         continue
-                    snippet = compact_preview(row, available)
+                    snippet = self.option_excerpt(row, available)
                     if snippet:
                         snippets.append((label, snippet, row))
                         kinds.add(kind)
@@ -569,12 +587,12 @@ class Locator(rc.ProductionTrace):
         if len({label for label, _, _ in snippets}) < 2:
             return False
         for label, body, row in snippets:
-            e.add(
-                "institutional", f"{label} — Official source excerpt: “{body}”", [row]
-            )
+            self.cite(e, label, body, row)
         e.limits.append(
             "Multiple archived paths match this cycle. Confirm the edition before use. These excerpts do not verify current admissions."
             if year
+            else "Several official archive paths match. Confirm the intended resource before use."
+            if snippets[0][0].startswith("/")
             else "Several departments publish this resource. Choose the matching department. Archived excerpts do not verify current admission conditions."
         )
         self.audit.update(reason="department options", options=len(snippets))
@@ -616,12 +634,7 @@ class Locator(rc.ProductionTrace):
             if (
                 self.resolve
                 and options
-                and not (
-                    p.branches
-                    or p.programme
-                    or p.route
-                    or (p.year and not self.expanded)
-                )
+                and self.may_list(p, options)
                 and self.options(e, options, p.year)
             ):
                 return []
@@ -650,9 +663,9 @@ class Locator(rc.ProductionTrace):
                     self.audit["reason"] = "no disclosable row"
                     return []
                 clauses = []
-                choose = distinct_clauses if self.resolve else highlights
+                choose = self.select if self.resolve else highlights
                 for body, row in choose(rows, original):
-                    e.add("institutional", f"Official source excerpt: “{body}”", [row])
+                    self.cite(e, "", body, row)
                     clauses.append(fingerprint(body))
                 e.limits.append(
                     "Archived document location only. This excerpt does not verify current admission conditions."
