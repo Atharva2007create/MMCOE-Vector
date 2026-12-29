@@ -65,11 +65,14 @@ INTENT = tuple(
         r"first day|freshers|onboard|orientation|first.year.{0,24}join",
         r"alumni|माजी विद्यार्थी",
         r"\bparents?\b|पालक|पाल्यासाठी",
+        r"\b(?:college|institute|university)\s+comparisons?\b|\bcompar(?:e|ing)\s+(?:the\s+|two\s+)?(?:colleges|institutes|universities)\b|"
         r"compare.{0,55}another college|other colleges?|better college|दो महाविद्यालय|दोन्ही colleges|दूसरे institute|local alternatives?",
         r"campus baghay|campus[- ]visit|visit (?:the )?campus|campus tour|counsell|समुपदेशन",
         r"contact|phone|email|enquiry (?:cell|form)|who handles|संपर्क|चौकशी",
         r"official links?|where can i download|official (?:page|document|source|mmcoe source|index)|अधिकृत (?:पान|दस्तऐवज)|दुवा",
+        r"\b(?:live|real[- ]time|up[- ]to[- ]the[- ]minute)\s+admissions?\s+(?:information|updates?|status|availability|data|details)\b|"
         r"available right now|seat available|(?:live|archived|historical) vacan|vacan\w* (?:document|notice|list)|vacan.{0,20}today|current vacancies|जागा.{0,12}रिक्त",
+        r"\bpersonali[sz]ed\s+(?:(?:multi(?:ple)?[- ]constraints?|admissions?|college|branch)\s+)+(?:guidance|recommendations?|advice|options)\b|"
         r"can i get|will i get|my options|guarantee|admission chances?|give me a chance|मला प्रवेश|admission (?:milega|pakka)|गारंटी|हमी",
     )
 )

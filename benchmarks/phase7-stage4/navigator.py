@@ -29,12 +29,18 @@ _lock = Lock()
 _encoder = None
 
 
-def embed(query):
+def shared_encoder():
     global _encoder
     with _lock:
         if _encoder is None:
             _encoder = LocalEncoder(threads=1)
-        return vector_literal(_encoder.encode([query[:320]], "query")[0])
+        return _encoder
+
+
+def embed(query):
+    encoder = shared_encoder()
+    with _lock:
+        return vector_literal(encoder.encode([query[:320]], "query")[0])
 
 
 # Scope by edition and heading BEFORE ordering. Materialize the exact subset

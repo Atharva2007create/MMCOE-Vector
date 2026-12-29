@@ -48,6 +48,7 @@ def run(label):
         "navigator",
         "scoped_nav",
         "edition_final",
+        "title_scope",
     ):
         raise ValueError(label)
     if label in (
@@ -58,6 +59,7 @@ def run(label):
         "navigator",
         "scoped_nav",
         "edition_final",
+        "title_scope",
     ):
         from candidate import refined_form
         from locator import ArchiveReview, Locator, Resolution, SectionReview
@@ -80,6 +82,10 @@ def run(label):
             from edition import EditionNavigator
 
             Locator = EditionNavigator
+        elif label == "title_scope":
+            from runtime import ReadyNavigator
+
+            Locator = ReadyNavigator
 
         cls = Locator
         service.detect = refined_form

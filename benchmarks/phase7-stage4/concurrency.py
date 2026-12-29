@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 from statistics import quantiles
 from threading import Barrier
+from time import perf_counter
 from unittest.mock import patch
 
 from app.chat import service
@@ -16,6 +17,7 @@ from edition import EditionNavigator
 from locator import ArchiveReview, Locator, Resolution, SectionReview
 from navigator import Navigator, ScopedNavigator
 from replay import HERE, Capture, rc
+from runtime import ReadyNavigator
 from sqlalchemy import text
 
 
@@ -147,11 +149,17 @@ def run(label):
             path = HERE / f"{label}-five-{i + 1}.json"
             if path.exists():
                 raise FileExistsError(path)
+            start = perf_counter()
+            if label == "title_scope":
+                ReadyNavigator.prepare()
+            startup_ms = (perf_counter() - start) * 1000
             result = repeat(
                 engine,
                 questions,
                 ref,
-                EditionNavigator
+                ReadyNavigator
+                if label == "title_scope"
+                else EditionNavigator
                 if label == "edition_final"
                 else ScopedNavigator
                 if label == "scoped_nav"
@@ -165,6 +173,8 @@ def run(label):
                 if label == "clauses"
                 else Locator,
             )
+            if label == "title_scope":
+                result["model_startup_ms"] = round(startup_ms, 2)
             with path.open("x") as f:
                 json.dump(result, f, indent=2)
     engine.dispose()
