@@ -51,6 +51,7 @@ def run(label):
         "title_scope",
         "directory",
         "portal",
+        "evidence",
     ):
         raise ValueError(label)
     if label in (
@@ -64,6 +65,7 @@ def run(label):
         "title_scope",
         "directory",
         "portal",
+        "evidence",
     ):
         from candidate import refined_form
         from locator import ArchiveReview, Locator, Resolution, SectionReview
@@ -98,6 +100,10 @@ def run(label):
             from portal_nav import PortalNavigator
 
             Locator = PortalNavigator
+        elif label == "evidence":
+            from bound_nav import BoundNavigator
+
+            Locator = BoundNavigator
 
         cls = Locator
         service.detect = refined_form

@@ -12,6 +12,7 @@ from unittest.mock import patch
 
 from app.chat import service
 from app.knowledge.execution import LOGGER, request_window
+from bound_nav import BoundNavigator
 from candidate import refined_form
 from directory_nav import DirectoryNavigator
 from edition import EditionNavigator
@@ -152,14 +153,16 @@ def run(label):
             if path.exists():
                 raise FileExistsError(path)
             start = perf_counter()
-            if label in ("title_scope", "directory", "portal"):
+            if label in ("title_scope", "directory", "portal", "evidence"):
                 ReadyNavigator.prepare()
             startup_ms = (perf_counter() - start) * 1000
             result = repeat(
                 engine,
                 questions,
                 ref,
-                PortalNavigator
+                BoundNavigator
+                if label == "evidence"
+                else PortalNavigator
                 if label == "portal"
                 else DirectoryNavigator
                 if label == "directory"
@@ -179,7 +182,7 @@ def run(label):
                 if label == "clauses"
                 else Locator,
             )
-            if label in ("title_scope", "directory", "portal"):
+            if label in ("title_scope", "directory", "portal", "evidence"):
                 result["model_startup_ms"] = round(startup_ms, 2)
             with path.open("x") as f:
                 json.dump(result, f, indent=2)
