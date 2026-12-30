@@ -15,12 +15,14 @@ from app.knowledge.execution import LOGGER, request_window
 from bound_nav import BoundNavigator
 from candidate import refined_form
 from context_nav import LineageNavigator
+from course_guide import GuideNavigator
 from directory_nav import DirectoryNavigator
 from edition import EditionNavigator
 from locator import ArchiveReview, Locator, Resolution, SectionReview
 from navigator import Navigator, ScopedNavigator
 from portal_nav import PortalNavigator
 from precise import ClauseNavigator
+from public_index import IndexNavigator
 from publication import PublicationNavigator
 from replay import HERE, Capture, rc
 from runtime import ReadyNavigator
@@ -164,6 +166,8 @@ def run(label):
                 "publication",
                 "precise",
                 "lineage",
+                "indexes",
+                "guide",
             ):
                 ReadyNavigator.prepare()
             startup_ms = (perf_counter() - start) * 1000
@@ -171,7 +175,11 @@ def run(label):
                 engine,
                 questions,
                 ref,
-                LineageNavigator
+                GuideNavigator
+                if label == "guide"
+                else IndexNavigator
+                if label == "indexes"
+                else LineageNavigator
                 if label == "lineage"
                 else ClauseNavigator
                 if label == "precise"
@@ -207,6 +215,8 @@ def run(label):
                 "publication",
                 "precise",
                 "lineage",
+                "indexes",
+                "guide",
             ):
                 result["model_startup_ms"] = round(startup_ms, 2)
             with path.open("x") as f:

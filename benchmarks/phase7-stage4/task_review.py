@@ -5,6 +5,7 @@ import sys
 from collections import Counter
 from hashlib import sha256
 from unittest.mock import patch
+from uuid import uuid4
 
 from app.chat import service
 from app.chat.query import Context, plan_query
@@ -90,6 +91,17 @@ def navigation(q, ref, record, app, trace, db):
     linked = support == "all quotations linked"
     rid = review_key(q["query"], answer)
     verdict = classify(ref, record, answer, linked)
+    if ref.get("audit", {}).get("index_options"):
+        assert (
+            linked
+            and answer["clarification"]
+            and answer["status"] == "partially_answered"
+        )
+        assert all(
+            "/departments/" in c["url"] and c["url"].endswith("/")
+            for c in answer["citations"]
+        )
+        verdict = "public directory alternative only"
     return {
         "review_key": rid,
         "task": verdict,
@@ -100,18 +112,24 @@ def navigation(q, ref, record, app, trace, db):
 
 
 def run(blind=False, label="evidence"):
-    if label not in {"evidence", "lineage"}:
+    if label not in {"evidence", "lineage", "guide"}:
         raise ValueError("unknown review population")
     selector = BoundNavigator
     if label == "lineage":
         from context_nav import LineageNavigator
 
         selector = LineageNavigator
+    if label == "guide":
+        from course_guide import GuideNavigator
+
+        selector = GuideNavigator
     if blind and not sys.stdout.isatty():
         raise RuntimeError("Review is local and interactive only")
     registry = json.loads((HERE / f"{label}-registry.json").read_bytes())["cases"]
     records = {r["id"]: r for r in read(label)}
-    prior = read("portal" if label == "evidence" else "precise")
+    prior = read(
+        {"evidence": "portal", "lineage": "precise", "guide": "lineage"}[label]
+    )
     assert len(records) == len(prior) == 280
     for before in prior:
         now = records[before["id"]]
@@ -125,7 +143,7 @@ def run(blind=False, label="evidence"):
             assert now["status"] == before["status"]
             assert all(c in now["citations"] for c in before["citations"])
             assert all(h in {x[0] for x in now["claims"]} for h, _ in before["claims"])
-        if before["passed"] and label == "evidence":
+        if before["passed"] and label in {"evidence", "guide"}:
             assert all(now[k] == before[k] for k in ("status", "claims", "citations"))
     rows = fixture()
     if blind:
@@ -169,6 +187,33 @@ def run(blind=False, label="evidence"):
                         )
                     ),
                 )
+                if label == "guide":
+                    # Verify the real returned conversation state separately from
+                    # the immediate parser. Do not log values or change scoring.
+                    trace.calls.clear()
+                    trace.items = []
+                    trace.elapsed = 0
+                    _, state = app.answer(
+                        q["query"], Context(), uuid4(), response_language="auto"
+                    )
+                    kept = all(
+                        getattr(state.parameters, name) == value
+                        for name, value in expected.items()
+                        if name != "seat"
+                    )
+                    private = (
+                        state.parameters.seat is None and "seat" not in ref["retained"]
+                    )
+                    valid = all(
+                        v is not False
+                        for name, v in checks.items()
+                        if name != "parameters"
+                    )
+                    measures.update(
+                        nonseat_retention=int(kept),
+                        seat_absent=int(private),
+                        privacy_aware=int(kept and private and complete and valid),
+                    )
                 cases[k] = {
                     "strict": ref["passed"],
                     "parsed": complete,
@@ -212,5 +257,9 @@ if __name__ == "__main__":
     with patch.object(service, "detect", refined_form):
         run(
             "--blind" in sys.argv,
-            "lineage" if "--lineage" in sys.argv else "evidence",
+            "guide"
+            if "--guide" in sys.argv
+            else "lineage"
+            if "--lineage" in sys.argv
+            else "evidence",
         )

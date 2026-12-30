@@ -56,7 +56,9 @@ def inspect(v, r):
     return v["retention_status"]
 
 
-def run():
+def run(label="precise"):
+    if label not in {"precise", "guide"}:
+        raise ValueError("unknown population")
     index = inventory()
     db = rc.connect()
     try:
@@ -71,7 +73,7 @@ def run():
             }
     finally:
         db.dispose()
-    ref = {r["id"]: r for r in read("precise")}
+    ref = {r["id"]: r for r in read(label)}
     result = {}
     checked = {}
     for q in fixture():
@@ -112,9 +114,13 @@ def run():
         Counter(x["archive"] for x in result.values()),
         [(k, v["aliases"]) for k, v in result.items() if v["aliases"]],
     )
-    with (HERE / "origin-audit.json").open("x") as f:
+    with (
+        HERE / ("origin-audit.json" if label == "precise" else "guide-origin.json")
+    ).open("x") as f:
         json.dump({"checked": len(checked), "cases": result}, f, indent=2)
 
 
 if __name__ == "__main__":
-    run()
+    import sys
+
+    run("guide" if "--guide" in sys.argv else "precise")

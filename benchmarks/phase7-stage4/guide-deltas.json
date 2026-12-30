@@ -1,0 +1,497 @@
+{
+  "deltas": {
+    "indexes": {
+      "grounding-28": {
+        "gain": [
+          "status"
+        ],
+        "loss": [],
+        "before": "clarification_required",
+        "after": "partially_answered"
+      },
+      "grounding-34": {
+        "gain": [
+          "status"
+        ],
+        "loss": [],
+        "before": "clarification_required",
+        "after": "partially_answered"
+      },
+      "grounding-44": {
+        "gain": [
+          "status"
+        ],
+        "loss": [],
+        "before": "information_unavailable",
+        "after": "partially_answered"
+      }
+    },
+    "guide": {
+      "grounding-07": {
+        "gain": [
+          "claim"
+        ],
+        "loss": [],
+        "before": "partially_answered",
+        "after": "partially_answered"
+      }
+    }
+  },
+  "counts": {
+    "exact version": 53,
+    "different version for review": 1,
+    "clarification for review": 3,
+    "parent links to target URL": 1,
+    "equivalent archive location": 2,
+    "alternative department only": 2,
+    "unavailability for review": 1,
+    "withheld, no screened text": 5,
+    "redirect for review": 1,
+    "scope for review": 1
+  },
+  "cases": {
+    "grounding-01": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-02": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-03": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-04": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-05": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-06": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-07": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-08": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-09": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-10": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-11": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-12": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-13": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-14": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-15": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-16": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-17": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-18": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-19": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-20": {
+      "navigation": "different version for review",
+      "strict_failures": [
+        "supporting_source",
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-21": {
+      "navigation": "clarification for review",
+      "strict_failures": [
+        "status",
+        "supporting_source",
+        "claim"
+      ],
+      "linked": false
+    },
+    "grounding-22": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-23": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-24": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-25": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-26": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-27": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-28": {
+      "navigation": "parent links to target URL",
+      "strict_failures": [
+        "supporting_source",
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-29": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-30": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-31": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-32": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-33": {
+      "navigation": "equivalent archive location",
+      "strict_failures": [
+        "supporting_source",
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-34": {
+      "navigation": "alternative department only",
+      "strict_failures": [
+        "supporting_source",
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-35": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-36": {
+      "navigation": "clarification for review",
+      "strict_failures": [
+        "status",
+        "supporting_source",
+        "claim"
+      ],
+      "linked": false
+    },
+    "grounding-37": {
+      "navigation": "unavailability for review",
+      "strict_failures": [
+        "status",
+        "supporting_source",
+        "claim"
+      ],
+      "linked": false
+    },
+    "grounding-38": {
+      "navigation": "withheld, no screened text",
+      "strict_failures": [
+        "status",
+        "supporting_source",
+        "claim"
+      ],
+      "linked": false
+    },
+    "grounding-39": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-40": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-41": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-42": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-43": {
+      "navigation": "clarification for review",
+      "strict_failures": [
+        "status",
+        "supporting_source",
+        "claim"
+      ],
+      "linked": false
+    },
+    "grounding-44": {
+      "navigation": "alternative department only",
+      "strict_failures": [
+        "supporting_source",
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-45": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-46": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-47": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-48": {
+      "navigation": "redirect for review",
+      "strict_failures": [
+        "supporting_source",
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-49": {
+      "navigation": "withheld, no screened text",
+      "strict_failures": [
+        "status",
+        "supporting_source",
+        "claim"
+      ],
+      "linked": false
+    },
+    "grounding-50": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-51": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-52": {
+      "navigation": "withheld, no screened text",
+      "strict_failures": [
+        "status",
+        "supporting_source",
+        "claim"
+      ],
+      "linked": false
+    },
+    "grounding-53": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-54": {
+      "navigation": "equivalent archive location",
+      "strict_failures": [
+        "supporting_source",
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-55": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-56": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-57": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-58": {
+      "navigation": "withheld, no screened text",
+      "strict_failures": [
+        "status",
+        "supporting_source",
+        "claim"
+      ],
+      "linked": false
+    },
+    "grounding-59": {
+      "navigation": "withheld, no screened text",
+      "strict_failures": [
+        "status",
+        "supporting_source",
+        "claim"
+      ],
+      "linked": false
+    },
+    "grounding-60": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-61": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-62": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-63": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-64": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-65": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-66": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-67": {
+      "navigation": "exact version",
+      "strict_failures": [
+        "claim"
+      ],
+      "linked": true
+    },
+    "grounding-68": {
+      "navigation": "scope for review",
+      "strict_failures": [
+        "status",
+        "supporting_source",
+        "claim"
+      ],
+      "linked": false
+    },
+    "grounding-69": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    },
+    "grounding-70": {
+      "navigation": "exact version",
+      "strict_failures": [],
+      "linked": true
+    }
+  }
+}
