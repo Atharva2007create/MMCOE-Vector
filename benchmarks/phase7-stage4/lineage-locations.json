@@ -1,0 +1,430 @@
+{
+  "counts": {
+    "exact": 53,
+    "same_archive_location": 2,
+    "strict": 36,
+    "targeted_clarification": 2
+  },
+  "cases": {
+    "grounding-01": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-02": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-03": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-04": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-05": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-06": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-07": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-08": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-09": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-10": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-11": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-12": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-13": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-14": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-15": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-16": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-17": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-18": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-19": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-20": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-21": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-22": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-23": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-24": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-25": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-26": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-27": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-28": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": true
+    },
+    "grounding-29": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-30": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-31": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-32": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-33": {
+      "exact": false,
+      "same_archive_location": true,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-34": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": true
+    },
+    "grounding-35": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-36": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-37": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-38": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-39": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-40": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-41": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-42": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-43": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-44": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-45": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-46": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-47": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-48": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-49": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-50": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-51": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-52": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-53": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-54": {
+      "exact": false,
+      "same_archive_location": true,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-55": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-56": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-57": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-58": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-59": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-60": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-61": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-62": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-63": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-64": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-65": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-66": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-67": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-68": {
+      "exact": false,
+      "same_archive_location": false,
+      "strict": false,
+      "targeted_clarification": false
+    },
+    "grounding-69": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    },
+    "grounding-70": {
+      "exact": true,
+      "same_archive_location": false,
+      "strict": true,
+      "targeted_clarification": false
+    }
+  }
+}

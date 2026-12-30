@@ -50,14 +50,16 @@ def adjudicate(a, b, third=None):
     )
 
 
-def aggregate(paths):
+def aggregate(paths, label="evidence"):
+    if label not in {"evidence", "lineage"}:
+        raise ValueError("unknown review population")
     if len(paths) not in (2, 3) or len({Path(p).resolve() for p in paths}) != len(
         paths
     ):
         raise ValueError(
             "Supply two distinct independent review sheets and optionally a third adjudication sheet"
         )
-    data = json.loads(Path(__file__).with_name("evidence-revised.json").read_bytes())
+    data = json.loads(Path(__file__).with_name(f"{label}-revised.json").read_bytes())
     keys = [v["review_key"] for v in data["cases"].values() if "review_key" in v]
     if len(keys) != 70:
         raise ValueError("Unexpected review population")
@@ -70,4 +72,10 @@ def aggregate(paths):
 
 
 if __name__ == "__main__":
-    print(aggregate(sys.argv[1:]))
+    current = sys.argv[1:2] == ["--lineage"]
+    print(
+        aggregate(
+            sys.argv[2:] if current else sys.argv[1:],
+            "lineage" if current else "evidence",
+        )
+    )

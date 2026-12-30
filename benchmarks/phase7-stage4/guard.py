@@ -31,6 +31,7 @@ def run(label):
         "evidence",
         "publication",
         "precise",
+        "lineage",
     )
     selected, detect = (
         (SectionCandidate, refined_form)
@@ -51,6 +52,7 @@ def run(label):
         "evidence",
         "publication",
         "precise",
+        "lineage",
     ):
         from locator import ArchiveReview, Locator, Resolution, SectionReview
 
@@ -96,6 +98,10 @@ def run(label):
             from precise import ClauseNavigator
 
             Locator = ClauseNavigator
+        elif label == "lineage":
+            from context_nav import LineageNavigator
+
+            Locator = LineageNavigator
 
         selected, detect = Locator, refined_form
     out = {}

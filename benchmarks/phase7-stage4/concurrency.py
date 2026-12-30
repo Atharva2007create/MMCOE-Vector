@@ -14,6 +14,7 @@ from app.chat import service
 from app.knowledge.execution import LOGGER, request_window
 from bound_nav import BoundNavigator
 from candidate import refined_form
+from context_nav import LineageNavigator
 from directory_nav import DirectoryNavigator
 from edition import EditionNavigator
 from locator import ArchiveReview, Locator, Resolution, SectionReview
@@ -162,6 +163,7 @@ def run(label):
                 "evidence",
                 "publication",
                 "precise",
+                "lineage",
             ):
                 ReadyNavigator.prepare()
             startup_ms = (perf_counter() - start) * 1000
@@ -169,7 +171,9 @@ def run(label):
                 engine,
                 questions,
                 ref,
-                ClauseNavigator
+                LineageNavigator
+                if label == "lineage"
+                else ClauseNavigator
                 if label == "precise"
                 else PublicationNavigator
                 if label == "publication"
@@ -202,6 +206,7 @@ def run(label):
                 "evidence",
                 "publication",
                 "precise",
+                "lineage",
             ):
                 result["model_startup_ms"] = round(startup_ms, 2)
             with path.open("x") as f:

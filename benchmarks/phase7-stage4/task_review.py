@@ -99,12 +99,19 @@ def navigation(q, ref, record, app, trace, db):
     }
 
 
-def run(blind=False):
+def run(blind=False, label="evidence"):
+    if label not in {"evidence", "lineage"}:
+        raise ValueError("unknown review population")
+    selector = BoundNavigator
+    if label == "lineage":
+        from context_nav import LineageNavigator
+
+        selector = LineageNavigator
     if blind and not sys.stdout.isatty():
         raise RuntimeError("Review is local and interactive only")
-    registry = json.loads((HERE / "evidence-registry.json").read_bytes())["cases"]
-    records = {r["id"]: r for r in read("evidence")}
-    prior = read("portal")
+    registry = json.loads((HERE / f"{label}-registry.json").read_bytes())["cases"]
+    records = {r["id"]: r for r in read(label)}
+    prior = read("portal" if label == "evidence" else "precise")
     assert len(records) == len(prior) == 280
     for before in prior:
         now = records[before["id"]]
@@ -114,7 +121,11 @@ def run(blind=False):
             v is True and now["checks"].get(k) is not True
             for k, v in before["checks"].items()
         )
-        if before["passed"]:
+        if label == "lineage":
+            assert now["status"] == before["status"]
+            assert all(c in now["citations"] for c in before["citations"])
+            assert all(h in {x[0] for x in now["claims"]} for h, _ in before["claims"])
+        if before["passed"] and label == "evidence":
             assert all(now[k] == before[k] for k in ("status", "claims", "citations"))
     rows = fixture()
     if blind:
@@ -128,7 +139,7 @@ def run(blind=False):
     try:
         trace = Capture(db)
         assert rc.Settings().intelligence_route == "baseline"
-        app = BoundNavigator(trace, rc.Settings())
+        app = selector(trace, rc.Settings())
         for q in rows:
             if q["component"] not in ("parameters", "grounding"):
                 continue
@@ -191,7 +202,7 @@ def run(blind=False):
         for k in ("task", "quote", "semantic")
     }
     print(groups, measures)
-    with (HERE / "evidence-revised.json").open("x") as f:
+    with (HERE / f"{label}-revised.json").open("x") as f:
         json.dump(
             {"groups": groups, "parameters": measures, "cases": cases}, f, indent=2
         )
@@ -199,4 +210,7 @@ def run(blind=False):
 
 if __name__ == "__main__":
     with patch.object(service, "detect", refined_form):
-        run("--blind" in sys.argv)
+        run(
+            "--blind" in sys.argv,
+            "lineage" if "--lineage" in sys.argv else "evidence",
+        )
