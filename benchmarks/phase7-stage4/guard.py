@@ -29,6 +29,8 @@ def run(label):
         "directory",
         "portal",
         "evidence",
+        "publication",
+        "precise",
     )
     selected, detect = (
         (SectionCandidate, refined_form)
@@ -47,6 +49,8 @@ def run(label):
         "directory",
         "portal",
         "evidence",
+        "publication",
+        "precise",
     ):
         from locator import ArchiveReview, Locator, Resolution, SectionReview
 
@@ -84,6 +88,14 @@ def run(label):
             from bound_nav import BoundNavigator
 
             Locator = BoundNavigator
+        elif label == "publication":
+            from publication import PublicationNavigator
+
+            Locator = PublicationNavigator
+        elif label == "precise":
+            from precise import ClauseNavigator
+
+            Locator = ClauseNavigator
 
         selected, detect = Locator, refined_form
     out = {}

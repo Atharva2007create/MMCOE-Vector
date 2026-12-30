@@ -52,6 +52,8 @@ def run(label):
         "directory",
         "portal",
         "evidence",
+        "publication",
+        "precise",
     ):
         raise ValueError(label)
     if label in (
@@ -66,6 +68,8 @@ def run(label):
         "directory",
         "portal",
         "evidence",
+        "publication",
+        "precise",
     ):
         from candidate import refined_form
         from locator import ArchiveReview, Locator, Resolution, SectionReview
@@ -104,6 +108,14 @@ def run(label):
             from bound_nav import BoundNavigator
 
             Locator = BoundNavigator
+        elif label == "publication":
+            from publication import PublicationNavigator
+
+            Locator = PublicationNavigator
+        elif label == "precise":
+            from precise import ClauseNavigator
+
+            Locator = ClauseNavigator
 
         cls = Locator
         service.detect = refined_form

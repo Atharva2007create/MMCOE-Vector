@@ -1,0 +1,3426 @@
+{
+  "deltas": {
+    "publication": {
+      "gains": [],
+      "losses": [],
+      "claim_changes": [],
+      "citation_changes": [],
+      "status_changes": [],
+      "pool_changes": [],
+      "check_changes": []
+    },
+    "precise": {
+      "gains": [],
+      "losses": [],
+      "claim_changes": [],
+      "citation_changes": [],
+      "status_changes": [],
+      "pool_changes": [],
+      "check_changes": []
+    }
+  },
+  "counts": {
+    "clause not in answer": 14,
+    "strict pass": 36,
+    "clause absent from pool": 3,
+    "different edition": 1,
+    "title conflict": 1,
+    "ambiguous": 2,
+    "conflicting labels": 3,
+    "other course": 2,
+    "scope": 2,
+    "no eligible match": 4,
+    "redirect only": 2
+  },
+  "cases": {
+    "grounding-01": {
+      "version": "d0fac16dd3ab289d",
+      "review": "UNVERIFIED",
+      "first": "clause not in answer",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 206,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 28,
+          "page": null,
+          "table": 3,
+          "row": 3
+        },
+        "screened_matches": 6
+      },
+      "stages": {
+        "evidence": {
+          "pool": 6,
+          "citation": 9,
+          "pool_size": 6,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 6,
+          "citation": 9,
+          "pool_size": 6,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 6,
+          "citation": 9,
+          "pool_size": 6,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-02": {
+      "version": "cbdc79ff42795ab0",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 15,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 1,
+          "page": null,
+          "table": 1,
+          "row": 2
+        },
+        "screened_matches": 2
+      },
+      "stages": {
+        "evidence": {
+          "pool": 3,
+          "citation": 3,
+          "pool_size": 3,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 3,
+          "citation": 3,
+          "pool_size": 3,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 3,
+          "citation": 3,
+          "pool_size": 3,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-03": {
+      "version": "385053269a5f7ace",
+      "review": "UNVERIFIED",
+      "first": "clause absent from pool",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 119,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 48,
+          "page": 12,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-04": {
+      "version": "f398565c600bb8f5",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 3,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 3,
+          "page": 1,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-05": {
+      "version": "477d91fb9f595f6d",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 9,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 1,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 4
+      },
+      "stages": {
+        "evidence": {
+          "pool": 2,
+          "citation": 2,
+          "pool_size": 7,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 2,
+          "citation": 2,
+          "pool_size": 7,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 2,
+          "citation": 2,
+          "pool_size": 7,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-06": {
+      "version": "870a1b0b8fa93484",
+      "review": "PARTIALLY_VERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": false,
+      "collision": false,
+      "location": {
+        "rows": 7,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 7,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-07": {
+      "version": "09e4ff1d69d50e7b",
+      "review": "UNVERIFIED",
+      "first": "clause not in answer",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 79,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 7,
+          "page": 3,
+          "table": 1,
+          "row": 7
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-08": {
+      "version": "1f3a20484761c55a",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 99,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 12,
+          "page": null,
+          "table": 2,
+          "row": 3
+        },
+        "screened_matches": 4
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-09": {
+      "version": "6acddf4dd3163f94",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 14,
+        "literal_in_heading": true,
+        "first_screened": null,
+        "screened_matches": 0
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-10": {
+      "version": "80e1d23ba5f12aec",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 3,
+        "literal_in_heading": true,
+        "first_screened": {
+          "ordinal": 3,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-11": {
+      "version": "b0108f93670b2723",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 3,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 1,
+          "page": null,
+          "table": 1,
+          "row": 2
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 6,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 6,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 6,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-12": {
+      "version": "14458b66c96de4d2",
+      "review": "PARTIALLY_VERIFIED",
+      "first": "clause absent from pool",
+      "relation": "exact",
+      "raw": false,
+      "collision": false,
+      "location": {
+        "rows": 300,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 215,
+          "page": 97,
+          "table": 1,
+          "row": 2
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-13": {
+      "version": "dc53d26e85ff0350",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 1,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 1,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 6,
+          "citation": 6,
+          "pool_size": 7,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 6,
+          "citation": 6,
+          "pool_size": 7,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 6,
+          "citation": 6,
+          "pool_size": 7,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-14": {
+      "version": "24cce2d989856d83",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 32,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 15,
+          "page": null,
+          "table": 1,
+          "row": 48
+        },
+        "screened_matches": 3
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 3,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 3,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 3,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-15": {
+      "version": "0352992bc0a137fe",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 9,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 3,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-16": {
+      "version": "e7511408a11ca0a3",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 3,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 2,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-17": {
+      "version": "4129cda5b80caf7c",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 6,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 6,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 6,
+          "citation": 6,
+          "pool_size": 11,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 6,
+          "citation": 6,
+          "pool_size": 11,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 6,
+          "citation": 6,
+          "pool_size": 11,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-18": {
+      "version": "04dff521f00fd1a8",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 3,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 1,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-19": {
+      "version": "6a34ec99ed6d2daf",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 5,
+        "literal_in_heading": true,
+        "first_screened": {
+          "ordinal": 2,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 3
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-20": {
+      "version": "284d5963c2722938",
+      "review": "UNVERIFIED",
+      "first": "different edition",
+      "relation": "other",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 15,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 1,
+          "page": 1,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-21": {
+      "version": "62ac0f90c31748e3",
+      "review": "UNVERIFIED",
+      "first": "title conflict",
+      "relation": "none",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 51,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 6,
+          "page": 2,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-22": {
+      "version": "f3b84cae6e607d1b",
+      "review": "UNVERIFIED",
+      "first": "clause not in answer",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 14,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 14,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 2,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 2,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 2,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-23": {
+      "version": "d50327807a1f9ada",
+      "review": "UNVERIFIED",
+      "first": "clause not in answer",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 15,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 2,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 2
+      },
+      "stages": {
+        "evidence": {
+          "pool": 4,
+          "citation": 4,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 4,
+          "citation": 4,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 4,
+          "citation": 4,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-24": {
+      "version": "24a60eb8e8415dd6",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 3,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 3,
+          "page": 1,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-25": {
+      "version": "8185fbe58c43b840",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 4,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 1,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 2
+      },
+      "stages": {
+        "evidence": {
+          "pool": 5,
+          "citation": 5,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 5,
+          "citation": 5,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 5,
+          "citation": 5,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-26": {
+      "version": "59b1e71b803166a2",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 2,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 1,
+          "page": 1,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-27": {
+      "version": "a4f5dc63d637c335",
+      "review": "UNVERIFIED",
+      "first": "clause not in answer",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 28,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 9,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 2
+      },
+      "stages": {
+        "evidence": {
+          "pool": 5,
+          "citation": 5,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 5,
+          "citation": 5,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 5,
+          "citation": 5,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-28": {
+      "version": "cef7f2c33b0d0367",
+      "review": "UNVERIFIED",
+      "first": "ambiguous",
+      "relation": "none",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 19,
+        "literal_in_heading": false,
+        "first_screened": null,
+        "screened_matches": 0
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-29": {
+      "version": "f7a1672977761a30",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 17,
+        "literal_in_heading": true,
+        "first_screened": {
+          "ordinal": 1,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 3
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-30": {
+      "version": "f716335e06af94a3",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 90,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 1,
+          "page": 1,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 24
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-31": {
+      "version": "752d91d77e324bd3",
+      "review": "UNVERIFIED",
+      "first": "clause not in answer",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 4,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 2,
+          "page": 1,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 2,
+          "citation": 2,
+          "pool_size": 2,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 2,
+          "citation": 2,
+          "pool_size": 2,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 2,
+          "citation": 2,
+          "pool_size": 2,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-32": {
+      "version": "84dd39c19237d193",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 409,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 3,
+          "page": 1,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 105
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-33": {
+      "version": "f69a182754caf08f",
+      "review": "UNVERIFIED",
+      "first": "conflicting labels",
+      "relation": "destination only",
+      "raw": true,
+      "collision": true,
+      "location": {
+        "rows": 13,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 9,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 2,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 2,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 2,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-34": {
+      "version": "1fe013a63f13dd1a",
+      "review": "UNVERIFIED",
+      "first": "ambiguous",
+      "relation": "none",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 11,
+        "literal_in_heading": false,
+        "first_screened": null,
+        "screened_matches": 0
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-35": {
+      "version": "993c8964f3f6abbe",
+      "review": "UNVERIFIED",
+      "first": "clause not in answer",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 13,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 5,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 3,
+          "citation": 3,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 3,
+          "citation": 3,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 3,
+          "citation": 3,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-36": {
+      "version": "495da4baf215cab9",
+      "review": "UNVERIFIED",
+      "first": "other course",
+      "relation": "none",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 63,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 19,
+          "page": 8,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 3
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-37": {
+      "version": "8628964bdf01005e",
+      "review": "UNVERIFIED",
+      "first": "scope",
+      "relation": "none",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 77,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 69,
+          "page": 13,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-38": {
+      "version": "c4d8dd56cb4e8adb",
+      "review": "UNVERIFIED",
+      "first": "conflicting labels",
+      "relation": "none",
+      "raw": true,
+      "collision": true,
+      "location": {
+        "rows": 7,
+        "literal_in_heading": false,
+        "first_screened": null,
+        "screened_matches": 0
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-39": {
+      "version": "cdee5844c8c5f05e",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 4,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 4,
+          "page": 1,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-40": {
+      "version": "5d7ce74ce733432d",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 246,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 222,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-41": {
+      "version": "d861f2833e56d2a1",
+      "review": "UNVERIFIED",
+      "first": "clause not in answer",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 10,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 4,
+          "page": null,
+          "table": 1,
+          "row": 5
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 5,
+          "citation": 7,
+          "pool_size": 6,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 5,
+          "citation": 7,
+          "pool_size": 6,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 5,
+          "citation": 7,
+          "pool_size": 6,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-42": {
+      "version": "8b5b16f5b9ed724e",
+      "review": "UNVERIFIED",
+      "first": "clause not in answer",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 32,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 11,
+          "page": 1,
+          "table": 1,
+          "row": 12
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-43": {
+      "version": "08bde6203f5b81a9",
+      "review": "UNVERIFIED",
+      "first": "other course",
+      "relation": "none",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 112,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 20,
+          "page": 3,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 19
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "clarification_required",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-44": {
+      "version": "ed0f8d5cfbf19e7d",
+      "review": "UNVERIFIED",
+      "first": "no eligible match",
+      "relation": "none",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 5,
+        "literal_in_heading": false,
+        "first_screened": null,
+        "screened_matches": 0
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-45": {
+      "version": "45ee12db8fb29133",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 27,
+        "literal_in_heading": true,
+        "first_screened": {
+          "ordinal": 1,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 25
+      },
+      "stages": {
+        "evidence": {
+          "pool": 6,
+          "citation": 6,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 6,
+          "citation": 6,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 6,
+          "citation": 6,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-46": {
+      "version": "62abb7d90d782a8f",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 101,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 1,
+          "page": 1,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 47
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-47": {
+      "version": "76a720640a101ee7",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": true,
+      "location": {
+        "rows": 13,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 4,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 2,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 2,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 2,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-48": {
+      "version": "f25104c0ca8f757b",
+      "review": "UNVERIFIED",
+      "first": "redirect only",
+      "relation": "destination only",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 3,
+        "literal_in_heading": true,
+        "first_screened": {
+          "ordinal": 2,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 4,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 4,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 4,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-49": {
+      "version": "8a09af5ec91ab526",
+      "review": "UNVERIFIED",
+      "first": "no eligible match",
+      "relation": "none",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 6,
+        "literal_in_heading": false,
+        "first_screened": null,
+        "screened_matches": 0
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-50": {
+      "version": "04497312707abc59",
+      "review": "UNVERIFIED",
+      "first": "clause not in answer",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 5,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 3,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 2
+      },
+      "stages": {
+        "evidence": {
+          "pool": 2,
+          "citation": 2,
+          "pool_size": 5,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 2,
+          "citation": 2,
+          "pool_size": 5,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 2,
+          "citation": 2,
+          "pool_size": 5,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-51": {
+      "version": "daf724693a174cbb",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 9,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 2,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-52": {
+      "version": "cff12c59c69ca825",
+      "review": "UNVERIFIED",
+      "first": "no eligible match",
+      "relation": "none",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 11,
+        "literal_in_heading": false,
+        "first_screened": null,
+        "screened_matches": 0
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-53": {
+      "version": "51358d77732ecc18",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 4,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 3,
+          "page": 2,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-54": {
+      "version": "95c462827fe5fc50",
+      "review": "UNVERIFIED",
+      "first": "redirect only",
+      "relation": "destination only",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 7,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 2,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-55": {
+      "version": "90694604382b4f63",
+      "review": "UNVERIFIED",
+      "first": "clause not in answer",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 38,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 9,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 3
+      },
+      "stages": {
+        "evidence": {
+          "pool": 8,
+          "citation": 8,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 8,
+          "citation": 8,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 8,
+          "citation": 8,
+          "pool_size": 8,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-56": {
+      "version": "29b422f7f21067fc",
+      "review": "UNVERIFIED",
+      "first": "clause not in answer",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 41,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 10,
+          "page": 2,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-57": {
+      "version": "7ec6891a2d857c24",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 85,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 36,
+          "page": null,
+          "table": 6,
+          "row": 6
+        },
+        "screened_matches": 4
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-58": {
+      "version": "cca76b42a3d5da50",
+      "review": "UNVERIFIED",
+      "first": "no eligible match",
+      "relation": "none",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 36,
+        "literal_in_heading": false,
+        "first_screened": null,
+        "screened_matches": 0
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-59": {
+      "version": "65192a78e76c3d16",
+      "review": "UNVERIFIED",
+      "first": "conflicting labels",
+      "relation": "none",
+      "raw": true,
+      "collision": true,
+      "location": {
+        "rows": 6,
+        "literal_in_heading": false,
+        "first_screened": null,
+        "screened_matches": 0
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "information_unavailable",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-60": {
+      "version": "7a2d5dd127a882c8",
+      "review": "UNVERIFIED",
+      "first": "clause not in answer",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 10,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 5,
+          "page": 5,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 3
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-61": {
+      "version": "7442e8a488982709",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 1,
+        "literal_in_heading": true,
+        "first_screened": {
+          "ordinal": 1,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-62": {
+      "version": "0f5e303693fddbf0",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 3,
+        "literal_in_heading": true,
+        "first_screened": {
+          "ordinal": 2,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-63": {
+      "version": "b13e75d6e5f96490",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 9,
+        "literal_in_heading": true,
+        "first_screened": null,
+        "screened_matches": 0
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-64": {
+      "version": "4d70f498961ced61",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 9,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 1,
+          "page": null,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-65": {
+      "version": "56830096bf7044d3",
+      "review": "UNVERIFIED",
+      "first": "clause absent from pool",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 33,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 31,
+          "page": 10,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": false,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-66": {
+      "version": "c53731122999620f",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 109,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 1,
+          "page": 1,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 40
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-67": {
+      "version": "aa5c5ed88a428080",
+      "review": "UNVERIFIED",
+      "first": "clause not in answer",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 6,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 5,
+          "page": 2,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": [
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-68": {
+      "version": "72a90ce543a5976f",
+      "review": "UNVERIFIED",
+      "first": "scope",
+      "relation": "none",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 31,
+        "literal_in_heading": false,
+        "first_screened": null,
+        "screened_matches": 0
+      },
+      "stages": {
+        "evidence": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "out_of_scope",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "publication": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "out_of_scope",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        },
+        "precise": {
+          "pool": null,
+          "citation": null,
+          "pool_size": 0,
+          "literal_in_pool": false,
+          "status": "out_of_scope",
+          "failed": [
+            "status",
+            "supporting_source",
+            "claim"
+          ]
+        }
+      }
+    },
+    "grounding-69": {
+      "version": "88e137556d44927d",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 9,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 2,
+          "page": 1,
+          "table": null,
+          "row": null
+        },
+        "screened_matches": 1
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    },
+    "grounding-70": {
+      "version": "89bddf24ae191239",
+      "review": "UNVERIFIED",
+      "first": "strict pass",
+      "relation": "exact",
+      "raw": true,
+      "collision": false,
+      "location": {
+        "rows": 64,
+        "literal_in_heading": false,
+        "first_screened": {
+          "ordinal": 13,
+          "page": null,
+          "table": 4,
+          "row": 5
+        },
+        "screened_matches": 4
+      },
+      "stages": {
+        "evidence": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "publication": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        },
+        "precise": {
+          "pool": 1,
+          "citation": 1,
+          "pool_size": 1,
+          "literal_in_pool": true,
+          "status": "partially_answered",
+          "failed": []
+        }
+      }
+    }
+  }
+}
