@@ -17,6 +17,7 @@ from directory_nav import DirectoryNavigator
 from edition import EditionNavigator
 from locator import ArchiveReview, Locator, Resolution, SectionReview
 from navigator import Navigator, ScopedNavigator
+from portal_nav import PortalNavigator
 from replay import HERE, Capture, rc
 from runtime import ReadyNavigator
 from sqlalchemy import text
@@ -151,14 +152,16 @@ def run(label):
             if path.exists():
                 raise FileExistsError(path)
             start = perf_counter()
-            if label in ("title_scope", "directory"):
+            if label in ("title_scope", "directory", "portal"):
                 ReadyNavigator.prepare()
             startup_ms = (perf_counter() - start) * 1000
             result = repeat(
                 engine,
                 questions,
                 ref,
-                DirectoryNavigator
+                PortalNavigator
+                if label == "portal"
+                else DirectoryNavigator
                 if label == "directory"
                 else ReadyNavigator
                 if label == "title_scope"
@@ -176,7 +179,7 @@ def run(label):
                 if label == "clauses"
                 else Locator,
             )
-            if label in ("title_scope", "directory"):
+            if label in ("title_scope", "directory", "portal"):
                 result["model_startup_ms"] = round(startup_ms, 2)
             with path.open("x") as f:
                 json.dump(result, f, indent=2)

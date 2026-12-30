@@ -27,6 +27,7 @@ def run(label):
         "edition_final",
         "title_scope",
         "directory",
+        "portal",
     )
     selected, detect = (
         (SectionCandidate, refined_form)
@@ -43,6 +44,7 @@ def run(label):
         "edition_final",
         "title_scope",
         "directory",
+        "portal",
     ):
         from locator import ArchiveReview, Locator, Resolution, SectionReview
 
@@ -72,6 +74,10 @@ def run(label):
             from directory_nav import DirectoryNavigator
 
             Locator = DirectoryNavigator
+        elif label == "portal":
+            from portal_nav import PortalNavigator
+
+            Locator = PortalNavigator
 
         selected, detect = Locator, refined_form
     out = {}

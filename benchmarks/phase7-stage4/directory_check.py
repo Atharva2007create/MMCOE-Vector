@@ -13,13 +13,13 @@ from directory_nav import DirectoryNavigator
 from replay import HERE, Capture, key, rc
 
 
-def run():
-    reference = {r["id"]: r for r in read("directory")}
+def run(label="directory", selector=DirectoryNavigator):
+    reference = {r["id"]: r for r in read(label)}
     db = rc.connect()
     counts = Counter()
     try:
         trace = Capture(db)
-        app = DirectoryNavigator(trace, rc.Settings())
+        app = selector(trace, rc.Settings())
         for row in json.loads(
             (
                 HERE.parents[1] / "data/reports/phase7h-component-scenarios.json"
@@ -30,8 +30,14 @@ def run():
             ref = reference[row["id"]]
             assert ref["question"] == key(row["query"])
             if row["component"] == "parameters":
+                assert not row.get("setup")
+                pp = plan_query(row["query"], Context()).context.parameters
+                expected = row["expect"]["parameters"]
+                matched = sum(getattr(pp, k) == v for k, v in expected.items())
+                counts["fields"] += len(expected)
+                counts["fields matched"] += matched
+                counts["complete direct parses"] += int(matched == len(expected))
                 if not ref["passed"]:
-                    pp = plan_query(row["query"], Context()).context.parameters
                     assert pp.seat and pp.seat == row["expect"]["parameters"]["seat"]
                     assert "seat" not in ref["retained"]
                     assert (
