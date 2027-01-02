@@ -1,0 +1,616 @@
+{
+  "intent": {
+    "passed": 70,
+    "gains": [],
+    "losses": [],
+    "failures": {},
+    "checks": {
+      "intent": [
+        70,
+        70
+      ]
+    }
+  },
+  "parameters": {
+    "passed": 65,
+    "gains": [],
+    "losses": [],
+    "failures": {
+      "parameters": 5
+    },
+    "checks": {
+      "citation_references": [
+        70,
+        70
+      ],
+      "form": [
+        70,
+        70
+      ],
+      "intents": [
+        70,
+        70
+      ],
+      "language": [
+        70,
+        70
+      ],
+      "numeric": [
+        70,
+        70
+      ],
+      "parameters": [
+        65,
+        70
+      ],
+      "source_boundary": [
+        70,
+        70
+      ],
+      "status": [
+        70,
+        70
+      ],
+      "supporting_source": [
+        70,
+        70
+      ]
+    }
+  },
+  "grounding": {
+    "passed": 34,
+    "gains": [],
+    "losses": [
+      "grounding-08",
+      "grounding-26",
+      "grounding-69",
+      "grounding-70"
+    ],
+    "failures": {
+      "literal in pool, omitted": 16,
+      "source cited, no literal in pool": 3,
+      "version absent": 17
+    },
+    "checks": {
+      "citation_references": [
+        70,
+        70
+      ],
+      "claim": [
+        34,
+        70
+      ],
+      "form": [
+        70,
+        70
+      ],
+      "language": [
+        70,
+        70
+      ],
+      "source_boundary": [
+        70,
+        70
+      ],
+      "status": [
+        60,
+        70
+      ],
+      "supporting_source": [
+        53,
+        70
+      ]
+    }
+  },
+  "behaviour": {
+    "passed": 70,
+    "gains": [],
+    "losses": [],
+    "failures": {},
+    "checks": {
+      "citation_references": [
+        70,
+        70
+      ],
+      "form": [
+        70,
+        70
+      ],
+      "intents": [
+        21,
+        21
+      ],
+      "language": [
+        70,
+        70
+      ],
+      "no_evidence": [
+        49,
+        49
+      ],
+      "numeric": [
+        21,
+        21
+      ],
+      "parameters": [
+        21,
+        21
+      ],
+      "source_boundary": [
+        70,
+        70
+      ],
+      "status": [
+        70,
+        70
+      ],
+      "supporting_source": [
+        21,
+        21
+      ]
+    }
+  },
+  "grounding_p95_ms": {
+    "ms": 626.16,
+    "search_ms": 619.6
+  },
+  "all_answers_p95_ms": {
+    "ms": 448.37,
+    "search_ms": 435.07
+  },
+  "lost_checks": [
+    [
+      "grounding-08",
+      "claim"
+    ],
+    [
+      "grounding-26",
+      "claim"
+    ],
+    [
+      "grounding-69",
+      "claim"
+    ],
+    [
+      "grounding-70",
+      "claim"
+    ]
+  ],
+  "reasons": {
+    "literal omitted": 16,
+    "literal pass": 34,
+    "literal absent from safe pool": 3,
+    "archive": 2,
+    "no disclosable row": 9,
+    "ambiguous": 2,
+    "department options": 2,
+    "scope": 1,
+    "clarification_required": 1
+  },
+  "reviews": {
+    "UNVERIFIED": 68,
+    "PARTIALLY_VERIFIED": 2
+  },
+  "cases": {
+    "grounding-01": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-02": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-03": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal absent from safe pool",
+      "unconfirmed_links": []
+    },
+    "grounding-04": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-05": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-06": {
+      "review": "PARTIALLY_VERIFIED",
+      "route": "baseline",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-07": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-08": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-09": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-10": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-11": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-12": {
+      "review": "PARTIALLY_VERIFIED",
+      "route": "archive",
+      "result": "literal absent from safe pool",
+      "unconfirmed_links": []
+    },
+    "grounding-13": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-14": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-15": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-16": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-17": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-18": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-19": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-20": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "archive",
+      "unconfirmed_links": []
+    },
+    "grounding-21": {
+      "review": "UNVERIFIED",
+      "route": "no disclosable row",
+      "result": "no disclosable row",
+      "unconfirmed_links": []
+    },
+    "grounding-22": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-23": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-24": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-25": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-26": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-27": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-28": {
+      "review": "UNVERIFIED",
+      "route": "ambiguous",
+      "result": "ambiguous",
+      "unconfirmed_links": []
+    },
+    "grounding-29": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-30": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-31": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-32": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-33": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "department options",
+      "unconfirmed_links": []
+    },
+    "grounding-34": {
+      "review": "UNVERIFIED",
+      "route": "ambiguous",
+      "result": "ambiguous",
+      "unconfirmed_links": []
+    },
+    "grounding-35": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-36": {
+      "review": "UNVERIFIED",
+      "route": "no disclosable row",
+      "result": "no disclosable row",
+      "unconfirmed_links": []
+    },
+    "grounding-37": {
+      "review": "UNVERIFIED",
+      "route": "scope",
+      "result": "scope",
+      "unconfirmed_links": []
+    },
+    "grounding-38": {
+      "review": "UNVERIFIED",
+      "route": "no disclosable row",
+      "result": "no disclosable row",
+      "unconfirmed_links": []
+    },
+    "grounding-39": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-40": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-41": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-42": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-43": {
+      "review": "UNVERIFIED",
+      "route": "no disclosable row",
+      "result": "no disclosable row",
+      "unconfirmed_links": []
+    },
+    "grounding-44": {
+      "review": "UNVERIFIED",
+      "route": "no disclosable row",
+      "result": "no disclosable row",
+      "unconfirmed_links": []
+    },
+    "grounding-45": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-46": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-47": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-48": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "department options",
+      "unconfirmed_links": []
+    },
+    "grounding-49": {
+      "review": "UNVERIFIED",
+      "route": "no disclosable row",
+      "result": "no disclosable row",
+      "unconfirmed_links": []
+    },
+    "grounding-50": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-51": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-52": {
+      "review": "UNVERIFIED",
+      "route": "no disclosable row",
+      "result": "no disclosable row",
+      "unconfirmed_links": []
+    },
+    "grounding-53": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-54": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "archive",
+      "unconfirmed_links": []
+    },
+    "grounding-55": {
+      "review": "UNVERIFIED",
+      "route": "department options",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-56": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-57": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-58": {
+      "review": "UNVERIFIED",
+      "route": "no disclosable row",
+      "result": "no disclosable row",
+      "unconfirmed_links": []
+    },
+    "grounding-59": {
+      "review": "UNVERIFIED",
+      "route": "no disclosable row",
+      "result": "no disclosable row",
+      "unconfirmed_links": []
+    },
+    "grounding-60": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-61": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-62": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-63": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-64": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-65": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal absent from safe pool",
+      "unconfirmed_links": []
+    },
+    "grounding-66": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal pass",
+      "unconfirmed_links": []
+    },
+    "grounding-67": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-68": {
+      "review": "UNVERIFIED",
+      "route": "baseline",
+      "result": "clarification_required",
+      "unconfirmed_links": []
+    },
+    "grounding-69": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    },
+    "grounding-70": {
+      "review": "UNVERIFIED",
+      "route": "archive",
+      "result": "literal omitted",
+      "unconfirmed_links": []
+    }
+  }
+}

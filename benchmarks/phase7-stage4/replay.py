@@ -58,6 +58,10 @@ def run(label):
         "indexes",
         "guide",
         "reader",
+        "scope4",
+        "links4",
+        "cited4",
+        "section4",
     ):
         raise ValueError(label)
     if label in (
@@ -78,6 +82,10 @@ def run(label):
         "indexes",
         "guide",
         "reader",
+        "scope4",
+        "links4",
+        "cited4",
+        "section4",
     ):
         from candidate import refined_form
         from locator import ArchiveReview, Locator, Resolution, SectionReview
@@ -140,6 +148,14 @@ def run(label):
             from reader import Reader
 
             Locator = Reader
+        elif label == "scope4":
+            from scope4 import Scope as Locator
+        elif label == "links4":
+            from links4 import Links as Locator
+        elif label == "cited4":
+            from cited4 import Cited as Locator
+        elif label == "section4":
+            from cited4 import Section as Locator
 
         cls = Locator
         service.detect = refined_form

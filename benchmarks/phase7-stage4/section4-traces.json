@@ -1,0 +1,1703 @@
+{
+  "grounding-01": {
+    "expected_version": "d0fac16dd3ab289d",
+    "selected_versions": [
+      "0be5a1d95854c343",
+      "25433b956bedebbf",
+      "7d87236bae4f93c7",
+      "7e635ebd8e33ab4a",
+      "9376664ec18c0a92",
+      "d0fac16dd3ab289d"
+    ],
+    "first_failure": "in pool omitted",
+    "literal_in_question": false,
+    "eligible_span_count": 6,
+    "sample_screened_locations": [
+      {
+        "section_hash": null,
+        "page": null,
+        "table": 3,
+        "row": 3,
+        "chunk_hash": "00b85a9d0ce9c6b4",
+        "normalized_span": [
+          36,
+          73
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": null,
+        "page": null,
+        "table": 10,
+        "row": 3,
+        "chunk_hash": "00b85a9d0ce9c6b4",
+        "normalized_span": [
+          36,
+          73
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": null,
+        "page": null,
+        "table": 16,
+        "row": 3,
+        "chunk_hash": "00b85a9d0ce9c6b4",
+        "normalized_span": [
+          36,
+          73
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": "c7a073da01cd0d91",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "2eb639c3f356972f",
+        "normalized_span": [
+          603,
+          640
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "2892fcd4fe169e09",
+        "span"
+      ],
+      [
+        "S2",
+        "19cd2b27459c61e2",
+        "span"
+      ],
+      [
+        "S3",
+        "e8a227d278a672fb",
+        "span"
+      ],
+      [
+        "S4",
+        "66da3e0666c87e05",
+        "span"
+      ],
+      [
+        "S5",
+        "2be5edaa6b9c4670",
+        "span"
+      ],
+      [
+        "S6",
+        "58105ce4b2363a0a",
+        "span"
+      ]
+    ],
+    "quoted_spans": [
+      [
+        "7d87236bae4f93c7",
+        "2892fcd4fe169e09",
+        null,
+        null,
+        null,
+        "bc908bd18f745ed7"
+      ],
+      [
+        "25433b956bedebbf",
+        "19cd2b27459c61e2",
+        null,
+        null,
+        null,
+        "e70e1e352e898329"
+      ],
+      [
+        "0be5a1d95854c343",
+        "e8a227d278a672fb",
+        null,
+        null,
+        null,
+        "3a2d0b13179a8dec"
+      ],
+      [
+        "7e635ebd8e33ab4a",
+        "66da3e0666c87e05",
+        null,
+        null,
+        null,
+        "0e19356066bc43f3"
+      ],
+      [
+        "9376664ec18c0a92",
+        "2be5edaa6b9c4670",
+        null,
+        null,
+        null,
+        "bc908bd18f745ed7"
+      ],
+      [
+        "d0fac16dd3ab289d",
+        "58105ce4b2363a0a",
+        null,
+        null,
+        null,
+        "ce4d686869dd70ee"
+      ]
+    ],
+    "literal_rank": {}
+  },
+  "grounding-03": {
+    "expected_version": "385053269a5f7ace",
+    "selected_versions": [
+      "385053269a5f7ace"
+    ],
+    "first_failure": "absent from pool",
+    "literal_in_question": false,
+    "eligible_span_count": 0,
+    "sample_screened_locations": [],
+    "selected_references": [
+      [
+        "S1",
+        "f0f33e5e71e1d798",
+        "title"
+      ]
+    ],
+    "quoted_spans": [],
+    "literal_rank": {
+      "prior": null,
+      "expanded": null
+    }
+  },
+  "grounding-12": {
+    "expected_version": "14458b66c96de4d2",
+    "selected_versions": [
+      "14458b66c96de4d2"
+    ],
+    "first_failure": "absent from pool",
+    "literal_in_question": false,
+    "eligible_span_count": 1,
+    "sample_screened_locations": [
+      {
+        "section_hash": null,
+        "page": 97,
+        "table": 1,
+        "row": 2,
+        "chunk_hash": "d23b6f87b3256dbc",
+        "normalized_span": [
+          20,
+          69
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "73dafaf7ca923c65",
+        "title"
+      ]
+    ],
+    "quoted_spans": [],
+    "literal_rank": {
+      "prior": null,
+      "expanded": null
+    }
+  },
+  "grounding-20": {
+    "expected_version": "284d5963c2722938",
+    "selected_versions": [
+      "722518ab90193164"
+    ],
+    "first_failure": "version or scope",
+    "literal_in_question": false,
+    "eligible_span_count": 1,
+    "sample_screened_locations": [
+      {
+        "section_hash": null,
+        "page": 1,
+        "table": null,
+        "row": null,
+        "chunk_hash": "fc580edcafdb40c1",
+        "normalized_span": [
+          0,
+          42
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "a5c1e616460e71d5",
+        "title"
+      ]
+    ],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-21": {
+    "expected_version": "62ac0f90c31748e3",
+    "selected_versions": [],
+    "first_failure": "version or scope",
+    "literal_in_question": false,
+    "eligible_span_count": 1,
+    "sample_screened_locations": [
+      {
+        "section_hash": null,
+        "page": 2,
+        "table": null,
+        "row": null,
+        "chunk_hash": "e090005572f43d8e",
+        "normalized_span": [
+          73,
+          124
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-22": {
+    "expected_version": "f3b84cae6e607d1b",
+    "selected_versions": [
+      "93e0166eae1ce037",
+      "f3b84cae6e607d1b"
+    ],
+    "first_failure": "in pool omitted",
+    "literal_in_question": false,
+    "eligible_span_count": 1,
+    "sample_screened_locations": [
+      {
+        "section_hash": "eb66fdaca3749345",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "82c90586438eb0a7",
+        "normalized_span": [
+          310,
+          369
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "6a43b0ef79b47190",
+        "span"
+      ],
+      [
+        "S2",
+        "41cb86ba307a1330",
+        "span"
+      ],
+      [
+        "S3",
+        "3fbc0156efd03cab",
+        "span"
+      ]
+    ],
+    "quoted_spans": [
+      [
+        "f3b84cae6e607d1b",
+        "6a43b0ef79b47190",
+        null,
+        null,
+        null,
+        "9a4598888af28639"
+      ],
+      [
+        "f3b84cae6e607d1b",
+        "41cb86ba307a1330",
+        null,
+        null,
+        null,
+        "e9ac3c346394146e"
+      ],
+      [
+        "93e0166eae1ce037",
+        "3fbc0156efd03cab",
+        null,
+        null,
+        null,
+        "a1f9ba16d3675e42"
+      ]
+    ],
+    "literal_rank": {}
+  },
+  "grounding-23": {
+    "expected_version": "d50327807a1f9ada",
+    "selected_versions": [
+      "45ee12db8fb29133",
+      "47bb173f75590a52",
+      "8185fbe58c43b840",
+      "90694604382b4f63",
+      "993c8964f3f6abbe",
+      "bfa32ccfc80527db",
+      "d50327807a1f9ada",
+      "e71820e390360877"
+    ],
+    "first_failure": "in pool omitted",
+    "literal_in_question": false,
+    "eligible_span_count": 2,
+    "sample_screened_locations": [
+      {
+        "section_hash": "8bb71da02c6806f0",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "cfe4fdb672b93c82",
+        "normalized_span": [
+          1131,
+          1177
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": "8bb71da02c6806f0",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "b594806846edfddd",
+        "normalized_span": [
+          35,
+          81
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "3b26a5eb6ef0faca",
+        "span"
+      ],
+      [
+        "S2",
+        "a0086638477fba30",
+        "span"
+      ],
+      [
+        "S3",
+        "ac1b29290a28be4f",
+        "span"
+      ],
+      [
+        "S4",
+        "38656082b4a25df3",
+        "span"
+      ],
+      [
+        "S5",
+        "1787ac26fbed76fa",
+        "span"
+      ],
+      [
+        "S6",
+        "e0c84263c44948d4",
+        "span"
+      ],
+      [
+        "S7",
+        "7d4fafbcff85968c",
+        "span"
+      ],
+      [
+        "S8",
+        "b426e98078018b03",
+        "span"
+      ]
+    ],
+    "quoted_spans": [
+      [
+        "bfa32ccfc80527db",
+        "3b26a5eb6ef0faca",
+        null,
+        null,
+        null,
+        "f79b5471a36fe85e"
+      ],
+      [
+        "e71820e390360877",
+        "a0086638477fba30",
+        null,
+        null,
+        null,
+        "ca4905129094f55f"
+      ],
+      [
+        "993c8964f3f6abbe",
+        "ac1b29290a28be4f",
+        null,
+        null,
+        null,
+        "1ddf9626bd7a82f7"
+      ],
+      [
+        "d50327807a1f9ada",
+        "38656082b4a25df3",
+        null,
+        null,
+        null,
+        "095cf1f2e99f63ab"
+      ],
+      [
+        "8185fbe58c43b840",
+        "1787ac26fbed76fa",
+        null,
+        null,
+        null,
+        "20d626990b479fdc"
+      ],
+      [
+        "45ee12db8fb29133",
+        "e0c84263c44948d4",
+        null,
+        null,
+        null,
+        "5d78ed57e0f5b5d3"
+      ],
+      [
+        "47bb173f75590a52",
+        "7d4fafbcff85968c",
+        null,
+        null,
+        null,
+        "21241eef1f21d969"
+      ],
+      [
+        "90694604382b4f63",
+        "b426e98078018b03",
+        null,
+        null,
+        null,
+        "064babe7ad68c36a"
+      ]
+    ],
+    "literal_rank": {}
+  },
+  "grounding-27": {
+    "expected_version": "a4f5dc63d637c335",
+    "selected_versions": [
+      "33810424a09caf9d",
+      "96711b8f207502a6",
+      "a4f5dc63d637c335",
+      "d280ea3803e78f7d",
+      "da21f2c8f76cb7cf"
+    ],
+    "first_failure": "in pool omitted",
+    "literal_in_question": false,
+    "eligible_span_count": 2,
+    "sample_screened_locations": [
+      {
+        "section_hash": "7ebe86b84eb0e477",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "54f5d0cbe0b027ba",
+        "normalized_span": [
+          0,
+          64
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": "7ebe86b84eb0e477",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "4770158e2e052b47",
+        "normalized_span": [
+          196,
+          260
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "ceebcbe138f160c9",
+        "title"
+      ],
+      [
+        "S2",
+        "1de67e36995c4bd7",
+        "title"
+      ],
+      [
+        "S3",
+        "5608bc479d87ebbd",
+        "title"
+      ],
+      [
+        "S4",
+        "8d96bbf6711e41bc",
+        "title"
+      ],
+      [
+        "S5",
+        "497830a5860ce4c4",
+        "title"
+      ]
+    ],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-28": {
+    "expected_version": "cef7f2c33b0d0367",
+    "selected_versions": [
+      "1a1576f7d0c7d7aa"
+    ],
+    "first_failure": "screened",
+    "literal_in_question": false,
+    "eligible_span_count": 0,
+    "sample_screened_locations": [],
+    "selected_references": [
+      [
+        "S1",
+        "1c1edcf429bf48ce",
+        "span"
+      ]
+    ],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-31": {
+    "expected_version": "752d91d77e324bd3",
+    "selected_versions": [
+      "6ebc4b0402a76dec",
+      "752d91d77e324bd3"
+    ],
+    "first_failure": "in pool omitted",
+    "literal_in_question": false,
+    "eligible_span_count": 1,
+    "sample_screened_locations": [
+      {
+        "section_hash": null,
+        "page": 1,
+        "table": null,
+        "row": null,
+        "chunk_hash": "423def0fb04d0963",
+        "normalized_span": [
+          138,
+          174
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "dc980e395912283e",
+        "title"
+      ],
+      [
+        "S2",
+        "1a56eb069ea8547e",
+        "title"
+      ]
+    ],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-33": {
+    "expected_version": "f69a182754caf08f",
+    "selected_versions": [
+      "25510385341e86f0",
+      "76a720640a101ee7"
+    ],
+    "first_failure": "redirect",
+    "literal_in_question": false,
+    "eligible_span_count": 1,
+    "sample_screened_locations": [
+      {
+        "section_hash": "7481c54b6b265354",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "c5262ca798c7bceb",
+        "normalized_span": [
+          0,
+          63
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "43b8a5a148bdc4c3",
+        "span"
+      ],
+      [
+        "S2",
+        "dd68ddbdd0589968",
+        "span"
+      ]
+    ],
+    "quoted_spans": [
+      [
+        "76a720640a101ee7",
+        "43b8a5a148bdc4c3",
+        null,
+        null,
+        null,
+        "5f807ed89e4c0a13"
+      ],
+      [
+        "25510385341e86f0",
+        "dd68ddbdd0589968",
+        null,
+        null,
+        null,
+        "6baa8969f76f2623"
+      ]
+    ],
+    "literal_rank": {}
+  },
+  "grounding-34": {
+    "expected_version": "1fe013a63f13dd1a",
+    "selected_versions": [
+      "1a1576f7d0c7d7aa"
+    ],
+    "first_failure": "screened",
+    "literal_in_question": false,
+    "eligible_span_count": 0,
+    "sample_screened_locations": [],
+    "selected_references": [
+      [
+        "S1",
+        "1c1edcf429bf48ce",
+        "span"
+      ]
+    ],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-35": {
+    "expected_version": "993c8964f3f6abbe",
+    "selected_versions": [
+      "45ee12db8fb29133",
+      "47bb173f75590a52",
+      "8185fbe58c43b840",
+      "90694604382b4f63",
+      "993c8964f3f6abbe",
+      "bfa32ccfc80527db",
+      "d50327807a1f9ada",
+      "e71820e390360877"
+    ],
+    "first_failure": "in pool omitted",
+    "literal_in_question": false,
+    "eligible_span_count": 1,
+    "sample_screened_locations": [
+      {
+        "section_hash": "8bb71da02c6806f0",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "c457a29012b50306",
+        "normalized_span": [
+          0,
+          40
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "3b26a5eb6ef0faca",
+        "span"
+      ],
+      [
+        "S2",
+        "a0086638477fba30",
+        "span"
+      ],
+      [
+        "S3",
+        "ac1b29290a28be4f",
+        "span"
+      ],
+      [
+        "S4",
+        "38656082b4a25df3",
+        "span"
+      ],
+      [
+        "S5",
+        "1787ac26fbed76fa",
+        "span"
+      ],
+      [
+        "S6",
+        "e0c84263c44948d4",
+        "span"
+      ],
+      [
+        "S7",
+        "7d4fafbcff85968c",
+        "span"
+      ],
+      [
+        "S8",
+        "b426e98078018b03",
+        "span"
+      ]
+    ],
+    "quoted_spans": [
+      [
+        "bfa32ccfc80527db",
+        "3b26a5eb6ef0faca",
+        null,
+        null,
+        null,
+        "f79b5471a36fe85e"
+      ],
+      [
+        "e71820e390360877",
+        "a0086638477fba30",
+        null,
+        null,
+        null,
+        "ca4905129094f55f"
+      ],
+      [
+        "993c8964f3f6abbe",
+        "ac1b29290a28be4f",
+        null,
+        null,
+        null,
+        "1ddf9626bd7a82f7"
+      ],
+      [
+        "d50327807a1f9ada",
+        "38656082b4a25df3",
+        null,
+        null,
+        null,
+        "095cf1f2e99f63ab"
+      ],
+      [
+        "8185fbe58c43b840",
+        "1787ac26fbed76fa",
+        null,
+        null,
+        null,
+        "20d626990b479fdc"
+      ],
+      [
+        "45ee12db8fb29133",
+        "e0c84263c44948d4",
+        null,
+        null,
+        null,
+        "5d78ed57e0f5b5d3"
+      ],
+      [
+        "47bb173f75590a52",
+        "7d4fafbcff85968c",
+        null,
+        null,
+        null,
+        "21241eef1f21d969"
+      ],
+      [
+        "90694604382b4f63",
+        "b426e98078018b03",
+        null,
+        null,
+        null,
+        "064babe7ad68c36a"
+      ]
+    ],
+    "literal_rank": {}
+  },
+  "grounding-36": {
+    "expected_version": "495da4baf215cab9",
+    "selected_versions": [],
+    "first_failure": "version or scope",
+    "literal_in_question": false,
+    "eligible_span_count": 3,
+    "sample_screened_locations": [
+      {
+        "section_hash": null,
+        "page": 8,
+        "table": null,
+        "row": null,
+        "chunk_hash": "06f6d29bf6110fa3",
+        "normalized_span": [
+          1084,
+          1137
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": null,
+        "page": 8,
+        "table": null,
+        "row": null,
+        "chunk_hash": "95841cf63c647259",
+        "normalized_span": [
+          0,
+          53
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": null,
+        "page": 12,
+        "table": null,
+        "row": null,
+        "chunk_hash": "0c31a89bf384a9fb",
+        "normalized_span": [
+          1160,
+          1213
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-37": {
+    "expected_version": "8628964bdf01005e",
+    "selected_versions": [],
+    "first_failure": "version or scope",
+    "literal_in_question": false,
+    "eligible_span_count": 1,
+    "sample_screened_locations": [
+      {
+        "section_hash": null,
+        "page": 13,
+        "table": null,
+        "row": null,
+        "chunk_hash": "1f97ee0b4bcfc212",
+        "normalized_span": [
+          0,
+          49
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-38": {
+    "expected_version": "c4d8dd56cb4e8adb",
+    "selected_versions": [],
+    "first_failure": "screened",
+    "literal_in_question": false,
+    "eligible_span_count": 0,
+    "sample_screened_locations": [],
+    "selected_references": [],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-41": {
+    "expected_version": "d861f2833e56d2a1",
+    "selected_versions": [
+      "21bd7e6a6ac9afbe",
+      "385a546305026422",
+      "7df22034701e09b8",
+      "b0108f93670b2723",
+      "d861f2833e56d2a1",
+      "fbb9f5b86f9b1b6f"
+    ],
+    "first_failure": "in pool omitted",
+    "literal_in_question": false,
+    "eligible_span_count": 1,
+    "sample_screened_locations": [
+      {
+        "section_hash": null,
+        "page": null,
+        "table": 1,
+        "row": 5,
+        "chunk_hash": "fe8ccc7848c3a3b7",
+        "normalized_span": [
+          0,
+          41
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "3c825f136853bae2",
+        "span"
+      ],
+      [
+        "S2",
+        "a449df4c9952943c",
+        "span"
+      ],
+      [
+        "S3",
+        "571bcdc23430de19",
+        "span"
+      ],
+      [
+        "S4",
+        "a40a310a63b441a2",
+        "span"
+      ],
+      [
+        "S5",
+        "6f9fca9b50f8805c",
+        "span"
+      ],
+      [
+        "S6",
+        "d41f83ab42373196",
+        "span"
+      ]
+    ],
+    "quoted_spans": [
+      [
+        "b0108f93670b2723",
+        "3c825f136853bae2",
+        null,
+        null,
+        null,
+        "6591beb1ff0f3243"
+      ],
+      [
+        "385a546305026422",
+        "a449df4c9952943c",
+        null,
+        null,
+        null,
+        "fcc5e6cffc013453"
+      ],
+      [
+        "21bd7e6a6ac9afbe",
+        "571bcdc23430de19",
+        null,
+        null,
+        null,
+        "c0b9a10f1c1b2b24"
+      ],
+      [
+        "fbb9f5b86f9b1b6f",
+        "a40a310a63b441a2",
+        null,
+        null,
+        null,
+        "bc908bd18f745ed7"
+      ],
+      [
+        "d861f2833e56d2a1",
+        "6f9fca9b50f8805c",
+        null,
+        null,
+        null,
+        "bc908bd18f745ed7"
+      ],
+      [
+        "7df22034701e09b8",
+        "d41f83ab42373196",
+        null,
+        null,
+        null,
+        "1ce6edf6bb206a77"
+      ]
+    ],
+    "literal_rank": {}
+  },
+  "grounding-43": {
+    "expected_version": "08bde6203f5b81a9",
+    "selected_versions": [],
+    "first_failure": "version or scope",
+    "literal_in_question": false,
+    "eligible_span_count": 19,
+    "sample_screened_locations": [
+      {
+        "section_hash": null,
+        "page": 3,
+        "table": null,
+        "row": null,
+        "chunk_hash": "b8f3a39db7e94425",
+        "normalized_span": [
+          0,
+          56
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": null,
+        "page": 4,
+        "table": null,
+        "row": null,
+        "chunk_hash": "cb795b18d63db07b",
+        "normalized_span": [
+          0,
+          56
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": null,
+        "page": 5,
+        "table": null,
+        "row": null,
+        "chunk_hash": "69122a4b5e016e54",
+        "normalized_span": [
+          0,
+          56
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": null,
+        "page": 6,
+        "table": null,
+        "row": null,
+        "chunk_hash": "7f8dc41152acd8b5",
+        "normalized_span": [
+          0,
+          56
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-44": {
+    "expected_version": "ed0f8d5cfbf19e7d",
+    "selected_versions": [
+      "7442e8a488982709"
+    ],
+    "first_failure": "screened",
+    "literal_in_question": false,
+    "eligible_span_count": 0,
+    "sample_screened_locations": [],
+    "selected_references": [
+      [
+        "S1",
+        "38493d36c25eea8b",
+        "span"
+      ]
+    ],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-48": {
+    "expected_version": "f25104c0ca8f757b",
+    "selected_versions": [
+      "87e79d8be1de241e",
+      "989c188a52861e6b",
+      "f823d4fb9e34bd3d",
+      "fafa03969165cc5d"
+    ],
+    "first_failure": "redirect",
+    "literal_in_question": true,
+    "eligible_span_count": 1,
+    "sample_screened_locations": [
+      {
+        "section_hash": "1a0cf8913403b260",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "3fcc625cfa6ff53a",
+        "normalized_span": [
+          17,
+          25
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "3fcc625cfa6ff53a",
+        "span"
+      ],
+      [
+        "S2",
+        "ecdcc4b842e47cf0",
+        "span"
+      ],
+      [
+        "S3",
+        "952bccdc01cac1a2",
+        "span"
+      ],
+      [
+        "S4",
+        "cf0d94defd2aa1c8",
+        "span"
+      ]
+    ],
+    "quoted_spans": [
+      [
+        "f823d4fb9e34bd3d",
+        "3fcc625cfa6ff53a",
+        null,
+        null,
+        null,
+        "aad95bb1a4163555"
+      ],
+      [
+        "989c188a52861e6b",
+        "ecdcc4b842e47cf0",
+        null,
+        null,
+        null,
+        "a37c67d5794c895b"
+      ],
+      [
+        "fafa03969165cc5d",
+        "952bccdc01cac1a2",
+        null,
+        null,
+        null,
+        "b27a141b0a0b1701"
+      ],
+      [
+        "87e79d8be1de241e",
+        "cf0d94defd2aa1c8",
+        null,
+        null,
+        null,
+        "bae9f78c53ef75bc"
+      ]
+    ],
+    "literal_rank": {}
+  },
+  "grounding-49": {
+    "expected_version": "8a09af5ec91ab526",
+    "selected_versions": [],
+    "first_failure": "screened",
+    "literal_in_question": false,
+    "eligible_span_count": 0,
+    "sample_screened_locations": [],
+    "selected_references": [],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-50": {
+    "expected_version": "04497312707abc59",
+    "selected_versions": [
+      "04497312707abc59",
+      "056206b843ae21e7",
+      "b498ae0e5a87c3c1",
+      "d2fd9d884436ee72",
+      "f78e0fdc1e59ac91"
+    ],
+    "first_failure": "in pool omitted",
+    "literal_in_question": false,
+    "eligible_span_count": 2,
+    "sample_screened_locations": [
+      {
+        "section_hash": "1e96eaa7aca1dc57",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "5994ba56a9e25131",
+        "normalized_span": [
+          258,
+          305
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": "1e96eaa7aca1dc57",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "a8dfa032a15ee9df",
+        "normalized_span": [
+          453,
+          500
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "0661571f4400587d",
+        "span"
+      ],
+      [
+        "S2",
+        "a8c0625b77ab52de",
+        "span"
+      ],
+      [
+        "S3",
+        "1f4cb359dec262e6",
+        "span"
+      ],
+      [
+        "S4",
+        "2a60f5b9fc1fe5c7",
+        "span"
+      ],
+      [
+        "S5",
+        "914fa86fc10515b8",
+        "span"
+      ]
+    ],
+    "quoted_spans": [
+      [
+        "056206b843ae21e7",
+        "0661571f4400587d",
+        null,
+        null,
+        null,
+        "4b719cfd23ea3a94"
+      ],
+      [
+        "04497312707abc59",
+        "a8c0625b77ab52de",
+        null,
+        null,
+        null,
+        "82982206dfde0ea4"
+      ],
+      [
+        "f78e0fdc1e59ac91",
+        "1f4cb359dec262e6",
+        null,
+        null,
+        null,
+        "cfda2a8112a7a569"
+      ],
+      [
+        "b498ae0e5a87c3c1",
+        "2a60f5b9fc1fe5c7",
+        null,
+        null,
+        null,
+        "20b5862d42b01058"
+      ],
+      [
+        "d2fd9d884436ee72",
+        "914fa86fc10515b8",
+        null,
+        null,
+        null,
+        "bfe65cab4fdaaab5"
+      ]
+    ],
+    "literal_rank": {}
+  },
+  "grounding-52": {
+    "expected_version": "cff12c59c69ca825",
+    "selected_versions": [],
+    "first_failure": "screened",
+    "literal_in_question": false,
+    "eligible_span_count": 0,
+    "sample_screened_locations": [],
+    "selected_references": [],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-54": {
+    "expected_version": "95c462827fe5fc50",
+    "selected_versions": [
+      "47b09d0d6dd2ff53"
+    ],
+    "first_failure": "redirect",
+    "literal_in_question": false,
+    "eligible_span_count": 1,
+    "sample_screened_locations": [
+      {
+        "section_hash": "c767b4798ae5d659",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "2164ab2f10b145e9",
+        "normalized_span": [
+          23,
+          82
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "2164ab2f10b145e9",
+        "span"
+      ]
+    ],
+    "quoted_spans": [
+      [
+        "47b09d0d6dd2ff53",
+        "2164ab2f10b145e9",
+        null,
+        null,
+        null,
+        "31fe36bf6ee7009d"
+      ]
+    ],
+    "literal_rank": {}
+  },
+  "grounding-55": {
+    "expected_version": "90694604382b4f63",
+    "selected_versions": [
+      "45ee12db8fb29133",
+      "47bb173f75590a52",
+      "8185fbe58c43b840",
+      "90694604382b4f63",
+      "993c8964f3f6abbe",
+      "bfa32ccfc80527db",
+      "d50327807a1f9ada",
+      "e71820e390360877"
+    ],
+    "first_failure": "in pool omitted",
+    "literal_in_question": false,
+    "eligible_span_count": 3,
+    "sample_screened_locations": [
+      {
+        "section_hash": "8bb71da02c6806f0",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "fcc002e27ea90a49",
+        "normalized_span": [
+          298,
+          341
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": "8bb71da02c6806f0",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "fd284a8d9d02de9e",
+        "normalized_span": [
+          21,
+          64
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": "8bb71da02c6806f0",
+        "page": null,
+        "table": null,
+        "row": null,
+        "chunk_hash": "5b79fc4a9ad70749",
+        "normalized_span": [
+          555,
+          598
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "3b26a5eb6ef0faca",
+        "span"
+      ],
+      [
+        "S2",
+        "a0086638477fba30",
+        "span"
+      ],
+      [
+        "S3",
+        "ac1b29290a28be4f",
+        "span"
+      ],
+      [
+        "S4",
+        "38656082b4a25df3",
+        "span"
+      ],
+      [
+        "S5",
+        "1787ac26fbed76fa",
+        "span"
+      ],
+      [
+        "S6",
+        "e0c84263c44948d4",
+        "span"
+      ],
+      [
+        "S7",
+        "7d4fafbcff85968c",
+        "span"
+      ],
+      [
+        "S8",
+        "b426e98078018b03",
+        "span"
+      ]
+    ],
+    "quoted_spans": [
+      [
+        "bfa32ccfc80527db",
+        "3b26a5eb6ef0faca",
+        null,
+        null,
+        null,
+        "f79b5471a36fe85e"
+      ],
+      [
+        "e71820e390360877",
+        "a0086638477fba30",
+        null,
+        null,
+        null,
+        "ca4905129094f55f"
+      ],
+      [
+        "993c8964f3f6abbe",
+        "ac1b29290a28be4f",
+        null,
+        null,
+        null,
+        "1ddf9626bd7a82f7"
+      ],
+      [
+        "d50327807a1f9ada",
+        "38656082b4a25df3",
+        null,
+        null,
+        null,
+        "095cf1f2e99f63ab"
+      ],
+      [
+        "8185fbe58c43b840",
+        "1787ac26fbed76fa",
+        null,
+        null,
+        null,
+        "20d626990b479fdc"
+      ],
+      [
+        "45ee12db8fb29133",
+        "e0c84263c44948d4",
+        null,
+        null,
+        null,
+        "5d78ed57e0f5b5d3"
+      ],
+      [
+        "47bb173f75590a52",
+        "7d4fafbcff85968c",
+        null,
+        null,
+        null,
+        "21241eef1f21d969"
+      ],
+      [
+        "90694604382b4f63",
+        "b426e98078018b03",
+        null,
+        null,
+        null,
+        "064babe7ad68c36a"
+      ]
+    ],
+    "literal_rank": {}
+  },
+  "grounding-56": {
+    "expected_version": "29b422f7f21067fc",
+    "selected_versions": [
+      "29b422f7f21067fc"
+    ],
+    "first_failure": "in pool omitted",
+    "literal_in_question": false,
+    "eligible_span_count": 1,
+    "sample_screened_locations": [
+      {
+        "section_hash": null,
+        "page": 2,
+        "table": null,
+        "row": null,
+        "chunk_hash": "f4c0f5bad134f953",
+        "normalized_span": [
+          0,
+          41
+        ],
+        "matching_chunk_citations": [
+          "S1"
+        ]
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "f4c0f5bad134f953",
+        "title"
+      ]
+    ],
+    "quoted_spans": [],
+    "literal_rank": {
+      "prior": 10,
+      "expanded": 10
+    }
+  },
+  "grounding-58": {
+    "expected_version": "cca76b42a3d5da50",
+    "selected_versions": [],
+    "first_failure": "screened",
+    "literal_in_question": false,
+    "eligible_span_count": 0,
+    "sample_screened_locations": [],
+    "selected_references": [],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-59": {
+    "expected_version": "65192a78e76c3d16",
+    "selected_versions": [],
+    "first_failure": "screened",
+    "literal_in_question": false,
+    "eligible_span_count": 0,
+    "sample_screened_locations": [],
+    "selected_references": [],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-60": {
+    "expected_version": "7a2d5dd127a882c8",
+    "selected_versions": [
+      "7a2d5dd127a882c8"
+    ],
+    "first_failure": "in pool omitted",
+    "literal_in_question": false,
+    "eligible_span_count": 3,
+    "sample_screened_locations": [
+      {
+        "section_hash": null,
+        "page": 5,
+        "table": null,
+        "row": null,
+        "chunk_hash": "ec8c350e8cc8690c",
+        "normalized_span": [
+          37,
+          82
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": null,
+        "page": 9,
+        "table": null,
+        "row": null,
+        "chunk_hash": "73e5c0943a770075",
+        "normalized_span": [
+          33,
+          78
+        ],
+        "matching_chunk_citations": []
+      },
+      {
+        "section_hash": null,
+        "page": 10,
+        "table": null,
+        "row": null,
+        "chunk_hash": "ace666fcc59306a4",
+        "normalized_span": [
+          31,
+          76
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "a9998a0a4e15d714",
+        "title"
+      ]
+    ],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-65": {
+    "expected_version": "56830096bf7044d3",
+    "selected_versions": [
+      "56830096bf7044d3"
+    ],
+    "first_failure": "absent from pool",
+    "literal_in_question": false,
+    "eligible_span_count": 1,
+    "sample_screened_locations": [
+      {
+        "section_hash": null,
+        "page": 10,
+        "table": null,
+        "row": null,
+        "chunk_hash": "732504262ad7b871",
+        "normalized_span": [
+          0,
+          46
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "412a3b4c50d661eb",
+        "title"
+      ]
+    ],
+    "quoted_spans": [],
+    "literal_rank": {
+      "prior": null,
+      "expanded": null
+    }
+  },
+  "grounding-67": {
+    "expected_version": "aa5c5ed88a428080",
+    "selected_versions": [
+      "aa5c5ed88a428080"
+    ],
+    "first_failure": "in pool omitted",
+    "literal_in_question": false,
+    "eligible_span_count": 1,
+    "sample_screened_locations": [
+      {
+        "section_hash": null,
+        "page": 2,
+        "table": null,
+        "row": null,
+        "chunk_hash": "803e2a8e2c3a6f3f",
+        "normalized_span": [
+          0,
+          53
+        ],
+        "matching_chunk_citations": []
+      }
+    ],
+    "selected_references": [
+      [
+        "S1",
+        "4cd9702337e5ee28",
+        "title"
+      ]
+    ],
+    "quoted_spans": [],
+    "literal_rank": {}
+  },
+  "grounding-68": {
+    "expected_version": "72a90ce543a5976f",
+    "selected_versions": [],
+    "first_failure": "screened",
+    "literal_in_question": false,
+    "eligible_span_count": 0,
+    "sample_screened_locations": [],
+    "selected_references": [],
+    "quoted_spans": [],
+    "literal_rank": {}
+  }
+}

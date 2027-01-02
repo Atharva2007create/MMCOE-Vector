@@ -14,10 +14,12 @@ from app.chat import service
 from app.knowledge.execution import LOGGER, request_window
 from bound_nav import BoundNavigator
 from candidate import refined_form
+from cited4 import Cited, Section
 from context_nav import LineageNavigator
 from course_guide import GuideNavigator
 from directory_nav import DirectoryNavigator
 from edition import EditionNavigator
+from links4 import Links
 from locator import ArchiveReview, Locator, Resolution, SectionReview
 from navigator import Navigator, ScopedNavigator
 from portal_nav import PortalNavigator
@@ -27,6 +29,7 @@ from publication import PublicationNavigator
 from reader import Reader
 from replay import HERE, Capture, rc
 from runtime import ReadyNavigator
+from scope4 import Scope
 from sqlalchemy import text
 
 
@@ -132,7 +135,8 @@ def block_hash(x):
     return sha256((x.get("original_text") or x["text"]).encode()).hexdigest()[:16]
 
 
-def run(label):
+def run(label, *, isolated=False):
+    prefix = label + "-isolated" if isolated else label
     src = HERE.parents[1] / "data/reports"
     raw = (src / "phase7h-component-scenarios.json").read_bytes()
     assert (
@@ -155,7 +159,7 @@ def run(label):
         assert c.scalar(text("show statement_timeout")) == "2s"
     with patch.object(service, "detect", refined_form):
         for i in range(2):
-            path = HERE / f"{label}-five-{i + 1}.json"
+            path = HERE / f"{prefix}-five-{i + 1}.json"
             if path.exists():
                 raise FileExistsError(path)
             start = perf_counter()
@@ -170,6 +174,10 @@ def run(label):
                 "indexes",
                 "guide",
                 "reader",
+                "scope4",
+                "links4",
+                "cited4",
+                "section4",
             ):
                 ReadyNavigator.prepare()
             startup_ms = (perf_counter() - start) * 1000
@@ -177,7 +185,15 @@ def run(label):
                 engine,
                 questions,
                 ref,
-                Reader
+                Section
+                if label == "section4"
+                else Cited
+                if label == "cited4"
+                else Scope
+                if label == "scope4"
+                else Links
+                if label == "links4"
+                else Reader
                 if label == "reader"
                 else GuideNavigator
                 if label == "guide"
@@ -222,6 +238,10 @@ def run(label):
                 "indexes",
                 "guide",
                 "reader",
+                "scope4",
+                "links4",
+                "cited4",
+                "section4",
             ):
                 result["model_startup_ms"] = round(startup_ms, 2)
             with path.open("x") as f:
