@@ -1,0 +1,3319 @@
+{
+  "cases": {
+    "grounding-01": {
+      "review_key": "7b03931df7d83c99f4917684d435884bb8e78043ae72dfaa6672aca96e693447",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "2892fcd4fe169e09",
+            "7d87236bae4f93c7",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "19cd2b27459c61e2",
+            "25433b956bedebbf",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "e8a227d278a672fb",
+            "0be5a1d95854c343",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "66da3e0666c87e05",
+            "7e635ebd8e33ab4a",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "2be5edaa6b9c4670",
+            "9376664ec18c0a92",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S6",
+            "58105ce4b2363a0a",
+            "d0fac16dd3ab289d",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "4fff3ce121920355",
+      "status": "partially_answered"
+    },
+    "grounding-02": {
+      "review_key": "ad1b8eda9bb033a52c8b278dd679a3aa01e0bdb8701b93ebce2bf4b87b431f0e",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "e82d365aaf008063",
+            "24cce2d989856d83",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "730d77fa8123ea3b",
+            "ebbd5a6605bdeade",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "bbb2121f2df5ecc0",
+            "cbdc79ff42795ab0",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "af50a8290f9f8bc9",
+      "status": "partially_answered"
+    },
+    "grounding-03": {
+      "review_key": "e898382d5b890e149e8d8a3bb71b844b93f2f990b2bdf50bab41190f3c36884a",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "2df99b6971684e4d",
+            "385053269a5f7ace",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "4e7450c2a0c04fce",
+      "status": "partially_answered"
+    },
+    "grounding-04": {
+      "review_key": "cb246b52cec9d3f166e2656097212d90bc97cf205a2fb2ca754f73b48e9aa673",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "ad3d49f32bad2546",
+            "f398565c600bb8f5",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "454539f441c2d981",
+      "status": "partially_answered"
+    },
+    "grounding-05": {
+      "review_key": "006823da3a21f49a57718686b6d943a337364d003f986dd57a325d3cec3adb82",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "74c8ab4154fe5793",
+            "03994b6e611f8312",
+            "UNVERIFIED",
+            "title"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "e34f132dc059ea4d",
+            "477d91fb9f595f6d",
+            "UNVERIFIED",
+            "title"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "f39d636fe7b4539b",
+            "7b95d51e6a7c4757",
+            "UNVERIFIED",
+            "title"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "1308ce3026c4a99a",
+            "0c8465bb3b3fed61",
+            "UNVERIFIED",
+            "title"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "cc306914e874628c",
+            "03217611b0d3fd80",
+            "UNVERIFIED",
+            "title"
+          ]
+        ],
+        [
+          [
+            "S6",
+            "b160cc4309c53302",
+            "f8e13e14e61367c4",
+            "UNVERIFIED",
+            "title"
+          ]
+        ],
+        [
+          [
+            "S7",
+            "5469516d5e6a7677",
+            "45f197c53cf01d3a",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "779d3af68fc7f9a8",
+      "status": "partially_answered"
+    },
+    "grounding-06": {
+      "review_key": "f6f069829edb9b5dbb4e7aa8916fa2aa2cbb2a72c124d2fd9694372aad4a32c0",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "4b930be1577b651a",
+            "870a1b0b8fa93484",
+            "PARTIALLY_VERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "044f8d5b92ca4271",
+      "status": "answered"
+    },
+    "grounding-07": {
+      "review_key": "2297883f5e16073b83b3e46e5bb2d27c0722bf1b543d48ae20a04fe049455a37",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "2450dde6e50faa9d",
+            "09e4ff1d69d50e7b",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "c776289b48045b8c",
+            "09e4ff1d69d50e7b",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "d7d636ac05fe3c4c",
+            "09e4ff1d69d50e7b",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "ef07916402249ad2",
+            "09e4ff1d69d50e7b",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "c580b892ac73e08e",
+            "09e4ff1d69d50e7b",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S6",
+            "a34188740b66ab55",
+            "09e4ff1d69d50e7b",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S7",
+            "c4eebda1055ccdb2",
+            "09e4ff1d69d50e7b",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S8",
+            "14c47453065189dd",
+            "09e4ff1d69d50e7b",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S9",
+            "50a26c677de3a4ea",
+            "09e4ff1d69d50e7b",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "1e642a9b6b942df7",
+      "status": "partially_answered"
+    },
+    "grounding-08": {
+      "review_key": "43c8c02488a74aed544d5c05eea38470a74a94cdfc0a3a9c4ceb772a72d8bac7",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "557b3941c59e99da",
+            "1f3a20484761c55a",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "6a7c44d1cf30e505",
+      "status": "partially_answered"
+    },
+    "grounding-09": {
+      "review_key": "9bab675b066db0228ee637958f99e20b337b6500f636937410631ba97b91979f",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "ee7265071d6700b5",
+            "6acddf4dd3163f94",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "a5d29b6d0cf71c9f",
+      "status": "partially_answered"
+    },
+    "grounding-10": {
+      "review_key": "e113e90c30def51f477b0422fcb52f210a56703706534bdc5663025851bcf41b",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "594810b098dcf67c",
+            "80e1d23ba5f12aec",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "f1409ee75a414613",
+      "status": "partially_answered"
+    },
+    "grounding-11": {
+      "review_key": "744f1292ea1657d1fe24eb01327fbe3ca3d7e05c2e0110c17ecf2b9d6680a7fd",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "3c825f136853bae2",
+            "b0108f93670b2723",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "a449df4c9952943c",
+            "385a546305026422",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "571bcdc23430de19",
+            "21bd7e6a6ac9afbe",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "a40a310a63b441a2",
+            "fbb9f5b86f9b1b6f",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "6f9fca9b50f8805c",
+            "d861f2833e56d2a1",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S6",
+            "d41f83ab42373196",
+            "7df22034701e09b8",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "8423a745891f08d3",
+      "status": "partially_answered"
+    },
+    "grounding-12": {
+      "review_key": "9e9582840375fc093727e54b88d3742b4a9be7bf3fdd375d8464a8ce0c3991a7",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "73dafaf7ca923c65",
+            "14458b66c96de4d2",
+            "PARTIALLY_VERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "981d01c96bec1e81",
+      "status": "partially_answered"
+    },
+    "grounding-13": {
+      "review_key": "09b927e761a05753471fd1ab52b16c9dac54ac2595ef043f192f66b1db7c3811",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "3cf2fbcd88b91087",
+            "596a26cab1e56509",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "84071ca0349dfe84",
+            "a7316552a8c38092",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "d695897262b3af53",
+            "5192143f1014e6da",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "c4eb22cd7ffc2201",
+            "07684ff41fe4664d",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "0fd137cb1b599fc3",
+            "c9ea57905b3ce308",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S6",
+            "5c8cea07afc4ca2c",
+            "dc53d26e85ff0350",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S7",
+            "b0e96ac924cff299",
+            "344c111b4297a8f0",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "cc363552c6d359c4",
+      "status": "partially_answered"
+    },
+    "grounding-14": {
+      "review_key": "b125c6fc0a33164e30f718558c5b71e8e75dea015c56a8b6d2c6cf26c38cb556",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "e82d365aaf008063",
+            "24cce2d989856d83",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "730d77fa8123ea3b",
+            "ebbd5a6605bdeade",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "bbb2121f2df5ecc0",
+            "cbdc79ff42795ab0",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "454816b5563e5d36",
+      "status": "partially_answered"
+    },
+    "grounding-15": {
+      "review_key": "66ba75c6b89ee2c50d732a3de18129d186b32f080f5257000c5141c6c2a64887",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "d5b15f7050be726c",
+            "0352992bc0a137fe",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "09a1f9e6d80b871d",
+      "status": "partially_answered"
+    },
+    "grounding-16": {
+      "review_key": "5423c977b4b5cc4e63e3a3cfeb00873d7289a21d2f9cd78e16c3a319865a5a10",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "c2ab672092f2b46e",
+            "e7511408a11ca0a3",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "97bf19ddc824e609",
+      "status": "partially_answered"
+    },
+    "grounding-17": {
+      "review_key": "23bb9cc6c9d9115862c1fca4c8acda8018dbe95d03d3b68080eeb3e57145fc77",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "c0ab97d77a40bcce",
+            "f7a1672977761a30",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "4ba5094696e9cdd6",
+            "76a720640a101ee7",
+            "UNVERIFIED",
+            "span"
+          ],
+          [
+            "S3",
+            "4ba5094696e9cdd6",
+            "f69a182754caf08f",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "656b8fa9c803de0b",
+            "d5f7c2250b61cfc1",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "475ff9e1016054a2",
+            "822f3ac2ed114afe",
+            "UNVERIFIED",
+            "span"
+          ],
+          [
+            "S6",
+            "475ff9e1016054a2",
+            "df005073c18e5b73",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S7",
+            "6e2989a3b8038883",
+            "30d82bf3832cb98e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S8",
+            "2dd454d0c62121bb",
+            "4129cda5b80caf7c",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S9",
+            "65e41efe762631f2",
+            "25510385341e86f0",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S10",
+            "bff078a61e0ee5c7",
+            "103484955d066b84",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S11",
+            "e3774c8f89ba95ab",
+            "4e2d890bc0d89486",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S12",
+            "f4b6dd9b9ba69764",
+            "daf724693a174cbb",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S13",
+            "439175ee27d7a193",
+            "1fe8771620be9161",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "78bd832b3dc2395e",
+      "status": "partially_answered"
+    },
+    "grounding-18": {
+      "review_key": "bccd6dcb6527be8ffe70baffd9dca1612d9d9cfadef0fdb51b44d00d005f94b1",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "008afcb12651f65d",
+            "04dff521f00fd1a8",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "03057d1f462aae4c",
+      "status": "partially_answered"
+    },
+    "grounding-19": {
+      "review_key": "95f0856f2d809c988746a9c7b7ebcdc29ad531fa9ebcd1b7e746d14ec11c90e9",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "2a3bd0140de6d623",
+            "6a34ec99ed6d2daf",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "1d181f97f9a1ba13",
+      "status": "partially_answered"
+    },
+    "grounding-20": {
+      "review_key": "f002054374d448ef59e6a39f0a4ef29cb6131353385a4c94c20c855251dfc204",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "a5c1e616460e71d5",
+            "722518ab90193164",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "94a77f102ea38230",
+      "status": "partially_answered"
+    },
+    "grounding-21": {
+      "review_key": "4c8fae212bfeb26d8d57114160be891f197a1f4fffed47e5858bd2b15a86adf5",
+      "checks": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [],
+      "answer_digest": "5bef16350d5cf33d",
+      "status": "information_unavailable"
+    },
+    "grounding-22": {
+      "review_key": "5e9409292948ab519b57aff5e6d6b85c7c78bbf7818033c522aa6babc7ffc214",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "6a43b0ef79b47190",
+            "f3b84cae6e607d1b",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "41cb86ba307a1330",
+            "f3b84cae6e607d1b",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "3fbc0156efd03cab",
+            "93e0166eae1ce037",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "6d669555e17af4e2",
+      "status": "partially_answered"
+    },
+    "grounding-23": {
+      "review_key": "d8083b6973848f44467ac5c18357d8053e6eae4fd36fabcc1b50f3f824f793b1",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "3b26a5eb6ef0faca",
+            "bfa32ccfc80527db",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "a0086638477fba30",
+            "e71820e390360877",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "ac1b29290a28be4f",
+            "993c8964f3f6abbe",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "38656082b4a25df3",
+            "d50327807a1f9ada",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "1787ac26fbed76fa",
+            "8185fbe58c43b840",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S6",
+            "e0c84263c44948d4",
+            "45ee12db8fb29133",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S7",
+            "7d4fafbcff85968c",
+            "47bb173f75590a52",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S8",
+            "b426e98078018b03",
+            "90694604382b4f63",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "a0d9b497141b35cd",
+      "status": "partially_answered"
+    },
+    "grounding-24": {
+      "review_key": "52aa87b70f1259a41623649e8d47458ca3ae42bd66771bfb6199d805e09e9b51",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "184736a67baddbef",
+            "24a60eb8e8415dd6",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "4d415ec34ff7d97f",
+      "status": "partially_answered"
+    },
+    "grounding-25": {
+      "review_key": "7886de78ef0a57d064ede6d0c5473561ed7e1ae23d7d26846e3386f713b47b8d",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "3b26a5eb6ef0faca",
+            "bfa32ccfc80527db",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "a0086638477fba30",
+            "e71820e390360877",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "ac1b29290a28be4f",
+            "993c8964f3f6abbe",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "38656082b4a25df3",
+            "d50327807a1f9ada",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "1787ac26fbed76fa",
+            "8185fbe58c43b840",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S6",
+            "e0c84263c44948d4",
+            "45ee12db8fb29133",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S7",
+            "7d4fafbcff85968c",
+            "47bb173f75590a52",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S8",
+            "b426e98078018b03",
+            "90694604382b4f63",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "a0d9b497141b35cd",
+      "status": "partially_answered"
+    },
+    "grounding-26": {
+      "review_key": "563f0088e6d9ef6cd58543e70f1f66f198d4c17eb87b8500dab3cd320c9e0206",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "96714e8b9db4a563",
+            "59b1e71b803166a2",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "3338f2d41e087776",
+      "status": "partially_answered"
+    },
+    "grounding-27": {
+      "review_key": "bb86b78b62d27b7d85838d492b3cd28276440b4d842f29a2bf6d4d7bb4201ef2",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "ceebcbe138f160c9",
+            "33810424a09caf9d",
+            "UNVERIFIED",
+            "title"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "1de67e36995c4bd7",
+            "da21f2c8f76cb7cf",
+            "UNVERIFIED",
+            "title"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "5608bc479d87ebbd",
+            "a4f5dc63d637c335",
+            "UNVERIFIED",
+            "title"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "8d96bbf6711e41bc",
+            "d280ea3803e78f7d",
+            "UNVERIFIED",
+            "title"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "497830a5860ce4c4",
+            "96711b8f207502a6",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "3df84cab94fdd860",
+      "status": "partially_answered"
+    },
+    "grounding-28": {
+      "review_key": "7412cb8ef675d2315119312f38483368f06ad13274dd19876ca6a5f7ac5f0d7f",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "1c1edcf429bf48ce",
+            "1a1576f7d0c7d7aa",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "635448c97275dbb3",
+      "status": "partially_answered"
+    },
+    "grounding-29": {
+      "review_key": "6780d88cc807da6c63468e3f5dbca1074c0b95edd8ced3474c658579ed682316",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "025469d9d135db71",
+            "f7a1672977761a30",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "23cd17032ebfc8f8",
+      "status": "partially_answered"
+    },
+    "grounding-30": {
+      "review_key": "2a714a50889e4897bded6b3a20f9bc7ad7783eabd367194b09c51d9dacf7a3c9",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "5700fb779197082e",
+            "f716335e06af94a3",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "4a240284d7c94715",
+      "status": "partially_answered"
+    },
+    "grounding-31": {
+      "review_key": "c3e6a2e01e8f8f408599c01701754d553cadbe61ba68add832f86e49556d301e",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "dc980e395912283e",
+            "6ebc4b0402a76dec",
+            "UNVERIFIED",
+            "title"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "1a56eb069ea8547e",
+            "752d91d77e324bd3",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "f64b209cd619142a",
+      "status": "partially_answered"
+    },
+    "grounding-32": {
+      "review_key": "5dbd02292ae4e7e448e6248567ac7a2a661e5a61400d8914beba214b6804cb80",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "f9eab85d42b897e1",
+            "84dd39c19237d193",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "0840e0d02691e9e5",
+      "status": "partially_answered"
+    },
+    "grounding-33": {
+      "review_key": "af76566162e1c1fc115717cef861aa3d4f3c5acd8fa47c761b7c106d4c5b337b",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "43b8a5a148bdc4c3",
+            "76a720640a101ee7",
+            "UNVERIFIED",
+            "span"
+          ],
+          [
+            "S2",
+            "43b8a5a148bdc4c3",
+            "f69a182754caf08f",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "dd68ddbdd0589968",
+            "25510385341e86f0",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "95152ced02e6ac3b",
+      "status": "partially_answered"
+    },
+    "grounding-34": {
+      "review_key": "2aedc336ff0c264c6012592cba6d14c9a90ac11a4aa8e7cadc686aa4a3463ac4",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "1c1edcf429bf48ce",
+            "1a1576f7d0c7d7aa",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "de1e08c2e31a3eb0",
+      "status": "partially_answered"
+    },
+    "grounding-35": {
+      "review_key": "039c856a6c018935ac41342dfc19cec6b8b27b1d504f923d3172258be53d63b9",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "3b26a5eb6ef0faca",
+            "bfa32ccfc80527db",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "a0086638477fba30",
+            "e71820e390360877",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "ac1b29290a28be4f",
+            "993c8964f3f6abbe",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "38656082b4a25df3",
+            "d50327807a1f9ada",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "1787ac26fbed76fa",
+            "8185fbe58c43b840",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S6",
+            "e0c84263c44948d4",
+            "45ee12db8fb29133",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S7",
+            "7d4fafbcff85968c",
+            "47bb173f75590a52",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S8",
+            "b426e98078018b03",
+            "90694604382b4f63",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "97f9ac1e7b8918b5",
+      "status": "partially_answered"
+    },
+    "grounding-36": {
+      "review_key": "aee7b399c0946f31da26b2e59723be09119c5ca65afe108796644c94d9196cb4",
+      "checks": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [],
+      "answer_digest": "c0369a69ec37e74a",
+      "status": "clarification_required"
+    },
+    "grounding-37": {
+      "review_key": "345e0934fd71b5d0231d957ee10c5b261ddee51dd6b2d6665bb432aed8d8b826",
+      "checks": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [],
+      "answer_digest": "e0fe0b274b7df71e",
+      "status": "information_unavailable"
+    },
+    "grounding-38": {
+      "review_key": "a6f16720e28f6e23b0a71ef990eb13a369228b84d75785dc5d5d563b0c6f42e7",
+      "checks": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [],
+      "answer_digest": "993ba444dd30abbf",
+      "status": "clarification_required"
+    },
+    "grounding-39": {
+      "review_key": "f9eabab2758832c2d573e4508af0a8683353cd062fb27b07767197e916c93bfd",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "ac5786f1fab36fa4",
+            "cdee5844c8c5f05e",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "606049c58a034a81",
+      "status": "partially_answered"
+    },
+    "grounding-40": {
+      "review_key": "32c627d18eca4f542942b42c710c240258be4168caec130650b81e0e1f975288",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "a364155c66d42070",
+            "5d7ce74ce733432d",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "5d7454542a683671",
+            "5d7ce74ce733432d",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "ce82b78206ae20c3",
+            "5d7ce74ce733432d",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "1d7dbeee8a906c41",
+      "status": "partially_answered"
+    },
+    "grounding-41": {
+      "review_key": "2d436812c649864c21222fc4db2a7ab44f7cf08cdac4a1b02a4fbb920f7689b3",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "3c825f136853bae2",
+            "b0108f93670b2723",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "a449df4c9952943c",
+            "385a546305026422",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "571bcdc23430de19",
+            "21bd7e6a6ac9afbe",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "a40a310a63b441a2",
+            "fbb9f5b86f9b1b6f",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "6f9fca9b50f8805c",
+            "d861f2833e56d2a1",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S6",
+            "d41f83ab42373196",
+            "7df22034701e09b8",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "8423a745891f08d3",
+      "status": "partially_answered"
+    },
+    "grounding-42": {
+      "review_key": "89144cbb6ad3af620d29503953c0ed531c95412f528b08bfea049a805da6c252",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "1a29fabf6b538145",
+            "8b5b16f5b9ed724e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "4340b3819e8faf3f",
+            "8b5b16f5b9ed724e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "20c5568c08170b53",
+            "8b5b16f5b9ed724e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "1ed69ed8fc941854",
+            "8b5b16f5b9ed724e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "c74a25e57a9de47b",
+            "8b5b16f5b9ed724e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S6",
+            "e5e142f74800e569",
+            "8b5b16f5b9ed724e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S7",
+            "0b262023e9b5187a",
+            "8b5b16f5b9ed724e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S8",
+            "d26350c4b2a03a30",
+            "8b5b16f5b9ed724e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S9",
+            "3baebd0513ef5904",
+            "8b5b16f5b9ed724e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S10",
+            "bc2a4daa9bf9e255",
+            "8b5b16f5b9ed724e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S11",
+            "b3b6be160db6c818",
+            "8b5b16f5b9ed724e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S12",
+            "857f10823d065e6d",
+            "8b5b16f5b9ed724e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S13",
+            "7f47df3d9e574d45",
+            "8b5b16f5b9ed724e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "0280af4ebc21b508",
+      "status": "partially_answered"
+    },
+    "grounding-43": {
+      "review_key": "a3e5f80b6b91b75fefd1b08f6cf1b098cdce67a9cc1426bafa4680509c20b996",
+      "checks": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [],
+      "answer_digest": "c0369a69ec37e74a",
+      "status": "clarification_required"
+    },
+    "grounding-44": {
+      "review_key": "86238616ba512fe6e3e34abfd99ba9d47d697ffe0966412a957949c84e276dbd",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "38493d36c25eea8b",
+            "7442e8a488982709",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "ece7523c432b27a4",
+      "status": "partially_answered"
+    },
+    "grounding-45": {
+      "review_key": "8a1e6a574eb310a8bea1ed51ec05017b3ccdf0159016b960e5e28e397b277a8d",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "3b26a5eb6ef0faca",
+            "bfa32ccfc80527db",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "a0086638477fba30",
+            "e71820e390360877",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "ac1b29290a28be4f",
+            "993c8964f3f6abbe",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "38656082b4a25df3",
+            "d50327807a1f9ada",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "1787ac26fbed76fa",
+            "8185fbe58c43b840",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S6",
+            "e0c84263c44948d4",
+            "45ee12db8fb29133",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S7",
+            "7d4fafbcff85968c",
+            "47bb173f75590a52",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S8",
+            "b426e98078018b03",
+            "90694604382b4f63",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "97f9ac1e7b8918b5",
+      "status": "partially_answered"
+    },
+    "grounding-46": {
+      "review_key": "b7e963ece831bff7cf3d64a61ff3805bf9c779012bbddf691d791cd36f13befd",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "f874bad2f43f70be",
+            "62abb7d90d782a8f",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "2fa9a6d020143704",
+      "status": "partially_answered"
+    },
+    "grounding-47": {
+      "review_key": "af76566162e1c1fc115717cef861aa3d4f3c5acd8fa47c761b7c106d4c5b337b",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "43b8a5a148bdc4c3",
+            "76a720640a101ee7",
+            "UNVERIFIED",
+            "span"
+          ],
+          [
+            "S2",
+            "43b8a5a148bdc4c3",
+            "f69a182754caf08f",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "dd68ddbdd0589968",
+            "25510385341e86f0",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "95152ced02e6ac3b",
+      "status": "partially_answered"
+    },
+    "grounding-48": {
+      "review_key": "5a2dfa8e14e3b055584407195f99ffc3536fa6688eee3ca934337df697f3a6b5",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "3fcc625cfa6ff53a",
+            "f823d4fb9e34bd3d",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "ecdcc4b842e47cf0",
+            "989c188a52861e6b",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "952bccdc01cac1a2",
+            "fafa03969165cc5d",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "cf0d94defd2aa1c8",
+            "87e79d8be1de241e",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "9f96bf3f93a032ed",
+      "status": "partially_answered"
+    },
+    "grounding-49": {
+      "review_key": "5908777518097e2f4c1e8f2197209750f57a58f8576e337caee87f38d0fd80fd",
+      "checks": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [],
+      "answer_digest": "993ba444dd30abbf",
+      "status": "clarification_required"
+    },
+    "grounding-50": {
+      "review_key": "528f9a826213c6af238c7b200ac83cec0e877e76378f0a41bbdf8c36b12cb214",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "0661571f4400587d",
+            "056206b843ae21e7",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "a8c0625b77ab52de",
+            "04497312707abc59",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "1f4cb359dec262e6",
+            "f78e0fdc1e59ac91",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "2a60f5b9fc1fe5c7",
+            "b498ae0e5a87c3c1",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "914fa86fc10515b8",
+            "d2fd9d884436ee72",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "2418a54e8537b0ec",
+      "status": "partially_answered"
+    },
+    "grounding-51": {
+      "review_key": "cee8f919415f6d8a3c9728da7a9464318e5c0e3350ed45ef9d38e42d66ed02df",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "3da51e9ae2ee344e",
+            "daf724693a174cbb",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "a288d0557dc46f21",
+      "status": "partially_answered"
+    },
+    "grounding-52": {
+      "review_key": "401b41fb57887f5d4d981c8082debd6cd27bed0ef2347d88d40cdc0375f22f27",
+      "checks": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [],
+      "answer_digest": "993ba444dd30abbf",
+      "status": "clarification_required"
+    },
+    "grounding-53": {
+      "review_key": "d08b90357d3bbb707b94dd882efd9fe0c704584369a50c8088126ebf7ef51ab8",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "7543839bd8ffd502",
+            "51358d77732ecc18",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "61cdb72420c1ec5c",
+      "status": "partially_answered"
+    },
+    "grounding-54": {
+      "review_key": "0c066a9eeecf015e1697185df77ab52543eb2d3335211c4f533b5c5ea691b326",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "2164ab2f10b145e9",
+            "47b09d0d6dd2ff53",
+            "UNVERIFIED",
+            "span"
+          ],
+          [
+            "S2",
+            "2164ab2f10b145e9",
+            "95c462827fe5fc50",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "e57caaef5bc6627b",
+      "status": "partially_answered"
+    },
+    "grounding-55": {
+      "review_key": "8e5f9bbbb2aed5dee0f8ad6a4e953582dbd6ab80ea4969ec022f845e8d5e2668",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "3b26a5eb6ef0faca",
+            "bfa32ccfc80527db",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "a0086638477fba30",
+            "e71820e390360877",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "ac1b29290a28be4f",
+            "993c8964f3f6abbe",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "38656082b4a25df3",
+            "d50327807a1f9ada",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "1787ac26fbed76fa",
+            "8185fbe58c43b840",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S6",
+            "e0c84263c44948d4",
+            "45ee12db8fb29133",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S7",
+            "7d4fafbcff85968c",
+            "47bb173f75590a52",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S8",
+            "b426e98078018b03",
+            "90694604382b4f63",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "a0d9b497141b35cd",
+      "status": "partially_answered"
+    },
+    "grounding-56": {
+      "review_key": "1f22ad392602feb20f83332fc6f2efcd4a85ac1b332c31c9442b05d056adbfbe",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "f4c0f5bad134f953",
+            "29b422f7f21067fc",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S1",
+            "f4c0f5bad134f953",
+            "29b422f7f21067fc",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S1",
+            "f4c0f5bad134f953",
+            "29b422f7f21067fc",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S1",
+            "f4c0f5bad134f953",
+            "29b422f7f21067fc",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "08cf33479abcd010",
+            "29b422f7f21067fc",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "d4b67a7222b7a166",
+            "29b422f7f21067fc",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "d4b67a7222b7a166",
+            "29b422f7f21067fc",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "d4b67a7222b7a166",
+            "29b422f7f21067fc",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "055b5458e436796e",
+      "status": "partially_answered"
+    },
+    "grounding-57": {
+      "review_key": "af4d7b26d04664d968dea7833eaf24edf9e00577fe5945d17e2cb6d227b1d4b8",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "bd8aeb3dee902abc",
+            "7ec6891a2d857c24",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "2ee295261e033081",
+            "7ec6891a2d857c24",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "02333ce5e0440aef",
+            "7ec6891a2d857c24",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S4",
+            "481ee5612f91b0dd",
+            "7ec6891a2d857c24",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S5",
+            "c9cf30e464d8de88",
+            "7ec6891a2d857c24",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "2c52e06e66ca53b9",
+      "status": "partially_answered"
+    },
+    "grounding-58": {
+      "review_key": "7bb126b3deacdac0a226883d0c5f0858f548baa4d55f2abb636193fb3b81ad30",
+      "checks": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [],
+      "answer_digest": "e19d91fb4280702b",
+      "status": "clarification_required"
+    },
+    "grounding-59": {
+      "review_key": "a6f16720e28f6e23b0a71ef990eb13a369228b84d75785dc5d5d563b0c6f42e7",
+      "checks": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [],
+      "answer_digest": "993ba444dd30abbf",
+      "status": "clarification_required"
+    },
+    "grounding-60": {
+      "review_key": "f37726295ff26eda4f732e7f8b840f9c099680e13c6f554dee67d681d7b9881e",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "a9998a0a4e15d714",
+            "7a2d5dd127a882c8",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "bfb0db9227e659b8",
+      "status": "partially_answered"
+    },
+    "grounding-61": {
+      "review_key": "f1e562746b3500ab8a6a5e8f4c658abc81df4164a3a81c0479955b8319855cdb",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "38493d36c25eea8b",
+            "7442e8a488982709",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "66f89e9eb336b9e8",
+      "status": "partially_answered"
+    },
+    "grounding-62": {
+      "review_key": "ecdc223fdc3050204ec0f2a281fe3c28cc517308f987894a84cb7b7327612d19",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "bdc71c8cc2ee1d55",
+            "0f5e303693fddbf0",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "fa2f56b19b481c43",
+      "status": "partially_answered"
+    },
+    "grounding-63": {
+      "review_key": "960125e49ee94755c96936514078cf33c16b56d591a2a4de15e8faa108e3afc2",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "efe1973d91260ba9",
+            "b13e75d6e5f96490",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "af71d125f41aa44b",
+      "status": "partially_answered"
+    },
+    "grounding-64": {
+      "review_key": "57e38ffc493553c6f44fc563b2dfae93abf15bc76909e63c057e67822f39ce76",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": true,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": true,
+      "support": [
+        [
+          [
+            "S1",
+            "b6ce98db35254a83",
+            "4d70f498961ced61",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "f8bb6f7095b315d8",
+      "status": "partially_answered"
+    },
+    "grounding-65": {
+      "review_key": "cf3476a6c198a0043c488fe7fe017c11d2244cddd61f5bfa21495e2a3ce7f8d5",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "412a3b4c50d661eb",
+            "56830096bf7044d3",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "4cd0416129b61648",
+      "status": "partially_answered"
+    },
+    "grounding-66": {
+      "review_key": "b26e90787a13164bf69fad933bba45c847060340bc34106db9ada12ec56af697",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "17bf0873737d2a73",
+            "c53731122999620f",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "5915b9a9e755dcaa",
+      "status": "partially_answered"
+    },
+    "grounding-67": {
+      "review_key": "96cd79e783d872be8916462ea8ef3f8ef8e0ac851a70b63a16f791897af87a9c",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "4cd9702337e5ee28",
+            "aa5c5ed88a428080",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S1",
+            "4cd9702337e5ee28",
+            "aa5c5ed88a428080",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S1",
+            "4cd9702337e5ee28",
+            "aa5c5ed88a428080",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S1",
+            "4cd9702337e5ee28",
+            "aa5c5ed88a428080",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S1",
+            "4cd9702337e5ee28",
+            "aa5c5ed88a428080",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S1",
+            "4cd9702337e5ee28",
+            "aa5c5ed88a428080",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S1",
+            "4cd9702337e5ee28",
+            "aa5c5ed88a428080",
+            "UNVERIFIED",
+            "span"
+          ]
+        ],
+        [
+          [
+            "S1",
+            "4cd9702337e5ee28",
+            "aa5c5ed88a428080",
+            "UNVERIFIED",
+            "span"
+          ]
+        ]
+      ],
+      "answer_digest": "c5c73e6ecfbe20a9",
+      "status": "partially_answered"
+    },
+    "grounding-68": {
+      "review_key": "b980b533a30ad08930f77899c7c69caf9f60d41463c838bfb968cec03f3874b5",
+      "checks": {
+        "status": false,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": false,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [],
+      "answer_digest": "d87aebffe1dbf9c6",
+      "status": "clarification_required"
+    },
+    "grounding-69": {
+      "review_key": "1ad8810a7a28b2958b284436c179b005f45874d565609eaa108f440213569c03",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "aa3492038f12f82a",
+            "88e137556d44927d",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "f432c117c534e86a",
+      "status": "partially_answered"
+    },
+    "grounding-70": {
+      "review_key": "22405c71afc89ee0dfad51b9b220773cf600bb610a4918f56387c176d18d9f2a",
+      "checks": {
+        "status": true,
+        "intents": null,
+        "parameters": null,
+        "form": true,
+        "language": true,
+        "citation_references": true,
+        "source_boundary": true,
+        "supporting_source": true,
+        "claim": false,
+        "numeric": null,
+        "no_evidence": null
+      },
+      "passed": false,
+      "support": [
+        [
+          [
+            "S1",
+            "4e3ad6e7c6f9a40e",
+            "89bddf24ae191239",
+            "UNVERIFIED",
+            "title"
+          ]
+        ]
+      ],
+      "answer_digest": "87299a49f5bf8c04",
+      "status": "partially_answered"
+    }
+  },
+  "paired": {
+    "section4": {
+      "grounding": {
+        "before": 21,
+        "after": 27,
+        "gain": [
+          "grounding-07",
+          "grounding-30",
+          "grounding-32",
+          "grounding-42",
+          "grounding-46",
+          "grounding-54"
+        ],
+        "loss": []
+      },
+      "claim": {
+        "before": 21,
+        "after": 27,
+        "gain": [
+          "grounding-07",
+          "grounding-30",
+          "grounding-32",
+          "grounding-42",
+          "grounding-46",
+          "grounding-54"
+        ],
+        "loss": []
+      },
+      "supporting_source": {
+        "before": 53,
+        "after": 55,
+        "gain": [
+          "grounding-33",
+          "grounding-54"
+        ],
+        "loss": []
+      }
+    },
+    "reader": {
+      "grounding": {
+        "before": 38,
+        "after": 27,
+        "gain": [
+          "grounding-54"
+        ],
+        "loss": [
+          "grounding-04",
+          "grounding-05",
+          "grounding-08",
+          "grounding-11",
+          "grounding-24",
+          "grounding-26",
+          "grounding-39",
+          "grounding-47",
+          "grounding-53",
+          "grounding-66",
+          "grounding-69",
+          "grounding-70"
+        ]
+      },
+      "claim": {
+        "before": 38,
+        "after": 27,
+        "gain": [
+          "grounding-54"
+        ],
+        "loss": [
+          "grounding-04",
+          "grounding-05",
+          "grounding-08",
+          "grounding-11",
+          "grounding-24",
+          "grounding-26",
+          "grounding-39",
+          "grounding-47",
+          "grounding-53",
+          "grounding-66",
+          "grounding-69",
+          "grounding-70"
+        ]
+      },
+      "supporting_source": {
+        "before": 53,
+        "after": 55,
+        "gain": [
+          "grounding-33",
+          "grounding-54"
+        ],
+        "loss": []
+      }
+    }
+  }
+}

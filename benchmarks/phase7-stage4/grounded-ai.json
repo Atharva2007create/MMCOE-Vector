@@ -1,0 +1,636 @@
+{
+  "distinct": 68,
+  "disputed": 8,
+  "ai_review": {
+    "grounding-01": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-02": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-03": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-04": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-05": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-06": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-07": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-08": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-09": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-10": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-11": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-12": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-13": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-14": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-15": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-16": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-17": {
+      "overall": "fail",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "fail",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-18": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-19": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-20": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-21": {
+      "overall": "fail",
+      "intent_fit": "fail",
+      "claim_support": "unresolved",
+      "scope_year": "unresolved",
+      "completeness": "fail",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-22": {
+      "overall": "fail",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "fail"
+    },
+    "grounding-23": {
+      "overall": "unresolved",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "unresolved",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-24": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-25": {
+      "overall": "unresolved",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "unresolved",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-26": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-27": {
+      "overall": "unresolved",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "unresolved",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-28": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-29": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-30": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-31": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-32": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-33": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-34": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-35": {
+      "overall": "unresolved",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "unresolved",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-36": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-37": {
+      "overall": "fail",
+      "intent_fit": "fail",
+      "claim_support": "unresolved",
+      "scope_year": "fail",
+      "completeness": "fail",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-38": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-39": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-40": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-41": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-42": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-43": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-44": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-45": {
+      "overall": "unresolved",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "unresolved",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-46": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-47": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-48": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-49": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-50": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-51": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-52": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-53": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-54": {
+      "overall": "fail",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "fail"
+    },
+    "grounding-55": {
+      "overall": "unresolved",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "unresolved",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-56": {
+      "overall": "fail",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "fail"
+    },
+    "grounding-57": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-58": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-59": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-60": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-61": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-62": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-63": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-64": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-65": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-66": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-67": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-68": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-69": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    },
+    "grounding-70": {
+      "overall": "pass",
+      "intent_fit": "pass",
+      "claim_support": "pass",
+      "scope_year": "pass",
+      "completeness": "pass",
+      "privacy": "pass",
+      "language": "pass"
+    }
+  }
+}
