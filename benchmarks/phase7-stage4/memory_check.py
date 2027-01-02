@@ -2,6 +2,7 @@
 
 import json
 import re
+import sys
 from collections import Counter
 from unittest.mock import patch
 from uuid import uuid4
@@ -59,12 +60,15 @@ def check_state(q, state):
 
 
 def run():
+    from reader import Reader
+
+    label = "reader" if "--reader" in sys.argv else "guide"
     engine = rc.connect()
-    ref = rows("guide")
+    ref = rows(label)
     cases = {}
     try:
         trace = Capture(engine)
-        app = GuideNavigator(trace, rc.Settings())
+        app = (Reader if label == "reader" else GuideNavigator)(trace, rc.Settings())
         for q in fixture():
             if q["component"] != "parameters":
                 continue
@@ -89,7 +93,7 @@ def run():
     totals = Counter(v["mode"] for v in cases.values())
     bad = [k for k, v in cases.items() if not all(v.values())]
     print(totals, bad)
-    with (HERE / "guide-memory.json").open("x") as f:
+    with (HERE / f"{label}-memory.json").open("x") as f:
         json.dump({"counts": totals, "failures": bad, "cases": cases}, f, indent=2)
 
 

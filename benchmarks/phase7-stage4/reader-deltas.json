@@ -1,0 +1,369 @@
+{
+  "changes": {
+    "grounding-42": {
+      "gain": [
+        "claim"
+      ],
+      "loss": [],
+      "before": "partially_answered",
+      "after": "partially_answered"
+    },
+    "grounding-56": {
+      "gain": [],
+      "loss": [],
+      "before": "partially_answered",
+      "after": "partially_answered"
+    },
+    "grounding-67": {
+      "gain": [],
+      "loss": [],
+      "before": "partially_answered",
+      "after": "partially_answered"
+    }
+  },
+  "archive_counts": {
+    "linked": 60,
+    "exact": 53,
+    "equivalent": 2
+  },
+  "groups": {
+    "in pool omitted": 12,
+    "absent from pool": 3,
+    "version or scope": 5,
+    "screened": 9,
+    "redirect": 3,
+    "recovered": 1
+  },
+  "opening_misses": {
+    "grounding-01": {
+      "result": "in pool omitted",
+      "expected": "d0fac16dd3ab289d",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "department options"
+    },
+    "grounding-03": {
+      "result": "absent from pool",
+      "expected": "385053269a5f7ace",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "archive"
+    },
+    "grounding-12": {
+      "result": "absent from pool",
+      "expected": "14458b66c96de4d2",
+      "review": "PARTIALLY_VERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "archive"
+    },
+    "grounding-20": {
+      "result": "version or scope",
+      "expected": "284d5963c2722938",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "archive"
+    },
+    "grounding-21": {
+      "result": "version or scope",
+      "expected": "62ac0f90c31748e3",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": false,
+      "route": "no disclosable row"
+    },
+    "grounding-22": {
+      "result": "in pool omitted",
+      "expected": "f3b84cae6e607d1b",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "department options"
+    },
+    "grounding-23": {
+      "result": "in pool omitted",
+      "expected": "d50327807a1f9ada",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "department options"
+    },
+    "grounding-27": {
+      "result": "in pool omitted",
+      "expected": "a4f5dc63d637c335",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "department options"
+    },
+    "grounding-28": {
+      "result": "screened",
+      "expected": "cef7f2c33b0d0367",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "ambiguous"
+    },
+    "grounding-31": {
+      "result": "in pool omitted",
+      "expected": "752d91d77e324bd3",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "department options"
+    },
+    "grounding-33": {
+      "result": "redirect",
+      "expected": "f69a182754caf08f",
+      "review": "UNVERIFIED",
+      "label_collision": true,
+      "literal_in_question": false,
+      "alternative": true,
+      "original_status_met": true,
+      "route": "department options"
+    },
+    "grounding-34": {
+      "result": "screened",
+      "expected": "1fe013a63f13dd1a",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "ambiguous"
+    },
+    "grounding-35": {
+      "result": "in pool omitted",
+      "expected": "993c8964f3f6abbe",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "department options"
+    },
+    "grounding-36": {
+      "result": "version or scope",
+      "expected": "495da4baf215cab9",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": false,
+      "route": "no disclosable row"
+    },
+    "grounding-37": {
+      "result": "version or scope",
+      "expected": "8628964bdf01005e",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": false,
+      "route": "scope"
+    },
+    "grounding-38": {
+      "result": "screened",
+      "expected": "c4d8dd56cb4e8adb",
+      "review": "UNVERIFIED",
+      "label_collision": true,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": false,
+      "route": "no disclosable row"
+    },
+    "grounding-41": {
+      "result": "in pool omitted",
+      "expected": "d861f2833e56d2a1",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "department options"
+    },
+    "grounding-42": {
+      "result": "recovered",
+      "expected": "8b5b16f5b9ed724e",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "archive"
+    },
+    "grounding-43": {
+      "result": "version or scope",
+      "expected": "08bde6203f5b81a9",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": false,
+      "route": "no disclosable row"
+    },
+    "grounding-44": {
+      "result": "screened",
+      "expected": "ed0f8d5cfbf19e7d",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "no disclosable row"
+    },
+    "grounding-48": {
+      "result": "redirect",
+      "expected": "f25104c0ca8f757b",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": true,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "department options"
+    },
+    "grounding-49": {
+      "result": "screened",
+      "expected": "8a09af5ec91ab526",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": false,
+      "route": "no disclosable row"
+    },
+    "grounding-50": {
+      "result": "in pool omitted",
+      "expected": "04497312707abc59",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "department options"
+    },
+    "grounding-52": {
+      "result": "screened",
+      "expected": "cff12c59c69ca825",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": false,
+      "route": "no disclosable row"
+    },
+    "grounding-54": {
+      "result": "redirect",
+      "expected": "95c462827fe5fc50",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": true,
+      "original_status_met": true,
+      "route": "archive"
+    },
+    "grounding-55": {
+      "result": "in pool omitted",
+      "expected": "90694604382b4f63",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "department options"
+    },
+    "grounding-56": {
+      "result": "in pool omitted",
+      "expected": "29b422f7f21067fc",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "archive"
+    },
+    "grounding-58": {
+      "result": "screened",
+      "expected": "cca76b42a3d5da50",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": false,
+      "route": "no disclosable row"
+    },
+    "grounding-59": {
+      "result": "screened",
+      "expected": "65192a78e76c3d16",
+      "review": "UNVERIFIED",
+      "label_collision": true,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": false,
+      "route": "no disclosable row"
+    },
+    "grounding-60": {
+      "result": "in pool omitted",
+      "expected": "7a2d5dd127a882c8",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "archive"
+    },
+    "grounding-65": {
+      "result": "absent from pool",
+      "expected": "56830096bf7044d3",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "archive"
+    },
+    "grounding-67": {
+      "result": "in pool omitted",
+      "expected": "aa5c5ed88a428080",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": true,
+      "route": "archive"
+    },
+    "grounding-68": {
+      "result": "screened",
+      "expected": "72a90ce543a5976f",
+      "review": "UNVERIFIED",
+      "label_collision": false,
+      "literal_in_question": false,
+      "alternative": false,
+      "original_status_met": false,
+      "route": "baseline"
+    }
+  }
+}

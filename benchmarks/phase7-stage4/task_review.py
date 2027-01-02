@@ -112,7 +112,7 @@ def navigation(q, ref, record, app, trace, db):
 
 
 def run(blind=False, label="evidence"):
-    if label not in {"evidence", "lineage", "guide"}:
+    if label not in {"evidence", "lineage", "guide", "reader"}:
         raise ValueError("unknown review population")
     selector = BoundNavigator
     if label == "lineage":
@@ -123,12 +123,21 @@ def run(blind=False, label="evidence"):
         from course_guide import GuideNavigator
 
         selector = GuideNavigator
+    if label == "reader":
+        from reader import Reader
+
+        selector = Reader
     if blind and not sys.stdout.isatty():
         raise RuntimeError("Review is local and interactive only")
     registry = json.loads((HERE / f"{label}-registry.json").read_bytes())["cases"]
     records = {r["id"]: r for r in read(label)}
     prior = read(
-        {"evidence": "portal", "lineage": "precise", "guide": "lineage"}[label]
+        {
+            "evidence": "portal",
+            "lineage": "precise",
+            "guide": "lineage",
+            "reader": "guide",
+        }[label]
     )
     assert len(records) == len(prior) == 280
     for before in prior:
@@ -143,7 +152,7 @@ def run(blind=False, label="evidence"):
             assert now["status"] == before["status"]
             assert all(c in now["citations"] for c in before["citations"])
             assert all(h in {x[0] for x in now["claims"]} for h, _ in before["claims"])
-        if before["passed"] and label in {"evidence", "guide"}:
+        if before["passed"] and label in {"evidence", "guide", "reader"}:
             assert all(now[k] == before[k] for k in ("status", "claims", "citations"))
     rows = fixture()
     if blind:
@@ -187,7 +196,7 @@ def run(blind=False, label="evidence"):
                         )
                     ),
                 )
-                if label == "guide":
+                if label in {"guide", "reader"}:
                     # Verify the real returned conversation state separately from
                     # the immediate parser. Do not log values or change scoring.
                     trace.calls.clear()
@@ -257,7 +266,9 @@ if __name__ == "__main__":
     with patch.object(service, "detect", refined_form):
         run(
             "--blind" in sys.argv,
-            "guide"
+            "reader"
+            if "--reader" in sys.argv
+            else "guide"
             if "--guide" in sys.argv
             else "lineage"
             if "--lineage" in sys.argv

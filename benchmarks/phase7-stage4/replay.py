@@ -57,6 +57,7 @@ def run(label):
         "lineage",
         "indexes",
         "guide",
+        "reader",
     ):
         raise ValueError(label)
     if label in (
@@ -76,6 +77,7 @@ def run(label):
         "lineage",
         "indexes",
         "guide",
+        "reader",
     ):
         from candidate import refined_form
         from locator import ArchiveReview, Locator, Resolution, SectionReview
@@ -134,6 +136,10 @@ def run(label):
             from course_guide import GuideNavigator
 
             Locator = GuideNavigator
+        elif label == "reader":
+            from reader import Reader
+
+            Locator = Reader
 
         cls = Locator
         service.detect = refined_form

@@ -24,6 +24,7 @@ from portal_nav import PortalNavigator
 from precise import ClauseNavigator
 from public_index import IndexNavigator
 from publication import PublicationNavigator
+from reader import Reader
 from replay import HERE, Capture, rc
 from runtime import ReadyNavigator
 from sqlalchemy import text
@@ -168,6 +169,7 @@ def run(label):
                 "lineage",
                 "indexes",
                 "guide",
+                "reader",
             ):
                 ReadyNavigator.prepare()
             startup_ms = (perf_counter() - start) * 1000
@@ -175,7 +177,9 @@ def run(label):
                 engine,
                 questions,
                 ref,
-                GuideNavigator
+                Reader
+                if label == "reader"
+                else GuideNavigator
                 if label == "guide"
                 else IndexNavigator
                 if label == "indexes"
@@ -217,6 +221,7 @@ def run(label):
                 "lineage",
                 "indexes",
                 "guide",
+                "reader",
             ):
                 result["model_startup_ms"] = round(startup_ms, 2)
             with path.open("x") as f:

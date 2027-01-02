@@ -1,0 +1,449 @@
+{
+  "checked": 122,
+  "cases": {
+    "grounding-01": {
+      "version": "d0fac16dd3ab289d",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-02": {
+      "version": "cbdc79ff42795ab0",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-03": {
+      "version": "385053269a5f7ace",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-04": {
+      "version": "f398565c600bb8f5",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-05": {
+      "version": "477d91fb9f595f6d",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-06": {
+      "version": "870a1b0b8fa93484",
+      "review": "PARTIALLY_VERIFIED",
+      "archive": "extraction only",
+      "aliases": []
+    },
+    "grounding-07": {
+      "version": "09e4ff1d69d50e7b",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-08": {
+      "version": "1f3a20484761c55a",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-09": {
+      "version": "6acddf4dd3163f94",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-10": {
+      "version": "80e1d23ba5f12aec",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-11": {
+      "version": "b0108f93670b2723",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-12": {
+      "version": "14458b66c96de4d2",
+      "review": "PARTIALLY_VERIFIED",
+      "archive": "extraction only",
+      "aliases": []
+    },
+    "grounding-13": {
+      "version": "dc53d26e85ff0350",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-14": {
+      "version": "24cce2d989856d83",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-15": {
+      "version": "0352992bc0a137fe",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-16": {
+      "version": "e7511408a11ca0a3",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-17": {
+      "version": "4129cda5b80caf7c",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-18": {
+      "version": "04dff521f00fd1a8",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-19": {
+      "version": "6a34ec99ed6d2daf",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-20": {
+      "version": "284d5963c2722938",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-21": {
+      "version": "62ac0f90c31748e3",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-22": {
+      "version": "f3b84cae6e607d1b",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-23": {
+      "version": "d50327807a1f9ada",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-24": {
+      "version": "24a60eb8e8415dd6",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-25": {
+      "version": "8185fbe58c43b840",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-26": {
+      "version": "59b1e71b803166a2",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-27": {
+      "version": "a4f5dc63d637c335",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-28": {
+      "version": "cef7f2c33b0d0367",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-29": {
+      "version": "f7a1672977761a30",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-30": {
+      "version": "f716335e06af94a3",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-31": {
+      "version": "752d91d77e324bd3",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-32": {
+      "version": "84dd39c19237d193",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-33": {
+      "version": "f69a182754caf08f",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": [
+        {
+          "destination": "76a720640a101ee7",
+          "same_capture": false,
+          "same_title": true,
+          "same_year": true,
+          "same_text": true
+        }
+      ]
+    },
+    "grounding-34": {
+      "version": "1fe013a63f13dd1a",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-35": {
+      "version": "993c8964f3f6abbe",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-36": {
+      "version": "495da4baf215cab9",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-37": {
+      "version": "8628964bdf01005e",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-38": {
+      "version": "c4d8dd56cb4e8adb",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-39": {
+      "version": "cdee5844c8c5f05e",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-40": {
+      "version": "5d7ce74ce733432d",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-41": {
+      "version": "d861f2833e56d2a1",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-42": {
+      "version": "8b5b16f5b9ed724e",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-43": {
+      "version": "08bde6203f5b81a9",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-44": {
+      "version": "ed0f8d5cfbf19e7d",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-45": {
+      "version": "45ee12db8fb29133",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-46": {
+      "version": "62abb7d90d782a8f",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-47": {
+      "version": "76a720640a101ee7",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-48": {
+      "version": "f25104c0ca8f757b",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": [
+        {
+          "destination": "f823d4fb9e34bd3d",
+          "same_capture": false,
+          "same_title": true,
+          "same_year": true,
+          "same_text": true
+        }
+      ]
+    },
+    "grounding-49": {
+      "version": "8a09af5ec91ab526",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-50": {
+      "version": "04497312707abc59",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-51": {
+      "version": "daf724693a174cbb",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-52": {
+      "version": "cff12c59c69ca825",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-53": {
+      "version": "51358d77732ecc18",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-54": {
+      "version": "95c462827fe5fc50",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": [
+        {
+          "destination": "47b09d0d6dd2ff53",
+          "same_capture": false,
+          "same_title": true,
+          "same_year": true,
+          "same_text": true
+        }
+      ]
+    },
+    "grounding-55": {
+      "version": "90694604382b4f63",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-56": {
+      "version": "29b422f7f21067fc",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-57": {
+      "version": "7ec6891a2d857c24",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-58": {
+      "version": "cca76b42a3d5da50",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-59": {
+      "version": "65192a78e76c3d16",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-60": {
+      "version": "7a2d5dd127a882c8",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-61": {
+      "version": "7442e8a488982709",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-62": {
+      "version": "0f5e303693fddbf0",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-63": {
+      "version": "b13e75d6e5f96490",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-64": {
+      "version": "4d70f498961ced61",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    },
+    "grounding-65": {
+      "version": "56830096bf7044d3",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-66": {
+      "version": "c53731122999620f",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-67": {
+      "version": "aa5c5ed88a428080",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-68": {
+      "version": "72a90ce543a5976f",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-69": {
+      "version": "88e137556d44927d",
+      "review": "UNVERIFIED",
+      "archive": "local-only",
+      "aliases": []
+    },
+    "grounding-70": {
+      "version": "89bddf24ae191239",
+      "review": "UNVERIFIED",
+      "archive": "local-sanitized-html",
+      "aliases": []
+    }
+  }
+}

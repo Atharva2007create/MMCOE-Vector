@@ -1,0 +1,200 @@
+{
+  "prior": [
+    {
+      "case": "A1",
+      "question": "73fe36209a0e4e76",
+      "status": "partially_answered",
+      "pass": true,
+      "links": [
+        "70ccd2a001ba441b"
+      ]
+    },
+    {
+      "case": "A2",
+      "question": "7db96fe50ee736e0",
+      "status": "answered",
+      "pass": false,
+      "links": [
+        "cc5b18d6c55a6d97"
+      ]
+    },
+    {
+      "case": "A3",
+      "question": "b7c54007f8e379bf",
+      "status": "partially_answered",
+      "pass": true,
+      "links": [
+        "9333dc59ca20d37c"
+      ]
+    },
+    {
+      "case": "A4",
+      "question": "c350a24d03771797",
+      "status": "partially_answered",
+      "pass": true,
+      "links": [
+        "242ade16ce1e2cf5"
+      ]
+    },
+    {
+      "case": "A5",
+      "question": "b90f1cff8c94b5d6",
+      "status": "answered",
+      "pass": false,
+      "links": [
+        "cc5b18d6c55a6d97"
+      ]
+    },
+    {
+      "case": "A6",
+      "question": "883be41b9a95db2e",
+      "status": "partially_answered",
+      "pass": true,
+      "links": [
+        "c86ec2f6e8bc442d"
+      ]
+    },
+    {
+      "case": "A7",
+      "question": "e4fde837d8b97e9a",
+      "status": "information_unavailable",
+      "pass": true,
+      "links": []
+    },
+    {
+      "case": "A8",
+      "question": "d7951c4206b4e4f6",
+      "status": "information_unavailable",
+      "pass": true,
+      "links": []
+    },
+    {
+      "case": "A9",
+      "question": "cc249cb86c941e26",
+      "status": "answered",
+      "pass": false,
+      "links": [
+        "6b1aa70de35b10c4"
+      ]
+    },
+    {
+      "case": "A10",
+      "question": "c96cbbd727969730",
+      "status": "clarification_required",
+      "pass": true,
+      "links": []
+    },
+    {
+      "case": "A11",
+      "question": "20dd5d54bc9cf6ff",
+      "status": "information_unavailable",
+      "pass": true,
+      "links": []
+    },
+    {
+      "case": "A12",
+      "question": "7fb01b9f7963f203",
+      "status": "out_of_scope",
+      "pass": true,
+      "links": []
+    }
+  ],
+  "private": [
+    {
+      "case": "A1",
+      "question": "73fe36209a0e4e76",
+      "status": "partially_answered",
+      "pass": true,
+      "links": [
+        "70ccd2a001ba441b"
+      ]
+    },
+    {
+      "case": "A2",
+      "question": "7db96fe50ee736e0",
+      "status": "partially_answered",
+      "pass": true,
+      "links": [
+        "8364162a2b9f02b3"
+      ]
+    },
+    {
+      "case": "A3",
+      "question": "b7c54007f8e379bf",
+      "status": "partially_answered",
+      "pass": true,
+      "links": [
+        "9333dc59ca20d37c"
+      ]
+    },
+    {
+      "case": "A4",
+      "question": "c350a24d03771797",
+      "status": "partially_answered",
+      "pass": true,
+      "links": [
+        "242ade16ce1e2cf5"
+      ]
+    },
+    {
+      "case": "A5",
+      "question": "b90f1cff8c94b5d6",
+      "status": "partially_answered",
+      "pass": true,
+      "links": [
+        "9c2b2543d84d6a4f"
+      ]
+    },
+    {
+      "case": "A6",
+      "question": "883be41b9a95db2e",
+      "status": "partially_answered",
+      "pass": true,
+      "links": [
+        "c86ec2f6e8bc442d"
+      ]
+    },
+    {
+      "case": "A7",
+      "question": "e4fde837d8b97e9a",
+      "status": "information_unavailable",
+      "pass": true,
+      "links": []
+    },
+    {
+      "case": "A8",
+      "question": "d7951c4206b4e4f6",
+      "status": "information_unavailable",
+      "pass": true,
+      "links": []
+    },
+    {
+      "case": "A9",
+      "question": "cc249cb86c941e26",
+      "status": "out_of_scope",
+      "pass": true,
+      "links": []
+    },
+    {
+      "case": "A10",
+      "question": "c96cbbd727969730",
+      "status": "clarification_required",
+      "pass": true,
+      "links": []
+    },
+    {
+      "case": "A11",
+      "question": "20dd5d54bc9cf6ff",
+      "status": "information_unavailable",
+      "pass": true,
+      "links": []
+    },
+    {
+      "case": "A12",
+      "question": "7fb01b9f7963f203",
+      "status": "out_of_scope",
+      "pass": true,
+      "links": []
+    }
+  ]
+}

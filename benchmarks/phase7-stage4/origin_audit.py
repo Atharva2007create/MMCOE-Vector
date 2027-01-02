@@ -57,7 +57,7 @@ def inspect(v, r):
 
 
 def run(label="precise"):
-    if label not in {"precise", "guide"}:
+    if label not in {"precise", "guide", "reader"}:
         raise ValueError("unknown population")
     index = inventory()
     db = rc.connect()
@@ -115,7 +115,7 @@ def run(label="precise"):
         [(k, v["aliases"]) for k, v in result.items() if v["aliases"]],
     )
     with (
-        HERE / ("origin-audit.json" if label == "precise" else "guide-origin.json")
+        HERE / ("origin-audit.json" if label == "precise" else f"{label}-origin.json")
     ).open("x") as f:
         json.dump({"checked": len(checked), "cases": result}, f, indent=2)
 
@@ -123,4 +123,10 @@ def run(label="precise"):
 if __name__ == "__main__":
     import sys
 
-    run("guide" if "--guide" in sys.argv else "precise")
+    run(
+        "reader"
+        if "--reader" in sys.argv
+        else "guide"
+        if "--guide" in sys.argv
+        else "precise"
+    )

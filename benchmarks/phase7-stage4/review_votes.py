@@ -51,7 +51,7 @@ def adjudicate(a, b, third=None):
 
 
 def aggregate(paths, label="evidence"):
-    if label not in {"evidence", "lineage", "guide"}:
+    if label not in {"evidence", "lineage", "guide", "reader"}:
         raise ValueError("unknown review population")
     if len(paths) not in (2, 3) or len({Path(p).resolve() for p in paths}) != len(
         paths
@@ -72,6 +72,6 @@ def aggregate(paths, label="evidence"):
 
 
 if __name__ == "__main__":
-    populations = {"--lineage": "lineage", "--guide": "guide"}
+    populations = {"--lineage": "lineage", "--guide": "guide", "--reader": "reader"}
     label = populations.get(sys.argv[1] if len(sys.argv) > 1 else "", "evidence")
     print(aggregate(sys.argv[1:] if label == "evidence" else sys.argv[2:], label))

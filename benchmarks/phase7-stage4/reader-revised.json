@@ -1,0 +1,874 @@
+{
+  "groups": {
+    "task": {
+      "among alternatives": 18,
+      "single destination": 35,
+      "different version for review": 1,
+      "clarification for review": 3,
+      "public directory alternative only": 3,
+      "redirect for review": 3,
+      "unavailability for review": 1,
+      "withheld, no screened text": 5,
+      "scope for review": 1
+    },
+    "quote": {
+      "all quotations linked": 60,
+      "no citation": 10
+    },
+    "semantic": {
+      "pending": 70
+    }
+  },
+  "parameters": {
+    "fields": 260,
+    "matched": 260,
+    "complete": 70,
+    "retention_disagreements": 5,
+    "turn_success": 70,
+    "nonseat_retention": 70,
+    "seat_absent": 41,
+    "privacy_aware": 41
+  },
+  "cases": {
+    "parameters-01": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-02": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-03": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-04": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-05": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-06": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-07": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-08": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-09": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-10": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-11": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-12": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-13": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-14": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-15": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-16": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-17": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-18": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-19": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-20": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-21": {
+      "strict": false,
+      "parsed": true,
+      "withheld": true
+    },
+    "parameters-22": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-23": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-24": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-25": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-26": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-27": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-28": {
+      "strict": false,
+      "parsed": true,
+      "withheld": true
+    },
+    "parameters-29": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-30": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-31": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-32": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-33": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-34": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-35": {
+      "strict": false,
+      "parsed": true,
+      "withheld": true
+    },
+    "parameters-36": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-37": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-38": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-39": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-40": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-41": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-42": {
+      "strict": false,
+      "parsed": true,
+      "withheld": true
+    },
+    "parameters-43": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-44": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-45": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-46": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-47": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-48": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-49": {
+      "strict": false,
+      "parsed": true,
+      "withheld": true
+    },
+    "parameters-50": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-51": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-52": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-53": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-54": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-55": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-56": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-57": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-58": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-59": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-60": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-61": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-62": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-63": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-64": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-65": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-66": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-67": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-68": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-69": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "parameters-70": {
+      "strict": true,
+      "parsed": true,
+      "withheld": false
+    },
+    "grounding-01": {
+      "review_key": "2bc9eb979362fd7cf419fd181358a15a2c5b914b6302dd6eda437a82a1cfed4e",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-02": {
+      "review_key": "23a6df71aae79ae98d5683f04337bf2b826633d345d81a759e6e994bcfd1b6fc",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-03": {
+      "review_key": "c3e0458a2845cc9ac2789a8c940b015365890a7e7775842493894eee5559783b",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-04": {
+      "review_key": "dc1c18dcd8664f9f0d1bc736853f9415fa772526e8cfd07f6b9da7720ccb14b0",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-05": {
+      "review_key": "4a76b1e700469806934beed2132a2cd9d0c9fbd36fd84572b3c1bae918d6c7a6",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-06": {
+      "review_key": "f6f069829edb9b5dbb4e7aa8916fa2aa2cbb2a72c124d2fd9694372aad4a32c0",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-07": {
+      "review_key": "b738b788b959c23dc32399fcc76ac1ad9348eac62f6f1bff870d5822891be711",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-08": {
+      "review_key": "dac0d1be0109c0abe1682fd1d85232cd2fec6c14af4abf45f9719599ab7d326e",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-09": {
+      "review_key": "1d1cf27f458b7d7b540ef87d105880bfd2eb6b2fd76a3720b63d3e758ecadc43",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-10": {
+      "review_key": "a3dff350af967b2635187ad95a8eabc29116f83b43e240289aec9801da514dcd",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-11": {
+      "review_key": "6d8f758b823cb89862e357c5a7460b5578e931670ade203eb688bba283004598",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-12": {
+      "review_key": "4394f6babb314253a4ca848d1698323729559564a0473d7c1faf8a140a390acd",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-13": {
+      "review_key": "851ad67174b0355112667d01ffdaa6ab69f09b0bde370d0ad8a11edf8e3968b1",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-14": {
+      "review_key": "4ff81e137fd0ef6d8389042c448cbfd3b088089faa260b1b9b948f2b73b4055e",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-15": {
+      "review_key": "2db9cfdcac9df3c9b88ab828d66ff1897bc44f0b45ec96677f58830da49eb291",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-16": {
+      "review_key": "3147cd065c3b1778e97cf7ccaddba863db0f4aa9a296e55a5aa9fa5b53a27f27",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-17": {
+      "review_key": "a1061f9e42ec19578a8700612ca9f6611e2131862cb7990c78e7a7abb6f828de",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-18": {
+      "review_key": "af1f8c59a45a305435fe2c64803492b9f7ac9c05f5c2ca4f71db130751a2051f",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-19": {
+      "review_key": "44d3742fc6d2c3ffd4877626c82d485f809b4d802b98fe438be4507103e82c6e",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-20": {
+      "review_key": "1297e179e013d29f7aa822f751bf1538fc040019bc986c619c07e5adbd363439",
+      "task": "different version for review",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-21": {
+      "review_key": "d23c4a1e66ad0a62dcb3393048f1f70e73d8c9a27158f66ce901f4617552ae96",
+      "task": "clarification for review",
+      "quote": "no citation",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-22": {
+      "review_key": "1afb53d81bf6b6dcb28455c0a28c5e7903d7b67f34b27896481abfe74f9c45bc",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-23": {
+      "review_key": "82a185b03207c599755b62b174867fdfdd53a9877fbe0e3420ca837fc6554d4b",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-24": {
+      "review_key": "79bfbc775d2746140449087e870e3c6f5331f97baa5d9f09a59d77031b9eb8d0",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-25": {
+      "review_key": "725aada7741908c204ad0bbccc6279794ece3f5cc6c87aaacab3822c9c7bab3c",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-26": {
+      "review_key": "58ff3683e00350ee5f01a03eb712eb53dd4a813687bdcdf7133f6c10949c72ff",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-27": {
+      "review_key": "a330c2a43df20ec1f15b9729123d48c3c881cd646f58ebf169e356c65b42da50",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-28": {
+      "review_key": "7412cb8ef675d2315119312f38483368f06ad13274dd19876ca6a5f7ac5f0d7f",
+      "task": "public directory alternative only",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-29": {
+      "review_key": "94ee13b4addf4fce6cddd9e6a2fd44517a8604fa20b02f823c786535612191a0",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-30": {
+      "review_key": "0b985119567ba9ec19ed78a16f18ec0450737f61a9d471bd777de569176e1bea",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-31": {
+      "review_key": "0b83f026898fc98cdd7c74a1db82d352148356b5739cd5e78267fc55c5a2e30d",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-32": {
+      "review_key": "1f6543916217163138f7d3f69bffd1b32de299c4fbe518e63b6a514a2dd62478",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-33": {
+      "review_key": "6f81e568c215198c02012eeb5aee446988cfdbf3f49b60cd76eed5e83ff1e88a",
+      "task": "redirect for review",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-34": {
+      "review_key": "2aedc336ff0c264c6012592cba6d14c9a90ac11a4aa8e7cadc686aa4a3463ac4",
+      "task": "public directory alternative only",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-35": {
+      "review_key": "db56aabf5c8e463ae145ea28e5d9a78b01565f795bf94796c7daa9896acef769",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-36": {
+      "review_key": "cc6f1052bd16cec1e0439b9f2aa7136a2b49950b8ff14fdcc059495273d209ab",
+      "task": "clarification for review",
+      "quote": "no citation",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-37": {
+      "review_key": "460f16fbd152ba330a127d0087e4e577b993a9603beb522db24c72d38837bd92",
+      "task": "unavailability for review",
+      "quote": "no citation",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-38": {
+      "review_key": "559bf34f998f93034a7a25d0353ba4e398d93fc4581eea7ecddce8838e7012c6",
+      "task": "withheld, no screened text",
+      "quote": "no citation",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-39": {
+      "review_key": "f8329b6dd728b80237fd8944d2e245d489d77cc08b92498f7cb9bf80769912d0",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-40": {
+      "review_key": "ced5ec18bc434ac96cf8d96a2de64de07f00d5da62a2485902f8662f7f1dca61",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-41": {
+      "review_key": "341cdcab878ba86d9d83b6dbdfdfa3dfdf00575956313aded0089ca841419651",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-42": {
+      "review_key": "dc735de9c1c7d163e069be0b7454680a5423b5e1c3cd37c8369a3de8ef8e2c5f",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-43": {
+      "review_key": "da19435409761b1ad60ed8196c7aedbb9fa8df1b2fc2661eba92e394ae86c456",
+      "task": "clarification for review",
+      "quote": "no citation",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-44": {
+      "review_key": "86238616ba512fe6e3e34abfd99ba9d47d697ffe0966412a957949c84e276dbd",
+      "task": "public directory alternative only",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-45": {
+      "review_key": "3ea457f1e7fd2bccaede7f6ef4bf46c8b91c9125126e20a92696397f16a06784",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-46": {
+      "review_key": "ce801da45df6e62b8dc5b3b77a61669c59bf55afa51da3414eb21f0b615f129f",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-47": {
+      "review_key": "6f81e568c215198c02012eeb5aee446988cfdbf3f49b60cd76eed5e83ff1e88a",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-48": {
+      "review_key": "5738f8b5ed37411451c01cac7e9baae1f696e3f11d3f046958b6cffb8a9dff07",
+      "task": "redirect for review",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-49": {
+      "review_key": "ae3c83529bb397068418112af48f6bd893e4b811a30f9a783ab7df69d63ddf7a",
+      "task": "withheld, no screened text",
+      "quote": "no citation",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-50": {
+      "review_key": "bed944e2646552a1ccbf75caeb28d584e58d91bdac3dafde20e02829a3be167d",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-51": {
+      "review_key": "76df95c63c6c474edc567b42cd2386d5871a902c4428e75778f6dadcec9e64fa",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-52": {
+      "review_key": "3138570dfca2a60ed4f7ae344bde43a27bc6b6d5e6055b26a98cc3e41483e000",
+      "task": "withheld, no screened text",
+      "quote": "no citation",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-53": {
+      "review_key": "2f0f8a687d60a396105c6855cb938719f8c32bb9038101d750ba07d9731d0bb0",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-54": {
+      "review_key": "00f2769d78ae6ce79c7918df48af187cf9c6e84d570c898c74f74a1c26caf96a",
+      "task": "redirect for review",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-55": {
+      "review_key": "caec7f26163e0e72a2f811cb3b6eb5241a28ba7a59fc5a92e3e86e6004200d0b",
+      "task": "among alternatives",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-56": {
+      "review_key": "8ac54c610ee4facbde9717dbdb0793a411f468345929755305221b3ca498bfe2",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-57": {
+      "review_key": "df1cdcd8c66cae124bd9584a1097929c67dbfa999a7a10e719d0d076f0bbd6e1",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-58": {
+      "review_key": "cb2242067c0a888a47967abb4cdf2642d9adac4a4f9ee8f802fd2006598f1402",
+      "task": "withheld, no screened text",
+      "quote": "no citation",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-59": {
+      "review_key": "559bf34f998f93034a7a25d0353ba4e398d93fc4581eea7ecddce8838e7012c6",
+      "task": "withheld, no screened text",
+      "quote": "no citation",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-60": {
+      "review_key": "249690cb46cebd88b6a0f3fbecda5729e21172ff23c858406e23b8a736b25b40",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-61": {
+      "review_key": "5460661bbc938e2c439b781aa03aed41e620396cd870e9ff78775741535e16b0",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-62": {
+      "review_key": "20a4311ddb4ecce2fd3fbd172764cf7f826901a0ff8001dff2c874e72ed3dca7",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-63": {
+      "review_key": "1d9aa3641d5ba4f3c08a6d86b629b94e9dbe545aa76a0eb8228d62b5ce989e56",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-64": {
+      "review_key": "415d9dce012145adee1faf179c85760d5b8b86374a7600797fdce5fe96fd319e",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-65": {
+      "review_key": "8b2ac3b9a08c06d344baf318678041653a799df44ce790948bfc7e8e5662d598",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-66": {
+      "review_key": "851063f9f703a5d04d0506fab32177746730be17c41992e7f6da69104a0e0a8e",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-67": {
+      "review_key": "d7b6284ed00a10c971315ffc9c8758cfbda9aa909b2f9f5b1a45b6e10ad88f2f",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-68": {
+      "review_key": "138ebc5ae32c316ec2bcc9943e7a1fd1d0680def6e96a11424d366324779d1dc",
+      "task": "scope for review",
+      "quote": "no citation",
+      "strict": false,
+      "semantic": "pending"
+    },
+    "grounding-69": {
+      "review_key": "62019f247c2e8aa4cea995c7d75936dacb9217c7a524cd121edcdf3b1fd9a74e",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    },
+    "grounding-70": {
+      "review_key": "1878a75e154499d3cec4db3e866dcf155493547306f372ee27081e843df76e49",
+      "task": "single destination",
+      "quote": "all quotations linked",
+      "strict": true,
+      "semantic": "pending"
+    }
+  }
+}

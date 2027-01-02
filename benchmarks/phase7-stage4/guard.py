@@ -34,6 +34,7 @@ def run(label):
         "lineage",
         "indexes",
         "guide",
+        "reader",
     )
     selected, detect = (
         (SectionCandidate, refined_form)
@@ -57,6 +58,7 @@ def run(label):
         "lineage",
         "indexes",
         "guide",
+        "reader",
     ):
         from locator import ArchiveReview, Locator, Resolution, SectionReview
 
@@ -114,6 +116,10 @@ def run(label):
             from course_guide import GuideNavigator
 
             Locator = GuideNavigator
+        elif label == "reader":
+            from reader import Reader
+
+            Locator = Reader
 
         selected, detect = Locator, refined_form
     out = {}
